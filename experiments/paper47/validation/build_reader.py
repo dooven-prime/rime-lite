@@ -30,6 +30,13 @@ def numbered_reader_layout(tex, margin_mm):
     return tex.replace(original, rf"\usepackage[a4paper,margin={margin_mm}mm]{{geometry}}")
 
 
+def doi_bibliography_style(tex):
+    original = r"\bibliographystyle{plain}"
+    if tex.count(original) != 1:
+        raise ValueError("numbered-paper bibliography setting changed")
+    return tex.replace(original, r"\bibliographystyle{plainurl}")
+
+
 def main():
     paper = ROOT / "papers/paper47"
     config_path = PACKAGE / "reader-profile.json"
@@ -49,9 +56,15 @@ def main():
     builder.postprocess(target["tex"], target["arxiv"], target["title"])
     tex_path = Path(target["arxiv"])
     tex = numbered_reader_layout(tex_path.read_text(encoding="utf-8"), config["margin_mm"])
+    tex = doi_bibliography_style(tex)
+    global_section = r"\section{The global extremum and signed slack}"
+    if tex.count(global_section) != 1:
+        raise ValueError("global comparison section is missing or duplicated")
+    tex = tex.replace(global_section, "\\newpage\n" + global_section)
     if (tex.count(r"\begin{proof}") != 24 or tex.count(r"\end{proof}") != 24
-            or r"Lemma~\ref{lem:7-1}" not in tex
-            or r"Theorem~\ref{thm:7-2}" not in tex
+            or len(re.findall(r"\\begin\{(?:lemma|theorem|proposition)\}\[[^\]\n]+\]", tex)) != 24
+            or r"Lemma~\ref{lem:zero-and-one-transfer}" not in tex
+            or r"Theorem~\ref{thm:exact-amplitude-of-the-entire-one-block-fibre}" not in tex
             or r"\section{Displacement-sensitive terminal routing}" not in tex
             or r"\renewcommand{\thetheorem}{\Alph{section}.\arabic{theorem}}" not in tex
             or r"\href{https://github.com/dooven-prime/rime-lite}{RIME Lite repository}" not in tex):
@@ -62,6 +75,11 @@ def main():
 
     log = tex_path.with_suffix(".log").read_text(encoding="utf-8", errors="replace")
     blg = tex_path.with_suffix(".blg").read_text(encoding="utf-8", errors="replace")
+    bibliography = tex_path.with_suffix(".bbl").read_text(encoding="utf-8")
+    for doi in ("10.1007/s10801-016-0703-9", "10.5281/zenodo.24187197",
+                "10.5281/zenodo.24272180", "10.1080/00927870500454091"):
+        if not re.search(r"\\href\s*\{\s*https://doi\.org/" + re.escape(doi) + r"\s*\}", bibliography):
+            raise ValueError(f"reader bibliography DOI hyperlink missing: {doi}")
     overfull = [float(v) for v in re.findall(r"Overfull \\[hv]box \(([\d.]+)pt", log)]
     if (max(overfull, default=0) > 0.5 or "Missing character:" in log
             or re.search(r"(?:Citation|Reference) .+ undefined|There were undefined", log)
@@ -78,10 +96,13 @@ def main():
         "reader_pdf": output.relative_to(ROOT).as_posix(), "reader_pdf_sha256": digest(output),
         "max_overfull_pt": max(overfull, default=0),
         "undefined_citations": False, "missing_characters": False,
+        "named_theorem_headings": 24,
+        "bibliography_style": "plainurl",
+        "doi_hyperlinks": 4,
         "profile": "Numbered-paper TeX pipeline with 22 mm paper-local margins",
     }
     (PACKAGE / "results").mkdir(exist_ok=True)
-    (PACKAGE / "results/reader-build.v1.json").write_text(
+    (PACKAGE / "results/reader-build.v1.1.json").write_text(
         json.dumps(receipt, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(receipt, indent=2))
 

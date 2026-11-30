@@ -1,2 +1,3 @@
 import Paper47Closed
 import RSR2History.PackedForestRelativeReplay
+import RSR2History.GlobalPremiumSlack

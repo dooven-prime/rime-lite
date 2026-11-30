@@ -20,7 +20,7 @@ def main():
     manifest = json.loads(replay.MANIFEST.read_text())
     if replay.source_index() != manifest["inputs"]:
         raise ValueError("candidate source byte drift")
-    receipt_path = replay.PACKAGE / "results/candidate-local-replay.v2.json"
+    receipt_path = replay.REPLAY_RECEIPT
     receipt = json.loads(receipt_path.read_text())
     if (receipt["status"] != "PASS" or not receipt["lean_replayed"]
             or receipt["manifest_sha256"] != replay.digest(replay.MANIFEST)):

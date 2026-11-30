@@ -1,4 +1,4 @@
-# Candidate scope
+# Paper XLVII v1.1 scope
 
 ## Included mathematical results
 
@@ -9,15 +9,16 @@
 3. Upper cursor replay, lower erasure-shadow fusion elimination, and the
    exact amplitude of the entire actual one-block observation fibre.
 4. Necessary extremal structure, preserving the original extraction order.
-5. The proved reduction of the global comparison to multiblock fibres.
+5. The reduction of the global comparison to observations with lower survivors.
 6. Moment-sensitive terminal routing for arbitrary named upper packet cycles,
    and identification of the physical gap moment with the retained forest.
 7. A joint within-root / cross-root / gap-moment defect and phase-aware winding
    payment, giving partition-relative singleton replay across all terminal ranks.
 8. The exact maximum over all all-upper observations, allowing whole-packet
    transfers, lower prefusions and arbitrary legal interleavings.
-9. Localization of any global excess to multiblock observations with at least
-   one lower-layer survivor.
+9. Strict domination of all lower-surviving observations through a joint
+   terminal budget, the attained global maximum, and exact minimum signed
+   slack for every integer budget.
 
 The arbitrary terminal route assumes an occupied source upper port 0;
 the actual reserved replay supplies this condition via its surviving cursor
@@ -33,13 +34,14 @@ route uses physical rank `r`, independently of the number `t` of transferred
 packets. A packet order is not converted into an atom permutation.
 
 The exact singleton and general all-upper maxima are over the union of all
-terminal ranks, not every fixed rank or every partition. The residual global
-domain is a class of observations, not a class of unordered partitions alone.
+terminal ranks; they do not assert equality at every fixed rank or for every
+partition. Every global maximizer ends all-upper; this does not exclude
+all-upper multiblock ties.
 
 ## Excluded from this candidate
 
-General lower-surviving multiblock domination, Josephus-order global optimality,
-the full history/literal Pareto frontier and tight partition-diameter
+An independent formula for `K_n`, Josephus-order global optimality, complete
+equality classification, the full history/literal Pareto frontier and tight partition-diameter
 asymptotics remain separate problems. Retention interval optimization,
 matching shared loading and nested matching hybrid loading are not included as additional
 machine-checked results. Their source-level developments remain in the

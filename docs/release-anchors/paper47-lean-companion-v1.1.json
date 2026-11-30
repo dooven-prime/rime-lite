@@ -1,0 +1,53 @@
+{
+  "schema": "rime.lean-companion-post-release-anchor.v1",
+  "status": "PUBLISHED_DEPOSIT_BYTES_VERIFIED",
+  "checked_at_utc": "2026-11-30T01:57:21.955116+00:00",
+  "companion": "Paper XLVII",
+  "release_version": "1.1",
+  "source_tag": "paper47-v1.1",
+  "tag_object": "a7f63a6202250d84d800c4eb8a3ef07444aa6a85",
+  "content_commit": "060ac0a4e3a20ddd31f4abd238e3cfed9c1a31c9",
+  "doi": "10.5281/zenodo.24667452",
+  "record_url": "https://zenodo.org/records/24667452",
+  "publication_date": "2026-11-30",
+  "title": "Lean 4 Companion to Fusion Elimination and Exact History-Cost Extrema on Stacked Rings",
+  "related_paper": {
+    "doi": "10.5281/zenodo.24667245",
+    "release_version": "1.1",
+    "relation": "isSupplementTo",
+    "reciprocal_relation_verified": true
+  },
+  "deposited_files": [
+    {
+      "filename": "Paper_XLVII_v1.1_Lean_Companion.zip",
+      "bytes": 860536,
+      "sha256": "5dbdda326f2e3afcb007089a1292f5154dfc3bc2ac63bf9f5d0fdeed46184314",
+      "zenodo_checksum": "md5:86cdc53ac772ca3d2d272902b1a1b523",
+      "download_url": "https://zenodo.org/api/records/24667452/files/Paper_XLVII_v1.1_Lean_Companion.zip/content",
+      "matches_local_frozen_file": true
+    }
+  ],
+  "tagged_source_file_count": 234,
+  "tagged_source_bytes_match_deposited_zip": true,
+  "lean_source_file_count": 205,
+  "frozen_manifest_sha256": {
+    "experiments/paper47/release-manifest.v1.1.json": "36e51daa623d404b911d9e00a0eef51fc288b67de158595d4c9d366339c2a4c2"
+  },
+  "local_replay_receipt_sha256": {
+    "experiments/paper47/results/replay-v1.1.json": "9d8befd5da30521ea88708849fc3c76f35694afbeab7a94aa1f97e0b85a4dfd1"
+  },
+  "hosted_ci": [
+    {
+      "run_id": 46333584351,
+      "attempt": 1,
+      "source_commit": "060ac0a4e3a20ddd31f4abd238e3cfed9c1a31c9",
+      "event": "pull_request",
+      "url": "https://github.com/dooven-prime/rime-lite/actions/runs/46333584351",
+      "receipt_sha256": {
+        "paper47-candidate-replay.json": "fb8f6249be340239b0a3a95b7680ae1d47f2cf8e5b60e55f3dd4cfd2579a1504"
+      },
+      "receipt_archived_in_companion_zip": false
+    }
+  ],
+  "boundary": "Additive publication and byte binding only. Every deposited ZIP member matches the immutable content tag. Frozen candidate manifests and local receipts are unchanged; the archived local replay is not the separate GitHub-hosted receipt. This companion DOI identifies the ZIP, while the related paper DOI identifies the reader PDF."
+}

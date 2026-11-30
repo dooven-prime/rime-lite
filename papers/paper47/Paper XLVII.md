@@ -2,12 +2,12 @@
 
 **WuJun Chen**
 
-Independent Researcher | November 20, 2026
+Independent Researcher | November 21, 2026
 
-**Paper XLVII | Version 1.0**
+**Paper XLVII | Version 1.1**
 
-*RIME Paper XLVII, version 1.0. This paper determines complete-history cost
-extrema for one-block and all-upper observations in a guarded two-ring system.*
+*RIME Paper XLVII, version 1.1. This version closes the global comparison
+for the same guarded machine and observation contract as version 1.0.*
 
 ## Abstract
 
@@ -16,17 +16,19 @@ rotations, adjacent fusion and a one-way transfer port. An observation
 retains the complete ordered fusion and whole-packet transfer log together
 with the literal endpoint. Its total premium is the minimum realizing word
 length minus the minimum cost of the same unordered partition. For $n\ge3$,
-the maximum premium in the entire one-block fibre and the maximum over all
-observations ending wholly in the upper layer both equal
+the global maximum, the maximum in the entire one-block fibre, and the
+maximum over all observations ending wholly in the upper layer all equal
 $5\binom n2+K_n-n+2$, where $K_n$ is an attained auxiliary
 singleton-extraction maximum. The all-upper result permits arbitrary packet
 masses, ordered fusion forests and legal event interleavings. A rotating
 reservation cursor controls the upper replay; an erasure-shadow simulation
 eliminates each lower fusion at cost at most $2n-1$. For singleton transfers,
 a cyclic gap moment and a joint structural defect retain explicit savings
-in the same physical replay. The cyclic realization and quadratic replay
-foundations are proved here. Any larger global premium must come from a
-multiblock endpoint with at least one lower-layer survivor.
+in the same physical replay. For mixed endpoints, a sharp layer-local
+route fixes the lower sites while a shared budget pays both terminal
+routes. Every observation retaining a lower atom falls strictly below
+the maximum. The global value also gives the exact minimum signed slack
+over attainable partitions for any budget.
 
 **Keywords:** fusion history; guarded packet system; circular order;
 word length; simulation; observation fibre
@@ -60,10 +62,11 @@ $$
  \tag{1.1}
 $$
 
-where the maximum ranges over actual observations. Our central result is
+where the maximum ranges over actual observations. The global result is
 
 $$
- \boxed{M_n(\mathbf1_n)=5\binom n2+K_n-n+2,\qquad n\ge3.}
+ \boxed{\max_{\pi\ \mathrm{attainable}}M_n(\pi)
+   =M_n(\mathbf1_n)=5\binom n2+K_n-n+2,\qquad n\ge3.}
  \tag{1.2}
 $$
 
@@ -83,7 +86,8 @@ $$
  \tag{1.3}
 $$
 
-The same delayed observation attains all three quantities. The maxima in
+The same delayed observation attains the one-block, all-upper and global
+maxima. The maxima in
 (1.3) range over complete observations, each charged relative to its own
 partition minimum; they are not the maxima at every fixed terminal rank.
 
@@ -103,8 +107,9 @@ and an extraction order attaining $K_n$.
 Section 3 proves the cyclic realization and quadratic replay foundations
 used below. The all-upper extension couples cyclic gap moments, structural
 defects and cursor phases to handle arbitrary transferred packets and legal
-event interleavings. The residual global case has multiple terminal blocks
-and lower-layer survivors.
+event interleavings. For lower survivors, we retain a refill credit from
+an auxiliary lower completion, then align both layers using the minimum
+cost of the same unordered partition as the comparison baseline.
 
 ### Relation to earlier work
 
@@ -130,7 +135,7 @@ arguments below supply execution witnesses for this observation contract.
 
 Section 2 fixes the observation and cost conventions. Sections 3--6 establish
 realization, the attaining family, and the two replay bounds. Sections 7--9
-give the exact extrema and localize any larger global premium. Section 10
+give the exact extrema and the signed-slack consequence. Section 10
 identifies the companion source; Appendix A proves the terminal routing bound.
 
 ## 2. The guarded machine and its observation fibres
@@ -207,7 +212,7 @@ Every difference in this paper is an ordinary integer difference.
 The inequality $\ell_n(\operatorname{Part}(Q))\le\lambda_n(H,Q)$
 ensures that (2.5) is nonnegative.
 
-### Lemma 2.1. The minimum within a partition fibre
+### Lemma 2.1 (The minimum within a partition fibre)
 
 For every attainable $\pi$,
 
@@ -240,7 +245,7 @@ word of its nonempty layer-$\ell$ packets, up to rotation. This retains
 literal packet identities and their layer. Write $P\sim Q$ when both
 layer cycles agree. A word is silent if its effective log is empty.
 
-### Lemma 3.1. Silent preparation
+### Lemma 3.1 (Silent preparation)
 
 Two placements on the same atom set are connected by a silent word if and
 only if $P\sim Q$.
@@ -272,7 +277,7 @@ The empty upper cycle has its unique insertion choice. With two packets,
 both ordered cyclic neighbor bindings are allowed and remain distinct
 fusion records.
 
-### Theorem 3.2. Joint log/endpoint criterion
+### Theorem 3.2 (Joint log/endpoint criterion)
 
 For typed initial and final placements $P,Q$, a complete record list $H$
 is realized by a legal word from $P$ to $Q$ if and only if there is a
@@ -294,7 +299,7 @@ $\square$
 The path quantifier is essential: a transfer record names its packet,
 but does not itself specify the upper insertion gap.
 
-### Proposition 3.3. Quadratic complete-observation representatives
+### Proposition 3.3 (Quadratic complete-observation representatives)
 
 Every attainable singleton-seed observation $(H,Q)$ has a legal witness
 $w'$ satisfying
@@ -374,7 +379,7 @@ and extract it. Thus $K_n$ exists and is attained. Zero-cost extraction
 is only auxiliary accounting; the real transfer letter will be paid once
 by the upper construction.
 
-### Lemma 4.1. A triangular extraction lower bound
+### Lemma 4.1 (A triangular extraction lower bound)
 
 For $n\ge2$, $K_n\ge\binom n2$.
 
@@ -396,7 +401,7 @@ for $K_n$. $\square$
 This uses the second-live, or step-two Josephus, order only as a lower-bound
 witness. No assertion that it maximizes $\kappa_n$ is needed.
 
-### Lemma 4.2. The one-block partition minimum
+### Lemma 4.2 (The one-block partition minimum)
 
 For $n\ge2$,
 
@@ -435,7 +440,7 @@ $$
 
 Let $Q_q$ put the full packet at upper site $q\in\{0,\ldots,n-1\}$.
 
-### Theorem 4.3. Exact delayed-chain cost
+### Theorem 4.3 (Exact delayed-chain cost)
 
 For $n\ge3$, every permutation $z$ and every $q$,
 
@@ -559,7 +564,7 @@ chronologically by $0,\ldots,t-1$. The original ordered upper fusions
 form a binary tree $T$ whose leaves are those occurrences. Leaf size below
 counts transfer occurrences, not atoms; a leaf may be a prefused packet.
 
-### Lemma 5.1. Ordered reservation intervals
+### Lemma 5.1 (Ordered reservation intervals)
 
 Let $\omega$ be the ordered leaf word of $T$, indexed by
 $0,\ldots,t-1$. At every event prefix, each live upper subtree has a
@@ -586,7 +591,7 @@ $$
  \tag{5.1}
 $$
 
-### Lemma 5.2. Debt and tree defect
+### Lemma 5.2 (Debt and tree defect)
 
 For a tree with $t$ leaves,
 
@@ -636,7 +641,7 @@ reservations of the left child; the last defect gives exactly the
 specified ordered fusion. For $f=0$ there is just the final fusion.
 The result and all other live anchors satisfy the new cursor frame.
 
-### Lemma 5.3. Cursor budget with retained defects
+### Lemma 5.3 (Cursor budget with retained defects)
 
 The upper letters and actual transfers in this construction have total
 cost $C_{\mathrm{up}}$ satisfying
@@ -692,7 +697,7 @@ Use (5.2) in (5.8). In the second case the saved winding costs $n$,
 while the initial cursor adds only $j_0$, leaving $n-j_0$. This proves
 (5.5). $\square$
 
-### Theorem 5.4. Asynchronous packed replay
+### Theorem 5.4 (Asynchronous packed replay)
 
 Let $h$ be the lower projection of the original log $H$, retaining lower
 fusions and transfer packets. For an actual one-block observation with
@@ -731,7 +736,7 @@ endpoint. Lemma 5.3 gives (5.10). $\square$
 Theorem 5.4 leaves one independent problem: bound the minimum preparation
 cost of a fully extracting packed lower log, allowing prefusion.
 
-### Lemma 6.1. Directed adjacency before the first fusion
+### Lemma 6.1 (Directed adjacency before the first fusion)
 
 Before the first effective lower fusion, the cyclic order of surviving
 singletons is the original source cycle with the already extracted atoms
@@ -748,7 +753,7 @@ The positive arc from $a$ to $b$ consequently has no other packet.
 With two live packets, either directed binding is allowed, and the
 particular record selects the corresponding empty arc. $\square$
 
-### Lemma 6.2. A phase-restoring fusion and a shadow lift
+### Lemma 6.2 (A phase-restoring fusion and a shadow lift)
 
 Under the geometry of Lemma 6.1, the word
 
@@ -840,7 +845,7 @@ $\operatorname{sh}_{a,b}(\operatorname{erase}_b(c))=c$ and
 $\sigma_{a,b}(\operatorname{erase}_b(h))=h$ field by field. These are
 the inverse identities needed below. $\square$
 
-### Theorem 6.3. Lower fusion elimination
+### Theorem 6.3 (Lower fusion elimination)
 
 For $n\ge2$ and every fully extracting feasible lower log $h$, there is
 a full singleton extraction permutation $z_h$ such that
@@ -899,7 +904,7 @@ actual one-block observations. By (2.7), the identity to be proved is
 $M_n(\mathbf1_n)=\max_{\operatorname{Part}(Q)=\mathbf1_n}
 D_{\mathrm{tot}}(H,Q)=J_n^{\mathrm{del}}$.
 
-### Lemma 7.1. Zero and one transfer
+### Lemma 7.1 (Zero and one transfer)
 
 For an actual one-block observation with $n\ge3$, put
 $\delta_n=K_n-\binom n2\ge0$. Then
@@ -935,7 +940,7 @@ $(3n-4)(n-1)+n=3(n-1)^2+1$.
 Subtract (4.2) and compare with (4.5), using Lemma 4.1. This gives the
 two stated gaps. $\square$
 
-### Theorem 7.2. Exact amplitude of the entire one-block fibre
+### Theorem 7.2 (Exact amplitude of the entire one-block fibre)
 
 For every $n\ge3$,
 
@@ -990,7 +995,7 @@ observation. They prove the upper bound in (7.2). The actual observation
 in (4.3), with an order attaining $K_n$ and phase $n-1$, attains it by
 Theorem 4.3. $\square$
 
-### Theorem 7.3. Necessary structure of an extremal history
+### Theorem 7.3 (Necessary structure of an extremal history)
 
 If an actual one-block observation attains (7.2), then it has no lower
 fusion and exactly $n$ singleton transfers. Its original upper tree is
@@ -1044,7 +1049,7 @@ $\operatorname{mom}(h)\ge\sum_i h_i-\max_i h_i$.
 Indeed, each weighted sum pays every entry except its index-zero entry
 at least once; it can vanish only if all other entries vanish.
 
-### Lemma 8.1. Moment-sensitive terminal routing
+### Lemma 8.1 (Moment-sensitive terminal routing)
 
 For all-upper placements $P,Q$ with the same named positive packet cycle,
 rank $r\ge2$, and occupied upper port 0 in $P$, there is a silent word
@@ -1083,7 +1088,7 @@ $$
  \tag{8.3}
 $$
 
-### Lemma 8.2. A common structural account
+### Lemma 8.2 (A common structural account)
 
 For the same actual singleton-transfer replay, with shared cursor charge
 $\Theta=nW+c_0-c_f$,
@@ -1119,7 +1124,7 @@ zero moment and zero within-root defects. $\square$
 
 ### 8.2. The shared winding and phase payment
 
-### Lemma 8.3. Two nonwinding events with their phases
+### Lemma 8.3 (Two nonwinding events with their phases)
 
 For a canonical full-singleton reservation schedule containing a fusion,
 
@@ -1152,7 +1157,7 @@ $\square$
 
 ### 8.3. Singleton transfers across all terminal ranks
 
-### Theorem 8.4. The singleton forest budget and its exact maximum
+### Theorem 8.4 (The singleton forest budget and its exact maximum)
 
 For any actual $(H,Q)\in\mathcal A_n$ with $2\le r<n$, one word with
 the same complete log and literal endpoint satisfies
@@ -1212,7 +1217,7 @@ than just the common maximum over their union.
 
 ### 8.4. Whole-packet transfers
 
-### Theorem 8.5. Exact all-upper extremum
+### Theorem 8.5 (Exact all-upper extremum)
 
 Every attainable observation with all atoms finally upper satisfies
 $D_{\mathrm{tot}}(H,Q)\le J_n^{\mathrm{del}}$, allowing arbitrary lower prefusions,
@@ -1292,47 +1297,135 @@ This is the same-partition comparison and proves delayed domination in
 all remaining cases. Finally the attaining delayed observation lies in
 $\mathcal A_n\subseteq\mathcal U_n$, proving (8.9). $\square$
 
-## 9. Localization of excess premium
+## 9. The global extremum and signed slack
 
-Define the global total premium and the residual observation class by
+### Theorem 9.1 (Exact global total premium)
+
+For $n\ge3$, let $J_n=\max_{\pi\ \mathrm{attainable}}M_n(\pi)$. Then
 
 $$
- \begin{aligned}
- J_n&=\max_{\pi\text{ attainable}}M_n(\pi),\\
- \mathcal L_n&=\{(H,Q)\text{ attainable}:|\operatorname{Part}(Q)|\ge2,
-                  \ \exists a,\ Q(a).\mathrm{layer}=0\}.
- \end{aligned}
+ \boxed{J_n=J_n^{\mathrm{del}}=5\binom n2+K_n-n+2.}
  \tag{9.1}
 $$
 
-### Corollary 9.1. Localization of a global counterexample
+Every attainable observation $(H,Q)$ retaining any atom in the lower
+layer satisfies $D_{\mathrm{tot}}(H,Q)+1\le J_n^{\mathrm{del}}$.
+In particular, every global maximizer ends all-upper.
 
-For $n\ge3$,
+**Proof.** Theorem 8.5 covers all-upper observations, and the delayed
+family already attains the claimed value. We need two additional
+ingredients for lower-surviving endpoints.
+
+**Sharp routing with a fixed lower layer.**
+
+Suppose two placements agree on the identities and sites of all lower
+atoms, have the same upper named cycle up to rotation, and the source
+has occupied upper site $0$. At upper rank $r\ge2$, a silent word using
+only upper letters reaches the target in at most $n(n-1)-(n-r)^2$
+letters. The same bound holds at rank one by rotation.
+
+Choose an upper atom in the source and use the same map on
+source names for both placements: fix every upper name and send every
+lower name to that chosen atom. Precomposing both placements with this
+map makes them all-upper. Their upper packets are the preimages of the
+original upper packets, so the occupied sites and the equality of named
+cycles are preserved.
+
+Apply Lemma A.1 to these auxiliary placements and discard the idle lower
+letters. No transfer is enabled in the auxiliary execution. Upper
+rotations and defects commute with precomposition on atom names. At every
+step of the induced original execution the upper site occupancies agree
+with the auxiliary ones, since the name map fixes every upper atom. In
+particular a silent upper defect remains silent. The resulting upper
+coordinates match those of the target on the fixed names, and no lower
+coordinate changes. The auxiliary construction costs no physical letters.
+At rank one the bound reduces to $n-1$.
+
+**A refill credit for a lower prefix.**
+
+Let $h$ be an actual packed lower log ending with $l>0$ lower packets.
+Let $\mu(h)$ be the minimum preparation cost of a packed lower path
+realizing $h$ from the seed, with the lower endpoint free. Then
 
 $$
- D_{\mathrm{tot}}(H,Q)>J_n^{\mathrm{del}}
- \quad\Longrightarrow\quad
- |\operatorname{Part}(Q)|\ge2
- \ \text{and}\ \exists a,\ Q(a).\mathrm{layer}=0.
+ \mu(h)+(l-1)\le K_n+(2n-1)F_0(h).
  \tag{9.2}
 $$
 
-**Proof.** A one-block observation is bounded by Theorem 7.2. An all-upper
-observation is bounded by Theorem 8.5. Any larger premium must therefore
-have multiple blocks and at least one atom still lower. $\square$
+Complete one attainable lower path for $h$ by extracting its
+$l$ remaining packets without fusions: rotate a remaining packet into
+port $0$, extract it, and repeat. Fix these ordered suffix events and
+minimize the full packed cost. Theorem 6.3 bounds this minimum by
+$K_n+(2n-1)F_0(h)$. Split an attaining path at the event-prefix boundary.
+Its prefix costs at least $\mu(h)$. Its suffix costs at least $l-1$,
+because port $0$ is empty after each extraction, so between two consecutive
+extractions a positive-cost preparation is necessary. These auxiliary
+extractions are not appended to the physical replay of $h$.
 
-The restriction is on complete observations, not on partitions alone: the
-same unordered partition can have both all-upper and lower-surviving
-realizations. Since the delayed maximum is attained, the outstanding global
-comparison is exactly
+**The joint budget.** For a lower-surviving endpoint
+write $l>0$ and $r$ for its lower and upper ranks, $t$ for the number of
+transfers, $a=n-l-t$ for its lower fusion count, and
+$\pi=\operatorname{Part}(Q)$. The rank-drop ledger gives
+$\ell_n(\pi)\ge2(n-l-r)-1$, even when the signed right side is negative.
+
+If $t=0$, the upper layer stays empty. As in Lemma 7.1, phase-free replay
+and a silent lower finish cost at most
+$(3n-4)(n-l)+h_n(l)$, with $h_n(l)=(3n-l)(l-1)+(n-1)$.
+Using $K_n\ge\binom n2$, the benchmark exceeds this cap by at least
+$(2n-3)+(l-2)(l-3)\ge1$, even before the partition minimum is subtracted.
+
+Now let $t>0$, so $1\le r\le t$. Use an attaining lower path for $\mu(h)$
+in the asynchronous construction underlying Theorem 5.4. Its event
+induction does not require the lower path to end empty, nor the terminal
+upper forest to have one root: run the lower path up to each named packet
+or fusion, and use the same upper forest reservations as in Theorem 8.5.
+This retains the transfer packets, ordered upper fusions and their
+interleaving. The
+minimal lower prefix still has the same named lower cycle as $Q$, because
+the same ordered fusions and deletions determine that cycle. First align
+the lower layer at cost at most $h_n(l)$ without changing any upper site.
+The last upper cursor points to a terminal root, so upper port $0$ is
+occupied. The sharp route above now aligns the upper layer at cost at most
+$n(n-1)-(n-r)^2$. Both finishes are silent; the concatenated word has
+exactly the original effective log and the literal endpoint $Q$.
+
+Pay the upper replay by (8.11), which depends only on the upper schedule.
+Put $u=t-r$ and compare the total cap to
+$J_n^{\mathrm{del}}+2(n-l-r)-1$. When $u>0$, use the lower cap
+$K_n+(2n-1)a$; when $u=0$, retain the full credit of (9.2). Substitution,
+using $n=l+r+u+a$, gives the following margins above the cap:
 
 $$
- J_n=J_n^{\mathrm{del}}
- \quad\Longleftrightarrow\quad
- D_{\mathrm{tot}}(H,Q)\le J_n^{\mathrm{del}}
-       \quad\text{for every }(H,Q)\in\mathcal L_n.
+ \begin{cases}
+  \displaystyle\binom a2+5a+au+\frac{(l-r)^2+l+r}{2}+2u+2,
+      &u>0,\\[2mm]
+  \displaystyle\binom a2+4a+\frac{(l-r)(l-r+1)}2+1,&u=0 .
+ \end{cases}
  \tag{9.3}
 $$
+
+The first is at least five; the second is at least one because consecutive
+integers have nonnegative product. Thus the same-observation word has
+length at most $\ell_n(\pi)+J_n^{\mathrm{del}}-1$. This proves the strict
+comparison and, together with the attained delayed value, the global
+equality. $\square$
+
+**Exact minimum slack.**
+
+For $B\in\mathbb Z$ put $\operatorname{slack}_B(\pi)=B-M_n(\pi)$, with
+ordinary signed subtraction. For $n\ge3$,
+
+$$
+ \min_{\pi\ \mathrm{attainable}}\operatorname{slack}_B(\pi)
+ = B-\left(5\binom n2+K_n-n+2\right).
+ \tag{9.4}
+$$
+
+Subtracting from $B$ reverses the order on the finite set of
+attainable amplitudes. Its maximum is $J_n$ by Theorem 9.1, and the
+one-block partition attains that value by Theorem 7.2. In particular
+$J_n$ is the least budget that gives every attainable partition
+nonnegative slack.
 
 ## 10. Computational Artifacts
 
@@ -1342,16 +1435,16 @@ organized under `experiments/paper47/` in the
 
 ## 11. Conclusion
 
-The same delayed history attains the exact maximum
-$5\binom n2+K_n-n+2$ both in the complete one-block fibre and over all
-all-upper observations. The cursor, moment and erasure-shadow bounds cover
-arbitrary ordered forests, packet masses and legal interleavings; any larger
-unrestricted premium must involve multiple terminal blocks and a
-lower-layer survivor.
+The same delayed history attains the exact global premium
+$5\binom n2+K_n-n+2$. For lower survivors, the layer-local routes and the
+refill credit pay for both literal terminal layers within the same
+partition-relative budget, with strict slack. The formula retains $K_n$
+as the independent singleton-extraction maximum; it does not require
+classifying all attaining histories.
 
 ## Appendix A: Displacement-sensitive terminal routing
 
-### Lemma A.1. A common-cut physical route
+### Lemma A.1 (A common-cut physical route)
 
 Let $P,Q$ be all-upper placements with the same named positive packet
 cycle of rank $2\le r\le n$. If upper port 0 is occupied in $P$, then
