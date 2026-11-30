@@ -32,6 +32,8 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 | Paper XLV v1.0 | [paper45-v1.0.json](paper45-v1.0.json) |
 | Paper XLVI v1.0 | [paper46-v1.0.json](paper46-v1.0.json) |
 | Paper XLVII v1.0 | [paper47-v1.0.json](paper47-v1.0.json) |
+| Paper XLVII v1.1 | [paper47-v1.1.json](paper47-v1.1.json) |
+| Paper XLVII Lean companion v1.1 | [paper47-lean-companion-v1.1.json](paper47-lean-companion-v1.1.json) |
 
 Paper XLI's anchor binds its tagged candidate manifest and local replay
 receipt to the single reader PDF deposited at Zenodo. The historical HAL
@@ -72,10 +74,18 @@ manifest to the Zenodo record. The manifest's candidate status remains the
 state at content freeze; publication does not turn it into a Lean release
 certificate. The PDF-only DOI does not separately archive the Lean sources
 or bounded controls.
-Paper XLVII's anchor binds its tagged candidate manifest and local Lean replay
+Paper XLVII v1.0's anchor binds its tagged candidate manifest and local Lean replay
 receipt to the exact reader PDF deposited at Zenodo. Their pre-release status
 remains historical; the PDF-only DOI does not separately archive the Lean
 sources or local receipt.
+Paper XLVII v1.1 has two separate deposits. The paper anchor binds the reader
+PDF to `paper47-v1.1`; the companion anchor binds the complete reproduction
+ZIP and all 234 members to the same immutable content tag. The latter includes
+205 Lean source files and the local replay receipt. The separately retained
+GitHub-hosted receipt checks the same source manifest but is not represented
+as an archived ZIP member. Reciprocal supplement relations connect the two
+Zenodo records. Status text in the frozen candidate remains unchanged; these
+downstream anchors record publication without rewriting that evidence.
 
 The Paper XL anchor binds a [post-release fixed-controls audit](../../tools/release/verify_paper40_fixed_controls.py)
 as a supplement outside its immutable tag. The audit checks the nine retained
