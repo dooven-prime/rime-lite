@@ -1,7 +1,7 @@
 # Paper XLVII theorem-to-source map
 
 All declarations below are in namespace `RSR2History`. Links resolve into
-the selected standalone Lake root. Exact types are printed by the four
+the selected standalone Lake root. Exact types are printed by the five
 signature menus and retained in the full local replay receipt.
 
 | Manuscript | Exact declarations | Source owner |
@@ -22,7 +22,9 @@ signature menus and retained in the full local replay receipt.
 | Theorem 8.4, maximum across all ranks | `allUpperSingleton_delayed_maximum_attained`; `allUpperSingletonTotalPremiumMaximum_eq_delayed` | [AllUpperSingletonExtrema](lean/RSR2History/AllUpperSingletonExtrema.lean) |
 | Theorem 8.5, actual packed witness and scalar comparison | `allUpper_packed_forest_replay_account`; `packedForest_fused_budget`; `packedForest_unfused_budget`; `PackedForestReplayAccount.length_le_partition_add_delayed` | [PackedForestReplay](lean/RSR2History/PackedForestReplay.lean), [PackedForestBudget](lean/RSR2History/PackedForestBudget.lean), [PackedForestRelativeReplay](lean/RSR2History/PackedForestRelativeReplay.lean) |
 | Theorem 8.5, exact all-upper maximum | `allUpper_totalPremium_le_delayed`; `allUpperTotalPremiumMaximum_eq_delayed`; `allUpperTotalPremiumMaximum_eq` | [PackedForestRelativeReplay](lean/RSR2History/PackedForestRelativeReplay.lean) |
-| Corollary 9.1 | `delayed_counterexample_has_lower_survivor` | [PackedForestRelativeReplay](lean/RSR2History/PackedForestRelativeReplay.lean) |
+| Theorem 9.1, physical routes and refill credit | `layerLocal_upper_terminal_route`; `packedLowerPrefixCost_add_survivor_credit_le`; `runLogged_lower_survivor_replay` | [LayerLocalSharpRoute](lean/RSR2History/LayerLocalSharpRoute.lean), [LowerSurvivorPath](lean/RSR2History/LowerSurvivorPath.lean), [LowerSurvivorReplay](lean/RSR2History/LowerSurvivorReplay.lean) |
+| Theorem 9.1, strict comparison and global formula | `lowerSurvivor_totalPremium_add_one_le_delayed`; `globalTotalObservationPremium_eq_delayed`; `globalTotalObservationPremium_exact` | [LowerSurvivorDominance](lean/RSR2History/LowerSurvivorDominance.lean) |
+| Equation (9.4), minimum signed slack | `minimumPartitionSlack_exact`; `signedPartitionSlack_isLeast` | [GlobalPremiumSlack](lean/RSR2History/GlobalPremiumSlack.lean) |
 
 ## Proof spine
 
@@ -41,16 +43,19 @@ actual terminal forest + surviving cursor anchor
   -> exact all-upper singleton maximum
   -> packed actual replay + lower fusion elimination
   -> exact all-upper maximum for arbitrary transferred packets
-  -> any larger global premium has multiple blocks and a lower survivor
+lower prefix + virtual completion/refill credit + fixed-lower sharp route
+  -> strict joint relative comparison for every lower-surviving observation
+  -> attained global maximum and exact signed slack
 ```
 
 The forest comparison uses the terminal route, joint winding payment and
 `partitionDistance_lower_bound_of_rank_drop` in
 [FusionSourceRefill](lean/RSR2History/FusionSourceRefill.lean) on the same
 partition. The all-upper exact maxima range across ranks; they do not
-assert equality at each fixed rank or each individual partition. Equation
-(9.3) is the manuscript's finite-maximum restatement of the audited
-counterexample localization and attained delayed lower bound.
+assert equality at each fixed rank or each individual partition. The global
+proof retains the original partition minimum and uses the same effective log
+and literal endpoint on both sides of the replay. Its two scalar margins
+in (9.3) are proved in [LowerSurvivorBudget](lean/RSR2History/LowerSurvivorBudget.lean).
 
 The lift-window argument is supported by
 `ActualUpperBirthTrace.common_window` and
@@ -67,16 +72,14 @@ it does not expose an unexplained coordinate or `hbudget` premise.
 - [57 moment-route targets](lean/RSR2History/ForestGapMomentAudit.lean) and [signatures](lean/RSR2History/ForestGapMomentSignatures.lean).
 - [34 joint-forest targets](lean/RSR2History/ForestRelativeReplayAudit.lean) and [signatures](lean/RSR2History/ForestRelativeReplaySignatures.lean).
 - [25 all-upper targets](lean/RSR2History/AllUpperExtremaAudit.lean) and [signatures](lean/RSR2History/AllUpperExtremaSignatures.lean).
+- [9 global targets](lean/RSR2History/LowerSurvivorDominanceAudit.lean) and [signatures](lean/RSR2History/LowerSurvivorDominanceSignatures.lean).
 
-These are owning declaration menus, not four independent proofs of the
-same result. They contain helper and conditional interface statements as
-well as the final theorem entries. The manifest reports both the 141 menu
+The menus contain helper and conditional interface statements as
+well as the final theorem entries. The manifest reports both the 150 menu
 occurrences and the deduplicated declaration count; neither is a count of
 independent mathematical contributions or of all transitive dependency nodes.
 
 The selected-input manifest binds this map, the reader and its build receipt,
-all 196 Lean files, the pinned toolchain/lock and the reproduction scripts.
-The original one-block candidate's proof bytes are retained unchanged;
-the new combined candidate adds the all-upper closure instead of rewriting
-the old acceptance record. Candidate branch commits identify source snapshots;
-no publication tag or archive identity is asserted here.
+all 205 Lean files, the pinned toolchain/lock and the reproduction scripts.
+The v1.0 proof and audit files are retained unchanged, with the extended
+`Paper47.lean` import root checked by the v1.1 manifest.

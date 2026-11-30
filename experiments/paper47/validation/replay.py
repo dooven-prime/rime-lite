@@ -18,13 +18,22 @@ import sys
 PACKAGE = Path(__file__).resolve().parents[1]
 ROOT = PACKAGE.parents[1]
 LEAN = PACKAGE / "lean"
-MANIFEST = PACKAGE / "candidate-manifest.v2.json"
+MANIFEST = PACKAGE / "release-manifest.v1.1.json"
+READER_RECEIPT = PACKAGE / "results/reader-build.v1.1.json"
+REPLAY_RECEIPT = PACKAGE / "results/replay-v1.1.json"
+PREDECESSOR = {
+    "tag": "paper47-v1.0",
+    "commit": "f4ccd4934986b26f1782fa9829ea9d03f9016de3",
+    "manifest_sha256": "cf4c94eb5f3b1544349b309ebb4e2dee278589a9f95e8ab636c24eb22bab87bc",
+}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 MENUS = [
     ("single_block", "ClosedAudit.lean", "ClosedSignatures.lean", 25),
     ("forest_moment", "RSR2History/ForestGapMomentAudit.lean", "RSR2History/ForestGapMomentSignatures.lean", 57),
     ("forest_relative", "RSR2History/ForestRelativeReplayAudit.lean", "RSR2History/ForestRelativeReplaySignatures.lean", 34),
     ("all_upper", "RSR2History/AllUpperExtremaAudit.lean", "RSR2History/AllUpperExtremaSignatures.lean", 25),
+    ("global_premium", "RSR2History/LowerSurvivorDominanceAudit.lean",
+     "RSR2History/LowerSurvivorDominanceSignatures.lean", 9),
 ]
 LIBRARIES = {"Paper47", "Paper47Closed", "ClosedAudit", "ClosedSignatures", "RSR2History",
              "RSR2", "FusionLogCompression", "FusionLogAllR", "RegisteredAbsorptionChains"}
@@ -50,7 +59,8 @@ def inputs():
     )]
     paths += [p for p in (ROOT / "papers/paper47").iterdir() if p.is_file()]
     paths += [PACKAGE / name for name in (".gitattributes", "LICENSE", "README.md", "THEOREM_MAP.md", "SCOPE.md",
-                                         "reader-profile.json", "results/reader-build.v1.json")]
+                                         "reader-profile.json")]
+    paths.append(READER_RECEIPT)
     for directory in (PACKAGE / "lean", PACKAGE / "validation", PACKAGE / "provenance"):
         for p in local_files(directory):
             if p.is_file() and (p.suffix in {".lean", ".toml", ".py", ".json"} or p.name == "lean-toolchain"):
@@ -86,7 +96,22 @@ def menus():
     return result
 
 
+def verify_predecessor():
+    prior = PACKAGE / "provenance/paper47-v1.0-manifest.json"
+    if digest(prior) != PREDECESSOR["manifest_sha256"]:
+        raise ValueError("v1.0 manifest drift")
+    pinned = json.loads(prior.read_text(encoding="utf-8"))["inputs"]
+    prefix = "experiments/paper47/lean/"
+    retained = {p: row for p, row in pinned.items()
+                if p.startswith(prefix) and p.endswith(".lean") and p != prefix + "Paper47.lean"}
+    for name, row in retained.items():
+        if digest(ROOT / name) != row["sha256"]:
+            raise ValueError(f"v1.0 Lean proof byte drift: {name}")
+    return len(retained)
+
+
 def check_structure():
+    retained = verify_predecessor()
     provenance = json.loads((LEAN / "extraction-provenance.json").read_text())
     for row in provenance["proof_sources"]:
         if digest(PACKAGE / row["target"]) != row["sha256"]:
@@ -124,7 +149,7 @@ def check_structure():
     tags = re.findall(r"\\tag\{([^}]+)\}", text)
     if len(tags) != len(set(tags)) or text.count("**Proof.**") != text.count(r"$\square$"):
         raise ValueError("manuscript equation labels or proof delimiters differ")
-    receipt = json.loads((PACKAGE / "results/reader-build.v1.json").read_text())
+    receipt = json.loads(READER_RECEIPT.read_text())
     for name, expected in receipt["inputs"].items():
         if digest(ROOT / name) != expected:
             raise ValueError(f"reader input drift: {name}")
@@ -133,6 +158,7 @@ def check_structure():
     groups = menus()
     return {"mirrored_lean_sources": len(provenance["proof_sources"]),
             "local_lean_sources": len(sources), "preserved_ancestor_lean_sources": preserved,
+            "preserved_v1_0_lean_sources": retained,
             "audit_occurrences": sum(len(g[3]) for g in groups),
             "unique_audit_declarations": len({d for g in groups for d in g[3]})}
 
@@ -160,19 +186,22 @@ def main():
     actual = source_index()
     if args.initialize_manifest:
         with MANIFEST.open("x", encoding="utf-8") as stream:
-            json.dump({"status": "LOCAL_SELECTED_CANDIDATE", "publication_identity": None,
-                       "remote_base": "43835de9ac21465412f80e8074fa8576f9a9b65c",
+            json.dump({"status": "RELEASE_CANDIDATE", "paper": "PAPER47", "version": "1.1",
+                       "publication_identity": None, "predecessor": PREDECESSOR,
+                       "remote_base": "c178d4f14175d2d3f06a70cccf786c8c32eb6b5e",
                        "inputs": actual, **summary}, stream, indent=2)
             stream.write("\n")
         print(json.dumps({"indexed_files": len(actual), **summary}, indent=2))
         return
-    if actual != json.loads(MANIFEST.read_text())["inputs"]:
+    manifest = json.loads(MANIFEST.read_text())
+    if actual != manifest["inputs"] or manifest["predecessor"] != PREDECESSOR:
         raise ValueError("candidate source byte drift")
     report = {"status": "PASS", "scope": "LOCAL_SELECTED_READER_AND_LEAN_REPLAY",
               "utc": datetime.now(timezone.utc).isoformat(),
               "manifest_sha256": digest(MANIFEST), "publication_identity": None,
               "lean_replayed": False,
-              "cache_policy": "pinned installed cache; not a cold independent replay", **summary}
+              "cache_policy": "Lake checks pinned dependencies and may reuse compatible artifacts",
+              **summary}
     if not args.verify_inputs_only:
         report["tests"] = run([sys.executable, "-B", "-m", "unittest", "discover", "-s",
                                PACKAGE / "validation", "-p", "test_*.py"], cwd=ROOT)

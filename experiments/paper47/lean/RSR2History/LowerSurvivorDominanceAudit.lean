@@ -1,0 +1,11 @@
+import RSR2History.GlobalPremiumSlack
+
+#print axioms RSR2History.layerLocal_upper_terminal_route
+#print axioms RSR2History.LowerSurvivorReplayAccount.sharp_upper_finish
+#print axioms RSR2History.LowerSurvivorReplayAccount.relative_mixed_budget
+#print axioms RSR2History.noTransfer_historyDistance_add_gap_le_delayed
+#print axioms RSR2History.lowerSurvivor_totalPremium_add_one_le_delayed
+#print axioms RSR2History.globalTotalObservationPremium_eq_delayed
+#print axioms RSR2History.globalTotalObservationPremium_exact
+#print axioms RSR2History.minimumPartitionSlack_exact
+#print axioms RSR2History.signedPartitionSlack_isLeast
