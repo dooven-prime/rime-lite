@@ -1,0 +1,16 @@
+import QMSG.SL2FixedWeightMoments
+
+#print axioms QMSG.OrbitMoments.fixed228_reconstruction
+#print axioms QMSG.OrbitMoments.histogram_eq_of_four_moments_weights228
+#print axioms QMSG.OrbitMoments.fixed228_three_moments_not_enough_real
+#print axioms QMSG.OrbitMoments.unpackPrefix_packPrefix
+#print axioms QMSG.OrbitMoments.packedPrefix_moment_eq_mixed
+#print axioms QMSG.MarkedWalk.mixedLengthTrace_eq_orbitMixed
+#print axioms QMSG.MarkedWalk.countPrefix_histogram_eq_of_mixed_traces
+#print axioms QMSG.MarkedWalk.countPrefix_histogram_eq_of_four_weights228
+#print axioms QMSG.SL2Tower.modThree_prefix_eq_of_five_mixed_traces
+#print axioms QMSG.ModThreeSymmetries.split_histogram_has_weights228
+#print axioms QMSG.SL2Tower.modThree_split_has_weights228
+#print axioms QMSG.SL2Tower.modThree_nonsplit_support_le_two
+#print axioms QMSG.SL2Tower.modThree_prefix_eq_of_four_mixed_traces
+#print axioms QMSG.SL2Tower.modThree_orbitJointCount_eq_of_four_mixed_traces

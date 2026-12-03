@@ -1,0 +1,2161 @@
+{
+  "alphabet_contract": "two unit-cost letters per admissible prime, with multiplicity and loops",
+  "fixed_alphabet_reductions": [
+    {
+      "independently_rebuilt_target_degree": 20,
+      "integer_adjacency_intertwining_residual": 0,
+      "kernel_environment_radius": 1,
+      "kernel_size": 3,
+      "marked_degree_both_levels": 20,
+      "max_lifting_premium": 1,
+      "per_fibre_max_premium": {
+        "1": 1,
+        "2": 0
+      },
+      "source_and_target_connected": true,
+      "source_modulus": 9,
+      "target_is_pushforward_not_rebuilt": true,
+      "target_modulus": 3,
+      "threshold": 31
+    },
+    {
+      "independently_rebuilt_target_degree": 20,
+      "integer_adjacency_intertwining_residual": 0,
+      "kernel_environment_radius": 1,
+      "kernel_size": 5,
+      "marked_degree_both_levels": 20,
+      "max_lifting_premium": 1,
+      "per_fibre_max_premium": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "source_and_target_connected": true,
+      "source_modulus": 25,
+      "target_is_pushforward_not_rebuilt": true,
+      "target_modulus": 5,
+      "threshold": 31
+    },
+    {
+      "independently_rebuilt_target_degree": 20,
+      "integer_adjacency_intertwining_residual": 0,
+      "kernel_environment_radius": 1,
+      "kernel_size": 3,
+      "marked_degree_both_levels": 20,
+      "max_lifting_premium": 1,
+      "per_fibre_max_premium": {
+        "1": 1,
+        "2": 0,
+        "4": 1,
+        "5": 0,
+        "7": 1,
+        "8": 1
+      },
+      "source_and_target_connected": true,
+      "source_modulus": 27,
+      "target_is_pushforward_not_rebuilt": true,
+      "target_modulus": 9,
+      "threshold": 31
+    },
+    {
+      "independently_rebuilt_target_degree": 20,
+      "integer_adjacency_intertwining_residual": 0,
+      "kernel_environment_radius": 1,
+      "kernel_size": 2,
+      "marked_degree_both_levels": 18,
+      "max_lifting_premium": 1,
+      "per_fibre_max_premium": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "source_and_target_connected": true,
+      "source_modulus": 15,
+      "target_is_pushforward_not_rebuilt": true,
+      "target_modulus": 5,
+      "threshold": 31
+    }
+  ],
+  "fixed_sparse_prime_power_tower": {
+    "prime_threshold": 2,
+    "reductions": [
+      {
+        "independently_rebuilt_target_degree": 2,
+        "integer_adjacency_intertwining_residual": 0,
+        "kernel_environment_radius": 2,
+        "kernel_size": 3,
+        "marked_degree_both_levels": 2,
+        "max_lifting_premium": 2,
+        "per_fibre_max_premium": {
+          "1": 2,
+          "2": 2
+        },
+        "source_and_target_connected": true,
+        "source_modulus": 9,
+        "target_is_pushforward_not_rebuilt": true,
+        "target_modulus": 3,
+        "threshold": 2
+      },
+      {
+        "independently_rebuilt_target_degree": 2,
+        "integer_adjacency_intertwining_residual": 0,
+        "kernel_environment_radius": 6,
+        "kernel_size": 3,
+        "marked_degree_both_levels": 2,
+        "max_lifting_premium": 6,
+        "per_fibre_max_premium": {
+          "1": 6,
+          "2": 6,
+          "4": 6,
+          "5": 6,
+          "7": 6,
+          "8": 6
+        },
+        "source_and_target_connected": true,
+        "source_modulus": 27,
+        "target_is_pushforward_not_rebuilt": true,
+        "target_modulus": 9,
+        "threshold": 2
+      },
+      {
+        "independently_rebuilt_target_degree": 2,
+        "integer_adjacency_intertwining_residual": 0,
+        "kernel_environment_radius": 18,
+        "kernel_size": 3,
+        "marked_degree_both_levels": 2,
+        "max_lifting_premium": 18,
+        "per_fibre_max_premium": {
+          "1": 18,
+          "10": 18,
+          "11": 18,
+          "13": 18,
+          "14": 18,
+          "16": 18,
+          "17": 18,
+          "19": 18,
+          "2": 18,
+          "20": 18,
+          "22": 18,
+          "23": 18,
+          "25": 18,
+          "26": 18,
+          "4": 18,
+          "5": 18,
+          "7": 18,
+          "8": 18
+        },
+        "source_and_target_connected": true,
+        "source_modulus": 81,
+        "target_is_pushforward_not_rebuilt": true,
+        "target_modulus": 27,
+        "threshold": 2
+      }
+    ],
+    "scope": "same two prime-2 letters at every level, independent of main scan limit"
+  },
+  "gap_threshold_status": "floating point first-hit observations, not certified spectral inequalities",
+  "generator_source_sha256": "3ebf6b2044afb74995820bf58ac7e8dad060e009375dcd2cfdb08faa138e2c8b",
+  "graphs_at_final_threshold": [
+    {
+      "character_matrix_max_residual": 0.0,
+      "character_scope": "prime modulus only",
+      "component_count": 1,
+      "connected": true,
+      "diameter": 0,
+      "identity_letters": 20,
+      "lazy_gap_numerical": 1.0,
+      "letter_residues": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "marked_degree": 20,
+      "modulus": 2,
+      "reachable_distance_histogram": {
+        "0": 1
+      },
+      "reachable_from_identity": 1,
+      "threshold": 31,
+      "unit_count": 1
+    },
+    {
+      "character_matrix_max_residual": 0.0,
+      "character_scope": "prime modulus only",
+      "component_count": 1,
+      "connected": true,
+      "diameter": 1,
+      "identity_letters": 8,
+      "lazy_gap_numerical": 0.6,
+      "letter_residues": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "marked_degree": 20,
+      "modulus": 3,
+      "reachable_distance_histogram": {
+        "0": 1,
+        "1": 1
+      },
+      "reachable_from_identity": 2,
+      "threshold": 31,
+      "unit_count": 2
+    },
+    {
+      "character_scope": "prime modulus only",
+      "component_count": 1,
+      "connected": true,
+      "diameter": 1,
+      "identity_letters": 8,
+      "lazy_gap_numerical": 0.6,
+      "letter_residues": [
+        3,
+        3,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        3,
+        3
+      ],
+      "marked_degree": 20,
+      "modulus": 4,
+      "reachable_distance_histogram": {
+        "0": 1,
+        "1": 1
+      },
+      "reachable_from_identity": 2,
+      "threshold": 31,
+      "unit_count": 2
+    },
+    {
+      "character_matrix_max_residual": 0.0,
+      "character_scope": "prime modulus only",
+      "component_count": 1,
+      "connected": true,
+      "diameter": 1,
+      "identity_letters": 4,
+      "lazy_gap_numerical": 0.5,
+      "letter_residues": [
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        1,
+        1,
+        3,
+        2,
+        2,
+        3,
+        4,
+        4,
+        3,
+        2,
+        4,
+        4,
+        1,
+        1
+      ],
+      "marked_degree": 20,
+      "modulus": 5,
+      "reachable_distance_histogram": {
+        "0": 1,
+        "1": 3
+      },
+      "reachable_from_identity": 4,
+      "threshold": 31,
+      "unit_count": 4
+    },
+    {
+      "character_matrix_max_residual": 0.0,
+      "character_scope": "prime modulus only",
+      "component_count": 1,
+      "connected": true,
+      "diameter": 1,
+      "identity_letters": 2,
+      "lazy_gap_numerical": 0.45,
+      "letter_residues": [
+        2,
+        4,
+        3,
+        5,
+        5,
+        3,
+        4,
+        2,
+        6,
+        6,
+        3,
+        5,
+        5,
+        3,
+        2,
+        4,
+        1,
+        1,
+        3,
+        5
+      ],
+      "marked_degree": 20,
+      "modulus": 7,
+      "reachable_distance_histogram": {
+        "0": 1,
+        "1": 5
+      },
+      "reachable_from_identity": 6,
+      "threshold": 31,
+      "unit_count": 6
+    },
+    {
+      "character_scope": "prime modulus only",
+      "component_count": 1,
+      "connected": true,
+      "diameter": 1,
+      "identity_letters": 2,
+      "lazy_gap_numerical": 0.6,
+      "letter_residues": [
+        3,
+        3,
+        5,
+        5,
+        7,
+        7,
+        3,
+        3,
+        5,
+        5,
+        1,
+        1,
+        3,
+        3,
+        7,
+        7,
+        5,
+        5,
+        7,
+        7
+      ],
+      "marked_degree": 20,
+      "modulus": 8,
+      "reachable_distance_histogram": {
+        "0": 1,
+        "1": 3
+      },
+      "reachable_from_identity": 4,
+      "threshold": 31,
+      "unit_count": 4
+    },
+    {
+      "character_scope": "prime modulus only",
+      "component_count": 1,
+      "connected": true,
+      "diameter": 1,
+      "identity_letters": 2,
+      "lazy_gap_numerical": 0.45,
+      "letter_residues": [
+        2,
+        5,
+        5,
+        2,
+        7,
+        4,
+        2,
+        5,
+        4,
+        7,
+        8,
+        8,
+        1,
+        1,
+        5,
+        2,
+        2,
+        5,
+        4,
+        7
+      ],
+      "marked_degree": 20,
+      "modulus": 9,
+      "reachable_distance_histogram": {
+        "0": 1,
+        "1": 5
+      },
+      "reachable_from_identity": 6,
+      "threshold": 31,
+      "unit_count": 6
+    },
+    {
+      "character_scope": "prime modulus only",
+      "component_count": 1,
+      "connected": true,
+      "diameter": 1,
+      "identity_letters": 2,
+      "lazy_gap_numerical": 0.555555555556,
+      "letter_residues": [
+        5,
+        5,
+        7,
+        7,
+        11,
+        11,
+        1,
+        1,
+        5,
+        5,
+        7,
+        7,
+        11,
+        11,
+        5,
+        5,
+        7,
+        7
+      ],
+      "marked_degree": 18,
+      "modulus": 12,
+      "reachable_distance_histogram": {
+        "0": 1,
+        "1": 3
+      },
+      "reachable_from_identity": 4,
+      "threshold": 31,
+      "unit_count": 4
+    },
+    {
+      "character_scope": "prime modulus only",
+      "component_count": 1,
+      "connected": true,
+      "diameter": 1,
+      "identity_letters": 2,
+      "lazy_gap_numerical": 0.444444444444,
+      "letter_residues": [
+        2,
+        8,
+        7,
+        13,
+        11,
+        11,
+        13,
+        7,
+        2,
+        8,
+        4,
+        4,
+        8,
+        2,
+        14,
+        14,
+        1,
+        1
+      ],
+      "marked_degree": 18,
+      "modulus": 15,
+      "reachable_distance_histogram": {
+        "0": 1,
+        "1": 7
+      },
+      "reachable_from_identity": 8,
+      "threshold": 31,
+      "unit_count": 8
+    },
+    {
+      "character_scope": "prime modulus only",
+      "component_count": 1,
+      "connected": true,
+      "diameter": 2,
+      "identity_letters": 2,
+      "lazy_gap_numerical": 0.4,
+      "letter_residues": [
+        3,
+        11,
+        5,
+        13,
+        7,
+        7,
+        11,
+        3,
+        13,
+        5,
+        1,
+        1,
+        3,
+        11,
+        7,
+        7,
+        13,
+        5,
+        15,
+        15
+      ],
+      "marked_degree": 20,
+      "modulus": 16,
+      "reachable_distance_histogram": {
+        "0": 1,
+        "1": 6,
+        "2": 1
+      },
+      "reachable_from_identity": 8,
+      "threshold": 31,
+      "unit_count": 8
+    },
+    {
+      "character_scope": "prime modulus only",
+      "component_count": 1,
+      "connected": true,
+      "diameter": 2,
+      "identity_letters": 0,
+      "lazy_gap_numerical": 0.431406785193,
+      "letter_residues": [
+        2,
+        13,
+        3,
+        17,
+        7,
+        18,
+        11,
+        16,
+        13,
+        2,
+        17,
+        3,
+        19,
+        4,
+        23,
+        12,
+        4,
+        19,
+        6,
+        21
+      ],
+      "marked_degree": 20,
+      "modulus": 25,
+      "reachable_distance_histogram": {
+        "0": 1,
+        "1": 14,
+        "2": 5
+      },
+      "reachable_from_identity": 20,
+      "threshold": 31,
+      "unit_count": 20
+    },
+    {
+      "character_scope": "prime modulus only",
+      "component_count": 1,
+      "connected": true,
+      "diameter": 2,
+      "identity_letters": 0,
+      "lazy_gap_numerical": 0.432077964571,
+      "letter_residues": [
+        2,
+        14,
+        5,
+        11,
+        7,
+        4,
+        11,
+        5,
+        13,
+        25,
+        17,
+        8,
+        19,
+        10,
+        23,
+        20,
+        2,
+        14,
+        4,
+        7
+      ],
+      "marked_degree": 20,
+      "modulus": 27,
+      "reachable_distance_histogram": {
+        "0": 1,
+        "1": 14,
+        "2": 3
+      },
+      "reachable_from_identity": 18,
+      "threshold": 31,
+      "unit_count": 18
+    },
+    {
+      "character_scope": "prime modulus only",
+      "component_count": 1,
+      "connected": true,
+      "diameter": 2,
+      "identity_letters": 0,
+      "lazy_gap_numerical": 0.4,
+      "letter_residues": [
+        3,
+        11,
+        5,
+        13,
+        7,
+        23,
+        11,
+        3,
+        13,
+        5,
+        17,
+        17,
+        19,
+        27,
+        23,
+        7,
+        29,
+        21,
+        31,
+        31
+      ],
+      "marked_degree": 20,
+      "modulus": 32,
+      "reachable_distance_histogram": {
+        "0": 1,
+        "1": 12,
+        "2": 3
+      },
+      "reachable_from_identity": 16,
+      "threshold": 31,
+      "unit_count": 16
+    },
+    {
+      "character_scope": "prime modulus only",
+      "component_count": 1,
+      "connected": true,
+      "diameter": 2,
+      "identity_letters": 0,
+      "lazy_gap_numerical": 0.339854669815,
+      "letter_residues": [
+        2,
+        25,
+        3,
+        33,
+        5,
+        10,
+        11,
+        9,
+        13,
+        34,
+        17,
+        26,
+        19,
+        31,
+        23,
+        32,
+        29,
+        22,
+        31,
+        19
+      ],
+      "marked_degree": 20,
+      "modulus": 49,
+      "reachable_distance_histogram": {
+        "0": 1,
+        "1": 18,
+        "2": 23
+      },
+      "reachable_from_identity": 42,
+      "threshold": 31,
+      "unit_count": 42
+    }
+  ],
+  "max_prime_threshold": 31,
+  "moduli": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    12,
+    15,
+    16,
+    25,
+    27,
+    32,
+    49
+  ],
+  "nonmonotone_gap_control": {
+    "explanation": "prime 7 adds identity letters and decreases the normalized gap",
+    "first_gap": 1.0,
+    "first_threshold": 2,
+    "later_gap": 0.666666666667,
+    "later_threshold": 7,
+    "marked_adjacency_at_2": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "marked_adjacency_at_7": [
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "modulus": 3,
+    "scope": "fixed two-state regression at X=2 and X=7, independent of main scan limit",
+    "two_state_gap_exact": [
+      "1",
+      "2/3"
+    ]
+  },
+  "numerical_policy": {
+    "certified_spectral_intervals": false,
+    "character_matrix_test_absolute_tolerance": 1e-09,
+    "eigensolver": "numpy.linalg.eigvalsh, float64",
+    "gap_threshold_comparison": "unrounded float >= epsilon, no added tolerance",
+    "report_decimal_places": 12
+  },
+  "numpy_version": "2.3.5",
+  "research_status": "Computational Observation",
+  "schema": "qmsg.arithmetic-calibration.v1",
+  "scope": "bounded exact graph distances and numerical lazy spectra; no GRH input",
+  "threshold_scans": [
+    {
+      "X_diam_exact_in_range": 0,
+      "X_gap_numerical_in_range": 3,
+      "X_gen_exact_in_range": 0,
+      "diameter_bound": 4,
+      "gap_epsilon": 0.2,
+      "modulus": 2,
+      "null_means": "not met in searched range; does not assert nonexistence",
+      "prime_jump_trace": [
+        {
+          "X": 0,
+          "connected": true,
+          "degree": 0,
+          "diameter": 0,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 2,
+          "connected": true,
+          "degree": 0,
+          "diameter": 0,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 3,
+          "connected": true,
+          "degree": 2,
+          "diameter": 0,
+          "lazy_gap_numerical": 1.0
+        },
+        {
+          "X": 5,
+          "connected": true,
+          "degree": 4,
+          "diameter": 0,
+          "lazy_gap_numerical": 1.0
+        },
+        {
+          "X": 7,
+          "connected": true,
+          "degree": 6,
+          "diameter": 0,
+          "lazy_gap_numerical": 1.0
+        },
+        {
+          "X": 11,
+          "connected": true,
+          "degree": 8,
+          "diameter": 0,
+          "lazy_gap_numerical": 1.0
+        },
+        {
+          "X": 13,
+          "connected": true,
+          "degree": 10,
+          "diameter": 0,
+          "lazy_gap_numerical": 1.0
+        },
+        {
+          "X": 17,
+          "connected": true,
+          "degree": 12,
+          "diameter": 0,
+          "lazy_gap_numerical": 1.0
+        },
+        {
+          "X": 19,
+          "connected": true,
+          "degree": 14,
+          "diameter": 0,
+          "lazy_gap_numerical": 1.0
+        },
+        {
+          "X": 23,
+          "connected": true,
+          "degree": 16,
+          "diameter": 0,
+          "lazy_gap_numerical": 1.0
+        },
+        {
+          "X": 29,
+          "connected": true,
+          "degree": 18,
+          "diameter": 0,
+          "lazy_gap_numerical": 1.0
+        },
+        {
+          "X": 31,
+          "connected": true,
+          "degree": 20,
+          "diameter": 0,
+          "lazy_gap_numerical": 1.0
+        }
+      ],
+      "searched_integer_thresholds": [
+        0,
+        31
+      ]
+    },
+    {
+      "X_diam_exact_in_range": 2,
+      "X_gap_numerical_in_range": 2,
+      "X_gen_exact_in_range": 2,
+      "diameter_bound": 4,
+      "gap_epsilon": 0.2,
+      "modulus": 3,
+      "null_means": "not met in searched range; does not assert nonexistence",
+      "prime_jump_trace": [
+        {
+          "X": 0,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 2,
+          "connected": true,
+          "degree": 2,
+          "diameter": 1,
+          "lazy_gap_numerical": 1.0
+        },
+        {
+          "X": 3,
+          "connected": true,
+          "degree": 2,
+          "diameter": 1,
+          "lazy_gap_numerical": 1.0
+        },
+        {
+          "X": 5,
+          "connected": true,
+          "degree": 4,
+          "diameter": 1,
+          "lazy_gap_numerical": 1.0
+        },
+        {
+          "X": 7,
+          "connected": true,
+          "degree": 6,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.666666666667
+        },
+        {
+          "X": 11,
+          "connected": true,
+          "degree": 8,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.75
+        },
+        {
+          "X": 13,
+          "connected": true,
+          "degree": 10,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.6
+        },
+        {
+          "X": 17,
+          "connected": true,
+          "degree": 12,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.666666666667
+        },
+        {
+          "X": 19,
+          "connected": true,
+          "degree": 14,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.571428571429
+        },
+        {
+          "X": 23,
+          "connected": true,
+          "degree": 16,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.625
+        },
+        {
+          "X": 29,
+          "connected": true,
+          "degree": 18,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.666666666667
+        },
+        {
+          "X": 31,
+          "connected": true,
+          "degree": 20,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.6
+        }
+      ],
+      "searched_integer_thresholds": [
+        0,
+        31
+      ]
+    },
+    {
+      "X_diam_exact_in_range": 3,
+      "X_gap_numerical_in_range": 3,
+      "X_gen_exact_in_range": 3,
+      "diameter_bound": 4,
+      "gap_epsilon": 0.2,
+      "modulus": 4,
+      "null_means": "not met in searched range; does not assert nonexistence",
+      "prime_jump_trace": [
+        {
+          "X": 0,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 2,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 3,
+          "connected": true,
+          "degree": 2,
+          "diameter": 1,
+          "lazy_gap_numerical": 1.0
+        },
+        {
+          "X": 5,
+          "connected": true,
+          "degree": 4,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 7,
+          "connected": true,
+          "degree": 6,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.666666666667
+        },
+        {
+          "X": 11,
+          "connected": true,
+          "degree": 8,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.75
+        },
+        {
+          "X": 13,
+          "connected": true,
+          "degree": 10,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.6
+        },
+        {
+          "X": 17,
+          "connected": true,
+          "degree": 12,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 19,
+          "connected": true,
+          "degree": 14,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.571428571429
+        },
+        {
+          "X": 23,
+          "connected": true,
+          "degree": 16,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.625
+        },
+        {
+          "X": 29,
+          "connected": true,
+          "degree": 18,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.555555555556
+        },
+        {
+          "X": 31,
+          "connected": true,
+          "degree": 20,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.6
+        }
+      ],
+      "searched_integer_thresholds": [
+        0,
+        31
+      ]
+    },
+    {
+      "X_diam_exact_in_range": 2,
+      "X_gap_numerical_in_range": 2,
+      "X_gen_exact_in_range": 2,
+      "diameter_bound": 4,
+      "gap_epsilon": 0.2,
+      "modulus": 5,
+      "null_means": "not met in searched range; does not assert nonexistence",
+      "prime_jump_trace": [
+        {
+          "X": 0,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 2,
+          "connected": true,
+          "degree": 2,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 3,
+          "connected": true,
+          "degree": 4,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 5,
+          "connected": true,
+          "degree": 4,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 7,
+          "connected": true,
+          "degree": 6,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 11,
+          "connected": true,
+          "degree": 8,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.375
+        },
+        {
+          "X": 13,
+          "connected": true,
+          "degree": 10,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.4
+        },
+        {
+          "X": 17,
+          "connected": true,
+          "degree": 12,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.416666666667
+        },
+        {
+          "X": 19,
+          "connected": true,
+          "degree": 14,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 23,
+          "connected": true,
+          "degree": 16,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 29,
+          "connected": true,
+          "degree": 18,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.555555555556
+        },
+        {
+          "X": 31,
+          "connected": true,
+          "degree": 20,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.5
+        }
+      ],
+      "searched_integer_thresholds": [
+        0,
+        31
+      ]
+    },
+    {
+      "X_diam_exact_in_range": 3,
+      "X_gap_numerical_in_range": 3,
+      "X_gen_exact_in_range": 3,
+      "diameter_bound": 4,
+      "gap_epsilon": 0.2,
+      "modulus": 7,
+      "null_means": "not met in searched range; does not assert nonexistence",
+      "prime_jump_trace": [
+        {
+          "X": 0,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 2,
+          "connected": false,
+          "degree": 2,
+          "diameter": null,
+          "lazy_gap_numerical": 0.0
+        },
+        {
+          "X": 3,
+          "connected": true,
+          "degree": 4,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 5,
+          "connected": true,
+          "degree": 6,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.416666666667
+        },
+        {
+          "X": 7,
+          "connected": true,
+          "degree": 6,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.416666666667
+        },
+        {
+          "X": 11,
+          "connected": true,
+          "degree": 8,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 13,
+          "connected": true,
+          "degree": 10,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.6
+        },
+        {
+          "X": 17,
+          "connected": true,
+          "degree": 12,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.541666666667
+        },
+        {
+          "X": 19,
+          "connected": true,
+          "degree": 14,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 23,
+          "connected": true,
+          "degree": 16,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.53125
+        },
+        {
+          "X": 29,
+          "connected": true,
+          "degree": 18,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.472222222222
+        },
+        {
+          "X": 31,
+          "connected": true,
+          "degree": 20,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.45
+        }
+      ],
+      "searched_integer_thresholds": [
+        0,
+        31
+      ]
+    },
+    {
+      "X_diam_exact_in_range": 5,
+      "X_gap_numerical_in_range": 5,
+      "X_gen_exact_in_range": 5,
+      "diameter_bound": 4,
+      "gap_epsilon": 0.2,
+      "modulus": 8,
+      "null_means": "not met in searched range; does not assert nonexistence",
+      "prime_jump_trace": [
+        {
+          "X": 0,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 2,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 3,
+          "connected": false,
+          "degree": 2,
+          "diameter": null,
+          "lazy_gap_numerical": 0.0
+        },
+        {
+          "X": 5,
+          "connected": true,
+          "degree": 4,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 7,
+          "connected": true,
+          "degree": 6,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.666666666667
+        },
+        {
+          "X": 11,
+          "connected": true,
+          "degree": 8,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 13,
+          "connected": true,
+          "degree": 10,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.6
+        },
+        {
+          "X": 17,
+          "connected": true,
+          "degree": 12,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 19,
+          "connected": true,
+          "degree": 14,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.428571428571
+        },
+        {
+          "X": 23,
+          "connected": true,
+          "degree": 16,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 29,
+          "connected": true,
+          "degree": 18,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.555555555556
+        },
+        {
+          "X": 31,
+          "connected": true,
+          "degree": 20,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.6
+        }
+      ],
+      "searched_integer_thresholds": [
+        0,
+        31
+      ]
+    },
+    {
+      "X_diam_exact_in_range": 2,
+      "X_gap_numerical_in_range": 2,
+      "X_gen_exact_in_range": 2,
+      "diameter_bound": 4,
+      "gap_epsilon": 0.2,
+      "modulus": 9,
+      "null_means": "not met in searched range; does not assert nonexistence",
+      "prime_jump_trace": [
+        {
+          "X": 0,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 2,
+          "connected": true,
+          "degree": 2,
+          "diameter": 3,
+          "lazy_gap_numerical": 0.25
+        },
+        {
+          "X": 3,
+          "connected": true,
+          "degree": 2,
+          "diameter": 3,
+          "lazy_gap_numerical": 0.25
+        },
+        {
+          "X": 5,
+          "connected": true,
+          "degree": 4,
+          "diameter": 3,
+          "lazy_gap_numerical": 0.25
+        },
+        {
+          "X": 7,
+          "connected": true,
+          "degree": 6,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.416666666667
+        },
+        {
+          "X": 11,
+          "connected": true,
+          "degree": 8,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.375
+        },
+        {
+          "X": 13,
+          "connected": true,
+          "degree": 10,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.45
+        },
+        {
+          "X": 17,
+          "connected": true,
+          "degree": 12,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.541666666667
+        },
+        {
+          "X": 19,
+          "connected": true,
+          "degree": 14,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.464285714286
+        },
+        {
+          "X": 23,
+          "connected": true,
+          "degree": 16,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.4375
+        },
+        {
+          "X": 29,
+          "connected": true,
+          "degree": 18,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.416666666667
+        },
+        {
+          "X": 31,
+          "connected": true,
+          "degree": 20,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.45
+        }
+      ],
+      "searched_integer_thresholds": [
+        0,
+        31
+      ]
+    },
+    {
+      "X_diam_exact_in_range": 7,
+      "X_gap_numerical_in_range": 7,
+      "X_gen_exact_in_range": 7,
+      "diameter_bound": 4,
+      "gap_epsilon": 0.2,
+      "modulus": 12,
+      "null_means": "not met in searched range; does not assert nonexistence",
+      "prime_jump_trace": [
+        {
+          "X": 0,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 2,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 3,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 5,
+          "connected": false,
+          "degree": 2,
+          "diameter": null,
+          "lazy_gap_numerical": 0.0
+        },
+        {
+          "X": 7,
+          "connected": true,
+          "degree": 4,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 11,
+          "connected": true,
+          "degree": 6,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.666666666667
+        },
+        {
+          "X": 13,
+          "connected": true,
+          "degree": 8,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 17,
+          "connected": true,
+          "degree": 10,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.4
+        },
+        {
+          "X": 19,
+          "connected": true,
+          "degree": 12,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 23,
+          "connected": true,
+          "degree": 14,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.571428571429
+        },
+        {
+          "X": 29,
+          "connected": true,
+          "degree": 16,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 31,
+          "connected": true,
+          "degree": 18,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.555555555556
+        }
+      ],
+      "searched_integer_thresholds": [
+        0,
+        31
+      ]
+    },
+    {
+      "X_diam_exact_in_range": 7,
+      "X_gap_numerical_in_range": 7,
+      "X_gen_exact_in_range": 7,
+      "diameter_bound": 4,
+      "gap_epsilon": 0.2,
+      "modulus": 15,
+      "null_means": "not met in searched range; does not assert nonexistence",
+      "prime_jump_trace": [
+        {
+          "X": 0,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 2,
+          "connected": false,
+          "degree": 2,
+          "diameter": null,
+          "lazy_gap_numerical": 0.0
+        },
+        {
+          "X": 3,
+          "connected": false,
+          "degree": 2,
+          "diameter": null,
+          "lazy_gap_numerical": 0.0
+        },
+        {
+          "X": 5,
+          "connected": false,
+          "degree": 2,
+          "diameter": null,
+          "lazy_gap_numerical": 0.0
+        },
+        {
+          "X": 7,
+          "connected": true,
+          "degree": 4,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 11,
+          "connected": true,
+          "degree": 6,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.333333333333
+        },
+        {
+          "X": 13,
+          "connected": true,
+          "degree": 8,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.375
+        },
+        {
+          "X": 17,
+          "connected": true,
+          "degree": 10,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.4
+        },
+        {
+          "X": 19,
+          "connected": true,
+          "degree": 12,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 23,
+          "connected": true,
+          "degree": 14,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.428571428571
+        },
+        {
+          "X": 29,
+          "connected": true,
+          "degree": 16,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 31,
+          "connected": true,
+          "degree": 18,
+          "diameter": 1,
+          "lazy_gap_numerical": 0.444444444444
+        }
+      ],
+      "searched_integer_thresholds": [
+        0,
+        31
+      ]
+    },
+    {
+      "X_diam_exact_in_range": 5,
+      "X_gap_numerical_in_range": 5,
+      "X_gen_exact_in_range": 5,
+      "diameter_bound": 4,
+      "gap_epsilon": 0.2,
+      "modulus": 16,
+      "null_means": "not met in searched range; does not assert nonexistence",
+      "prime_jump_trace": [
+        {
+          "X": 0,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 2,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 3,
+          "connected": false,
+          "degree": 2,
+          "diameter": null,
+          "lazy_gap_numerical": 0.0
+        },
+        {
+          "X": 5,
+          "connected": true,
+          "degree": 4,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.5
+        },
+        {
+          "X": 7,
+          "connected": true,
+          "degree": 6,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.333333333333
+        },
+        {
+          "X": 11,
+          "connected": true,
+          "degree": 8,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.375
+        },
+        {
+          "X": 13,
+          "connected": true,
+          "degree": 10,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.4
+        },
+        {
+          "X": 17,
+          "connected": true,
+          "degree": 12,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.333333333333
+        },
+        {
+          "X": 19,
+          "connected": true,
+          "degree": 14,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.357142857143
+        },
+        {
+          "X": 23,
+          "connected": true,
+          "degree": 16,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.3125
+        },
+        {
+          "X": 29,
+          "connected": true,
+          "degree": 18,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.333333333333
+        },
+        {
+          "X": 31,
+          "connected": true,
+          "degree": 20,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.4
+        }
+      ],
+      "searched_integer_thresholds": [
+        0,
+        31
+      ]
+    },
+    {
+      "X_diam_exact_in_range": 3,
+      "X_gap_numerical_in_range": 7,
+      "X_gen_exact_in_range": 2,
+      "diameter_bound": 4,
+      "gap_epsilon": 0.2,
+      "modulus": 25,
+      "null_means": "not met in searched range; does not assert nonexistence",
+      "prime_jump_trace": [
+        {
+          "X": 0,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 2,
+          "connected": true,
+          "degree": 2,
+          "diameter": 10,
+          "lazy_gap_numerical": 0.024471741852
+        },
+        {
+          "X": 3,
+          "connected": true,
+          "degree": 4,
+          "diameter": 4,
+          "lazy_gap_numerical": 0.115289557853
+        },
+        {
+          "X": 5,
+          "connected": true,
+          "degree": 4,
+          "diameter": 4,
+          "lazy_gap_numerical": 0.115289557853
+        },
+        {
+          "X": 7,
+          "connected": true,
+          "degree": 6,
+          "diameter": 3,
+          "lazy_gap_numerical": 0.243526371902
+        },
+        {
+          "X": 11,
+          "connected": true,
+          "degree": 8,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.375
+        },
+        {
+          "X": 13,
+          "connected": true,
+          "degree": 10,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.337665522533
+        },
+        {
+          "X": 17,
+          "connected": true,
+          "degree": 12,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.310944454767
+        },
+        {
+          "X": 19,
+          "connected": true,
+          "degree": 14,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.360025032255
+        },
+        {
+          "X": 23,
+          "connected": true,
+          "degree": 16,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.414258481492
+        },
+        {
+          "X": 29,
+          "connected": true,
+          "degree": 18,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.380468612699
+        },
+        {
+          "X": 31,
+          "connected": true,
+          "degree": 20,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.431406785193
+        }
+      ],
+      "searched_integer_thresholds": [
+        0,
+        31
+      ]
+    },
+    {
+      "X_diam_exact_in_range": 5,
+      "X_gap_numerical_in_range": 5,
+      "X_gen_exact_in_range": 2,
+      "diameter_bound": 4,
+      "gap_epsilon": 0.2,
+      "modulus": 27,
+      "null_means": "not met in searched range; does not assert nonexistence",
+      "prime_jump_trace": [
+        {
+          "X": 0,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 2,
+          "connected": true,
+          "degree": 2,
+          "diameter": 9,
+          "lazy_gap_numerical": 0.030153689607
+        },
+        {
+          "X": 3,
+          "connected": true,
+          "degree": 2,
+          "diameter": 9,
+          "lazy_gap_numerical": 0.030153689607
+        },
+        {
+          "X": 5,
+          "connected": true,
+          "degree": 4,
+          "diameter": 3,
+          "lazy_gap_numerical": 0.25
+        },
+        {
+          "X": 7,
+          "connected": true,
+          "degree": 6,
+          "diameter": 3,
+          "lazy_gap_numerical": 0.244651852294
+        },
+        {
+          "X": 11,
+          "connected": true,
+          "degree": 8,
+          "diameter": 3,
+          "lazy_gap_numerical": 0.330194911429
+        },
+        {
+          "X": 13,
+          "connected": true,
+          "degree": 10,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.294696658076
+        },
+        {
+          "X": 17,
+          "connected": true,
+          "degree": 12,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.287247215063
+        },
+        {
+          "X": 19,
+          "connected": true,
+          "degree": 14,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.353354755769
+        },
+        {
+          "X": 23,
+          "connected": true,
+          "degree": 16,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.382538422402
+        },
+        {
+          "X": 29,
+          "connected": true,
+          "degree": 18,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.416666666667
+        },
+        {
+          "X": 31,
+          "connected": true,
+          "degree": 20,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.432077964571
+        }
+      ],
+      "searched_integer_thresholds": [
+        0,
+        31
+      ]
+    },
+    {
+      "X_diam_exact_in_range": 5,
+      "X_gap_numerical_in_range": 7,
+      "X_gen_exact_in_range": 5,
+      "diameter_bound": 4,
+      "gap_epsilon": 0.2,
+      "modulus": 32,
+      "null_means": "not met in searched range; does not assert nonexistence",
+      "prime_jump_trace": [
+        {
+          "X": 0,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 2,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 3,
+          "connected": false,
+          "degree": 2,
+          "diameter": null,
+          "lazy_gap_numerical": 0.0
+        },
+        {
+          "X": 5,
+          "connected": true,
+          "degree": 4,
+          "diameter": 4,
+          "lazy_gap_numerical": 0.146446609407
+        },
+        {
+          "X": 7,
+          "connected": true,
+          "degree": 6,
+          "diameter": 3,
+          "lazy_gap_numerical": 0.264297739604
+        },
+        {
+          "X": 11,
+          "connected": true,
+          "degree": 8,
+          "diameter": 3,
+          "lazy_gap_numerical": 0.234834957055
+        },
+        {
+          "X": 13,
+          "connected": true,
+          "degree": 10,
+          "diameter": 3,
+          "lazy_gap_numerical": 0.217157287525
+        },
+        {
+          "X": 17,
+          "connected": true,
+          "degree": 12,
+          "diameter": 3,
+          "lazy_gap_numerical": 0.333333333333
+        },
+        {
+          "X": 19,
+          "connected": true,
+          "degree": 14,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.357142857143
+        },
+        {
+          "X": 23,
+          "connected": true,
+          "degree": 16,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.3125
+        },
+        {
+          "X": 29,
+          "connected": true,
+          "degree": 18,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.333333333333
+        },
+        {
+          "X": 31,
+          "connected": true,
+          "degree": 20,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.4
+        }
+      ],
+      "searched_integer_thresholds": [
+        0,
+        31
+      ]
+    },
+    {
+      "X_diam_exact_in_range": 11,
+      "X_gap_numerical_in_range": 13,
+      "X_gen_exact_in_range": 3,
+      "diameter_bound": 4,
+      "gap_epsilon": 0.2,
+      "modulus": 49,
+      "null_means": "not met in searched range; does not assert nonexistence",
+      "prime_jump_trace": [
+        {
+          "X": 0,
+          "connected": false,
+          "degree": 0,
+          "diameter": null,
+          "lazy_gap_numerical": null
+        },
+        {
+          "X": 2,
+          "connected": false,
+          "degree": 2,
+          "diameter": null,
+          "lazy_gap_numerical": 0.0
+        },
+        {
+          "X": 3,
+          "connected": true,
+          "degree": 4,
+          "diameter": 5,
+          "lazy_gap_numerical": 0.110177338464
+        },
+        {
+          "X": 5,
+          "connected": true,
+          "degree": 6,
+          "diameter": 5,
+          "lazy_gap_numerical": 0.095762077056
+        },
+        {
+          "X": 7,
+          "connected": true,
+          "degree": 6,
+          "diameter": 5,
+          "lazy_gap_numerical": 0.095762077056
+        },
+        {
+          "X": 11,
+          "connected": true,
+          "degree": 8,
+          "diameter": 4,
+          "lazy_gap_numerical": 0.11888533256
+        },
+        {
+          "X": 13,
+          "connected": true,
+          "degree": 10,
+          "diameter": 3,
+          "lazy_gap_numerical": 0.257457246234
+        },
+        {
+          "X": 17,
+          "connected": true,
+          "degree": 12,
+          "diameter": 3,
+          "lazy_gap_numerical": 0.279337627365
+        },
+        {
+          "X": 19,
+          "connected": true,
+          "degree": 14,
+          "diameter": 3,
+          "lazy_gap_numerical": 0.280839455138
+        },
+        {
+          "X": 23,
+          "connected": true,
+          "degree": 16,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.355492845033
+        },
+        {
+          "X": 29,
+          "connected": true,
+          "degree": 18,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.349838522016
+        },
+        {
+          "X": 31,
+          "connected": true,
+          "degree": 20,
+          "diameter": 2,
+          "lazy_gap_numerical": 0.339854669815
+        }
+      ],
+      "searched_integer_thresholds": [
+        0,
+        31
+      ]
+    }
+  ]
+}

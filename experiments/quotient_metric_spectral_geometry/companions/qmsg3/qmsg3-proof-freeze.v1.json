@@ -1,0 +1,452 @@
+{
+  "inputs": {
+    "schema": "qmsg3-kernel-proof-freeze.v1",
+    "entries": [
+      "QMSG.QMSG3Audit",
+      "QMSG.QMSG3MomentSupplementAudit"
+    ],
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib_revision": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "sha256": {
+      "FORMALIZATION_MAP.md": "4fad77eed940fcd68eadc981999f4be7e954b2454e5031628070579a252964d4",
+      "lean/lake-manifest.json": "2d4b6046a19eddc53fc728fa626abde93ecd449550aae0284b7c0e6ae74451c0",
+      "lean/lakefile.toml": "6b69abb4c7ca5bc57679b6c7194797757216b46defee7fb4ab09b63a2d145fe6",
+      "lean/lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "lean/QMSG/AdjointCostLipschitz.lean": "c4d6c9d10af9c05edf7407503bf0f65683f09efb5c320d0f765d3f7f5dd59301",
+      "lean/QMSG/AdjointOrbitDetection.lean": "ecd8e652458cfb4e6bdea954f4774bfdd404c4d9417f612fb61200e7dd4e6135",
+      "lean/QMSG/CongruenceDepthAction.lean": "98c3ac5b1ff3b1754f85000a917627b92ca5ca0c4d283cf4dd607f98928b08ef",
+      "lean/QMSG/ConjugacyCost.lean": "0445add509447816936d46e69e463e90e3b9a055fccc95767fe03f50d5839844",
+      "lean/QMSG/CountPrefixReconstruction.lean": "b12fdbb0dd183a5b5bce0c1c2884b13d6650041b31a7b1616275aaf6287b55b5",
+      "lean/QMSG/DiagonalPairTrace.lean": "5ead107466887b9f10981e4dd26657ce1fe9e6cd620397fbfddff6681f91be10",
+      "lean/QMSG/DiagonalPowerTrace.lean": "a42e99c1359ecdb93c9826de530032dff833e89f7148266d24ac2dc87e8d8a4f",
+      "lean/QMSG/FixedWeightMomentReconstruction.lean": "026c2ef74117668ef1b618876ae334c8e65e598942fa55c77462dd0ddb7750bc",
+      "lean/QMSG/JointGeodesicHistogram.lean": "c71e463646ebd715e7e8b90497eac9a522c5cdaa6716f50dcaae1d0616ec10e7",
+      "lean/QMSG/KernelMidpointMultiplicity.lean": "18ef81cf7cbeeb71ae6e4d7a1746b018241d4d2e868c0c3cd8bf48fe4630bbab",
+      "lean/QMSG/KernelMomentMatching.lean": "d03474941f33df503265108fd70ff1ddffa058e5ef9e5c06262e3e11a5e2125a",
+      "lean/QMSG/KernelReturnGram.lean": "041d02bbcca092e488e19134dd59a7159f7be51d7e03053a485a42de869c457d",
+      "lean/QMSG/KernelSpectralBound.lean": "5b876eb77098de858891c45f2ba15fe9c243fa1d5a2ffaa7a3d9ad4ba796c8ce",
+      "lean/QMSG/KernelSystole.lean": "f2d9d0e4613f0e103c52aeadd4ef0ff359734b34bba195bc6f0d3149e701be7a",
+      "lean/QMSG/MarkedWalkCounts.lean": "7c05b128afe9463b71b4ac6b4ce5d11d8625a39ddaf8cf334e7af57f45846f3d",
+      "lean/QMSG/OrbitCountResolution.lean": "2978f943357759516a8859052fbd4c2812d0a971d1ca43d958ab2065bcf8cccc",
+      "lean/QMSG/OrbitFirstHitStatistics.lean": "d4acaf29d7549574048625806f8b8d07c29b451a803aa465226512aef947ea27",
+      "lean/QMSG/OrbitMinimalCyclicWords.lean": "8a2974624eec13f93459e8af879ab483cdce0874a3f7e4dfcc75a80ce369feb6",
+      "lean/QMSG/OrbitMomentReconstruction.lean": "a889fdd5af84f315fb38cdcc406f74df2f0e3bc60f3e48ff9d69648953b033bf",
+      "lean/QMSG/QMSG3Audit.lean": "d1f3630cbd742e5797163ab5a6091d3e2c1c87723e056a8bd670921c7344eaf1",
+      "lean/QMSG/QMSG3MomentSupplementAudit.lean": "df5ac0f50426285c20c3eeb3b144b72e178fa19c8d55fa7c8630f6443579d3d2",
+      "lean/QMSG/QuotientCost.lean": "982e30c268727e2c193dbb621d0b094cc15f245c4f087f6222aecbd787fb4942",
+      "lean/QMSG/ShortKernelProfile.lean": "ae4adb81fd8a2912d8338b8345efc151e582eb2c6d1205a400972132cb29624f",
+      "lean/QMSG/SL2AdjacentKernel.lean": "6a067543e40977e15ebc647cd919781a388f0f507fba57ab65708280c8150f57",
+      "lean/QMSG/SL2AdjointAction.lean": "6f9e0170c79660302dd85854435861112bc8490190392f725839f60a01774892",
+      "lean/QMSG/SL2FixedWeightMoments.lean": "b31029c5408c31c3c60fc0e845bddf7c37c7620456f7e3bee4d6fcb4ce5e7883",
+      "lean/QMSG/SL2HeightObstruction.lean": "1ffba1f58b5cea3b3709640460385078fe0f5b7b9a6621c03d4bfd595e84f981",
+      "lean/QMSG/SL2MomentSymmetries.lean": "74bca7cad45c4865b1b651eef6dc76af8406b9b9f008f6b881980c464d076669",
+      "lean/QMSG/SymmetryReducedMoments.lean": "700191b9b2af0557927caecda38ab456d392c257b9ef34194681bc73b7af7eaf",
+      "lean/QMSG/TowerMomentOnset.lean": "a0571b544afe3077e36206499c70008949b87f667ded2cecd697812523fec232",
+      "lean/QMSG/TowerSystole.lean": "38768a8452d6f73a90d05f65a01aa7a1558a1846fc15b355e90278550bda25e8",
+      "lean/QMSG/WordMetric.lean": "2d39658dda362bd6235221ed121d1e3c852c137acc135456fa28fde636484408",
+      "LICENSE": "19eebed875a03a38f9f56eb7ea555e6101a68b5fb7c83f757d6a16d59ce1661f",
+      "paper/LICENSE": "9fce6709652ddda3d124ad58c1836f93d127fa8fc044874178ad0a9ae3b81fa2",
+      "paper/MANUSCRIPT.md": "679af7fe26d4ee911b590d85254c507199817cf5273a227a9f698eb91c3ca209",
+      "paper/references.bib": "afc0e982c19d4edd6c2c47c5d59cf6af089628e659d2e554304f359bb14e734f",
+      "README.md": "40fcce6d6b4eacd5a860baa9944413544a2f54ee51f969ad76db5bf186e4acf2",
+      "replay_qmsg3.py": "99534d0b33489d5324a694d78f05cd6f56d0365ac9d75fe9e010cc33f132f93c",
+      "test_replay.py": "8a1c3d6c0e4a70adda60535d7a20b42e3f6c0d44139030f5e198fcdc9642dff9"
+    }
+  },
+  "audits": {
+    "QMSG.QMSG3Audit": {
+      "QMSG.GeneratingAlphabet.wordLength_conjugate_le": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.GeneratingAlphabet.conjugate_cost_gap_le_quotient": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.GeneratingAlphabet.ConjugationPath.cost_gap": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.GeneratingAlphabet.conjugate_cost_gap_le_shortest_projected": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.GeneratingAlphabet.kernelSystole_comp": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.GeneratingAlphabet.SystoleTower.isLeast": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.GeneratingAlphabet.kernelRadius_comp_bounds": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.first_moment_mismatch_isLeast_adjacent_systoles": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.adjacentKernelEquiv": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.primePowerAdjacentKernelEquiv": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.adjacentChart_conjugate": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.depth_conjugates_eq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.depth_conjugate_cost_gap": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.integerWord_entry_height": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.modulus_le_height_of_nonidentity_kernel_word": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.twistedCountTrace_eq_conjugate_sum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.twistedCountTrace_conjugate": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.count_mulEquiv_of_markPermutation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.count_inverse_of_symmetric_marks": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.first_twistedCountTrace_pos": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.conjugate_sum_eq_centralizer_mul": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.twistedCountTrace_eq_iff_orbitSum_eq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.conjugate_cost_constant_iff_first_trace_ball_full": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.GeneratingAlphabet.truncatedKernelWords_comp": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.GeneratingAlphabet.truncatedKernelWords_comp_eq_lower_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.GeneratingAlphabet.kernel_ball_iff_short_pair": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.integerWordMod_return_iff_above_cutoff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.GeneratingAlphabet.geodesicWordsEquivMidpoint": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.geodesicCount_midpoint": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.kernel_geodesicCount_midpoint": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.FirstHitStatistics.twice_dispersion": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.FirstHitStatistics.dispersion_firstHit_split": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.FirstHitStatistics.firstHit_cover_bounds": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.FirstHitStatistics.not_full_support_of_mass_lt": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.FirstHitStatistics.full_support_of_sq_mass_gt": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.FirstHitStatistics.dispersion_zero_iff_full_uniform": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.firstHit_count_pos_iff_wordLength_eq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.firstHit_mass_lt_size_certifies_distance_loss": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.firstHit_two_moments_certify_multiplicity_loss": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.diagonalPairCount_apply": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.pairedTwistedTrace_eq_centralizer_mul_orbitSquareSum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.orbitHitWord_rotate": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.orbitFirstHit_no_adjacent_inverse": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.orbitFirstHit_ball_eq_cyclic_visits": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.tuplePowerTrace_eq_productTwistedTrace": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.powerTwistedTrace_eq_orbitMoment": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.OrbitMoments.weights_eq_of_moments": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.OrbitMoments.histogram_eq_of_sparse_moments": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.OrbitMoments.histogram_eq_of_first_moments": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.OrbitMoments.histogram_eq_of_symmetry_reduced_moments": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.OrbitMoments.two_equal_weights_full_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.OrbitMoments.two_equal_weights_reconstruct": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.ModThreeSymmetries.representatives_cover": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.ModThreeSymmetries.histogram_support_card_le_three": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.OrbitMoments.decodePair_encodePair": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.OrbitMoments.encoded_moment_eq_mixed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.OrbitMoments.pair_histogram_eq_of_mixed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.mixedCumulativeTrace_eq_orbitMixed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.exact_histogram_eq_of_power_traces": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.orbitJointCount_eq_of_mixed_traces": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.orbitDistanceCount_eq_zero_difference": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.count_tangent_symmetries": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.modThree_orbit_profile_support_le_three": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.modThree_histogram_eq_of_five_mixed_traces": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "QMSG.QMSG3MomentSupplementAudit": {
+      "QMSG.OrbitMoments.fixed228_reconstruction": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.OrbitMoments.histogram_eq_of_four_moments_weights228": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.OrbitMoments.fixed228_three_moments_not_enough_real": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.OrbitMoments.unpackPrefix_packPrefix": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.OrbitMoments.packedPrefix_moment_eq_mixed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.mixedLengthTrace_eq_orbitMixed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.countPrefix_histogram_eq_of_mixed_traces": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.MarkedWalk.countPrefix_histogram_eq_of_four_weights228": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.modThree_prefix_eq_of_five_mixed_traces": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.ModThreeSymmetries.split_histogram_has_weights228": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.modThree_split_has_weights228": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.modThree_nonsplit_support_le_two": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.modThree_prefix_eq_of_four_mixed_traces": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "QMSG.SL2Tower.modThree_orbitJointCount_eq_of_four_mixed_traces": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  }
+}

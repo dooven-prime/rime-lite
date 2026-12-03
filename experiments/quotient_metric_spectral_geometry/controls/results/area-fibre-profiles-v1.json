@@ -1,0 +1,997 @@
+{
+  "moduli": [
+    {
+      "area_algorithm_profiles_checked": 4,
+      "classification": "OUTSIDE_m_ge_12_claim",
+      "elements_bfs_checked": 8,
+      "modulus": 2
+    },
+    {
+      "area_algorithm_profiles_checked": 9,
+      "classification": "OUTSIDE_m_ge_12_claim",
+      "elements_bfs_checked": 27,
+      "modulus": 3
+    },
+    {
+      "area_algorithm_profiles_checked": 16,
+      "classification": "OUTSIDE_m_ge_12_claim",
+      "elements_bfs_checked": 64,
+      "modulus": 4
+    },
+    {
+      "area_algorithm_profiles_checked": 25,
+      "classification": "OUTSIDE_m_ge_12_claim",
+      "elements_bfs_checked": 125,
+      "modulus": 5
+    },
+    {
+      "area_algorithm_profiles_checked": 36,
+      "classification": "OUTSIDE_m_ge_12_claim",
+      "elements_bfs_checked": 216,
+      "modulus": 6
+    },
+    {
+      "area_algorithm_profiles_checked": 49,
+      "classification": "OUTSIDE_m_ge_12_claim",
+      "elements_bfs_checked": 343,
+      "modulus": 7
+    },
+    {
+      "area_algorithm_profiles_checked": 64,
+      "classification": "OUTSIDE_m_ge_12_claim",
+      "elements_bfs_checked": 512,
+      "modulus": 8
+    },
+    {
+      "area_algorithm_profiles_checked": 81,
+      "classification": "OUTSIDE_m_ge_12_claim",
+      "elements_bfs_checked": 729,
+      "modulus": 9
+    },
+    {
+      "area_algorithm_profiles_checked": 100,
+      "classification": "OUTSIDE_m_ge_12_claim",
+      "elements_bfs_checked": 1000,
+      "modulus": 10
+    },
+    {
+      "area_algorithm_profiles_checked": 121,
+      "classification": "OUTSIDE_m_ge_12_claim",
+      "elements_bfs_checked": 1331,
+      "modulus": 11
+    },
+    {
+      "area_algorithm_profiles_checked": 144,
+      "central_radius": 10,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 1728,
+      "modulus": 12,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          11,
+          0
+        ]
+      ],
+      "noncentral_maximum": 8
+    },
+    {
+      "area_algorithm_profiles_checked": 169,
+      "central_radius": 10,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 2197,
+      "modulus": 13,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "noncentral_maximum": 8
+    },
+    {
+      "area_algorithm_profiles_checked": 196,
+      "central_radius": 12,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 2744,
+      "modulus": 14,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "noncentral_maximum": 10
+    },
+    {
+      "area_algorithm_profiles_checked": 225,
+      "central_radius": 12,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 3375,
+      "modulus": 15,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          14,
+          0
+        ]
+      ],
+      "noncentral_maximum": 10
+    },
+    {
+      "area_algorithm_profiles_checked": 256,
+      "central_radius": 12,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 4096,
+      "modulus": 16,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          15,
+          0
+        ]
+      ],
+      "noncentral_maximum": 10
+    },
+    {
+      "central_radius": 12,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 4913,
+      "modulus": 17,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          16,
+          0
+        ]
+      ],
+      "noncentral_maximum": 10
+    },
+    {
+      "central_radius": 12,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 5832,
+      "modulus": 18,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          17,
+          0
+        ]
+      ],
+      "noncentral_maximum": 10
+    },
+    {
+      "central_radius": 12,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 6859,
+      "modulus": 19,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          18,
+          18
+        ]
+      ],
+      "noncentral_maximum": 10
+    },
+    {
+      "central_radius": 14,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 8000,
+      "modulus": 20,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          19,
+          0
+        ]
+      ],
+      "noncentral_maximum": 12
+    },
+    {
+      "central_radius": 14,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 9261,
+      "modulus": 21,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "noncentral_maximum": 12
+    },
+    {
+      "central_radius": 14,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 10648,
+      "modulus": 22,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          21,
+          0
+        ]
+      ],
+      "noncentral_maximum": 12
+    },
+    {
+      "central_radius": 14,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 12167,
+      "modulus": 23,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          22
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          22,
+          0
+        ]
+      ],
+      "noncentral_maximum": 12
+    },
+    {
+      "central_radius": 14,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 13824,
+      "modulus": 24,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          23
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          23,
+          0
+        ]
+      ],
+      "noncentral_maximum": 12
+    },
+    {
+      "central_radius": 14,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 15625,
+      "modulus": 25,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          24
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          24
+        ],
+        [
+          24,
+          0
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          24,
+          24
+        ]
+      ],
+      "noncentral_maximum": 12
+    },
+    {
+      "central_radius": 16,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 17576,
+      "modulus": 26,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          25
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          25,
+          0
+        ]
+      ],
+      "noncentral_maximum": 14
+    },
+    {
+      "central_radius": 16,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 19683,
+      "modulus": 27,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          26
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      "noncentral_maximum": 14
+    },
+    {
+      "central_radius": 16,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 21952,
+      "modulus": 28,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          27
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          27,
+          0
+        ]
+      ],
+      "noncentral_maximum": 14
+    },
+    {
+      "central_radius": 16,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 24389,
+      "modulus": 29,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          28
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          28,
+          0
+        ]
+      ],
+      "noncentral_maximum": 14
+    },
+    {
+      "central_radius": 16,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 27000,
+      "modulus": 30,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          29
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          29,
+          0
+        ]
+      ],
+      "noncentral_maximum": 14
+    },
+    {
+      "central_radius": 16,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 29791,
+      "modulus": 31,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          30
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          30,
+          0
+        ]
+      ],
+      "noncentral_maximum": 14
+    },
+    {
+      "central_radius": 16,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 32768,
+      "modulus": 32,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          31
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "noncentral_maximum": 14
+    },
+    {
+      "central_radius": 16,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 35937,
+      "modulus": 33,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          32
+        ],
+        [
+          32,
+          0
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          32,
+          32
+        ]
+      ],
+      "noncentral_maximum": 14
+    },
+    {
+      "central_radius": 18,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 39304,
+      "modulus": 34,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          33
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          33,
+          0
+        ]
+      ],
+      "noncentral_maximum": 16
+    },
+    {
+      "central_radius": 18,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 42875,
+      "modulus": 35,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          34
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          34,
+          0
+        ]
+      ],
+      "noncentral_maximum": 16
+    },
+    {
+      "central_radius": 18,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 46656,
+      "modulus": 36,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          35
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          35,
+          0
+        ]
+      ],
+      "noncentral_maximum": 16
+    },
+    {
+      "central_radius": 18,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 50653,
+      "modulus": 37,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          36
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          36,
+          0
+        ]
+      ],
+      "noncentral_maximum": 16
+    },
+    {
+      "central_radius": 18,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 54872,
+      "modulus": 38,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          37
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          37,
+          0
+        ]
+      ],
+      "noncentral_maximum": 16
+    },
+    {
+      "central_radius": 18,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 59319,
+      "modulus": 39,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          38
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          38,
+          0
+        ]
+      ],
+      "noncentral_maximum": 16
+    },
+    {
+      "central_radius": 18,
+      "classification": "PASS_bounded_BFS_not_Lean_classification",
+      "elements_bfs_checked": 64000,
+      "modulus": 40,
+      "next_extremal_fibres": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          39
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          39,
+          0
+        ]
+      ],
+      "noncentral_maximum": 16
+    }
+  ],
+  "nonclaim": "the Python evaluator is not formally refined to the Lean area theorem or certified as a Lean computation",
+  "parameters": {
+    "BFS_moduli_inclusive": [
+      2,
+      40
+    ],
+    "all_fibre_area_algorithm_moduli_inclusive": [
+      2,
+      16
+    ]
+  },
+  "research_status": "Computational Observation",
+  "sample_profiles": [
+    {
+      "F_cumulative_frequency": {
+        "0": 1,
+        "1": 1,
+        "2": 3,
+        "3": 3,
+        "4": 5,
+        "5": 5,
+        "6": 9,
+        "7": 9,
+        "8": 13
+      },
+      "distance_by_centre": [
+        1,
+        3,
+        5,
+        7,
+        7,
+        9,
+        9,
+        9,
+        9,
+        7,
+        7,
+        5,
+        3
+      ],
+      "f_exact_frequency": {
+        "0": 1,
+        "2": 2,
+        "4": 2,
+        "6": 4,
+        "8": 4
+      },
+      "maximum_premium": 8,
+      "quotient_coordinate": [
+        1,
+        0
+      ],
+      "quotient_distance": 1
+    },
+    {
+      "F_cumulative_frequency": {
+        "0": 2,
+        "1": 2,
+        "2": 4,
+        "3": 4,
+        "4": 8,
+        "5": 8,
+        "6": 12,
+        "7": 12,
+        "8": 13
+      },
+      "distance_by_centre": [
+        2,
+        2,
+        4,
+        6,
+        6,
+        8,
+        8,
+        10,
+        8,
+        8,
+        6,
+        6,
+        4
+      ],
+      "f_exact_frequency": {
+        "0": 2,
+        "2": 2,
+        "4": 4,
+        "6": 4,
+        "8": 1
+      },
+      "maximum_premium": 8,
+      "quotient_coordinate": [
+        1,
+        1
+      ],
+      "quotient_distance": 2
+    },
+    {
+      "F_cumulative_frequency": {
+        "0": 2,
+        "1": 2,
+        "2": 4,
+        "3": 4,
+        "4": 8,
+        "5": 8,
+        "6": 12
+      },
+      "distance_by_centre": [
+        2,
+        2,
+        4,
+        6,
+        6,
+        8,
+        8,
+        8,
+        8,
+        6,
+        6,
+        4
+      ],
+      "f_exact_frequency": {
+        "0": 2,
+        "2": 2,
+        "4": 4,
+        "6": 4
+      },
+      "maximum_premium": 6,
+      "quotient_coordinate": [
+        1,
+        1
+      ],
+      "quotient_distance": 2
+    }
+  ],
+  "schema": "qmsg.area-fibre-profiles.v1",
+  "scope": "independent finite BFS classification and exact integer-lift algorithm comparison",
+  "source_sha256": {
+    "fiber_profiles.py": "98a1ecd759f1461d711463fa3b0089814ed3a388bc3be179a45c930ee8312ccf",
+    "finite.py": "21276938e13afa10b50014d183b4d24e3a390e698d9fb2d91b4ba8ba16df5728"
+  }
+}

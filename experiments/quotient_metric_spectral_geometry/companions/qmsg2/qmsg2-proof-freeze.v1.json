@@ -1,0 +1,138 @@
+{
+  "inputs": {
+    "schema": "qmsg2-kernel-proof-freeze.v1",
+    "entry": "QMSG.QMSG2Audit",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib_revision": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "sha256": {
+      "lean/lake-manifest.json": "2d4b6046a19eddc53fc728fa626abde93ecd449550aae0284b7c0e6ae74451c0",
+      "lean/lakefile.toml": "6b69abb4c7ca5bc57679b6c7194797757216b46defee7fb4ab09b63a2d145fe6",
+      "lean/lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "lean/QMSG/AreaInterval.lean": "fbd38e32115cb0057af6fe77e49685a830129eb1fc046069da57072218320548",
+      "lean/QMSG/AxialExtremalMultiplicity.lean": "9ade04d0f36d8e8a377e7f27b8572d12680e461f5352f1515f8ce4919f9f56ba",
+      "lean/QMSG/CanonicalCornerWords.lean": "5599ed44ffed990be13da53294dc47bd3e57f1a38f1fa2dc31e2f0ed020ced6a",
+      "lean/QMSG/CentralCharacterInversion.lean": "71f51f28e4ff316710f84583957f7ab30df53fdca57fd4e57c6e72fc63a054d6",
+      "lean/QMSG/CornerOffsetCoefficients.lean": "7900b51e52dbe5f9dc2c56971b13b7ba0c8251f4e0583e6c8087c854427a4567",
+      "lean/QMSG/CornerPartitionBijection.lean": "db0b530de824b63c919406af77a3f81c118340331b16e729890110bce6d8d962",
+      "lean/QMSG/CornerSlotIndexing.lean": "77386802ecae654f24a44ec3d90751ad3510002da38e8e2607657f5a2ecc880c",
+      "lean/QMSG/CornerSuffixWindows.lean": "94ede498d30fa72de65cc779554a40188e329d8e4e162fc3b3b6d923c7e18e85",
+      "lean/QMSG/CornerWindowCoefficients.lean": "530a07c096f8e4cc4b49529a3951555255ed5b0df3564a2470e5b2bb14659694",
+      "lean/QMSG/CyclotomicReconstruction.lean": "681d9effa3bf27436fb69ecdcebb916762cee07a94d1e7c7eb71f123fc76b4bc",
+      "lean/QMSG/FibreAmplitude.lean": "4afa9a62f2e0da180f2287554fcec6fa5814d6122fe0b2e954e6f33089414d2f",
+      "lean/QMSG/FiniteAreaLift.lean": "48ae2e3b0d2a6b762bf872cdd2e3b97eb777ff55d250a2e7239d29cdc594523a",
+      "lean/QMSG/FourLiftReduction.lean": "4460c854212df2955e97b889840f3ada337e4758e44f4cda49e3a46b7e952a99",
+      "lean/QMSG/GeneralCornerCoefficients.lean": "4d3d63e1d5285b58d20c2532416f4740d08de7aedd5c28a84e154d8a7298b090",
+      "lean/QMSG/GeodesicDefectDichotomy.lean": "124b1df9dec7787d588262637440fc0b75c12db9d8da3ddd543e5dabbfa94a6d",
+      "lean/QMSG/GeodesicStratumCoefficients.lean": "42d91e86583f9d4ae1c1020b182585c1d5f0484203be0d0a328367a1f9d5c3cb",
+      "lean/QMSG/HeisenbergGeodesicMultiplicity.lean": "a8cfcc1ca1d47d9a572e6621d054327985844f900466e457583d9c235e8018b6",
+      "lean/QMSG/KernelReturnGram.lean": "041d02bbcca092e488e19134dd59a7159f7be51d7e03053a485a42de869c457d",
+      "lean/QMSG/KernelSpectralBound.lean": "5b876eb77098de858891c45f2ba15fe9c243fa1d5a2ffaa7a3d9ad4ba796c8ce",
+      "lean/QMSG/LiteralCornerSlots.lean": "657e05df279704b042bdb016675bc99831425161558fa3fd0ebaf2663b6f659a",
+      "lean/QMSG/LiteralOffsetEquivalence.lean": "d6235379fd842e66119d0514f421e14131b23fac6850af0531e8fd78bb186103",
+      "lean/QMSG/MarkedAreaPolynomial.lean": "e3eed7acdd5cfa34450b2512634762db24385a1d6b29b04f06e8bfee5288de91",
+      "lean/QMSG/MarkedSuffixEnumeration.lean": "aa1c44344139937ffd502545ee8a0591491936b221401df60a6d2eadc4996235",
+      "lean/QMSG/MarkedWalkCounts.lean": "7c05b128afe9463b71b4ac6b4ce5d11d8625a39ddaf8cf334e7af57f45846f3d",
+      "lean/QMSG/MonotoneGeodesicCoefficients.lean": "579a395ad23e4cfaf6e2d6e43a262d4955810a6ca652f9dda0b91abe5a757a65",
+      "lean/QMSG/NoncentralFiberExtrema.lean": "e9abcb2b60b6c7d5cdb262c1c0ce577b60b5f68dee8f46071972019ab600237f",
+      "lean/QMSG/QMSG2Audit.lean": "0588ae96eb751641610bcedcfc891944f2dcc09d4b133f0bcd7135c0b08196c5",
+      "lean/QMSG/QuotientCost.lean": "982e30c268727e2c193dbb621d0b094cc15f245c4f087f6222aecbd787fb4942",
+      "lean/QMSG/RectangleAreaDefect.lean": "8baba3a779f55cab0503bbd48c784ed6410d3c890c8f9d80501f3a80e64fc65e",
+      "lean/QMSG/TruncatedCoefficients.lean": "179d7fe93d868f6b5dbdce300fc3109117cb760b073047f79f61724b21b55b72",
+      "lean/QMSG/WordMetric.lean": "2d39658dda362bd6235221ed121d1e3c852c137acc135456fa28fde636484408",
+      "QMSG2_FREEZE.md": "8cbb43dc4b1d7d389a12f871a2b7a51346a238ed91180e53daeabce515a3a3e0",
+      "replay_qmsg2.py": "eaf2c199ec3605904306027474421581976aaf32aa959ab8fd27254a6d32d339"
+    }
+  },
+  "axioms": {
+    "QMSG.MarkedWalk.centralCharacterMoment_inversion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Heisenberg.markedAreaCharacter_inversion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Cyclotomic.primitive_evaluations_determine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Cyclotomic.omitted_divisor_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Heisenberg.markedCounts_eq_of_primitive_evaluations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Heisenberg.four_lift_area_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Heisenberg.shortest_word_near_lifts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Heisenberg.admissibleLiteralCornersEquivFourParts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Heisenberg.westSouthStratumEquivOffsetWindows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Truncated.coefficient_cons_eq_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Truncated.card_assignments_eq_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Heisenberg.card_westSouthStratum_eq_coefficients": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Heisenberg.card_closedSuffixWords_eq_generalCoefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Heisenberg.card_horizontalMonotone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Heisenberg.card_verticalMonotone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Heisenberg.card_geodesicStratum_eq_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Heisenberg.geodesicWordsEquivStrata": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QMSG.Heisenberg.markedShortestCount_eq_allGeodesicCoefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "all_lift_comparison_count": 137541,
+  "independent_BFS_comparison_count": 12244,
+  "moduli": [
+    {
+      "fibre_budgets": 1584,
+      "independent_physical_BFS": true,
+      "modulus": 12
+    },
+    {
+      "fibre_budgets": 1859,
+      "independent_physical_BFS": true,
+      "modulus": 13
+    },
+    {
+      "fibre_budgets": 2548,
+      "independent_physical_BFS": true,
+      "modulus": 14
+    },
+    {
+      "fibre_budgets": 2925,
+      "independent_physical_BFS": true,
+      "modulus": 15
+    },
+    {
+      "fibre_budgets": 3328,
+      "independent_physical_BFS": true,
+      "modulus": 16
+    },
+    {
+      "fibre_budgets": 3757,
+      "independent_physical_BFS": false,
+      "modulus": 17
+    },
+    {
+      "fibre_budgets": 4212,
+      "independent_physical_BFS": false,
+      "modulus": 18
+    },
+    {
+      "fibre_budgets": 4693,
+      "independent_physical_BFS": false,
+      "modulus": 19
+    },
+    {
+      "fibre_budgets": 6000,
+      "independent_physical_BFS": false,
+      "modulus": 20
+    },
+    {
+      "fibre_budgets": 6615,
+      "independent_physical_BFS": false,
+      "modulus": 21
+    },
+    {
+      "fibre_budgets": 7260,
+      "independent_physical_BFS": false,
+      "modulus": 22
+    },
+    {
+      "fibre_budgets": 7935,
+      "independent_physical_BFS": false,
+      "modulus": 23
+    },
+    {
+      "fibre_budgets": 8640,
+      "independent_physical_BFS": false,
+      "modulus": 24
+    },
+    {
+      "fibre_budgets": 9375,
+      "independent_physical_BFS": false,
+      "modulus": 25
+    },
+    {
+      "fibre_budgets": 11492,
+      "independent_physical_BFS": false,
+      "modulus": 26
+    },
+    {
+      "fibre_budgets": 12393,
+      "independent_physical_BFS": false,
+      "modulus": 27
+    },
+    {
+      "fibre_budgets": 13328,
+      "independent_physical_BFS": false,
+      "modulus": 28
+    },
+    {
+      "fibre_budgets": 14297,
+      "independent_physical_BFS": false,
+      "modulus": 29
+    },
+    {
+      "fibre_budgets": 15300,
+      "independent_physical_BFS": false,
+      "modulus": 30
+    }
+  ],
+  "nonclaim": "bounded controls; the Python optimizer is not formally refined to Lean",
+  "parameters": {
+    "BFS_max_modulus": 16,
+    "budget": "quotient_distance through quotient_distance+kernel_radius, inclusive",
+    "moduli_inclusive": [
+      12,
+      30
+    ]
+  },
+  "research_status": "Computational Observation",
+  "sample_odd_premium_profile": {
+    "F_cumulative_frequency": {
+      "0": 7,
+      "1": 13
+    },
+    "f_exact_frequency": {
+      "0": 7,
+      "1": 6
+    },
+    "maximum_premium": 1,
+    "quotient_coordinate": [
+      1,
+      6
+    ],
+    "quotient_distance": 7
+  },
+  "schema": "qmsg.four-lift-two-capacity.v1",
+  "source_sha256": {
+    "compressed_profiles.py": "edf38f85daf901d874f3a64e521688b64f3efc7dfa6359406288fbb81b49e53c",
+    "fiber_profiles.py": "98a1ecd759f1461d711463fa3b0089814ed3a388bc3be179a45c930ee8312ccf",
+    "finite.py": "21276938e13afa10b50014d183b4d24e3a390e698d9fb2d91b4ba8ba16df5728"
+  }
+}

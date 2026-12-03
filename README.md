@@ -64,6 +64,8 @@ predecessor.
 | Paper XLVI | guarded two-ring packet fusion, Bell universality, retention geometry, and sharp endpoint costs | <https://doi.org/10.5281/zenodo.24272180> |
 | Paper XLVII v1.1 | fusion elimination and the exact global total history-cost premium on stacked rings | <https://doi.org/10.5281/zenodo.24667245> |
 | Paper XLVII Lean companion v1.1 | versioned Lean proof closure and standalone reproduction package | [Zenodo DOI](https://doi.org/10.5281/zenodo.24667452) / [post-release byte binding](docs/release-anchors/paper47-lean-companion-v1.1.json) |
+| QMSG-2 Lean companion v1.0 | source-frozen finite Heisenberg geodesic-multiplicity proof companion; unnumbered manuscript | [Zenodo DOI](https://doi.org/10.5281/zenodo.24768146) / [source index](experiments/quotient_metric_spectral_geometry/README.md) |
+| QMSG-3 Lean companion v1.0 | source-frozen orbit-moment reconstruction proof companion; Appendix A.2 remains paper-only | [Zenodo DOI](https://doi.org/10.5281/zenodo.24770024) / [source index](experiments/quotient_metric_spectral_geometry/README.md) |
 | Fusion-log M5 Lean companion v1.0 | actual joint enumeration and literal-endpoint log fibres | [Zenodo DOI](https://doi.org/10.5281/zenodo.24123627) / [post-release byte binding](docs/release-anchors/fusion-log-m5-source-v1.0.json) |
 | CCS v2.1 | optional reproducibility, observation, open-problem, and history archive | <https://doi.org/10.5281/zenodo.21988041> |
 | RIME Lite v2.1 repository snapshot | accepted papers, contracts, Registry evidence, release tools, and exact-byte historical inputs | [Zenodo DOI](https://doi.org/10.5281/zenodo.22048358) / [GitHub Release](https://github.com/dooven-prime/rime-lite/releases/tag/rime-lite-v2.1) |
@@ -97,6 +99,7 @@ tagged release closure.
 | inspect canonical Rubik invariants | [`docs/CORE_INVARIANTS.md`](docs/CORE_INVARIANTS.md) |
 | check geometry and move conventions | [`docs/conventions.md`](docs/conventions.md) |
 | inspect reproducibility scripts | [`experiments/README.md`](experiments/README.md) |
+| read the three unnumbered QMSG manuscripts and their separately scoped proof companions | [QMSG public sources](experiments/quotient_metric_spectral_geometry/README.md) |
 | read the submitted JCN author preprint and its Dataset guide | [`A Path Is Not a State`](papers/unnumbered/from_support_to_state/README.md) |
 | read the HAL registered-absorption preprint and later Lean companion | [HAL v1 snapshot](papers/unnumbered/circular_coalescence_counts/README.md) |
 | read the proper-arc preprint and archived Lean companion | [HAL v1 snapshot and Lean companion](papers/unnumbered/proper_arc_registered_summaries/README.md) |

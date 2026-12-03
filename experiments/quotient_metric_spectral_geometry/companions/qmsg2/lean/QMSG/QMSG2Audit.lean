@@ -1,0 +1,26 @@
+import QMSG.HeisenbergGeodesicMultiplicity
+import QMSG.CyclotomicReconstruction
+
+#check QMSG.Heisenberg.markedAreaCharacter_inversion
+#check QMSG.Heisenberg.markedCounts_eq_of_primitive_evaluations
+#check QMSG.Heisenberg.card_closedSuffixWords_eq_generalCoefficient
+#check QMSG.Heisenberg.markedShortestCount_eq_allGeodesicCoefficient
+
+#print axioms QMSG.MarkedWalk.centralCharacterMoment_inversion
+#print axioms QMSG.Heisenberg.markedAreaCharacter_inversion
+#print axioms QMSG.Cyclotomic.primitive_evaluations_determine
+#print axioms QMSG.Cyclotomic.omitted_divisor_witness
+#print axioms QMSG.Heisenberg.markedCounts_eq_of_primitive_evaluations
+#print axioms QMSG.Heisenberg.four_lift_area_iff
+#print axioms QMSG.Heisenberg.shortest_word_near_lifts
+#print axioms QMSG.Heisenberg.admissibleLiteralCornersEquivFourParts
+#print axioms QMSG.Heisenberg.westSouthStratumEquivOffsetWindows
+#print axioms QMSG.Truncated.coefficient_cons_eq_add
+#print axioms QMSG.Truncated.card_assignments_eq_coefficient
+#print axioms QMSG.Heisenberg.card_westSouthStratum_eq_coefficients
+#print axioms QMSG.Heisenberg.card_closedSuffixWords_eq_generalCoefficient
+#print axioms QMSG.Heisenberg.card_horizontalMonotone
+#print axioms QMSG.Heisenberg.card_verticalMonotone
+#print axioms QMSG.Heisenberg.card_geodesicStratum_eq_coefficient
+#print axioms QMSG.Heisenberg.geodesicWordsEquivStrata
+#print axioms QMSG.Heisenberg.markedShortestCount_eq_allGeodesicCoefficient
