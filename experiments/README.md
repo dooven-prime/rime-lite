@@ -105,6 +105,16 @@ not backfilled during later migration.
 These directories provide bounded comparisons and controls. They are not
 standalone theorem sources.
 
+## Unnumbered Mathematical Manuscripts
+
+[Quotient Metric and Spectral Geometry](quotient_metric_spectral_geometry/README.md)
+contains the selected public sources for QMSG-1, QMSG-2 and QMSG-3.
+The two archived Lean companion DOIs identify software, not journal
+publications or paper DOIs. The three manuscripts remain unnumbered;
+their finite controls, independent proof snapshots and paper-only arguments
+have separate scopes. The original exploratory research directories are
+not imported into this public selection.
+
 ## Exploratory Research
 
 Public research-program packages are indexed separately at

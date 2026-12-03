@@ -1,0 +1,45 @@
+{
+  "schema": "qmsg-lean-archive-index.v1",
+  "date": "2026-12-03",
+  "kind": "downstream-publication-metadata",
+  "manuscript_status": "unnumbered manuscripts; no journal submission claimed",
+  "records": [
+    {
+      "work": "QMSG-2",
+      "resource_type": "software",
+      "version": "1.0",
+      "doi": "10.5281/zenodo.24768146",
+      "url": "https://zenodo.org/records/24768146",
+      "archive_url": "https://zenodo.org/records/24768146/files/QMSG2-Lean-companion-v1.zip?download=1",
+      "zip_sha256": "c2dcf3507e4c3fa0df5882e2db8dba3e3bdb5dc4117e2a6378bb3ac4b20cad22",
+      "manifest": "qmsg2-proof-freeze.v1.json",
+      "manifest_sha256": "b72eea6bf77c5ee7d13083bddd6ffc19b8e46cd843cc3907ff45a96e5a0b9bec",
+      "source_directory": "experiments/quotient_metric_spectral_geometry/companions/qmsg2",
+      "source_view": "archive inputs, plus repository navigation",
+      "bound_inputs": 36,
+      "audited_declarations": 18,
+      "paper_doi": null
+    },
+    {
+      "work": "QMSG-3",
+      "resource_type": "software",
+      "version": "1.0",
+      "doi": "10.5281/zenodo.24770024",
+      "url": "https://zenodo.org/records/24770024",
+      "archive_url": "https://zenodo.org/records/24770024/files/QMSG3-Lean-companion-v1.zip?download=1",
+      "zip_sha256": "a37aa979807668467cb10a78f9700ddb0e4e1a67b31f43bba2c07e4eb731265a",
+      "manifest": "qmsg3-proof-freeze.v1.json",
+      "manifest_sha256": "f2a8fa2258fd7eb2e88ed57efe548ba15b24bde5d9b22c7bb45d2808ccb90b41",
+      "source_directory": "experiments/quotient_metric_spectral_geometry/companions/qmsg3",
+      "source_view": "Lean inputs with shared manuscript context; full standalone package on Zenodo",
+      "shared_manuscript": "papers/unnumbered/symmetry_reduced_moment_reconstruction/MANUSCRIPT.md",
+      "shared_bibliography": "papers/unnumbered/symmetry_reduced_moment_reconstruction/references.bib",
+      "archive_only_inputs": ["README.md", "FORMALIZATION_MAP.md", "replay_qmsg3.py", "test_replay.py", "paper/LICENSE"],
+      "bound_inputs": 43,
+      "audited_declarations": 78,
+      "paper_doi": null,
+      "paper_only": ["Proposition A.2", "Corollary 6.2", "Corollary 5.3", "Theorem 7.1"]
+    }
+  ],
+  "historical_status_note": "Unassigned DOI and pre-deposit wording in frozen snapshots and receipts describe their historical state. This index supplies current archive identities without modifying deposited inputs."
+}

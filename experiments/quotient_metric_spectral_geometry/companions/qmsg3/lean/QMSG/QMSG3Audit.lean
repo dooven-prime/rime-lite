@@ -1,0 +1,71 @@
+import QMSG.AdjointCostLipschitz
+import QMSG.DiagonalPairTrace
+import QMSG.OrbitMinimalCyclicWords
+import QMSG.SL2MomentSymmetries
+import QMSG.ShortKernelProfile
+import QMSG.TowerMomentOnset
+
+#print axioms QMSG.GeneratingAlphabet.wordLength_conjugate_le
+#print axioms QMSG.GeneratingAlphabet.conjugate_cost_gap_le_quotient
+#print axioms QMSG.GeneratingAlphabet.ConjugationPath.cost_gap
+#print axioms QMSG.GeneratingAlphabet.conjugate_cost_gap_le_shortest_projected
+#print axioms QMSG.GeneratingAlphabet.kernelSystole_comp
+#print axioms QMSG.GeneratingAlphabet.SystoleTower.isLeast
+#print axioms QMSG.GeneratingAlphabet.kernelRadius_comp_bounds
+#print axioms QMSG.MarkedWalk.first_moment_mismatch_isLeast_adjacent_systoles
+#print axioms QMSG.SL2Tower.adjacentKernelEquiv
+#print axioms QMSG.SL2Tower.primePowerAdjacentKernelEquiv
+#print axioms QMSG.SL2Tower.adjacentChart_conjugate
+#print axioms QMSG.SL2Tower.depth_conjugates_eq
+#print axioms QMSG.SL2Tower.depth_conjugate_cost_gap
+#print axioms QMSG.SL2Tower.integerWord_entry_height
+#print axioms QMSG.SL2Tower.modulus_le_height_of_nonidentity_kernel_word
+#print axioms QMSG.MarkedWalk.twistedCountTrace_eq_conjugate_sum
+#print axioms QMSG.MarkedWalk.twistedCountTrace_conjugate
+#print axioms QMSG.MarkedWalk.count_mulEquiv_of_markPermutation
+#print axioms QMSG.MarkedWalk.count_inverse_of_symmetric_marks
+#print axioms QMSG.MarkedWalk.first_twistedCountTrace_pos
+#print axioms QMSG.MarkedWalk.conjugate_sum_eq_centralizer_mul
+#print axioms QMSG.MarkedWalk.twistedCountTrace_eq_iff_orbitSum_eq
+#print axioms QMSG.MarkedWalk.conjugate_cost_constant_iff_first_trace_ball_full
+#print axioms QMSG.GeneratingAlphabet.truncatedKernelWords_comp
+#print axioms QMSG.GeneratingAlphabet.truncatedKernelWords_comp_eq_lower_iff
+#print axioms QMSG.GeneratingAlphabet.kernel_ball_iff_short_pair
+#print axioms QMSG.SL2Tower.integerWordMod_return_iff_above_cutoff
+#print axioms QMSG.GeneratingAlphabet.geodesicWordsEquivMidpoint
+#print axioms QMSG.MarkedWalk.geodesicCount_midpoint
+#print axioms QMSG.MarkedWalk.kernel_geodesicCount_midpoint
+#print axioms QMSG.FirstHitStatistics.twice_dispersion
+#print axioms QMSG.FirstHitStatistics.dispersion_firstHit_split
+#print axioms QMSG.FirstHitStatistics.firstHit_cover_bounds
+#print axioms QMSG.FirstHitStatistics.not_full_support_of_mass_lt
+#print axioms QMSG.FirstHitStatistics.full_support_of_sq_mass_gt
+#print axioms QMSG.FirstHitStatistics.dispersion_zero_iff_full_uniform
+#print axioms QMSG.MarkedWalk.firstHit_count_pos_iff_wordLength_eq
+#print axioms QMSG.MarkedWalk.firstHit_mass_lt_size_certifies_distance_loss
+#print axioms QMSG.MarkedWalk.firstHit_two_moments_certify_multiplicity_loss
+#print axioms QMSG.MarkedWalk.diagonalPairCount_apply
+#print axioms QMSG.MarkedWalk.pairedTwistedTrace_eq_centralizer_mul_orbitSquareSum
+#print axioms QMSG.MarkedWalk.orbitHitWord_rotate
+#print axioms QMSG.MarkedWalk.orbitFirstHit_no_adjacent_inverse
+#print axioms QMSG.MarkedWalk.orbitFirstHit_ball_eq_cyclic_visits
+#print axioms QMSG.MarkedWalk.tuplePowerTrace_eq_productTwistedTrace
+#print axioms QMSG.MarkedWalk.powerTwistedTrace_eq_orbitMoment
+#print axioms QMSG.OrbitMoments.weights_eq_of_moments
+#print axioms QMSG.OrbitMoments.histogram_eq_of_sparse_moments
+#print axioms QMSG.OrbitMoments.histogram_eq_of_first_moments
+#print axioms QMSG.OrbitMoments.histogram_eq_of_symmetry_reduced_moments
+#print axioms QMSG.OrbitMoments.two_equal_weights_full_iff
+#print axioms QMSG.OrbitMoments.two_equal_weights_reconstruct
+#print axioms QMSG.ModThreeSymmetries.representatives_cover
+#print axioms QMSG.ModThreeSymmetries.histogram_support_card_le_three
+#print axioms QMSG.OrbitMoments.decodePair_encodePair
+#print axioms QMSG.OrbitMoments.encoded_moment_eq_mixed
+#print axioms QMSG.OrbitMoments.pair_histogram_eq_of_mixed
+#print axioms QMSG.MarkedWalk.mixedCumulativeTrace_eq_orbitMixed
+#print axioms QMSG.MarkedWalk.exact_histogram_eq_of_power_traces
+#print axioms QMSG.MarkedWalk.orbitJointCount_eq_of_mixed_traces
+#print axioms QMSG.MarkedWalk.orbitDistanceCount_eq_zero_difference
+#print axioms QMSG.SL2Tower.count_tangent_symmetries
+#print axioms QMSG.SL2Tower.modThree_orbit_profile_support_le_three
+#print axioms QMSG.SL2Tower.modThree_histogram_eq_of_five_mixed_traces
