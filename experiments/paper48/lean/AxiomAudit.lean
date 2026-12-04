@@ -1,0 +1,13 @@
+import MinimalSummary
+
+#print axioms HistoryContextAlgebra.summarize_fullLog
+#print axioms HistoryContextAlgebra.summarize_append
+#print axioms HistoryContextAlgebra.budget_prefix_elimination
+#print axioms HistoryContextAlgebra.isolateWordMap
+#print axioms HistoryContextAlgebra.isolate_reads_packet
+#print axioms HistoryContextAlgebra.log_separating_probe
+#print axioms HistoryContextAlgebra.all_rank_log_minimality
+#print axioms HistoryContextAlgebra.isConstant_iff_rank_one
+#print axioms HistoryContextAlgebra.minimize_summarize_append
+#print axioms HistoryContextAlgebra.contextQuotientEquivActualMinimal
+#print axioms HistoryContextAlgebra.encoding_eq_implies_minimize_eq

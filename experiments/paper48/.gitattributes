@@ -1,0 +1,7 @@
+# These mirrors retain the exact extracted bytes, including historical CRLF.
+# Keep the exception local: do not change shared release attributes.
+lean/*.lean -text whitespace=cr-at-eol
+lean/**/*.lean -text whitespace=cr-at-eol
+controls/*.py -text whitespace=cr-at-eol
+controls/tests/*.py -text whitespace=cr-at-eol
+controls/LICENSE.aigc-lite -text whitespace=cr-at-eol

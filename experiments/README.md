@@ -70,6 +70,12 @@ Paper-facing computations write generated records under the owning
 | XXXVIII | [paper38/README.md](paper38/README.md) | bounded return-layer controls, partial Lean spine, and paper-owned release-closure validation |
 | XXXIX | [paper39/README.md](paper39/README.md) | bounded three-model consumer replay, partial Lean spine, and paper-owned release-closure validation |
 | XL | [paper40/README.md](paper40/README.md) | finite generated-domain checks, exact source snapshot, rejection-witness replay, and paper-owned release-closure validation |
+| XLVIII | [paper48/README.md](paper48/README.md) | complete-log composition, contextual quotient, exact count and distinguishing depth; fixed Lean import closure and finite controls; PDF publication bound by the [post-release anchor](../docs/release-anchors/paper48-v1.0.json) |
+
+Paper XLVIII's tagged package retains its accurate pre-publication candidate
+status. Publication is recorded by the downstream anchor, without changing
+its frozen source, validator or replay receipts. The paper DOI deposits only
+the reader PDF; the Lean and finite controls remain tagged Git evidence.
 
 ## Unnumbered Preprint Companions
 

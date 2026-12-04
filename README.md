@@ -10,7 +10,7 @@ finite representation laboratory, not as a puzzle-solving problem.
 
 The current public release contains Papers I--XV, the independently scoped
 Papers XVI--XVIII computational studies and research reports, and Papers
-XX--XLVII mathematical lines.
+XX--XLVIII mathematical lines.
 CCS v2.1 is published separately as an optional non-paper Computational
 Companion Archive; the immutable first combined record retains its historical
 predecessor.
@@ -63,6 +63,7 @@ predecessor.
 | Paper XLV | history-preserving quadratic normal forms, actual joint log--endpoint realizability, and exact surplus rigidity | <https://doi.org/10.5281/zenodo.24187197> |
 | Paper XLVI | guarded two-ring packet fusion, Bell universality, retention geometry, and sharp endpoint costs | <https://doi.org/10.5281/zenodo.24272180> |
 | Paper XLVII v1.1 | fusion elimination and the exact global total history-cost premium on stacked rings | <https://doi.org/10.5281/zenodo.24667245> |
+| Paper XLVIII | complete-log composition, the minimum summary monoid, exact class count, and sharp distinguishing depth | <https://doi.org/10.5281/zenodo.24826632> |
 | Paper XLVII Lean companion v1.1 | versioned Lean proof closure and standalone reproduction package | [Zenodo DOI](https://doi.org/10.5281/zenodo.24667452) / [post-release byte binding](docs/release-anchors/paper47-lean-companion-v1.1.json) |
 | QMSG-2 Lean companion v1.0 | source-frozen finite Heisenberg geodesic-multiplicity proof companion; unnumbered manuscript | [Zenodo DOI](https://doi.org/10.5281/zenodo.24768146) / [source index](experiments/quotient_metric_spectral_geometry/README.md) |
 | QMSG-3 Lean companion v1.0 | source-frozen orbit-moment reconstruction proof companion; Appendix A.2 remains paper-only | [Zenodo DOI](https://doi.org/10.5281/zenodo.24770024) / [source index](experiments/quotient_metric_spectral_geometry/README.md) |
@@ -73,7 +74,7 @@ predecessor.
 
 This is the repository's canonical DOI index. It identifies immutable
 published records; other public documents link here instead of duplicating the
-list. Papers VII--XVIII and Papers XX--XLVII now match their published
+list. Papers VII--XVIII and Papers XX--XLVIII now match their published
 records. Their listed DOIs identify immutable published versions, and frozen
 historical contracts remain unchanged.
 
@@ -247,6 +248,14 @@ DOI identifies the PDF; the companion DOI identifies the ZIP. The
 [v1.0 anchor](docs/release-anchors/paper47-v1.0.json) remains historical.
 Published release identities are maintained in the canonical DOI index above.
 
+Paper XLVIII studies complete-log composition, the exact minimum summary
+quotient and sharp distinguishing depth for the circular action. Its
+[post-release anchor](docs/release-anchors/paper48-v1.0.json) binds the reader
+PDF deposited at Zenodo to `paper48-v1.0`. The pinned Lean sources and finite
+controls remain tagged Git evidence, not files deposited under the paper DOI.
+Candidate-state text in the frozen paper package records the state before
+publication and is not rewritten by this downstream metadata update.
+
 | Paper | Manuscript | Evidence | Scope |
 |---|---|---|---|
 | XVI | [`Paper XVI.md`](papers/paper16/Paper%20XVI.md) | [`experiments/paper16/`](experiments/paper16/) | source-addressed MaleCNS audits of structural liftability, signed dynamics, observation visibility, and coarse-state closure |
@@ -280,6 +289,7 @@ Published release identities are maintained in the canonical DOI index above.
 | XLV | [`Paper XLV.md`](papers/paper45/Paper%20XLV.md) | [`experiments/paper45/`](experiments/paper45/) | actual joint log--endpoint realizability, exact dependent counts, quadratic normal forms, and all-right rigidity |
 | XLVI | [`Paper XLVI.md`](papers/paper46/Paper%20XLVI.md) | [`experiments/paper46/`](experiments/paper46/) | Bell endpoint universality, lower-ring retention criterion, and sharp costs in a guarded two-ring action |
 | XLVII | [`Paper XLVII.md`](papers/paper47/Paper%20XLVII.md) | [`experiments/paper47/`](experiments/paper47/) | exact global total history-cost premium, fusion elimination, strict lower-survivor domination, and signed partition slack |
+| XLVIII | [`Paper XLVIII.md`](papers/paper48/Paper%20XLVIII.md) | [`experiments/paper48/`](experiments/paper48/) | complete-log composition, minimum summary monoid, exact class count, and sharp distinguishing depth |
 
 Thematic index, not a paper dependency order:
 
