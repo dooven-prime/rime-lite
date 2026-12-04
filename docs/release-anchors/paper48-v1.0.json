@@ -1,0 +1,88 @@
+{
+  "schema": "rime.paper-post-release-anchor.v1",
+  "paper_id": "PAPER48",
+  "release_version": "1.0",
+  "publication_status": "PUBLISHED",
+  "release_identity_claimed": true,
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "release_tag": {
+    "name": "paper48-v1.0",
+    "tag_object_sha": "f8d7a77faddb8b1335d20ca21eb8fad97a1d8eef",
+    "target_commit_sha": "47894d37dd082e809287d72300c4bf79c53a456f"
+  },
+  "pre_release_evidence": [
+    {
+      "role": "release-manifest",
+      "path": "experiments/paper48/candidate-manifest.v1.json",
+      "sha256_at_tag": "b40de3022276049bc1626bcede2f8fb5608e02b53a6833d7a7a1b54c9d149f0e",
+      "size_at_tag": 17519,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "schema": "paper48-numbered-candidate-v1",
+        "status": "LOCAL_CANDIDATE_NOT_PUBLISHED"
+      }
+    },
+    {
+      "role": "local-reader-build",
+      "path": "experiments/paper48/results/reader-build.v1.json",
+      "sha256_at_tag": "badefadae350c21d26be794866c99b5b4eab1309e86180bdcd50a6956a397d5b",
+      "size_at_tag": 1584,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "status": "PASS_LOCAL_READER_BUILD"
+      }
+    },
+    {
+      "role": "local-lean-replay",
+      "path": "experiments/paper48/results/lean-replay.v1.json",
+      "sha256_at_tag": "0d98775c741c99d152bc8f275ecacf60f70b6c9608831fc224233f434384b2c4",
+      "size_at_tag": 21706,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "status": "PASS_LOCAL_LEAN_REPLAY"
+      }
+    },
+    {
+      "role": "finite-controls",
+      "path": "experiments/paper48/results/finite-controls.v1.json",
+      "sha256_at_tag": "ef9284683a8bd0300ec71735dcd6959ed538b7d1539ea1e3ab88cc8d1c2976c6",
+      "size_at_tag": 3915,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES"
+    }
+  ],
+  "post_release_supplements": [],
+  "external_anchor": {
+    "provider": "Zenodo",
+    "doi": "10.5281/zenodo.24826632",
+    "record_id": "24826632",
+    "record_url": "https://zenodo.org/records/24826632",
+    "publication_date": "2026-12-04",
+    "deposited_files": [
+      {
+        "remote_name": "paper48_arxiv.pdf",
+        "source_path_at_tag": "papers/paper48/paper48_arxiv.pdf",
+        "sha256": "a8640efff80dc85afc0e21e5012a3bac12fecbdc7c8b46095c5ca9e1fa16c672",
+        "size": 90454
+      }
+    ]
+  },
+  "versioned_repin_policy": {
+    "pre_release_manifest_mutation_allowed": false,
+    "pre_release_receipt_mutation_allowed": false,
+    "current_head_fallback_allowed": false,
+    "owner_change_requires_new_owner_version": true,
+    "consumer_change_requires_new_consumer_version_and_repin": true,
+    "shared_file_in_place_update_allowed": false
+  },
+  "authority_boundary": [
+    "The anchor establishes release-tag, evidence-root, and deposited-file byte identity only.",
+    "A DOI anchors only files actually deposited in that record.",
+    "Local closure verification is not independent mathematical validation.",
+    "Publication anchoring does not establish theorem truth or scientific adequacy.",
+    "The anchor is downstream metadata and is not part of the release tag it records."
+  ],
+  "notes": [
+    "This DOI deposits the reader PDF only. Lean sources and finite controls remain Git evidence frozen at paper48-v1.0; the remote acceptance receipt is a separate GitHub Actions artifact. None is represented as deposited under the paper DOI.",
+    "The frozen candidate manifest's LOCAL_CANDIDATE_NOT_PUBLISHED status records the state at content freeze; this downstream anchor records publication without rewriting the paper, proofs, manifest or replay receipts."
+  ]
+}
