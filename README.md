@@ -247,6 +247,12 @@ DOI identifies the PDF; the companion DOI identifies the ZIP. The
 [v1.0 anchor](docs/release-anchors/paper47-v1.0.json) remains historical.
 Published release identities are maintained in the canonical DOI index above.
 
+Paper XLVIII is a numbered manuscript candidate, not yet a published release.
+It studies complete-log composition, the exact minimum summary quotient and
+sharp distinguishing depth for the circular action. Its source and fixed
+dependency selection are in [the Paper XLVIII package](experiments/paper48/README.md).
+The public release range above remains unchanged until this paper is archived.
+
 | Paper | Manuscript | Evidence | Scope |
 |---|---|---|---|
 | XVI | [`Paper XVI.md`](papers/paper16/Paper%20XVI.md) | [`experiments/paper16/`](experiments/paper16/) | source-addressed MaleCNS audits of structural liftability, signed dynamics, observation visibility, and coarse-state closure |
@@ -280,6 +286,7 @@ Published release identities are maintained in the canonical DOI index above.
 | XLV | [`Paper XLV.md`](papers/paper45/Paper%20XLV.md) | [`experiments/paper45/`](experiments/paper45/) | actual joint log--endpoint realizability, exact dependent counts, quadratic normal forms, and all-right rigidity |
 | XLVI | [`Paper XLVI.md`](papers/paper46/Paper%20XLVI.md) | [`experiments/paper46/`](experiments/paper46/) | Bell endpoint universality, lower-ring retention criterion, and sharp costs in a guarded two-ring action |
 | XLVII | [`Paper XLVII.md`](papers/paper47/Paper%20XLVII.md) | [`experiments/paper47/`](experiments/paper47/) | exact global total history-cost premium, fusion elimination, strict lower-survivor domination, and signed partition slack |
+| XLVIII (candidate) | [`Paper XLVIII.md`](papers/paper48/Paper%20XLVIII.md) | [`experiments/paper48/`](experiments/paper48/) | complete-log composition, minimum summary monoid, exact class count, and sharp distinguishing depth |
 
 Thematic index, not a paper dependency order:
 

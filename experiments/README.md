@@ -71,6 +71,12 @@ Paper-facing computations write generated records under the owning
 | XXXIX | [paper39/README.md](paper39/README.md) | bounded three-model consumer replay, partial Lean spine, and paper-owned release-closure validation |
 | XL | [paper40/README.md](paper40/README.md) | finite generated-domain checks, exact source snapshot, rejection-witness replay, and paper-owned release-closure validation |
 
+## Numbered Manuscript Candidates
+
+| Paper | Experiment entry point | Scope |
+| --- | --- | --- |
+| XLVIII | [paper48/README.md](paper48/README.md) | complete-log composition, contextual quotient, exact count and distinguishing depth; fixed Lean import closure and finite controls; not yet published |
+
 ## Unnumbered Preprint Companions
 
 | Preprint | Replay entry | Scope |

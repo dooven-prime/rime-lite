@@ -1,0 +1,228 @@
+{
+  "scope": "finite consistency checks, not all-parameter proofs",
+  "joint_census": [
+    {
+      "sites": 3,
+      "joint_states": 39,
+      "maps": 24,
+      "current_logs": 10,
+      "log_probe_classes": 27
+    },
+    {
+      "sites": 4,
+      "joint_states": 292,
+      "maps": 128,
+      "current_logs": 41,
+      "log_probe_classes": 220
+    },
+    {
+      "sites": 5,
+      "joint_states": 2505,
+      "maps": 610,
+      "current_logs": 206,
+      "log_probe_classes": 2025
+    }
+  ],
+  "joint_depth": [
+    {
+      "sites": 3,
+      "joint_states": 39,
+      "log_classes": 27,
+      "right_depth": 3
+    },
+    {
+      "sites": 4,
+      "joint_states": 292,
+      "log_classes": 220,
+      "right_depth": 4
+    },
+    {
+      "sites": 5,
+      "joint_states": 2505,
+      "log_classes": 2025,
+      "right_depth": 6
+    },
+    {
+      "sites": 6,
+      "joint_states": 24306,
+      "log_classes": 20706,
+      "right_depth": 8
+    },
+    {
+      "sites": 7,
+      "joint_states": 263431,
+      "log_classes": 233191,
+      "right_depth": 9
+    }
+  ],
+  "two_packet": [
+    {
+      "sites": 3,
+      "placements": 6,
+      "depth": 3,
+      "checked_pairs": 15
+    },
+    {
+      "sites": 4,
+      "placements": 12,
+      "depth": 4,
+      "checked_pairs": 66
+    },
+    {
+      "sites": 5,
+      "placements": 20,
+      "depth": 6,
+      "checked_pairs": 190
+    },
+    {
+      "sites": 6,
+      "placements": 30,
+      "depth": 8,
+      "checked_pairs": 435
+    },
+    {
+      "sites": 7,
+      "placements": 42,
+      "depth": 9,
+      "checked_pairs": 861
+    },
+    {
+      "sites": 8,
+      "placements": 56,
+      "depth": 11,
+      "checked_pairs": 1540
+    },
+    {
+      "sites": 9,
+      "placements": 72,
+      "depth": 13,
+      "checked_pairs": 2556
+    },
+    {
+      "sites": 10,
+      "placements": 90,
+      "depth": 14,
+      "checked_pairs": 4005
+    },
+    {
+      "sites": 11,
+      "placements": 110,
+      "depth": 16,
+      "checked_pairs": 5995
+    },
+    {
+      "sites": 12,
+      "placements": 132,
+      "depth": 18,
+      "checked_pairs": 8646
+    },
+    {
+      "sites": 13,
+      "placements": 156,
+      "depth": 19,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 14,
+      "placements": 182,
+      "depth": 21,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 15,
+      "placements": 210,
+      "depth": 23,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 16,
+      "placements": 240,
+      "depth": 24,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 17,
+      "placements": 272,
+      "depth": 26,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 18,
+      "placements": 306,
+      "depth": 28,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 19,
+      "placements": 342,
+      "depth": 29,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 20,
+      "placements": 380,
+      "depth": 31,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 21,
+      "placements": 420,
+      "depth": 33,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 22,
+      "placements": 462,
+      "depth": 34,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 23,
+      "placements": 506,
+      "depth": 36,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 24,
+      "placements": 552,
+      "depth": 38,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 25,
+      "placements": 600,
+      "depth": 39,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 26,
+      "placements": 650,
+      "depth": 41,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 27,
+      "placements": 702,
+      "depth": 43,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 28,
+      "placements": 756,
+      "depth": 44,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 29,
+      "placements": 812,
+      "depth": 46,
+      "checked_pairs": 0
+    },
+    {
+      "sites": 30,
+      "placements": 870,
+      "depth": 48,
+      "checked_pairs": 0
+    }
+  ]
+}

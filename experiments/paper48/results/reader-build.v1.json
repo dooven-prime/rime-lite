@@ -1,0 +1,37 @@
+{
+  "status": "PASS_LOCAL_READER_BUILD",
+  "publication_identity": null,
+  "builder_commit": "b8096220218b06798b75a1b09decb4a9dc263bf3",
+  "builder_files": {
+    "papers/tex/_build.py": "cf93be2143b2d1af079acad12b4ca41fce7e44e5557026e6a6e9bc90b0b8a835",
+    "papers/tex/_clean_hrule.py": "dab41021d86aed7003259972e52e48712aa5d1c9b7a1e501e3607d17c9a72444",
+    "papers/tex/_postprocess.py": "cda092d2109511e2d9570c0a45ae93b2548a6a79154523d226d61c060ba4c0cc"
+  },
+  "inputs": {
+    "papers/paper48/Paper XLVIII.md": "7d87462d21d9d9668ed38dd8de5ff1c8e2886820e54de96f29c890409ea26a4c",
+    "papers/paper48/references-v1.bib": "0962d64e95d34487c68804e66c1354398241efa5d49b944cc7c2ec59e9376ad7",
+    "experiments/paper48/reader-profile.json": "f52f35ad699ea8902fbdc0849b148a6beea99a5c506b67dc9be84c69b314d565",
+    "experiments/paper48/validation/build_reader.py": "9dc1875b4e18ea60b2828857e708f72fe76b3e92bbc64586346dd7b4bc01ce42"
+  },
+  "reader_pdf": "papers/paper48/paper48_arxiv.pdf",
+  "reader_pdf_sha256": "a8640efff80dc85afc0e21e5012a3bac12fecbdc7c8b46095c5ca9e1fa16c672",
+  "named_statements": [
+    "filtered composition",
+    "prefix elimination",
+    "the minimum composable quotient",
+    "first fusion of two packets",
+    "directed rigidity",
+    "exact pairwise separation",
+    "exact all-rank depth"
+  ],
+  "proof_count": 7,
+  "max_overfull_pt": 0,
+  "undefined_citations": false,
+  "missing_characters": false,
+  "bibliography_style": "plainurl",
+  "margin_mm": 22,
+  "tool_versions": {
+    "pandoc": "pandoc 3.6.4",
+    "xelatex": "MiKTeX-XeTeX 4.18 (MiKTeX 26.5)"
+  }
+}
