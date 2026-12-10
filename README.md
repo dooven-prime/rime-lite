@@ -112,6 +112,10 @@ tagged release closure.
 
 ## Papers
 
+Paper XLIX is a [local numbered candidate](papers/paper49/README.md) on
+Euclidean dimension inflation under exact nonexpansive dynamics. It is
+separate from the published DOI index above and has no release identity yet.
+
 | Paper | PDF | Source | Main question |
 |-------|-----|--------|---------------|
 | I | [`paper1_arxiv.pdf`](papers/paper1/paper1_arxiv.pdf) | [`Paper I.md`](papers/paper1/Paper%20I.md) | What is the blockwise canonical spectrum, and which conditional arithmetic criteria apply? |

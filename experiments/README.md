@@ -72,6 +72,10 @@ Paper-facing computations write generated records under the owning
 | XL | [paper40/README.md](paper40/README.md) | finite generated-domain checks, exact source snapshot, rejection-witness replay, and paper-owned release-closure validation |
 | XLVIII | [paper48/README.md](paper48/README.md) | complete-log composition, contextual quotient, exact count and distinguishing depth; fixed Lean import closure and finite controls; PDF publication bound by the [post-release anchor](../docs/release-anchors/paper48-v1.0.json) |
 
+Paper XLIX has a separate [local candidate package](paper49/README.md) for
+generic Euclidean geometry, actual-model dimension bounds and bounded local
+controls. It is not yet part of the published release index.
+
 Paper XLVIII's tagged package retains its accurate pre-publication candidate
 status. Publication is recorded by the downstream anchor, without changing
 its frozen source, validator or replay receipts. The paper DOI deposits only

@@ -1,0 +1,845 @@
+{
+  "status": "PASS_STRICT_LOCAL_LEAN_REPLAY",
+  "publication_identity": null,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "external_dependencies": [
+    {
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+      "name": "mathlib",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+      "inherited": false,
+      "configFile": "lakefile.lean"
+    },
+    {
+      "url": "https://github.com/leanprover-community/plausible",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "name": "plausible",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "name": "LeanSearchClient",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/import-graph",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "name": "importGraph",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "name": "proofwidgets",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.lean"
+    },
+    {
+      "url": "https://github.com/leanprover-community/aesop",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "name": "aesop",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "master",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/quote4",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "name": "Qq",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "master",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/batteries",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "name": "batteries",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover/lean4-cli",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover",
+      "rev": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "name": "Cli",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "v4.33.0",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    }
+  ],
+  "inputs": {
+    "experiments/paper49/controls/local_restriction.py": "441f4eece93b19251ab04c91ef26a711cb62ba079c5843ee746a62d72a37fdd8",
+    "experiments/paper49/controls/replay_local_restriction.py": "84028270d48a9a4b30ebc52a7f840a0aca1bfa6a8648f1be5ab5880b85264bc4",
+    "experiments/paper49/controls/upstream/circular_log_quotients.py": "74b9d726bc69cd1383e4d2793b9b825141c9f51852768c4e7aaaff350297ce1c",
+    "experiments/paper49/lean/actual_grid/ActualBranchingVariance.lean": "86428ac4d82650970348fd1fcdcc8802fd1696c12e4aae6bf88b729712d0e0a4",
+    "experiments/paper49/lean/actual_grid/ActualComparisonGrid.lean": "0fd3a4b9f3d7c20317b231dc62e3dbd42ce2c82754b176a6de73a25ec35a1cb3",
+    "experiments/paper49/lean/actual_grid/ActualRankBudget.lean": "4a8b310a3ad8d47a080d3c15a06384ec3e98c3396b97221ef6d7f8c104c03183",
+    "experiments/paper49/lean/actual_grid/DynamicalDimensionScale.lean": "65661b56930424e10e86a8105e6a493935a4088aaac0c6b4b61b1c954f82fd11",
+    "experiments/paper49/lean/actual_grid/DynamicalLowerBound.lean": "c66b8181cb03d7d4f2f1e53bfc90def3d2836c61614782754d8bf76c92c9aa41",
+    "experiments/paper49/lean/Audit.lean": "6c289c508cba77a4ba4870c7ae2fe0922457c3950a98ef19dd7c7c42645139c0",
+    "experiments/paper49/lean/lake-manifest.json": "530d8078842c8b090c88f2be82818b8bbb85f07b6dc1d17edb280a9e33b210ed",
+    "experiments/paper49/lean/lakefile.toml": "c90e4d3e97dafee0e5ee6f89fdb696fce377c47b06be95843f7de0e592472f7b",
+    "experiments/paper49/lean/lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "experiments/paper49/lean/upstream/paper48/ActualSummary.lean": "1040376f7efcac7e443afe9b9f72d40e38512bb7ecda857e380efe3e15cd5b6c",
+    "experiments/paper49/lean/upstream/paper48/AxiomAudit.lean": "17cd8d69b7f331f9293e83046a236e4c9cdec8cbbc693a839028fac5a8b25dd4",
+    "experiments/paper49/lean/upstream/paper48/CountingAudit.lean": "7fc8354cadfe383c8fe82123ca63eccae92c86f30a832a427fa218b55dfc6a4b",
+    "experiments/paper49/lean/upstream/paper48/FilteredPacketInterpretation.lean": "e0739a17bd9ce955d13ae9f4e295c41de41d79e71f1d835c7f76cb9d35916bec",
+    "experiments/paper49/lean/upstream/paper48/FusionLogCompression/FullFusionLog.lean": "18a5c08c9028baa0a2c188df6774e0363cd159dff8eac00506ad1c2020a8df80",
+    "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M1Batch.lean": "721e980207b221b96b82b3bf05875eddf61f8308868d79b88e09f9218621f2b4",
+    "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M2AdjacentFusion.lean": "b5c6ce4065c5c6fa9b45a7c97a173e59e14a08aada2c81cd9523a7b56787af2b",
+    "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M3BatchPlacement.lean": "b35ed8f68c37fe944db03f91a7589bd8a72f396cd590e7c4d7fa134edf699ea9",
+    "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M3CyclicSchedule.lean": "7dfd792d4169384201448c01b5a6eaa0c9d10f7b2d2b92584b1b68648b5cef66",
+    "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M3GapBatch.lean": "e5211d4f0ce29d0f91dbf98470fb8d67e7f9fae4f9fbe5b48c8278611124406d",
+    "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M3GapFlow.lean": "746883a0fb1c13ee89c4818d70981320391fdbd2925752a3e7884dc8b0f93229",
+    "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M3LinearSchedule.lean": "b5ede6ce4d849fe8baf9e9455c553a65055eac300225392017036267444f735d",
+    "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M3Placement.lean": "88d1edf39f2ee72b770988f8c686708c0ffc5d168f543b6c7299590c94ee90c9",
+    "experiments/paper49/lean/upstream/paper48/FusionLogCompression/SourceAdjacentGap.lean": "f52739a5c81f51f162346140a44c2e9d2cdb6dc89fb655677c1fa65e7b8a902f",
+    "experiments/paper49/lean/upstream/paper48/FusionLogCompression.lean": "c980095e3439d2343b4055f188ad0ec5e0125b5aa704c13be4651896ed1dd365",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/ActualEndpointBridge.lean": "370b02c74870c660d449c92665ac96370650011476f7ada8a7738a0877dcfb88",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/ActualJointCounting.lean": "a061539f5a77ddec9739b277e948a2330a6cf50078644c17b229d1a00b9ef707",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/ActualLogFiber.lean": "fbeb0abfa71b28dc3c59340de380bb28b61bda1e290c986adcb7d0cda0af5542",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/BoundaryBijection.lean": "ff35c811f7a2e5a4a96f736e67aeead392f03bc04d29ad599ef16a77cfd36e70",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/Contraction.lean": "b8e29a5d546cc92d4a7694fa65172fae1ff8ba8e7a775afad4c09c1d62d7589f",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/DeletionFiber.lean": "963f0990bd74934e9b26c8cf519e19a8019910a87f71722549df71f32d1141cd",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/EndpointCounting.lean": "69803a355bbd45780cfee5f74c9cceff70aec0fab1bbfb45eb2fae19d4677556",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/EndpointGeometry.lean": "7b6f45e61183d5a7385442e98abf9f06a1b607e645b7710ab38ab9f93d6bd75a",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/EndpointInverse.lean": "cce12fea9d3bc1a91f640465a6e6523204066015804f0bd083b5e18d8c811df0",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/FixedScheduleEquiv.lean": "1cbbceb144ff1a2b3ce9e936bf9606315dba17b0902573edadcadbeb42d8792a",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/InitialCycleIndexing.lean": "2975c2790391f725ffba26aa953049f3de85f2b00fe766a07663dbc2e5aeb0d1",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/LiteralSurvivorConverse.lean": "58c28c53df8f228743f23053664f9004b3f34ac50509df1c92b38bf46b15466f",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/LiteralSurvivorRecovery.lean": "73dee53a4154b1fd83ff101059e1edbfcc38640578b577035dff1e572227a811",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/LogCompleteness.lean": "c4863f0684bdb4ea7aefcb4cc41239e311b23404457cdfd898d9bbe68a722105",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/MarkedCircle.lean": "6dc21866729da44a68a06f674d6e4f46210cb42ef85fb79139d2cc6d1fdf2899",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/RankOneEndpoint.lean": "1eb65636e35d7fa3f6fb55258fa68ba7b9242b7a90c92141c61b9b54cecb8b94",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/RawLogFiber.lean": "ebcc048f12cd464d121b6137c10b2722523038f1ea9db0fe538042e26788e44c",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/ScheduleAdmission.lean": "d3f253dc33fecf54cb79798273877d3af353f45ad1522b876766e01d4c90cf98",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/Schedules.lean": "da4e83bf4186c616582085d88e8756998be059fdebaaffec833905a649d0c88d",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/SurvivorConverse.lean": "1bf0c191e351542d566d5683c50f740fd918f62a40f2ec388898d62fcd06e778",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/SurvivorLogFiber.lean": "faae27ac1bd8d9d1420fe5abfa6381dec016f53310ca40513ec5318965eadb59",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/SurvivorRecovery.lean": "69c49dbafda51a668c451ce539c94e948435e7c114a2a94d2e7966326ef62dae",
+    "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/TerminalCycle.lean": "e7d80106df06f7c98eee74650b4ab03cf7056b9eef8bf31da9a23bc487463f01",
+    "experiments/paper49/lean/upstream/paper48/FusionLogInterpretation/ArbitraryInitialReplay.lean": "11d9becb19e0d1c7dc503d905f9a09498e0bef21c057e8ac0a7b3ed668034cd7",
+    "experiments/paper49/lean/upstream/paper48/FusionLogInterpretation/InitialEncoding.lean": "eb3f04b5cbc89e5734bf697c1902a986a6ec0dc6bf921ea3376f54c7da7434a7",
+    "experiments/paper49/lean/upstream/paper48/FusionLogInterpretation/PacketInterpretation.lean": "9676dd7cff305bf410cd8d9a31eabbf09b875353e60f32bcc78b0c7eefe84454",
+    "experiments/paper49/lean/upstream/paper48/FusionLogInterpretation/PhysicalRoutes.lean": "2f03301e8acf4623252e187e8a0acc5d6b411a90aaa9570297edaba76fcb0115",
+    "experiments/paper49/lean/upstream/paper48/FusionLogInterpretation.lean": "207bd5484b50346d31669316f716395bc4b89faa3b3282cba63739474241adaf",
+    "experiments/paper49/lean/upstream/paper48/FusionLogReplay/BudgetedReplay.lean": "017d743fd11804c88541bbcb9ec85cb518c07554af5c5a09b61196a58dadce43",
+    "experiments/paper49/lean/upstream/paper48/FusionLogReplay/EndpointAlignment.lean": "7ed1b1018313cbf905a82e2de348b4ecf70cea9952f334cc5087e0255488d630",
+    "experiments/paper49/lean/upstream/paper48/FusionLogReplay/EndpointPlan.lean": "6780cb5b6fefaa8623359f7437451ae5f5200d43115cc989de9520812643ec5b",
+    "experiments/paper49/lean/upstream/paper48/FusionLogReplay/EventTrace.lean": "5c4139f9b125d9f0d1c6a87fb3cc32133192471c4f3d9f376b49ac7ff1cdd90a",
+    "experiments/paper49/lean/upstream/paper48/FusionLogReplay/FirstEventRoute.lean": "8074aa6e92114692f04116696f9bb13a7abc7c94a93f0345c7498418adc7c146",
+    "experiments/paper49/lean/upstream/paper48/FusionLogReplay/FusionStage.lean": "a30bb2f44faf433e38015e6240a2fe87f8c281e7f10c82b8284261ac0545bd66",
+    "experiments/paper49/lean/upstream/paper48/FusionLogReplay/PacketSet.lean": "e9ad7d9687cff0c282143651ce6e7afa8222afd3261cce36b2356cf707d58082",
+    "experiments/paper49/lean/upstream/paper48/FusionLogReplay/RankLedger.lean": "d01b61592d418210497e7853c97194f63647c1aa7a2aaa8743b1c61d5fc78c96",
+    "experiments/paper49/lean/upstream/paper48/FusionLogReplay/ReplayInduction.lean": "8c04be5d1706927106ec20af094ce9ed30f1c56453fabcc5503a34bc29088d94",
+    "experiments/paper49/lean/upstream/paper48/FusionLogReplay/ReplayPlan.lean": "fa1b42b07eac1def96b5fa43f1608c6a79b40afab98a97624e48f6cdfe6d898b",
+    "experiments/paper49/lean/upstream/paper48/FusionLogReplay/SharpBudget.lean": "a1133ebef449e88573824fa2dadb497f4a0fc1792be25cd0246f43bec8ee6fab",
+    "experiments/paper49/lean/upstream/paper48/FusionLogReplay.lean": "9dc9eb40e31b338d1178466d4bf5760e14a1b25440fb07bb33d2e51c471e5edd",
+    "experiments/paper49/lean/upstream/paper48/FusionLogSchedule/AbstractTrace.lean": "b473ba00bf755d2f0fa7ddd8407b79befa3c7d5d335d97cff014dfdb42d0bd97",
+    "experiments/paper49/lean/upstream/paper48/FusionLogSchedule/CanonicalRealization.lean": "2032c830000fa88f93db6dcd893e35542c0ba035543cf811fbe8459fac98746f",
+    "experiments/paper49/lean/upstream/paper48/FusionLogSchedule/JointClassification.lean": "46b479ef887835b7b63c13f84d67ab21ffc05534284b5a7492dc3436d2bf80ba",
+    "experiments/paper49/lean/upstream/paper48/FusionLogSchedule/LiteralClassification.lean": "8aa07f426cd5b5929916a70f7498e828d204385bef31452af47ac19965c7aa31",
+    "experiments/paper49/lean/upstream/paper48/FusionLogSchedule/OrderInterface.lean": "e1856426793e9d6f23d30b6b5f18fc4285a207343ac29f2bc0a4c4c5b41f4c6e",
+    "experiments/paper49/lean/upstream/paper48/FusionLogSchedule/PacketAddresses.lean": "c196bf2d45ea6ce065546e1baf8c259963225f0519860e274497bc079f50f6cc",
+    "experiments/paper49/lean/upstream/paper48/IsolationProbe.lean": "38ebb43769491df28f383c555bd770e880e2867e99400bba56dbcda64cc10b68",
+    "experiments/paper49/lean/upstream/paper48/lake-manifest.json": "eaa35135f6589463ce64ebb4c9a6eb6040593901f3c08b37f33d927b3b3c6715",
+    "experiments/paper49/lean/upstream/paper48/lakefile.toml": "4f05e20ae36a4a14fab705d27d62544f29f9c587190e14d989e9eac69529f6f9",
+    "experiments/paper49/lean/upstream/paper48/lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "experiments/paper49/lean/upstream/paper48/LogMinimality.lean": "59bc2ad189e3a869da60f77d8911347f4026da6c907bd8a88f5635e44f775162",
+    "experiments/paper49/lean/upstream/paper48/MinimalSummary.lean": "f0f86c73984c2914d66730682d968e8e7087a2b59b074446c1f6e03f5032495d",
+    "experiments/paper49/lean/upstream/paper48/PairRestriction.lean": "1f999f28c67b2ef4a40726b02b0a6ac35e1bba24614a749ffe52ee1d732c2080",
+    "experiments/paper49/lean/upstream/paper48/Paper48.lean": "fcbb46723052a0d5f0121bf1176e361c7e4b1111447e28583ade1a62976c1d70",
+    "experiments/paper49/lean/upstream/paper48/QuotientCounting.lean": "5d4eadbab1f2c80aacf42f5d838dbb0c30c6e1c3db478eb8163814389bdb0c8c",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/BalanceExecution.lean": "e6cc7ed712ab3b9acf778e159264fa0924941810a76715968d48e05871292f0b",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/CanonicalBlockNaming.lean": "2fdab40473d255bd9945178e22aff8937f522aa14191d6656455b3437a9a10d4",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/CrossNextBlock.lean": "02dd2f14cf75cad7cdcc2d10065f522b02f569a375ec600dc91e850e3eae2932",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/CyclicOrderAdmission.lean": "8e1f17a4c98b589fa6a6e3fb41db22d6df43479f43fc0b45d7c1c33f7c27d179",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/Execution.lean": "d52c1cf26054b2f18d4e5ff7e1cd24763a4c90b821b9080b5764df8f6cf437a4",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/GapNamedPlacement.lean": "0e4701efdef660324c224f3b6f952552ce6ed8eed39b242f1c6e5d470dbb6d24",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/GapPotential.lean": "5362bd5a54acd98ed130082111857a59805ff03ff5a08527cd4d21a8020847f9",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/LocalMove.lean": "c4b41a9904eb4ea581ebfb5e48a8bbde8c0d07eef08d84729464a2b237ca3310",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/NetTransfer.lean": "e60d48fa8be79dd46a2a605e652f9d89cb2caa6f93668e52961b766cf7cb581b",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/NoSplitting.lean": "940c8634a57bf38de220afb09897a3ca80287b80a1692080f73392fe0a0d221f",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/PackedNamedPlacement.lean": "d38e3db9094c98dac7aa3d41714a0c10432170370d56d36ca0a90bdfdc996c87",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/PhaseAlignment.lean": "15a1315bbd619558c68926802bc825a626cce20e96f83709fcc5cffbeb7fe0b2",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/PlacementFrame.lean": "3096a570648a4a6fa6358a8da7a571fde259f8aa561a4aac4624acd0afa251ff",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/SourceOrderAdmission.lean": "beff3f9c428f5f4d6f86ebd175c6c0e214bee51fe209e77a750bb7577a962a02",
+    "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/SourceOrderInvariant.lean": "333f506bda1376f86b651845497a2b8ff4f42955adbd45fd7ada537ac3232882",
+    "experiments/paper49/lean/upstream/paper48/SharpDepthAudit.lean": "8bd9f658668b72a5f04a3d98ea7571dfbaf9dde35e8030cb45cf56acd4e9cb0a",
+    "experiments/paper49/lean/upstream/paper48/SharpDistinguishingDepth.lean": "e6e7573e9df829ffe7f6e3eba8fab7db17a52c8428874d07d0f0f5f0fcc1b958",
+    "experiments/paper49/lean/upstream/paper48/TwoPacketGeometry.lean": "9836703b938db74255f034bc408e9dddade18c9ddad45c48854596cb22d0477a",
+    "experiments/paper49/lean/upstream/paper48/TwoPacketMaximum.lean": "d73033eb8753235eb95c174564e046947e76766cf8c6c887caddb2b28d0a75bd",
+    "experiments/paper49/lean/upstream/paper48/TwoPacketRealization.lean": "fa65b6b68b3ddfcc8f9e9c2f9198f88c25e236e2753461923e93d1ac697fb914",
+    "experiments/paper49/lean/upstream/paper48/TwoPacketSeparation.lean": "0241e92eb5e72d11ec36e96ef6d6196beb3e4db9c230e535aca387f0d83e8850",
+    "experiments/paper49/lean/upstream/paper48/TwoPacketTrace.lean": "cf2447ea0b565245c58d0f667d9ed0f9d057676ded362a37ab5258a09b3863a1",
+    "experiments/paper49/lean/upstream/paper48/XLVRankBridge.lean": "9a219a821257bff27eaa259240dc55d8eed180cc6e280f3c201927a668b2eeb0",
+    "experiments/paper49/lean/WitnessGeometry/BranchingVariance.lean": "2694adc6efb5bca809cc75d732e6d22f5f2064467164374b6a4d6d1ab40d3daa",
+    "experiments/paper49/lean/WitnessGeometry/ComparisonFourier.lean": "a2c180a267b93341b88d72aa267edef5a8436674fb84865d83dab77bed3b071a",
+    "experiments/paper49/lean/WitnessGeometry/ComparisonGramRank.lean": "fffb740a7217054e851c79d38bf27632d4a44cd8bf6c2c0610e7d859b92afd14",
+    "experiments/paper49/lean/WitnessGeometry/CriticalGramBound.lean": "1de1a9783e8ad46a3f31ad52bb7e17118b98b2f4179f2170b4d5725298f2d0fd",
+    "experiments/paper49/lean/WitnessGeometry/FiniteEuclideanPacking.lean": "b7acd6a7b0959e478eee85fc1f64e6cefaebdc4526f5ed38e76ec475f09bb636",
+    "experiments/paper49/lean/WitnessGeometry/NearCriticalSphere.lean": "3bb610dd647d23ecc74ea8ed58405203be5567c5ae1cea5535708964846e78f0",
+    "experiments/paper49/lean/WitnessGeometry/NearOrthogonalCode.lean": "0e50bf13a58682bec4063edf0210948350edf5bf1deb9bf49f00cc7395c887eb",
+    "experiments/paper49/lean/WitnessGeometry/ProductVariance.lean": "1f2fa26181db78f24c5cdc510fbf0291ed19db57b63adf47d86de247af3590de",
+    "experiments/paper49/lean/WitnessGeometry/RankBudgetEmbedding.lean": "e02bce5fc6d471244e50456681b8d71cfd36f3791056a8f9874103e8b6b4778a",
+    "experiments/paper49/lean/WitnessGeometry/SpectralSupportRank.lean": "4e635ee58aa161a2d3bb37ce3a967b362cc9889cdf8d8f0b3b18bd432437345d",
+    "experiments/paper49/lean/WitnessGeometry.lean": "630d1c2cef38e453b77fb21f97407487ff9ca77307b56b77479bae61d08a8e16",
+    "experiments/paper49/source-provenance.v1.json": "402812b9441ab3f5899fb9d0a6e8a6071fa12fe163837e834ce1190c473aaf46",
+    "experiments/paper49/validation/replay_lean.py": "56d9462885b72057fc4063badb031cbd76e2309f5145c5a6ee745e6c7d7a65b2"
+  },
+  "generic_warnings_as_errors": true,
+  "actual_adapter_warnings_as_errors": true,
+  "upstream_warning_policy": "published XLVIII policy, unchanged",
+  "generic_audit_count": 51,
+  "actual_audit_count": 24,
+  "audit_count": 75,
+  "audited_declarations": [
+    {
+      "declaration": "WitnessGeometry.ComparisonFourier.fourier_adjoint_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ComparisonFourier.skew_mul_fourier",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ComparisonFourier.tensor_centeredModes_compression",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ComparisonFourier.tensor_centeredModes_adjoint_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ComparisonFourier.tensor_centeredModes_mul_adjoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.SpectralSupportRank.interpolate_sum_prod_affine",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.SpectralSupportRank.interpolateComplex_sum_prod_affine",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.SpectralSupportRank.support_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.SpectralSupportRank.matrix_rank_bound_of_psd_compression",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ProductVariance.interaction_complete",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ProductVariance.interaction_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ProductVariance.total_influence",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ProductVariance.partialCenter_apply_eq_slice",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ProductVariance.exists_four_slice_of_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ComparisonGramRank.gram_of_distanceMatrix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ComparisonGramRank.mode_compression_ne_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ComparisonGramRank.centered_rank_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ComparisonGramRank.comparison_grid_dimension",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ComparisonGramRank.comparison_grid_finrank",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.FiniteEuclideanPacking.card_le_of_separated",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.FiniteEuclideanPacking.ceil_log_card_le_of_family",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.CriticalGramBound.rank_mul_trace_square_ge_trace_sq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.CriticalGramBound.trace_moments_rank_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.CriticalGramBound.near_critical_gram_rank_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.CriticalGramBound.near_critical_gram_rank_lower_bound_of_diag_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.CriticalGramBound.finite_family_dimension_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.CriticalGramBound.finite_family_dimension_lower_bound_of_unit_ball_and_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.CriticalGramBound.unit_sphere_gram_rank_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.RankBudgetEmbedding.encode_squared_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.RankBudgetEmbedding.blockSpace_finrank",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.RankBudgetEmbedding.encode_step_squared_nonexpansive",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.RankBudgetEmbedding.encode_step_nonexpansive",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.RankBudgetEmbedding.encode_runWord_nonexpansive",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.RankBudgetEmbedding.conditional_embedding_contract",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.NearOrthogonalCode.exponentialPotential_append_average",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.NearOrthogonalCode.exists_column_potential_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.NearOrthogonalCode.exists_low_potential_columns",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.NearOrthogonalCode.exists_small_bias_sign_columns",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.NearOrthogonalCode.binaryMessageEmbeddingOfCard_injective",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.NearOrthogonalCode.exists_near_orthogonal_label_matrix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.NearOrthogonalCode.exists_near_orthogonal_label_code",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.NearOrthogonalCode.exists_near_orthogonal_label_code_of_card_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.NearOrthogonalCode.exists_conditional_embedding_contract",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.NearOrthogonalCode.exists_graded_signature_realization",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.BranchingVariance.variance_eq_pairwise",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.BranchingVariance.variance_sigma",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.BranchingVariance.variance_le_of_pairwise",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.BranchingVariance.between_child_variance_le_drop",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.BranchingVariance.FairExperiment.margin_budget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.NearCriticalSphere.finite_family_dimension_lower_bound_near_critical",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.NearCriticalSphere.finite_family_dimension_lower_bound_at_orthogonality",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ActualComparisonGrid.route_of_sameComparisons",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ActualComparisonGrid.common_silent_grid_route",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ActualComparisonGrid.exists_ranked_seed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ActualComparisonGrid.exists_actual_comparison_grid",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ActualComparisonGrid.exists_floor_comparison_grid",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ActualComparisonGrid.ActualGrid.common_word",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ActualComparisonGrid.ActualGrid.distance_eq_of_comparison",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ActualComparisonGrid.ActualGrid.squared_distance_tensor_expansion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ActualComparisonGrid.ActualGrid.terminal_directions_orthogonal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.DynamicalLowerBound.actual_exponential_dimension",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.DynamicalLowerBound.actual_additive_dimension",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ActualRankBudget.position_eq_of_history_and_signature",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ActualRankBudget.gradedSystem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ActualRankBudget.quotientCard_le_bitBudget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ActualRankBudget.exists_actual_rank_budget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.DynamicalDimensionScale.dynamicalDimension_attained",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.DynamicalDimensionScale.dynamicalDimension_le_rank_budget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.DynamicalDimensionScale.dynamicalDimension_polynomial_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.DynamicalDimensionScale.dynamicalDimension_at_critical",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.DynamicalDimensionScale.dynamicalDimension_logarithmic_scale",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.DynamicalDimensionScale.fixed_gap_static_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.DynamicalDimensionScale.fixed_gap_dynamical_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "_private.ActualBranchingVariance.0.WitnessGeometry.ActualBranchingVariance.stage_history",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "WitnessGeometry.ActualBranchingVariance.actual_affine_readout_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "scope": "XLIX generic library and all five actual-model adapters; matching hybrid margin construction and continuous-ball extension remain paper proofs",
+  "cache_boundary": "matching external Mathlib dependency caches may be reused; own and mirrored sources are built in this package"
+}
