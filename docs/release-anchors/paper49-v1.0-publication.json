@@ -1,0 +1,91 @@
+{
+  "schema": "rime.paired-paper-lean-publication-anchor.v1",
+  "paper_id": "PAPER49",
+  "release_version": "1.0",
+  "status": "PUBLISHED_DEPOSIT_BYTES_VERIFIED",
+  "checked_on": "2026-12-10",
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "content_commit": "d95f414e2a8b2996481e3a1c1ed1f17b324ad938",
+  "release_tag": null,
+  "candidate_manifest": {
+    "path": "experiments/paper49/candidate-manifest.v1.json",
+    "sha256": "9c4edadb255061e96dc81a9ae8f65bd7f1c79dfabdeb853001aeccacfa69ebf2",
+    "bound_files": 145,
+    "historical_status": "LOCAL_CANDIDATE_NOT_PUBLISHED"
+  },
+  "paper": {
+    "doi": "10.5281/zenodo.25043370",
+    "record_id": "25043370",
+    "record_url": "https://zenodo.org/records/25043370",
+    "publication_date": "2026-12-10",
+    "version": "1.0",
+    "resource_type": "publication-preprint",
+    "license": "cc-by-4.0",
+    "deposited_files": [
+      {
+        "filename": "paper49_arxiv.pdf",
+        "source_path": "papers/paper49/paper49_arxiv.pdf",
+        "bytes": 100057,
+        "sha256": "ea42276f82542d374797b59f6c4de5de4ac3257108e000bd44730ade0659d2fb",
+        "zenodo_checksum": "md5:2181bf8af9ebc35426f8681a0197a5ed"
+      }
+    ]
+  },
+  "companion": {
+    "doi": "10.5281/zenodo.25045661",
+    "record_id": "25045661",
+    "record_url": "https://zenodo.org/records/25045661",
+    "publication_date": "2026-12-10",
+    "version": "1.0",
+    "resource_type": "software",
+    "license": "mit-license",
+    "deposited_files": [
+      {
+        "filename": "Paper_XLIX_v1.0_Lean_Companion.zip",
+        "bytes": 327476,
+        "sha256": "14f1e79de1d61ad064c82c0080c7c22c84cda22d72221c5d4d83109e3a0d4c4d",
+        "zenodo_checksum": "md5:db12f8ef58179e02342e7b1947894561"
+      },
+      {
+        "filename": "Paper_XLIX_v1.0_Lean_Companion.zip.sha256",
+        "bytes": 101,
+        "sha256": "089cb333298c0c3ace76b7eb613c8d31a4f45884c919accc5dc7fc99b1352f33",
+        "zenodo_checksum": "md5:7f7f08a369fbff2c2ca22d356a7cf3de"
+      }
+    ],
+    "source_manifest_sha256": "916da4094ef40349f3057701e206fd422679cb9c1ea97c118e8cbd6dca31c7a9",
+    "archive_members": 132,
+    "bound_files": 131,
+    "lean_source_files": 107,
+    "paper_pdf_bundled": false
+  },
+  "related_records": {
+    "companion_is_supplement_to_paper_verified": true,
+    "paper_is_supplemented_by_companion_verified": false,
+    "note": "The software record publishes isSupplementTo. The reciprocal paper relation was absent when checked; this is not a claim that it must remain absent."
+  },
+  "accepted_ci": {
+    "run_id": "48513775702",
+    "attempt": 1,
+    "source_commit": "d95f414e2a8b2996481e3a1c1ed1f17b324ad938",
+    "url": "https://github.com/dooven-prime/rime-lite/actions/runs/48513775702",
+    "audited_declarations": 75,
+    "receipt_sha256": "d5259fa9e4789cea52986cce799caf53246b81ac43ab04cbe72bcc13e3741291",
+    "receipt_archived_in_companion_zip": true
+  },
+  "independent_companion_acceptance": {
+    "fresh_kernel_rebuild": true,
+    "wrapper_tests_passed": 8,
+    "audited_declarations": 75,
+    "fresh_kernel_receipt_sha256": "a87be0ef4ad78a7ca47f7504b12903a9a8e667810f582691dc7ea24f458d7854",
+    "external_dependency_cache_reused": true,
+    "network_cold_mathlib_rebuild_claimed": false
+  },
+  "boundary": [
+    "The paper DOI identifies the deposited PDF; the companion DOI identifies the ZIP and checksum sidecar.",
+    "The source identity is the explicit accepted content commit. No release tag or later HEAD fallback is asserted.",
+    "Frozen candidate files, proof sources, local receipts and archive bytes remain unchanged. Their pre-publication metadata records the historical state.",
+    "Archive support files are distinct from the earlier accepted proof snapshot; the archived CI receipt does not claim that the later wrapper was in that CI run.",
+    "Continuous-ball extensions, local/hybrid constructions and the matching affine-margin lower bound retain their paper-proof scope."
+  ]
+}
