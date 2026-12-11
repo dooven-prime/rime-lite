@@ -1,0 +1,10 @@
+# Research proofs and historical mirrors retain their exact source bytes.
+lean/*.lean -text whitespace=cr-at-eol
+lean/**/*.lean -text whitespace=cr-at-eol
+lean/*.toml -text whitespace=cr-at-eol
+lean/*.json -text whitespace=cr-at-eol
+lean/lean-toolchain -text whitespace=cr-at-eol
+lean/upstream/** -text whitespace=cr-at-eol
+controls/*.py -text whitespace=cr-at-eol
+controls/upstream/** -text whitespace=cr-at-eol
+LICENSE -text whitespace=cr-at-eol

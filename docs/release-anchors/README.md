@@ -1,7 +1,7 @@
 # Post-Release Anchors
 
 These records are downstream publication metadata. They bind immutable Git
-tag bytes and pre-release evidence roots to files actually deposited at
+content identities (tags or explicit commits) and pre-release evidence roots to files actually deposited at
 Zenodo. They are not members of the paper-owned pre-release closures and do
 not rewrite manifests or receipts that accurately recorded a candidate state.
 
@@ -34,6 +34,7 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 | Paper XLVII v1.0 | [paper47-v1.0.json](paper47-v1.0.json) |
 | Paper XLVII v1.1 | [paper47-v1.1.json](paper47-v1.1.json) |
 | Paper XLVIII v1.0 | [paper48-v1.0.json](paper48-v1.0.json) |
+| Paper XLIX v1.0 and separate Lean companion | [paper49-v1.0-publication.json](paper49-v1.0-publication.json) |
 | Paper XLVII Lean companion v1.1 | [paper47-lean-companion-v1.1.json](paper47-lean-companion-v1.1.json) |
 
 Paper XLI's anchor binds its tagged candidate manifest and local replay
@@ -93,6 +94,18 @@ the tagged candidate, build, Lean-replay and finite-control records. Only the
 PDF is deposited under the paper DOI; proof sources remain at the content
 tag and CI receipts remain separate GitHub Actions artifacts. Candidate-state text at the
 content tag records the pre-publication state and remains unchanged.
+
+Paper XLIX uses a paired paper/code anchor at the explicit accepted commit
+`d95f414e2a8b2996481e3a1c1ed1f17b324ad938`, also fixed by the annotated
+content tag `paper49-v1.0`. Reciprocal supplement relations connect the records.
+The paper DOI deposits only the reader PDF. The companion DOI deposits the
+132-member PDF-free ZIP and its checksum sidecar, including 107 Lean files
+and the original accepted CI evidence. The archive support and frozen proof
+inputs remain distinct. Use
+[`verify_paper49_publication.py`](../../tools/release/verify_paper49_publication.py)
+for this paired record, including the tag object and its source commit;
+the older tag-based schema and
+validation contracts are unchanged.
 
 The Paper XL anchor binds a [post-release fixed-controls audit](../../tools/release/verify_paper40_fixed_controls.py)
 as a supplement outside its immutable tag. The audit checks the nine retained

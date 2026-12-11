@@ -1,0 +1,48 @@
+{
+  "status": "PASS_FINITE_LOCAL_CONTROLS",
+  "publication_identity": null,
+  "scope": "bounded local restriction recovery, letter tables and signed off-code fixtures; not an all-parameter proof",
+  "inputs": {
+    "experiments/paper49/validation/replay_controls.py": "8c206f4e638643a8409d31b20cfb0b0a4409bae0488aeb232df9e38188697509",
+    "experiments/paper49/controls/upstream/circular_log_quotients.py": "74b9d726bc69cd1383e4d2793b9b825141c9f51852768c4e7aaaff350297ce1c",
+    "experiments/paper49/controls/local_restriction.py": "441f4eece93b19251ab04c91ef26a711cb62ba079c5843ee746a62d72a37fdd8",
+    "experiments/paper49/controls/replay_local_restriction.py": "84028270d48a9a4b30ebc52a7f840a0aca1bfa6a8648f1be5ab5880b85264bc4"
+  },
+  "cases": [
+    {
+      "n": 3,
+      "raw_joint_states": 39,
+      "quotient_states": 27,
+      "letter_comparisons": 54,
+      "restriction_blocks": 1,
+      "coordinates": 27,
+      "signed_fixture_word_length": 7,
+      "signed_fixture_words": 255
+    },
+    {
+      "n": 4,
+      "raw_joint_states": 292,
+      "quotient_states": 220,
+      "letter_comparisons": 440,
+      "restriction_blocks": 1,
+      "coordinates": 220,
+      "signed_fixture_word_length": 7,
+      "signed_fixture_words": 255
+    },
+    {
+      "n": 5,
+      "raw_joint_states": 2505,
+      "quotient_states": 2025,
+      "letter_comparisons": 4050,
+      "restriction_blocks": 5,
+      "coordinates": 2020,
+      "signed_fixture_word_length": 7,
+      "signed_fixture_words": 255
+    }
+  ],
+  "transcript": [
+    "n=3: 27 state recoveries, 54 letter comparisons, 0 sharp witnesses for 27 coordinates",
+    "n=4: 220 state recoveries, 440 letter comparisons, 2 sharp witnesses for 220 coordinates",
+    "n=5: 2025 state recoveries, 4050 letter comparisons, 5 sharp witnesses for 2020 coordinates"
+  ]
+}

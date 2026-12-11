@@ -1,0 +1,19 @@
+{
+  "pdf_name": "paper49_arxiv.pdf",
+  "source_date_epoch": 1796860800,
+  "margin_mm": 22,
+  "builder_commit": "a4b693e8dce849a873d377987dd48032a104b4d5",
+  "builder_files": {
+    "papers/tex/_build.py": "cf93be2143b2d1af079acad12b4ca41fce7e44e5557026e6a6e9bc90b0b8a835",
+    "papers/tex/_clean_hrule.py": "dab41021d86aed7003259972e52e48712aa5d1c9b7a1e501e3607d17c9a72444",
+    "papers/tex/_postprocess.py": "cda092d2109511e2d9570c0a45ae93b2548a6a79154523d226d61c060ba4c0cc"
+  },
+  "builder_mirrors": {
+    "papers/tex/_build.py": "experiments/paper49/build_support/numbered_reader/_build.py",
+    "papers/tex/_clean_hrule.py": "experiments/paper49/build_support/numbered_reader/_clean_hrule.py",
+    "papers/tex/_postprocess.py": "experiments/paper49/build_support/numbered_reader/_postprocess.py"
+  },
+  "named_statements": 4,
+  "proof_count": 4,
+  "main_theorem_numbering": "global 1, 2, 3; Corollary 2.1"
+}

@@ -10,7 +10,7 @@ finite representation laboratory, not as a puzzle-solving problem.
 
 The current public release contains Papers I--XV, the independently scoped
 Papers XVI--XVIII computational studies and research reports, and Papers
-XX--XLVIII mathematical lines.
+XX--XLIX mathematical lines.
 CCS v2.1 is published separately as an optional non-paper Computational
 Companion Archive; the immutable first combined record retains its historical
 predecessor.
@@ -64,6 +64,8 @@ predecessor.
 | Paper XLVI | guarded two-ring packet fusion, Bell universality, retention geometry, and sharp endpoint costs | <https://doi.org/10.5281/zenodo.24272180> |
 | Paper XLVII v1.1 | fusion elimination and the exact global total history-cost premium on stacked rings | <https://doi.org/10.5281/zenodo.24667245> |
 | Paper XLVIII | complete-log composition, the minimum summary monoid, exact class count, and sharp distinguishing depth | <https://doi.org/10.5281/zenodo.24826632> |
+| Paper XLIX | static and nonexpansive Euclidean dimension, critical-gap crossover, and affine log-readout margin | <https://doi.org/10.5281/zenodo.25043370> |
+| Paper XLIX Lean companion v1.0 | separate PDF-free code archive, fixed proof inputs and standalone reproduction | [Zenodo DOI](https://doi.org/10.5281/zenodo.25045661) / [publication byte binding](docs/release-anchors/paper49-v1.0-publication.json) |
 | Paper XLVII Lean companion v1.1 | versioned Lean proof closure and standalone reproduction package | [Zenodo DOI](https://doi.org/10.5281/zenodo.24667452) / [post-release byte binding](docs/release-anchors/paper47-lean-companion-v1.1.json) |
 | QMSG-2 Lean companion v1.0 | source-frozen finite Heisenberg geodesic-multiplicity proof companion; unnumbered manuscript | [Zenodo DOI](https://doi.org/10.5281/zenodo.24768146) / [source index](experiments/quotient_metric_spectral_geometry/README.md) |
 | QMSG-3 Lean companion v1.0 | source-frozen orbit-moment reconstruction proof companion; Appendix A.2 remains paper-only | [Zenodo DOI](https://doi.org/10.5281/zenodo.24770024) / [source index](experiments/quotient_metric_spectral_geometry/README.md) |
@@ -74,7 +76,7 @@ predecessor.
 
 This is the repository's canonical DOI index. It identifies immutable
 published records; other public documents link here instead of duplicating the
-list. Papers VII--XVIII and Papers XX--XLVIII now match their published
+list. Papers VII--XVIII and Papers XX--XLIX now match their published
 records. Their listed DOIs identify immutable published versions, and frozen
 historical contracts remain unchanged.
 
@@ -111,6 +113,11 @@ tagged release closure.
 | inspect optional reproducibility data, observations, open problems, and history | [`ccs/canonical_specification.md`](ccs/canonical_specification.md) |
 
 ## Papers
+
+Paper XLIX's paper PDF and code/Lean companion have separate published
+records. The [archive navigation](tools/release/paper49_lean/README.md)
+identifies both; candidate-state text in the fixed source records the
+pre-publication state and is not rewritten.
 
 | Paper | PDF | Source | Main question |
 |-------|-----|--------|---------------|
@@ -256,6 +263,13 @@ controls remain tagged Git evidence, not files deposited under the paper DOI.
 Candidate-state text in the frozen paper package records the state before
 publication and is not rewritten by this downstream metadata update.
 
+Paper XLIX separates static Euclidean coding from exact nonexpansive
+realization of the same complete-log quotient. Its [publication anchor](docs/release-anchors/paper49-v1.0-publication.json)
+binds the paper PDF and the separately deposited, PDF-free Lean companion
+to their immutable bytes and accepted source commit. Archive support files
+remain separately identified; the matching affine-margin construction and
+continuous-ball extensions retain their paper-proof scope.
+
 | Paper | Manuscript | Evidence | Scope |
 |---|---|---|---|
 | XVI | [`Paper XVI.md`](papers/paper16/Paper%20XVI.md) | [`experiments/paper16/`](experiments/paper16/) | source-addressed MaleCNS audits of structural liftability, signed dynamics, observation visibility, and coarse-state closure |
@@ -290,6 +304,7 @@ publication and is not rewritten by this downstream metadata update.
 | XLVI | [`Paper XLVI.md`](papers/paper46/Paper%20XLVI.md) | [`experiments/paper46/`](experiments/paper46/) | Bell endpoint universality, lower-ring retention criterion, and sharp costs in a guarded two-ring action |
 | XLVII | [`Paper XLVII.md`](papers/paper47/Paper%20XLVII.md) | [`experiments/paper47/`](experiments/paper47/) | exact global total history-cost premium, fusion elimination, strict lower-survivor domination, and signed partition slack |
 | XLVIII | [`Paper XLVIII.md`](papers/paper48/Paper%20XLVIII.md) | [`experiments/paper48/`](experiments/paper48/) | complete-log composition, minimum summary monoid, exact class count, and sharp distinguishing depth |
+| XLIX | [`Paper XLIX.md`](papers/paper49/Paper%20XLIX.md) | [published companion navigation](tools/release/paper49_lean/README.md) | Euclidean dimension inflation, critical-gap crossover and affine readout margin |
 
 Thematic index, not a paper dependency order:
 

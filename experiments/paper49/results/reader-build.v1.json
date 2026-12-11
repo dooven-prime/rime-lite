@@ -1,0 +1,38 @@
+{
+  "status": "PASS_LOCAL_READER_BUILD",
+  "publication_identity": null,
+  "builder_commit": "a4b693e8dce849a873d377987dd48032a104b4d5",
+  "builder_files": {
+    "papers/tex/_build.py": "cf93be2143b2d1af079acad12b4ca41fce7e44e5557026e6a6e9bc90b0b8a835",
+    "papers/tex/_clean_hrule.py": "dab41021d86aed7003259972e52e48712aa5d1c9b7a1e501e3607d17c9a72444",
+    "papers/tex/_postprocess.py": "cda092d2109511e2d9570c0a45ae93b2548a6a79154523d226d61c060ba4c0cc"
+  },
+  "inputs": {
+    "experiments/paper49/reader-profile.json": "3580615e9f9e45ec319947a225801ad749d004d056e52e22db20a726c41103bf",
+    "experiments/paper49/validation/build_reader.py": "2da1a0a6d4abff14ffd2578071c26f808db781630190f2cbd181607119cc4ba9",
+    "papers/paper49/Paper XLIX.md": "9528867bf0b4319f17ca7bac65df77d2f716b1a12b2d5f0895e2f7650e65c139",
+    "papers/paper49/references-v1.bib": "fc83efa1e9dfb3c538be1e3356ccd89c91deabd9443d5fdbb904d85edfdebee9",
+    "experiments/paper49/build_support/numbered_reader/_build.py": "cf93be2143b2d1af079acad12b4ca41fce7e44e5557026e6a6e9bc90b0b8a835",
+    "experiments/paper49/build_support/numbered_reader/_clean_hrule.py": "dab41021d86aed7003259972e52e48712aa5d1c9b7a1e501e3607d17c9a72444",
+    "experiments/paper49/build_support/numbered_reader/_postprocess.py": "cda092d2109511e2d9570c0a45ae93b2548a6a79154523d226d61c060ba4c0cc"
+  },
+  "reader_pdf": "papers/paper49/paper49_arxiv.pdf",
+  "reader_pdf_sha256": "ea42276f82542d374797b59f6c4de5de4ac3257108e000bd44730ade0659d2fb",
+  "named_statements": [
+    "action-forced additive dimension bound",
+    "rank budget and critical crossover",
+    "fixed-gap dimension separation",
+    "affine log-readout margin"
+  ],
+  "proof_count": 4,
+  "max_overfull_pt": 0,
+  "bibliography_style": "plainurl",
+  "margin_mm": 22,
+  "undefined_citations": false,
+  "missing_characters": false,
+  "numbering": "global 1, 2, 3; Corollary 2.1",
+  "tool_versions": {
+    "pandoc": "pandoc 3.6.4",
+    "xelatex": "MiKTeX-XeTeX 4.18 (MiKTeX 26.5)"
+  }
+}

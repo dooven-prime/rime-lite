@@ -1,0 +1,717 @@
+{
+  "schema": "paper49-source-provenance-v1",
+  "publication_identity": null,
+  "upstream_release": "paper48-v1.0",
+  "upstream_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+  "mathematical_routing_owner": {
+    "release": "paper45-v1.0",
+    "commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+    "doi": "10.5281/zenodo.24187197"
+  },
+  "local_source_status": "unpublished research inputs; no Git commit asserted",
+  "files": [
+    {
+      "path": "experiments/paper49/controls/local_restriction.py",
+      "source_path": "experiments/exploratory/witness_geometry/local_restriction.py",
+      "source_commit": null,
+      "sha256": "441f4eece93b19251ab04c91ef26a711cb62ba079c5843ee746a62d72a37fdd8"
+    },
+    {
+      "path": "experiments/paper49/controls/replay_local_restriction.py",
+      "source_path": "experiments/exploratory/witness_geometry/replay_local_restriction.py",
+      "source_commit": null,
+      "sha256": "84028270d48a9a4b30ebc52a7f840a0aca1bfa6a8648f1be5ab5880b85264bc4"
+    },
+    {
+      "path": "experiments/paper49/controls/upstream/circular_log_quotients.py",
+      "source_path": "experiments/paper48/controls/circular_log_quotients.py",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "74b9d726bc69cd1383e4d2793b9b825141c9f51852768c4e7aaaff350297ce1c"
+    },
+    {
+      "path": "experiments/paper49/lean/Audit.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/Audit.lean",
+      "source_commit": null,
+      "sha256": "6c289c508cba77a4ba4870c7ae2fe0922457c3950a98ef19dd7c7c42645139c0"
+    },
+    {
+      "path": "experiments/paper49/lean/WitnessGeometry.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/WitnessGeometry.lean",
+      "source_commit": null,
+      "sha256": "630d1c2cef38e453b77fb21f97407487ff9ca77307b56b77479bae61d08a8e16"
+    },
+    {
+      "path": "experiments/paper49/lean/WitnessGeometry/BranchingVariance.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/WitnessGeometry/BranchingVariance.lean",
+      "source_commit": null,
+      "sha256": "2694adc6efb5bca809cc75d732e6d22f5f2064467164374b6a4d6d1ab40d3daa"
+    },
+    {
+      "path": "experiments/paper49/lean/WitnessGeometry/ComparisonFourier.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/WitnessGeometry/ComparisonFourier.lean",
+      "source_commit": null,
+      "sha256": "a2c180a267b93341b88d72aa267edef5a8436674fb84865d83dab77bed3b071a"
+    },
+    {
+      "path": "experiments/paper49/lean/WitnessGeometry/ComparisonGramRank.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/WitnessGeometry/ComparisonGramRank.lean",
+      "source_commit": null,
+      "sha256": "fffb740a7217054e851c79d38bf27632d4a44cd8bf6c2c0610e7d859b92afd14"
+    },
+    {
+      "path": "experiments/paper49/lean/WitnessGeometry/CriticalGramBound.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/WitnessGeometry/CriticalGramBound.lean",
+      "source_commit": null,
+      "sha256": "1de1a9783e8ad46a3f31ad52bb7e17118b98b2f4179f2170b4d5725298f2d0fd"
+    },
+    {
+      "path": "experiments/paper49/lean/WitnessGeometry/FiniteEuclideanPacking.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/WitnessGeometry/FiniteEuclideanPacking.lean",
+      "source_commit": null,
+      "sha256": "b7acd6a7b0959e478eee85fc1f64e6cefaebdc4526f5ed38e76ec475f09bb636"
+    },
+    {
+      "path": "experiments/paper49/lean/WitnessGeometry/NearCriticalSphere.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/WitnessGeometry/NearCriticalSphere.lean",
+      "source_commit": null,
+      "sha256": "3bb610dd647d23ecc74ea8ed58405203be5567c5ae1cea5535708964846e78f0"
+    },
+    {
+      "path": "experiments/paper49/lean/WitnessGeometry/NearOrthogonalCode.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/WitnessGeometry/NearOrthogonalCode.lean",
+      "source_commit": null,
+      "sha256": "0e50bf13a58682bec4063edf0210948350edf5bf1deb9bf49f00cc7395c887eb"
+    },
+    {
+      "path": "experiments/paper49/lean/WitnessGeometry/ProductVariance.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/WitnessGeometry/ProductVariance.lean",
+      "source_commit": null,
+      "sha256": "1f2fa26181db78f24c5cdc510fbf0291ed19db57b63adf47d86de247af3590de"
+    },
+    {
+      "path": "experiments/paper49/lean/WitnessGeometry/RankBudgetEmbedding.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/WitnessGeometry/RankBudgetEmbedding.lean",
+      "source_commit": null,
+      "sha256": "e02bce5fc6d471244e50456681b8d71cfd36f3791056a8f9874103e8b6b4778a"
+    },
+    {
+      "path": "experiments/paper49/lean/WitnessGeometry/SpectralSupportRank.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/WitnessGeometry/SpectralSupportRank.lean",
+      "source_commit": null,
+      "sha256": "4e635ee58aa161a2d3bb37ce3a967b362cc9889cdf8d8f0b3b18bd432437345d"
+    },
+    {
+      "path": "experiments/paper49/lean/actual_grid/ActualBranchingVariance.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/actual_grid/ActualBranchingVariance.lean",
+      "source_commit": null,
+      "sha256": "86428ac4d82650970348fd1fcdcc8802fd1696c12e4aae6bf88b729712d0e0a4"
+    },
+    {
+      "path": "experiments/paper49/lean/actual_grid/ActualComparisonGrid.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/actual_grid/ActualComparisonGrid.lean",
+      "source_commit": null,
+      "sha256": "0fd3a4b9f3d7c20317b231dc62e3dbd42ce2c82754b176a6de73a25ec35a1cb3"
+    },
+    {
+      "path": "experiments/paper49/lean/actual_grid/ActualRankBudget.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/actual_grid/ActualRankBudget.lean",
+      "source_commit": null,
+      "sha256": "4a8b310a3ad8d47a080d3c15a06384ec3e98c3396b97221ef6d7f8c104c03183"
+    },
+    {
+      "path": "experiments/paper49/lean/actual_grid/DynamicalDimensionScale.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/actual_grid/DynamicalDimensionScale.lean",
+      "source_commit": null,
+      "sha256": "65661b56930424e10e86a8105e6a493935a4088aaac0c6b4b61b1c954f82fd11"
+    },
+    {
+      "path": "experiments/paper49/lean/actual_grid/DynamicalLowerBound.lean",
+      "source_path": "experiments/exploratory/witness_geometry/lean/actual_grid/DynamicalLowerBound.lean",
+      "source_commit": null,
+      "sha256": "c66b8181cb03d7d4f2f1e53bfc90def3d2836c61614782754d8bf76c92c9aa41"
+    },
+    {
+      "path": "experiments/paper49/lean/lake-manifest.json",
+      "source_path": "experiments/exploratory/witness_geometry/lean/lake-manifest.json",
+      "source_commit": null,
+      "sha256": "530d8078842c8b090c88f2be82818b8bbb85f07b6dc1d17edb280a9e33b210ed"
+    },
+    {
+      "path": "experiments/paper49/lean/lakefile.toml",
+      "source_path": "experiments/exploratory/witness_geometry/lean/lakefile.toml",
+      "source_commit": null,
+      "sha256": "c90e4d3e97dafee0e5ee6f89fdb696fce377c47b06be95843f7de0e592472f7b"
+    },
+    {
+      "path": "experiments/paper49/lean/lean-toolchain",
+      "source_path": "experiments/exploratory/witness_geometry/lean/lean-toolchain",
+      "source_commit": null,
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/ActualSummary.lean",
+      "source_path": "experiments/paper48/lean/ActualSummary.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "1040376f7efcac7e443afe9b9f72d40e38512bb7ecda857e380efe3e15cd5b6c"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/AxiomAudit.lean",
+      "source_path": "experiments/paper48/lean/AxiomAudit.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "17cd8d69b7f331f9293e83046a236e4c9cdec8cbbc693a839028fac5a8b25dd4"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/CountingAudit.lean",
+      "source_path": "experiments/paper48/lean/CountingAudit.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "7fc8354cadfe383c8fe82123ca63eccae92c86f30a832a427fa218b55dfc6a4b"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FilteredPacketInterpretation.lean",
+      "source_path": "experiments/paper48/lean/FilteredPacketInterpretation.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "e0739a17bd9ce955d13ae9f4e295c41de41d79e71f1d835c7f76cb9d35916bec"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogCompression.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "c980095e3439d2343b4055f188ad0ec5e0125b5aa704c13be4651896ed1dd365"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogCompression/FullFusionLog.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/FullFusionLog.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "18a5c08c9028baa0a2c188df6774e0363cd159dff8eac00506ad1c2020a8df80"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M1Batch.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M1Batch.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "721e980207b221b96b82b3bf05875eddf61f8308868d79b88e09f9218621f2b4"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M2AdjacentFusion.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M2AdjacentFusion.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "b5c6ce4065c5c6fa9b45a7c97a173e59e14a08aada2c81cd9523a7b56787af2b"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M3BatchPlacement.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M3BatchPlacement.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "b35ed8f68c37fe944db03f91a7589bd8a72f396cd590e7c4d7fa134edf699ea9"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M3CyclicSchedule.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M3CyclicSchedule.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "7dfd792d4169384201448c01b5a6eaa0c9d10f7b2d2b92584b1b68648b5cef66"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M3GapBatch.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M3GapBatch.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "e5211d4f0ce29d0f91dbf98470fb8d67e7f9fae4f9fbe5b48c8278611124406d"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M3GapFlow.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M3GapFlow.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "746883a0fb1c13ee89c4818d70981320391fdbd2925752a3e7884dc8b0f93229"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M3LinearSchedule.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M3LinearSchedule.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "b5ede6ce4d849fe8baf9e9455c553a65055eac300225392017036267444f735d"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogCompression/M3Placement.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M3Placement.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "88d1edf39f2ee72b770988f8c686708c0ffc5d168f543b6c7299590c94ee90c9"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogCompression/SourceAdjacentGap.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/SourceAdjacentGap.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "f52739a5c81f51f162346140a44c2e9d2cdb6dc89fb655677c1fa65e7b8a902f"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/ActualEndpointBridge.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/ActualEndpointBridge.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "370b02c74870c660d449c92665ac96370650011476f7ada8a7738a0877dcfb88"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/ActualJointCounting.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/ActualJointCounting.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "a061539f5a77ddec9739b277e948a2330a6cf50078644c17b229d1a00b9ef707"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/ActualLogFiber.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/ActualLogFiber.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "fbeb0abfa71b28dc3c59340de380bb28b61bda1e290c986adcb7d0cda0af5542"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/BoundaryBijection.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/BoundaryBijection.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "ff35c811f7a2e5a4a96f736e67aeead392f03bc04d29ad599ef16a77cfd36e70"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/Contraction.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/Contraction.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "b8e29a5d546cc92d4a7694fa65172fae1ff8ba8e7a775afad4c09c1d62d7589f"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/DeletionFiber.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/DeletionFiber.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "963f0990bd74934e9b26c8cf519e19a8019910a87f71722549df71f32d1141cd"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/EndpointCounting.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/EndpointCounting.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "69803a355bbd45780cfee5f74c9cceff70aec0fab1bbfb45eb2fae19d4677556"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/EndpointGeometry.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/EndpointGeometry.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "7b6f45e61183d5a7385442e98abf9f06a1b607e645b7710ab38ab9f93d6bd75a"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/EndpointInverse.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/EndpointInverse.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "cce12fea9d3bc1a91f640465a6e6523204066015804f0bd083b5e18d8c811df0"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/FixedScheduleEquiv.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/FixedScheduleEquiv.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "1cbbceb144ff1a2b3ce9e936bf9606315dba17b0902573edadcadbeb42d8792a"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/InitialCycleIndexing.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/InitialCycleIndexing.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "2975c2790391f725ffba26aa953049f3de85f2b00fe766a07663dbc2e5aeb0d1"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/LiteralSurvivorConverse.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/LiteralSurvivorConverse.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "58c28c53df8f228743f23053664f9004b3f34ac50509df1c92b38bf46b15466f"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/LiteralSurvivorRecovery.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/LiteralSurvivorRecovery.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "73dee53a4154b1fd83ff101059e1edbfcc38640578b577035dff1e572227a811"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/LogCompleteness.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/LogCompleteness.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "c4863f0684bdb4ea7aefcb4cc41239e311b23404457cdfd898d9bbe68a722105"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/MarkedCircle.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/MarkedCircle.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "6dc21866729da44a68a06f674d6e4f46210cb42ef85fb79139d2cc6d1fdf2899"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/RankOneEndpoint.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/RankOneEndpoint.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "1eb65636e35d7fa3f6fb55258fa68ba7b9242b7a90c92141c61b9b54cecb8b94"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/RawLogFiber.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/RawLogFiber.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "ebcc048f12cd464d121b6137c10b2722523038f1ea9db0fe538042e26788e44c"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/ScheduleAdmission.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/ScheduleAdmission.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "d3f253dc33fecf54cb79798273877d3af353f45ad1522b876766e01d4c90cf98"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/Schedules.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/Schedules.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "da4e83bf4186c616582085d88e8756998be059fdebaaffec833905a649d0c88d"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/SurvivorConverse.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/SurvivorConverse.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "1bf0c191e351542d566d5683c50f740fd918f62a40f2ec388898d62fcd06e778"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/SurvivorLogFiber.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/SurvivorLogFiber.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "faae27ac1bd8d9d1420fe5abfa6381dec016f53310ca40513ec5318965eadb59"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/SurvivorRecovery.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/SurvivorRecovery.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "69c49dbafda51a668c451ce539c94e948435e7c114a2a94d2e7966326ef62dae"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogEnumeration/TerminalCycle.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/TerminalCycle.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "e7d80106df06f7c98eee74650b4ab03cf7056b9eef8bf31da9a23bc487463f01"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogInterpretation.lean",
+      "source_path": "experiments/paper48/lean/FusionLogInterpretation.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "207bd5484b50346d31669316f716395bc4b89faa3b3282cba63739474241adaf"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogInterpretation/ArbitraryInitialReplay.lean",
+      "source_path": "experiments/paper48/lean/FusionLogInterpretation/ArbitraryInitialReplay.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "11d9becb19e0d1c7dc503d905f9a09498e0bef21c057e8ac0a7b3ed668034cd7"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogInterpretation/InitialEncoding.lean",
+      "source_path": "experiments/paper48/lean/FusionLogInterpretation/InitialEncoding.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "eb3f04b5cbc89e5734bf697c1902a986a6ec0dc6bf921ea3376f54c7da7434a7"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogInterpretation/PacketInterpretation.lean",
+      "source_path": "experiments/paper48/lean/FusionLogInterpretation/PacketInterpretation.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "9676dd7cff305bf410cd8d9a31eabbf09b875353e60f32bcc78b0c7eefe84454"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogInterpretation/PhysicalRoutes.lean",
+      "source_path": "experiments/paper48/lean/FusionLogInterpretation/PhysicalRoutes.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "2f03301e8acf4623252e187e8a0acc5d6b411a90aaa9570297edaba76fcb0115"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogReplay.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "9dc9eb40e31b338d1178466d4bf5760e14a1b25440fb07bb33d2e51c471e5edd"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogReplay/BudgetedReplay.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/BudgetedReplay.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "017d743fd11804c88541bbcb9ec85cb518c07554af5c5a09b61196a58dadce43"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogReplay/EndpointAlignment.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/EndpointAlignment.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "7ed1b1018313cbf905a82e2de348b4ecf70cea9952f334cc5087e0255488d630"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogReplay/EndpointPlan.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/EndpointPlan.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "6780cb5b6fefaa8623359f7437451ae5f5200d43115cc989de9520812643ec5b"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogReplay/EventTrace.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/EventTrace.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "5c4139f9b125d9f0d1c6a87fb3cc32133192471c4f3d9f376b49ac7ff1cdd90a"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogReplay/FirstEventRoute.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/FirstEventRoute.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "8074aa6e92114692f04116696f9bb13a7abc7c94a93f0345c7498418adc7c146"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogReplay/FusionStage.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/FusionStage.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "a30bb2f44faf433e38015e6240a2fe87f8c281e7f10c82b8284261ac0545bd66"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogReplay/PacketSet.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/PacketSet.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "e9ad7d9687cff0c282143651ce6e7afa8222afd3261cce36b2356cf707d58082"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogReplay/RankLedger.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/RankLedger.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "d01b61592d418210497e7853c97194f63647c1aa7a2aaa8743b1c61d5fc78c96"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogReplay/ReplayInduction.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/ReplayInduction.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "8c04be5d1706927106ec20af094ce9ed30f1c56453fabcc5503a34bc29088d94"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogReplay/ReplayPlan.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/ReplayPlan.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "fa1b42b07eac1def96b5fa43f1608c6a79b40afab98a97624e48f6cdfe6d898b"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogReplay/SharpBudget.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/SharpBudget.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "a1133ebef449e88573824fa2dadb497f4a0fc1792be25cd0246f43bec8ee6fab"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogSchedule/AbstractTrace.lean",
+      "source_path": "experiments/paper48/lean/FusionLogSchedule/AbstractTrace.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "b473ba00bf755d2f0fa7ddd8407b79befa3c7d5d335d97cff014dfdb42d0bd97"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogSchedule/CanonicalRealization.lean",
+      "source_path": "experiments/paper48/lean/FusionLogSchedule/CanonicalRealization.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "2032c830000fa88f93db6dcd893e35542c0ba035543cf811fbe8459fac98746f"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogSchedule/JointClassification.lean",
+      "source_path": "experiments/paper48/lean/FusionLogSchedule/JointClassification.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "46b479ef887835b7b63c13f84d67ab21ffc05534284b5a7492dc3436d2bf80ba"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogSchedule/LiteralClassification.lean",
+      "source_path": "experiments/paper48/lean/FusionLogSchedule/LiteralClassification.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "8aa07f426cd5b5929916a70f7498e828d204385bef31452af47ac19965c7aa31"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogSchedule/OrderInterface.lean",
+      "source_path": "experiments/paper48/lean/FusionLogSchedule/OrderInterface.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "e1856426793e9d6f23d30b6b5f18fc4285a207343ac29f2bc0a4c4c5b41f4c6e"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/FusionLogSchedule/PacketAddresses.lean",
+      "source_path": "experiments/paper48/lean/FusionLogSchedule/PacketAddresses.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "c196bf2d45ea6ce065546e1baf8c259963225f0519860e274497bc079f50f6cc"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/IsolationProbe.lean",
+      "source_path": "experiments/paper48/lean/IsolationProbe.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "38ebb43769491df28f383c555bd770e880e2867e99400bba56dbcda64cc10b68"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/LogMinimality.lean",
+      "source_path": "experiments/paper48/lean/LogMinimality.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "59bc2ad189e3a869da60f77d8911347f4026da6c907bd8a88f5635e44f775162"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/MinimalSummary.lean",
+      "source_path": "experiments/paper48/lean/MinimalSummary.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "f0f86c73984c2914d66730682d968e8e7087a2b59b074446c1f6e03f5032495d"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/PairRestriction.lean",
+      "source_path": "experiments/paper48/lean/PairRestriction.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "1f999f28c67b2ef4a40726b02b0a6ac35e1bba24614a749ffe52ee1d732c2080"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/Paper48.lean",
+      "source_path": "experiments/paper48/lean/Paper48.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "fcbb46723052a0d5f0121bf1176e361c7e4b1111447e28583ade1a62976c1d70"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/QuotientCounting.lean",
+      "source_path": "experiments/paper48/lean/QuotientCounting.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "5d4eadbab1f2c80aacf42f5d838dbb0c30c6e1c3db478eb8163814389bdb0c8c"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/BalanceExecution.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/BalanceExecution.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "e6cc7ed712ab3b9acf778e159264fa0924941810a76715968d48e05871292f0b"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/CanonicalBlockNaming.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/CanonicalBlockNaming.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "2fdab40473d255bd9945178e22aff8937f522aa14191d6656455b3437a9a10d4"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/CrossNextBlock.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/CrossNextBlock.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "02dd2f14cf75cad7cdcc2d10065f522b02f569a375ec600dc91e850e3eae2932"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/CyclicOrderAdmission.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/CyclicOrderAdmission.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "8e1f17a4c98b589fa6a6e3fb41db22d6df43479f43fc0b45d7c1c33f7c27d179"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/Execution.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/Execution.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "d52c1cf26054b2f18d4e5ff7e1cd24763a4c90b821b9080b5764df8f6cf437a4"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/GapNamedPlacement.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/GapNamedPlacement.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "0e4701efdef660324c224f3b6f952552ce6ed8eed39b242f1c6e5d470dbb6d24"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/GapPotential.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/GapPotential.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "5362bd5a54acd98ed130082111857a59805ff03ff5a08527cd4d21a8020847f9"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/LocalMove.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/LocalMove.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "c4b41a9904eb4ea581ebfb5e48a8bbde8c0d07eef08d84729464a2b237ca3310"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/NetTransfer.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/NetTransfer.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "e60d48fa8be79dd46a2a605e652f9d89cb2caa6f93668e52961b766cf7cb581b"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/NoSplitting.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/NoSplitting.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "940c8634a57bf38de220afb09897a3ca80287b80a1692080f73392fe0a0d221f"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/PackedNamedPlacement.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/PackedNamedPlacement.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "d38e3db9094c98dac7aa3d41714a0c10432170370d56d36ca0a90bdfdc996c87"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/PhaseAlignment.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/PhaseAlignment.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "15a1315bbd619558c68926802bc825a626cce20e96f83709fcc5cffbeb7fe0b2"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/PlacementFrame.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/PlacementFrame.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "3096a570648a4a6fa6358a8da7a571fde259f8aa561a4aac4624acd0afa251ff"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/SourceOrderAdmission.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/SourceOrderAdmission.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "beff3f9c428f5f4d6f86ebd175c6c0e214bee51fe209e77a750bb7577a962a02"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/RegisteredAbsorptionChains/SourceOrderInvariant.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/SourceOrderInvariant.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "333f506bda1376f86b651845497a2b8ff4f42955adbd45fd7ada537ac3232882"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/SharpDepthAudit.lean",
+      "source_path": "experiments/paper48/lean/SharpDepthAudit.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "8bd9f658668b72a5f04a3d98ea7571dfbaf9dde35e8030cb45cf56acd4e9cb0a"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/SharpDistinguishingDepth.lean",
+      "source_path": "experiments/paper48/lean/SharpDistinguishingDepth.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "e6e7573e9df829ffe7f6e3eba8fab7db17a52c8428874d07d0f0f5f0fcc1b958"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/TwoPacketGeometry.lean",
+      "source_path": "experiments/paper48/lean/TwoPacketGeometry.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "9836703b938db74255f034bc408e9dddade18c9ddad45c48854596cb22d0477a"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/TwoPacketMaximum.lean",
+      "source_path": "experiments/paper48/lean/TwoPacketMaximum.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "d73033eb8753235eb95c174564e046947e76766cf8c6c887caddb2b28d0a75bd"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/TwoPacketRealization.lean",
+      "source_path": "experiments/paper48/lean/TwoPacketRealization.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "fa65b6b68b3ddfcc8f9e9c2f9198f88c25e236e2753461923e93d1ac697fb914"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/TwoPacketSeparation.lean",
+      "source_path": "experiments/paper48/lean/TwoPacketSeparation.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "0241e92eb5e72d11ec36e96ef6d6196beb3e4db9c230e535aca387f0d83e8850"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/TwoPacketTrace.lean",
+      "source_path": "experiments/paper48/lean/TwoPacketTrace.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "cf2447ea0b565245c58d0f667d9ed0f9d057676ded362a37ab5258a09b3863a1"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/XLVRankBridge.lean",
+      "source_path": "experiments/paper48/lean/XLVRankBridge.lean",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "9a219a821257bff27eaa259240dc55d8eed180cc6e280f3c201927a668b2eeb0"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/lake-manifest.json",
+      "source_path": "experiments/paper48/lean/lake-manifest.json",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "eaa35135f6589463ce64ebb4c9a6eb6040593901f3c08b37f33d927b3b3c6715"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/lakefile.toml",
+      "source_path": "experiments/paper48/lean/lakefile.toml",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "4f05e20ae36a4a14fab705d27d62544f29f9c587190e14d989e9eac69529f6f9"
+    },
+    {
+      "path": "experiments/paper49/lean/upstream/paper48/lean-toolchain",
+      "source_path": "experiments/paper48/lean/lean-toolchain",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "papers/paper49/Paper XLIX.md",
+      "source_path": "papers/unnumbered/dynamical_dimension_inflation/MANUSCRIPT.md",
+      "source_commit": null,
+      "sha256": "6e3b41b21a89d357428400d6c97b567ed2312c890bac195f123bb745a19e7864",
+      "role": "editorial_baseline_not_a_candidate_byte_lock"
+    }
+  ]
+}
