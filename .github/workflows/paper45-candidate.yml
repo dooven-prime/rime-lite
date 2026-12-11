@@ -1,17 +1,17 @@
-name: Paper XLV Candidate
+name: Paper XLV v1 Historical Candidate
 
 on:
   pull_request:
     paths:
       - ".github/workflows/paper45-candidate.yml"
-      - "papers/paper45/**"
-      - "experiments/paper45/**"
+      - "docs/release-anchors/paper45-v1.0.json"
+      - "experiments/paper45/release-manifest.json"
   push:
     branches: [master]
     paths:
       - ".github/workflows/paper45-candidate.yml"
-      - "papers/paper45/**"
-      - "experiments/paper45/**"
+      - "docs/release-anchors/paper45-v1.0.json"
+      - "experiments/paper45/release-manifest.json"
   workflow_dispatch:
 
 permissions:
@@ -20,6 +20,9 @@ permissions:
 concurrency:
   group: paper45-candidate-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
 jobs:
   candidate:
@@ -31,12 +34,10 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      - name: Reject in-place changes to Paper XLV owner files
+      - name: Verify the immutable Paper XLV v1 identity
         run: |
-          if ! git diff --quiet paper45-v1.0 HEAD -- papers/paper45 experiments/paper45; then
-            echo "::error::Paper XLV owner files differ from the immutable v1.0 tag; publish a new owner version."
-            exit 1
-          fi
+          test "$(git rev-parse refs/tags/paper45-v1.0)" = "c2e19fcf76376b578f135cbc3216daf962f51fb3"
+          test "$(git rev-parse 'paper45-v1.0^{commit}')" = "4d9aaa31a9062c627d7655e3f2085215fe0a3434"
 
       - name: Replay the frozen Paper XLV candidate
         run: git switch --detach paper45-v1.0

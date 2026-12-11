@@ -1,16 +1,23 @@
-# Paper XLV
+# Paper XLV: Version 2.0 Review Candidate
 
-*History-Preserving Quadratic Normal Forms for Circular Coalescence* is the
-numbered version 1.0 reader manuscript, prepared as its first public paper
-identity.
-Historical source provenance is recorded in the experiment index.
+*History-Preserving Quadratic Normal Forms for Circular Coalescence*:
+**Exact Rank Radii and Near-Extremal Rigidity**.
 
-- [Manuscript](Paper%20XLV.md)
-- [Bibliography](references-v1.bib)
-- [Proof and evidence index](../../experiments/paper45/README.md)
+- [Reading copy](paper45_v2_arxiv.pdf)
+- [Canonical manuscript](Paper%20XLV.md)
+- [Version 2 bibliography](references-v2.bib)
+- [Proof sources and reproduction](../../experiments/paper45/README.md)
+- [Statement map](../../experiments/paper45/FORMALIZATION_MAP.v2.md)
+- [Version 2 changes](../../experiments/paper45/RELEASE_NOTES.v2.md)
 
-Build from the repository root with
-`python -B papers/tex/build.py --output-dir output/tex/paper45 paper45`.
-The candidate reader PDF is `papers/paper45/paper45_arxiv.pdf`.
-No Paper XLV DOI, release tag or independent cold replay is claimed by this
-working edition.
+Build with the shared numbered-paper pipeline and its local v2 profile:
+
+```sh
+python -B experiments/paper45/validation/build_v2_reader.py
+```
+
+This checkout contains an unpublished v2 review candidate, not a v2 release.
+The [published v1.0](https://doi.org/10.5281/zenodo.24187197) remains fixed
+at [`paper45-v1.0`](https://github.com/dooven-prime/rime-lite/tree/paper45-v1.0/papers/paper45).
+Its `references-v1.bib` and `paper45_arxiv.pdf` are retained unchanged here.
+The v2 PDF and code companion are separate archival deliverables.

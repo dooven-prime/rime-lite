@@ -1,0 +1,1302 @@
+{
+  "schema": "rime.paper45.v2-source-provenance.v1",
+  "paper_version": "2.0",
+  "publication_identity": null,
+  "local_source_status": "unreleased research inputs; no source Git commit invented",
+  "dependency_boundary": "one local workspace; only locked external Git packages may be shared",
+  "files": [
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "e9e21423714a3897a72a84e2d66fdb8a70729b83bdf3d9877d1207e0a7a66336",
+      "sha256": "e9e21423714a3897a72a84e2d66fdb8a70729b83bdf3d9877d1207e0a7a66336"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/AllROptimality.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/AllROptimality.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "8f007f3ef58fb57c0729835db094b604d38c454e146b86b1f78bb27786de0c0b",
+      "sha256": "8f007f3ef58fb57c0729835db094b604d38c454e146b86b1f78bb27786de0c0b"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/AllRSurplusIdentity.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/AllRSurplusIdentity.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "8c2f6bc201e443988117a095302a00445287c4f43f415f751514e4ccc0e415ac",
+      "sha256": "8c2f6bc201e443988117a095302a00445287c4f43f415f751514e4ccc0e415ac"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/AllRTraceExtraction.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/AllRTraceExtraction.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "5bf307abfde7f1627d12fc4e856fce3130f1f578f44458a3e83a691631945067",
+      "sha256": "5bf307abfde7f1627d12fc4e856fce3130f1f578f44458a3e83a691631945067"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/AxiomAudit.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/AxiomAudit.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "edecbaaf418b9eee6e988da9a25a988af887c2ccf041bb127c2416d7474c3814",
+      "sha256": "edecbaaf418b9eee6e988da9a25a988af887c2ccf041bb127c2416d7474c3814"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/CarrierRotation.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/CarrierRotation.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "2e2c782102687f63f39ece1a55a59f56afb90af3b2832c4a4ec2f6c3f54bba13",
+      "sha256": "2e2c782102687f63f39ece1a55a59f56afb90af3b2832c4a4ec2f6c3f54bba13"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/HoleTrace.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/HoleTrace.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "91fe0a7ff7c77c4d686873b41a1af6318e038acfaa065daeec71be5747169bdc",
+      "sha256": "91fe0a7ff7c77c4d686873b41a1af6318e038acfaa065daeec71be5747169bdc"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/MinimalTraceRigidity.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/MinimalTraceRigidity.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "de3370890eddb006c1015811aebaf2407fd59ebbdb0ba0cad49c3db5d0f096db",
+      "sha256": "de3370890eddb006c1015811aebaf2407fd59ebbdb0ba0cad49c3db5d0f096db"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/MinimalWordRigidity.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/MinimalWordRigidity.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "9044f0c731fbe929554679132484a06d516a496dbb95dd4706888a7373699b89",
+      "sha256": "9044f0c731fbe929554679132484a06d516a496dbb95dd4706888a7373699b89"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/PhysicalGapSimulation.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/PhysicalGapSimulation.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "1ef546a777472bf592bdef3661ea4f936cbb11898751134bb275f7197d458413",
+      "sha256": "56ccc920b23a03dc60f0278263253d494383de9c125bf8b537740277e6adf954",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/RawAllRBridge.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/RawAllRBridge.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "060171fb179f6dcdf027ff73531683bdd0c733c95721df309a202557a2eaf5d3",
+      "sha256": "060171fb179f6dcdf027ff73531683bdd0c733c95721df309a202557a2eaf5d3"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/RawAllRCertificate.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/RawAllRCertificate.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "fd4949597acd2eedcfba2c9e0b8a4364d4bf583ae78220b849ec8537cc796c51",
+      "sha256": "cc289b01c583b625730b04aa0a2082749ae255303bd909acba25426304261276",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/RawAllRLowerBound.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/RawAllRLowerBound.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "1a6b5f938cc22e707026d611a154c92ce20192576f187f55b6a86c0be17f2ff9",
+      "sha256": "1a6b5f938cc22e707026d611a154c92ce20192576f187f55b6a86c0be17f2ff9"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/RawAllRSegmentation.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/RawAllRSegmentation.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "3791f809cdeb8f1a4ecb103362eae4f4f7571224cf5ca141f1fd8d39c90a9bca",
+      "sha256": "3791f809cdeb8f1a4ecb103362eae4f4f7571224cf5ca141f1fd8d39c90a9bca"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/RawAllRUniqueness.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/RawAllRUniqueness.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "15a8cc6369291e0695b06b21e05b2627bfc635f7b7456832ffe384d234175c85",
+      "sha256": "15a8cc6369291e0695b06b21e05b2627bfc635f7b7456832ffe384d234175c85"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/RawAllRUpperExecution.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/RawAllRUpperExecution.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "6197f5530b458f9f7a4574cb0ab9631a7054e6bc24292fd9a8cf94c61a6927d4",
+      "sha256": "6197f5530b458f9f7a4574cb0ab9631a7054e6bc24292fd9a8cf94c61a6927d4"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/RawAllRUpperWitness.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/RawAllRUpperWitness.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "0c95fa569ec9f858f009066aab1c0d746e1adcdeb771b72840c435048b0cceb9",
+      "sha256": "0c95fa569ec9f858f009066aab1c0d746e1adcdeb771b72840c435048b0cceb9"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogAllR/StageSlideRigidity.lean",
+      "source_path": "experiments/fusion_log_compression/lean_all_r/FusionLogAllR/StageSlideRigidity.lean",
+      "source_tag": "paper45-v1.0",
+      "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+      "source_sha256": "f487e4807d40b71c7e2db2da2d12924aedc5546a92f745c7c98f9a24ddc2378e",
+      "sha256": "f487e4807d40b71c7e2db2da2d12924aedc5546a92f745c7c98f9a24ddc2378e"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogCompression.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "c980095e3439d2343b4055f188ad0ec5e0125b5aa704c13be4651896ed1dd365",
+      "sha256": "c980095e3439d2343b4055f188ad0ec5e0125b5aa704c13be4651896ed1dd365"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogCompression/FullFusionLog.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/FullFusionLog.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "18a5c08c9028baa0a2c188df6774e0363cd159dff8eac00506ad1c2020a8df80",
+      "sha256": "11a2fab05f743dbb3c6419573d8d5521aa32956e97f8b371275ca910d1c9587f",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogCompression/M1Batch.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M1Batch.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "721e980207b221b96b82b3bf05875eddf61f8308868d79b88e09f9218621f2b4",
+      "sha256": "ed3b9ebeeede9e362119d4e85a4017a24fcbea75732591bb3631f6bcfdb96e6f",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogCompression/M2AdjacentFusion.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M2AdjacentFusion.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "b5c6ce4065c5c6fa9b45a7c97a173e59e14a08aada2c81cd9523a7b56787af2b",
+      "sha256": "284f51268623a2819388db6264b8279feff761f83ba8bf7b83b6ad8e90508959",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogCompression/M3BatchPlacement.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M3BatchPlacement.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "b35ed8f68c37fe944db03f91a7589bd8a72f396cd590e7c4d7fa134edf699ea9",
+      "sha256": "b35ed8f68c37fe944db03f91a7589bd8a72f396cd590e7c4d7fa134edf699ea9"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogCompression/M3CyclicSchedule.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M3CyclicSchedule.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "7dfd792d4169384201448c01b5a6eaa0c9d10f7b2d2b92584b1b68648b5cef66",
+      "sha256": "609419744ab8498c4ea776326a104aa21579fa3f426407a6b5c9aad6d5eb6c5a",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogCompression/M3GapBatch.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M3GapBatch.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "e5211d4f0ce29d0f91dbf98470fb8d67e7f9fae4f9fbe5b48c8278611124406d",
+      "sha256": "bfc9fdc28a28eb80f9c91939ddf069ad61596eb5210e28166d1638166a383b40",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogCompression/M3GapFlow.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M3GapFlow.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "746883a0fb1c13ee89c4818d70981320391fdbd2925752a3e7884dc8b0f93229",
+      "sha256": "746883a0fb1c13ee89c4818d70981320391fdbd2925752a3e7884dc8b0f93229"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogCompression/M3LinearSchedule.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M3LinearSchedule.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "b5ede6ce4d849fe8baf9e9455c553a65055eac300225392017036267444f735d",
+      "sha256": "b5ede6ce4d849fe8baf9e9455c553a65055eac300225392017036267444f735d"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogCompression/M3Placement.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/M3Placement.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "88d1edf39f2ee72b770988f8c686708c0ffc5d168f543b6c7299590c94ee90c9",
+      "sha256": "88d1edf39f2ee72b770988f8c686708c0ffc5d168f543b6c7299590c94ee90c9"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogCompression/SourceAdjacentGap.lean",
+      "source_path": "experiments/paper48/lean/FusionLogCompression/SourceAdjacentGap.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "f52739a5c81f51f162346140a44c2e9d2cdb6dc89fb655677c1fa65e7b8a902f",
+      "sha256": "f3df598982861d13bb599e4391be3137dfd33bafbcc88749686d1fc85b2e66e7",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "70bbaf153e47988de2c62dd043032db9c8b148545fe97ad11e5d780dbcec5a5f",
+      "sha256": "70bbaf153e47988de2c62dd043032db9c8b148545fe97ad11e5d780dbcec5a5f"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/ActualFlowTargets.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/ActualFlowTargets.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "2f0e7a4614885c0ef24aef1b0d1fb584d9f5d5441f40ecb16d7d0a68c0913b1e",
+      "sha256": "2f0e7a4614885c0ef24aef1b0d1fb584d9f5d5441f40ecb16d7d0a68c0913b1e"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/ActualLastPulls.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/ActualLastPulls.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "d943163fc85ce293eb7791b557103de7a39056ba3ba78a24094de4e97902284a",
+      "sha256": "d943163fc85ce293eb7791b557103de7a39056ba3ba78a24094de4e97902284a"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/AllRAt.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/AllRAt.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "c393b2f0e17acaf3c33e66a53f3263317b020b59b558372b7f1490ca185cd63c",
+      "sha256": "c393b2f0e17acaf3c33e66a53f3263317b020b59b558372b7f1490ca185cd63c"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/AxiomAudit.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/AxiomAudit.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "f0d35ba039916ceb80e28fcc2cb4478c9007bdd5823af6095fbadeb578999402",
+      "sha256": "f0d35ba039916ceb80e28fcc2cb4478c9007bdd5823af6095fbadeb578999402"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/CarrierChain.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/CarrierChain.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "f287d1b453cc3bc763ec90426064b88b3f048572b6e75d88c7a4a60acce89751",
+      "sha256": "f287d1b453cc3bc763ec90426064b88b3f048572b6e75d88c7a4a60acce89751"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/CarrierPrefixDefectBound.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/CarrierPrefixDefectBound.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "dd215baa4812e9c3361331c26475bce413542b062287eb89338edd2e487a2029",
+      "sha256": "dd215baa4812e9c3361331c26475bce413542b062287eb89338edd2e487a2029"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/CarrierPrefixFinalDisplacements.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/CarrierPrefixFinalDisplacements.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "d36636266868ae41b34e84e917feabe79957fbdd4cb5d8d632e93a9b0174c625",
+      "sha256": "d36636266868ae41b34e84e917feabe79957fbdd4cb5d8d632e93a9b0174c625"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/CarrierPrefixFusionTimes.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/CarrierPrefixFusionTimes.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "37806ae34a551144758f640b16d7b37fb27710a5a884c074fc689ee44d517e19",
+      "sha256": "37806ae34a551144758f640b16d7b37fb27710a5a884c074fc689ee44d517e19"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/CarrierPrefixLayoutTight.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/CarrierPrefixLayoutTight.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "912d596a88d2ed2f080dd399798a55345924c021a05ed3f609394d05b60851bc",
+      "sha256": "912d596a88d2ed2f080dd399798a55345924c021a05ed3f609394d05b60851bc"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/CarrierPrefixRotationBound.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/CarrierPrefixRotationBound.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "3fc638b3bdb4a2b8fcf5a03a3819fa45521d399d6c5e7632c6cde105d82b43fe",
+      "sha256": "3fc638b3bdb4a2b8fcf5a03a3819fa45521d399d6c5e7632c6cde105d82b43fe"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/Checks.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/Checks.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "89a6b7539a8d8d78d9f218d924b62c687befaf2a63864457dba7e5cae2066147",
+      "sha256": "89a6b7539a8d8d78d9f218d924b62c687befaf2a63864457dba7e5cae2066147"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/ChronologicalLayout.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/ChronologicalLayout.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "af76cf723eb23ded7b109e92c5ac9022dd0db7495867ecbd0fed569935c5c27b",
+      "sha256": "af76cf723eb23ded7b109e92c5ac9022dd0db7495867ecbd0fed569935c5c27b"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/CursorTravelLowerBound.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/CursorTravelLowerBound.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "aa29b8ef41e48178f0328f48ab3d111cd3e1972880df00d056419921875aacb3",
+      "sha256": "aa29b8ef41e48178f0328f48ab3d111cd3e1972880df00d056419921875aacb3"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/DistinctAtomPulls.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/DistinctAtomPulls.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "900ca007e7760551ecc7581ed5366fa1a20763a2330e1d318c24b0a01a1462b4",
+      "sha256": "900ca007e7760551ecc7581ed5366fa1a20763a2330e1d318c24b0a01a1462b4"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/Endpoint.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/Endpoint.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "522fd8bef769d32daceed41a7262fa32a6544cecf48dc8670ac3c51c457e01bf",
+      "sha256": "522fd8bef769d32daceed41a7262fa32a6544cecf48dc8670ac3c51c457e01bf"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/Far.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/Far.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "2a4b903e34e355d9cde3bb3b780264abf6504971e72780083201d5455ae58f9d",
+      "sha256": "2a4b903e34e355d9cde3bb3b780264abf6504971e72780083201d5455ae58f9d"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/FlowFinish.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/FlowFinish.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "d6278a2aa03c8940c06d600ee02824c1da54774479c43f6f37daf6f2af159e8e",
+      "sha256": "d6278a2aa03c8940c06d600ee02824c1da54774479c43f6f37daf6f2af159e8e"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/FlowFinishGeom.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/FlowFinishGeom.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "6bb8b25f8617d06b1837aefca769eaeaa20ce303dc1ae3e73a7b52914ee35319",
+      "sha256": "6bb8b25f8617d06b1837aefca769eaeaa20ce303dc1ae3e73a7b52914ee35319"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/FlowFinishSchedule.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/FlowFinishSchedule.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "f32685b43746531ba4b30e9866e73bb6ab0f12b810856560e23d86a6351cebc7",
+      "sha256": "f32685b43746531ba4b30e9866e73bb6ab0f12b810856560e23d86a6351cebc7"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/FlowTargetInterface.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/FlowTargetInterface.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "d3a376421317937ad304d9c720e8f31cffc11b5141d95031b1133baf9f3cd4f7",
+      "sha256": "d3a376421317937ad304d9c720e8f31cffc11b5141d95031b1133baf9f3cd4f7"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/Forcing.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/Forcing.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "5136ea73b4c6e00cc6ab14cd219d098f97b4ac067e9f646957f15d172cbf077e",
+      "sha256": "5136ea73b4c6e00cc6ab14cd219d098f97b4ac067e9f646957f15d172cbf077e"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/ForestGlue.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/ForestGlue.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "97077947c16bb949913e8b394bd433cb9e709d342be50cffd533b34905f4133b",
+      "sha256": "97077947c16bb949913e8b394bd433cb9e709d342be50cffd533b34905f4133b"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/ForestLayout.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/ForestLayout.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "ff868d60768f836ef345aea816b83ab1a0ce98bbbdd0e115caf20d5ba27f2782",
+      "sha256": "ff868d60768f836ef345aea816b83ab1a0ce98bbbdd0e115caf20d5ba27f2782"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/FullRankDistance.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/FullRankDistance.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "5f0855da2747fd5bac39c9f48d583fbb8acf1bee4dad84e43c03d6648a0b94d5",
+      "sha256": "5f0855da2747fd5bac39c9f48d583fbb8acf1bee4dad84e43c03d6648a0b94d5"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/GapFlow.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/GapFlow.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "09f0883abd5d3adda7e39f89091352daaa43684e708464b4a7fc54d9fa5abe01",
+      "sha256": "09f0883abd5d3adda7e39f89091352daaa43684e708464b4a7fc54d9fa5abe01"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/GapFlowGeom.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/GapFlowGeom.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "6ffc94cea9b08127746eed20470ead4a24d164af6f38dba60cb44891d00a6a06",
+      "sha256": "6ffc94cea9b08127746eed20470ead4a24d164af6f38dba60cb44891d00a6a06"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/GapFlowInduction.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/GapFlowInduction.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "9d3e2ede72ad41c9b283962bddbe10379d7397babc6901503fb65603ce8302b6",
+      "sha256": "9d3e2ede72ad41c9b283962bddbe10379d7397babc6901503fb65603ce8302b6"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/GreedyStage.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/GreedyStage.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "ad2e2c693af29b7f84d2550764aa7e6b3d99a2f89a82a758273c316584138fb0",
+      "sha256": "ad2e2c693af29b7f84d2550764aa7e6b3d99a2f89a82a758273c316584138fb0"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/Interval.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/Interval.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "2fdc3e3fb5c6b640e00980bfeb2a6c34d25c6ad17e11d40c10e96616a2a60058",
+      "sha256": "2fdc3e3fb5c6b640e00980bfeb2a6c34d25c6ad17e11d40c10e96616a2a60058"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/IntervalChainedPreserve.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/IntervalChainedPreserve.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "d4b55c0ebcff68cfc4a9cf1b16098ffd4d52c931ccd090d8fecb80999c2ea802",
+      "sha256": "d4b55c0ebcff68cfc4a9cf1b16098ffd4d52c931ccd090d8fecb80999c2ea802"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/IntervalGeometry.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/IntervalGeometry.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "ce44ac53e253ce3b7812dbc4ba52e5aee0a0172d9b9c88e82d35a9d8dc95c2e8",
+      "sha256": "ce44ac53e253ce3b7812dbc4ba52e5aee0a0172d9b9c88e82d35a9d8dc95c2e8"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/IntervalSchedule.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/IntervalSchedule.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "8933ce2a270b0673efc41939b66db56c55aa7677058c8697bfe055c262ee8ea1",
+      "sha256": "8933ce2a270b0673efc41939b66db56c55aa7677058c8697bfe055c262ee8ea1"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/JointDistanceLayers.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/JointDistanceLayers.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "fd03a0ddaf7159733367eb60d68e839db675c91fb7c53c067b502aeec94c1c4e",
+      "sha256": "fd03a0ddaf7159733367eb60d68e839db675c91fb7c53c067b502aeec94c1c4e"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/JointRadiusCompression.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/JointRadiusCompression.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "5e10bbfd6eee7a326dd14beae7b54c328c66471b903d4ddcb57ff25dac8b7a1a",
+      "sha256": "5e10bbfd6eee7a326dd14beae7b54c328c66471b903d4ddcb57ff25dac8b7a1a"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/LastPullOrdering.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/LastPullOrdering.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "08893577bdff10a8b956b4edfb94e0e6e35858a7094806c7010866f363b3739e",
+      "sha256": "08893577bdff10a8b956b4edfb94e0e6e35858a7094806c7010866f363b3739e"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/Layout.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/Layout.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "57eeffa941f3c71e0282270531804af1ffbbb5e52f00ccb50285b6ed729bd04f",
+      "sha256": "57eeffa941f3c71e0282270531804af1ffbbb5e52f00ccb50285b6ed729bd04f"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/LiftedPullAccounting.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/LiftedPullAccounting.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "28ce79cd41671e7ab88b967ae67981a5be884ebaf69d55739d2e42128abb9289",
+      "sha256": "28ce79cd41671e7ab88b967ae67981a5be884ebaf69d55739d2e42128abb9289"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/NearExtremalCounting.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/NearExtremalCounting.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "5337dd1c50f38fc383a5c7f6602bdaa4206b1fc549eb32ab23180fa252bb873c",
+      "sha256": "5337dd1c50f38fc383a5c7f6602bdaa4206b1fc549eb32ab23180fa252bb873c"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/NearExtremalEncoding.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/NearExtremalEncoding.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "68513dad999939f52efc87cbe65d82e4220c4f86e1e34eb7e7b09f2e23bc9486",
+      "sha256": "68513dad999939f52efc87cbe65d82e4220c4f86e1e34eb7e7b09f2e23bc9486"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/NearExtremalLocalization.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/NearExtremalLocalization.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "cc448c603a52fd9d237a0a4fcee07b76a59f79b6ab49e83ad69fa2cb15c9271c",
+      "sha256": "cc448c603a52fd9d237a0a4fcee07b76a59f79b6ab49e83ad69fa2cb15c9271c"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/NormalizedFlowExistence.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/NormalizedFlowExistence.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "8b16d6ceabcb1608e92561fae71ae35be3228c2a735d3ab8099f2b84dd943143",
+      "sha256": "8b16d6ceabcb1608e92561fae71ae35be3228c2a735d3ab8099f2b84dd943143"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/PackedCarrierWitness.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/PackedCarrierWitness.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "a0f1e7443d3399b490f0500dd65de28a1f0a66f22f0a60c4bbff810cc769e189",
+      "sha256": "a0f1e7443d3399b490f0500dd65de28a1f0a66f22f0a60c4bbff810cc769e189"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/PacketExtract.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/PacketExtract.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "3fac5b8dff659483dc2e43b4bbd6c0af3f29710efd1e4c5f90de3e3db7b347d7",
+      "sha256": "3fac5b8dff659483dc2e43b4bbd6c0af3f29710efd1e4c5f90de3e3db7b347d7"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/Parked.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/Parked.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "c11e44db103feda6bbed3e9bcf9aeef02bbe6e529f8b4f870efb73cde3a61edc",
+      "sha256": "c11e44db103feda6bbed3e9bcf9aeef02bbe6e529f8b4f870efb73cde3a61edc"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/ParseIntervalLog.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/ParseIntervalLog.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "cd72d73a1b0642a851a9ab0b929d8ce37fa7fd805cca15e6bec63a92295c979f",
+      "sha256": "cd72d73a1b0642a851a9ab0b929d8ce37fa7fd805cca15e6bec63a92295c979f"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/Potential.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/Potential.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "a985a2a0c5b1a38d6bbbf29dc61263638e59a43c87c5095283349009a911c378",
+      "sha256": "a985a2a0c5b1a38d6bbbf29dc61263638e59a43c87c5095283349009a911c378"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/RadiusArith.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/RadiusArith.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "7d21b97d8173bdca7a94e786f8b29f4c2ca3987aaa96e7bc9122b2f1eb99bb98",
+      "sha256": "7d21b97d8173bdca7a94e786f8b29f4c2ca3987aaa96e7bc9122b2f1eb99bb98"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/RankLayerClassification.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/RankLayerClassification.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "b60fd932a1c19fdcbef81e6db7692c5aea7f1c0e0926c08a335fd299fc33ab8b",
+      "sha256": "b60fd932a1c19fdcbef81e6db7692c5aea7f1c0e0926c08a335fd299fc33ab8b"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/RankLayerExact.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/RankLayerExact.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "e1d9bb0e371e063c97ff430d0ba49c5c65f629f54575f791334d0284bc4dc503",
+      "sha256": "e1d9bb0e371e063c97ff430d0ba49c5c65f629f54575f791334d0284bc4dc503"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/RankLayerUnique.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/RankLayerUnique.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "c7ab9318b116d97b25c420755e18b314ac3df98b86a1cc97268ddc832e7cbfa7",
+      "sha256": "c7ab9318b116d97b25c420755e18b314ac3df98b86a1cc97268ddc832e7cbfa7"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/RankOneBound.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/RankOneBound.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "7cd6c91ce3f09f5051b7574b893d05aeb21f218352ab5115b807a21d84ecd428",
+      "sha256": "7cd6c91ce3f09f5051b7574b893d05aeb21f218352ab5115b807a21d84ecd428"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/RankOneCarrierDeficit.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/RankOneCarrierDeficit.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "e9a75787e6d6b6d3662436c20dea5e09c59832d0d017732e8601c703e905ac8a",
+      "sha256": "e9a75787e6d6b6d3662436c20dea5e09c59832d0d017732e8601c703e905ac8a"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/RankOneInterval.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/RankOneInterval.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "2d2659053f99127d93326adfa0de08f734d1ae94e5e5e4a4e41d0d0fe647f335",
+      "sha256": "2d2659053f99127d93326adfa0de08f734d1ae94e5e5e4a4e41d0d0fe647f335"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/RankOneNearExtremal.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/RankOneNearExtremal.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "21dc2b4fc62bdf59881a261655513229758359f0f32714e51ea248dae84b0867",
+      "sha256": "21dc2b4fc62bdf59881a261655513229758359f0f32714e51ea248dae84b0867"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/RidePortAccounting.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/RidePortAccounting.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "8c341b49be2015bc180b530b25b592a6305834ea461e194a2965f343e0ba6962",
+      "sha256": "8c341b49be2015bc180b530b25b592a6305834ea461e194a2965f343e0ba6962"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/Stage.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/Stage.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "4fd2d6b6023dd56ae883ee43d3a9be1f0eda770b1679bbad9409c8db25cf9a9d",
+      "sha256": "4fd2d6b6023dd56ae883ee43d3a9be1f0eda770b1679bbad9409c8db25cf9a9d"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/StageParked.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/StageParked.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "e35adc3eb28e0d95c34ce6366f9f48c1a4be2b36573f04ef27a8505143146448",
+      "sha256": "e35adc3eb28e0d95c34ce6366f9f48c1a4be2b36573f04ef27a8505143146448"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/StagedRankOne.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/StagedRankOne.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "704a56b7ad72d012f270c9be16bbb35cff9ed4f225518f112aa1a2079b4c4140",
+      "sha256": "704a56b7ad72d012f270c9be16bbb35cff9ed4f225518f112aa1a2079b4c4140"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/Support.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/Support.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "00514d9e61739b897e5d0af95d90bf4e995f8adce399b5b077d96c2bf91debef",
+      "sha256": "00514d9e61739b897e5d0af95d90bf4e995f8adce399b5b077d96c2bf91debef"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/TargetPhaseAlignment.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/TargetPhaseAlignment.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "a65c1a61bd5be4cc7e8376a216a092f4d590d6e0d575b8ff9059e33b31499f62",
+      "sha256": "a65c1a61bd5be4cc7e8376a216a092f4d590d6e0d575b8ff9059e33b31499f62"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/TheoremA.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/TheoremA.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "c8e47cd8a9fdd852bd4a43f71c4a65e716786033fc578a7e492c86705af8d760",
+      "sha256": "c8e47cd8a9fdd852bd4a43f71c4a65e716786033fc578a7e492c86705af8d760"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/TheoremAFinWords.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/TheoremAFinWords.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "8d40e795aeb59af59121b0eb5ff54661fd739f0f3fc9d7ecd31a21521b2ba5bb",
+      "sha256": "8d40e795aeb59af59121b0eb5ff54661fd739f0f3fc9d7ecd31a21521b2ba5bb"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/TheoremAGlue.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/TheoremAGlue.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "4fea59b81cc62500fe9a549c24bc07a454531b2a05ab69fb9a2c1405fafefc6b",
+      "sha256": "4fea59b81cc62500fe9a549c24bc07a454531b2a05ab69fb9a2c1405fafefc6b"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEn/TheoremAUncond.lean",
+      "source_path": "experiments/exploratory/fusion_log_radius/FusionLogEn/TheoremAUncond.lean",
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": "c2ff63e05cad1a84d0668204c403935556d02d21003ae0ce897e2947cacfdf35",
+      "sha256": "c2ff63e05cad1a84d0668204c403935556d02d21003ae0ce897e2947cacfdf35"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration.lean",
+      "source_path": null,
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": null,
+      "role": "v2 package integration and explicit claim audit",
+      "sha256": "7cbdaeb84386706a1b3f77e2e4f70c87cc543af8dde777bdcc0afd3fc9a0a460"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/ActualEndpointBridge.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/ActualEndpointBridge.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "370b02c74870c660d449c92665ac96370650011476f7ada8a7738a0877dcfb88",
+      "sha256": "da8b6ab6c84aa75c8e15e338d73870d11715cef4e3b86f0eb6b04eca05a82022",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/ActualJointCounting.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/ActualJointCounting.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "a061539f5a77ddec9739b277e948a2330a6cf50078644c17b229d1a00b9ef707",
+      "sha256": "a061539f5a77ddec9739b277e948a2330a6cf50078644c17b229d1a00b9ef707"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/ActualLogFiber.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/ActualLogFiber.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "fbeb0abfa71b28dc3c59340de380bb28b61bda1e290c986adcb7d0cda0af5542",
+      "sha256": "fbeb0abfa71b28dc3c59340de380bb28b61bda1e290c986adcb7d0cda0af5542"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/BoundaryBijection.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/BoundaryBijection.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "ff35c811f7a2e5a4a96f736e67aeead392f03bc04d29ad599ef16a77cfd36e70",
+      "sha256": "ff35c811f7a2e5a4a96f736e67aeead392f03bc04d29ad599ef16a77cfd36e70"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/Contraction.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/Contraction.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "b8e29a5d546cc92d4a7694fa65172fae1ff8ba8e7a775afad4c09c1d62d7589f",
+      "sha256": "b8e29a5d546cc92d4a7694fa65172fae1ff8ba8e7a775afad4c09c1d62d7589f"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/DeletionFiber.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/DeletionFiber.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "963f0990bd74934e9b26c8cf519e19a8019910a87f71722549df71f32d1141cd",
+      "sha256": "963f0990bd74934e9b26c8cf519e19a8019910a87f71722549df71f32d1141cd"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/EndpointCounting.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/EndpointCounting.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "69803a355bbd45780cfee5f74c9cceff70aec0fab1bbfb45eb2fae19d4677556",
+      "sha256": "69803a355bbd45780cfee5f74c9cceff70aec0fab1bbfb45eb2fae19d4677556"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/EndpointGeometry.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/EndpointGeometry.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "7b6f45e61183d5a7385442e98abf9f06a1b607e645b7710ab38ab9f93d6bd75a",
+      "sha256": "62d8a1ea87b2a149b0037b4caafed3ac08a7f06bf4f48ca64ae315753b526c76",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/EndpointInverse.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/EndpointInverse.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "cce12fea9d3bc1a91f640465a6e6523204066015804f0bd083b5e18d8c811df0",
+      "sha256": "c8f563dab73469707bb8733591bc5c168a0590389b55b11b9e06571db0202210",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/FixedScheduleEquiv.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/FixedScheduleEquiv.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "1cbbceb144ff1a2b3ce9e936bf9606315dba17b0902573edadcadbeb42d8792a",
+      "sha256": "e574b18dba09e3438f33d05dae377f77e325b3416989a8ac969de116bf302d98",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/InitialCycleIndexing.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/InitialCycleIndexing.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "2975c2790391f725ffba26aa953049f3de85f2b00fe766a07663dbc2e5aeb0d1",
+      "sha256": "2975c2790391f725ffba26aa953049f3de85f2b00fe766a07663dbc2e5aeb0d1"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/LiteralSurvivorConverse.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/LiteralSurvivorConverse.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "58c28c53df8f228743f23053664f9004b3f34ac50509df1c92b38bf46b15466f",
+      "sha256": "58c28c53df8f228743f23053664f9004b3f34ac50509df1c92b38bf46b15466f"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/LiteralSurvivorRecovery.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/LiteralSurvivorRecovery.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "73dee53a4154b1fd83ff101059e1edbfcc38640578b577035dff1e572227a811",
+      "sha256": "73dee53a4154b1fd83ff101059e1edbfcc38640578b577035dff1e572227a811"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/LogCompleteness.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/LogCompleteness.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "c4863f0684bdb4ea7aefcb4cc41239e311b23404457cdfd898d9bbe68a722105",
+      "sha256": "c4863f0684bdb4ea7aefcb4cc41239e311b23404457cdfd898d9bbe68a722105"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/MarkedCircle.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/MarkedCircle.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "6dc21866729da44a68a06f674d6e4f46210cb42ef85fb79139d2cc6d1fdf2899",
+      "sha256": "6dc21866729da44a68a06f674d6e4f46210cb42ef85fb79139d2cc6d1fdf2899"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/RankOneEndpoint.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/RankOneEndpoint.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "1eb65636e35d7fa3f6fb55258fa68ba7b9242b7a90c92141c61b9b54cecb8b94",
+      "sha256": "1eb65636e35d7fa3f6fb55258fa68ba7b9242b7a90c92141c61b9b54cecb8b94"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/RawLogFiber.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/RawLogFiber.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "ebcc048f12cd464d121b6137c10b2722523038f1ea9db0fe538042e26788e44c",
+      "sha256": "ebcc048f12cd464d121b6137c10b2722523038f1ea9db0fe538042e26788e44c"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/ScheduleAdmission.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/ScheduleAdmission.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "d3f253dc33fecf54cb79798273877d3af353f45ad1522b876766e01d4c90cf98",
+      "sha256": "d3f253dc33fecf54cb79798273877d3af353f45ad1522b876766e01d4c90cf98"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/Schedules.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/Schedules.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "da4e83bf4186c616582085d88e8756998be059fdebaaffec833905a649d0c88d",
+      "sha256": "da4e83bf4186c616582085d88e8756998be059fdebaaffec833905a649d0c88d"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/SurvivorConverse.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/SurvivorConverse.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "1bf0c191e351542d566d5683c50f740fd918f62a40f2ec388898d62fcd06e778",
+      "sha256": "1bf0c191e351542d566d5683c50f740fd918f62a40f2ec388898d62fcd06e778"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/SurvivorLogFiber.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/SurvivorLogFiber.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "faae27ac1bd8d9d1420fe5abfa6381dec016f53310ca40513ec5318965eadb59",
+      "sha256": "faae27ac1bd8d9d1420fe5abfa6381dec016f53310ca40513ec5318965eadb59"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/SurvivorRecovery.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/SurvivorRecovery.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "69c49dbafda51a668c451ce539c94e948435e7c114a2a94d2e7966326ef62dae",
+      "sha256": "69c49dbafda51a668c451ce539c94e948435e7c114a2a94d2e7966326ef62dae"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogEnumeration/TerminalCycle.lean",
+      "source_path": "experiments/paper48/lean/FusionLogEnumeration/TerminalCycle.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "e7d80106df06f7c98eee74650b4ab03cf7056b9eef8bf31da9a23bc487463f01",
+      "sha256": "5b8453a09711095596dee561befd66ce404be3b06f8aab1359bfc02f4758bf4b",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogInterpretation.lean",
+      "source_path": "experiments/paper48/lean/FusionLogInterpretation.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "207bd5484b50346d31669316f716395bc4b89faa3b3282cba63739474241adaf",
+      "sha256": "207bd5484b50346d31669316f716395bc4b89faa3b3282cba63739474241adaf"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogInterpretation/ArbitraryInitialReplay.lean",
+      "source_path": "experiments/paper48/lean/FusionLogInterpretation/ArbitraryInitialReplay.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "11d9becb19e0d1c7dc503d905f9a09498e0bef21c057e8ac0a7b3ed668034cd7",
+      "sha256": "7dd35e68ed70a6386aca1c2909af8d40137c59d75934db5955759b9eccc14211",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogInterpretation/InitialEncoding.lean",
+      "source_path": "experiments/paper48/lean/FusionLogInterpretation/InitialEncoding.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "eb3f04b5cbc89e5734bf697c1902a986a6ec0dc6bf921ea3376f54c7da7434a7",
+      "sha256": "6e7cf46d9fc3f40fcf41549591865d0e8612b0683fd3eead6ce96d2d95c6e865",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogInterpretation/PacketInterpretation.lean",
+      "source_path": "experiments/paper48/lean/FusionLogInterpretation/PacketInterpretation.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "9676dd7cff305bf410cd8d9a31eabbf09b875353e60f32bcc78b0c7eefe84454",
+      "sha256": "52da07dd94d8eb915bd097d68ebcd76ad9372a6cd095346d0537ff87474bdcf8",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogInterpretation/PhysicalRoutes.lean",
+      "source_path": "experiments/paper48/lean/FusionLogInterpretation/PhysicalRoutes.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "2f03301e8acf4623252e187e8a0acc5d6b411a90aaa9570297edaba76fcb0115",
+      "sha256": "b973c061a11b0492445fc9ad4341a2a693f9790fe11d9c1f07d2b9086c434d4d",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogReplay.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "9dc9eb40e31b338d1178466d4bf5760e14a1b25440fb07bb33d2e51c471e5edd",
+      "sha256": "9dc9eb40e31b338d1178466d4bf5760e14a1b25440fb07bb33d2e51c471e5edd"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogReplay/BudgetedReplay.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/BudgetedReplay.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "017d743fd11804c88541bbcb9ec85cb518c07554af5c5a09b61196a58dadce43",
+      "sha256": "017d743fd11804c88541bbcb9ec85cb518c07554af5c5a09b61196a58dadce43"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogReplay/EndpointAlignment.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/EndpointAlignment.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "7ed1b1018313cbf905a82e2de348b4ecf70cea9952f334cc5087e0255488d630",
+      "sha256": "69ab7751a75fdb6ae2878febe26a24a90bc5a61dee525b47b86d80698c036b30",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogReplay/EndpointPlan.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/EndpointPlan.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "6780cb5b6fefaa8623359f7437451ae5f5200d43115cc989de9520812643ec5b",
+      "sha256": "cd5b4a22451ae907298ad2a965a131d43815132d1b16a16b55727e99c406edd5",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogReplay/EventTrace.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/EventTrace.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "5c4139f9b125d9f0d1c6a87fb3cc32133192471c4f3d9f376b49ac7ff1cdd90a",
+      "sha256": "a52c5bc8de4c40dbf9dccd4a9b4fd27fe4666d2e0ffccd0002e5a52f558b0275",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogReplay/FirstEventRoute.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/FirstEventRoute.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "8074aa6e92114692f04116696f9bb13a7abc7c94a93f0345c7498418adc7c146",
+      "sha256": "8074aa6e92114692f04116696f9bb13a7abc7c94a93f0345c7498418adc7c146"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogReplay/FusionStage.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/FusionStage.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "a30bb2f44faf433e38015e6240a2fe87f8c281e7f10c82b8284261ac0545bd66",
+      "sha256": "a30bb2f44faf433e38015e6240a2fe87f8c281e7f10c82b8284261ac0545bd66"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogReplay/PacketSet.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/PacketSet.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "e9ad7d9687cff0c282143651ce6e7afa8222afd3261cce36b2356cf707d58082",
+      "sha256": "672fe41bd8def60162ab08c1044bd932cba9c2b1ed303ff97f522ad4f35a03ac",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogReplay/RankLedger.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/RankLedger.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "d01b61592d418210497e7853c97194f63647c1aa7a2aaa8743b1c61d5fc78c96",
+      "sha256": "e5dc01a49429c611103e7734d8bd7c4b2208fa9c74138e8f219798dfdeaef511",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogReplay/ReplayInduction.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/ReplayInduction.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "8c04be5d1706927106ec20af094ce9ed30f1c56453fabcc5503a34bc29088d94",
+      "sha256": "8c04be5d1706927106ec20af094ce9ed30f1c56453fabcc5503a34bc29088d94"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogReplay/ReplayPlan.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/ReplayPlan.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "fa1b42b07eac1def96b5fa43f1608c6a79b40afab98a97624e48f6cdfe6d898b",
+      "sha256": "fa1b42b07eac1def96b5fa43f1608c6a79b40afab98a97624e48f6cdfe6d898b"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogReplay/SharpBudget.lean",
+      "source_path": "experiments/paper48/lean/FusionLogReplay/SharpBudget.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "a1133ebef449e88573824fa2dadb497f4a0fc1792be25cd0246f43bec8ee6fab",
+      "sha256": "a1133ebef449e88573824fa2dadb497f4a0fc1792be25cd0246f43bec8ee6fab"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogSchedule.lean",
+      "source_path": null,
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": null,
+      "role": "v2 package integration and explicit claim audit",
+      "sha256": "a6093e4ed2f45847fc4bab1db0d7ba4b58875362ae5218a32716782af713bad4"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogSchedule/AbstractTrace.lean",
+      "source_path": "experiments/paper48/lean/FusionLogSchedule/AbstractTrace.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "b473ba00bf755d2f0fa7ddd8407b79befa3c7d5d335d97cff014dfdb42d0bd97",
+      "sha256": "d1f450ab77dbed55f9ba793c351e3ee56adab646f24f7a65830f8d7d8efb8119",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogSchedule/CanonicalRealization.lean",
+      "source_path": "experiments/paper48/lean/FusionLogSchedule/CanonicalRealization.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "2032c830000fa88f93db6dcd893e35542c0ba035543cf811fbe8459fac98746f",
+      "sha256": "2032c830000fa88f93db6dcd893e35542c0ba035543cf811fbe8459fac98746f"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogSchedule/JointClassification.lean",
+      "source_path": "experiments/paper48/lean/FusionLogSchedule/JointClassification.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "46b479ef887835b7b63c13f84d67ab21ffc05534284b5a7492dc3436d2bf80ba",
+      "sha256": "46b479ef887835b7b63c13f84d67ab21ffc05534284b5a7492dc3436d2bf80ba"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogSchedule/LiteralClassification.lean",
+      "source_path": "experiments/paper48/lean/FusionLogSchedule/LiteralClassification.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "8aa07f426cd5b5929916a70f7498e828d204385bef31452af47ac19965c7aa31",
+      "sha256": "2ca011239caab4c81de826d438e98fdeba68962dc8abcb089da45928e6998028",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogSchedule/OrderInterface.lean",
+      "source_path": "experiments/paper48/lean/FusionLogSchedule/OrderInterface.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "e1856426793e9d6f23d30b6b5f18fc4285a207343ac29f2bc0a4c4c5b41f4c6e",
+      "sha256": "e1856426793e9d6f23d30b6b5f18fc4285a207343ac29f2bc0a4c4c5b41f4c6e"
+    },
+    {
+      "path": "experiments/paper45/lean/FusionLogSchedule/PacketAddresses.lean",
+      "source_path": "experiments/paper48/lean/FusionLogSchedule/PacketAddresses.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "c196bf2d45ea6ce065546e1baf8c259963225f0519860e274497bc079f50f6cc",
+      "sha256": "b819d96c96bd0331ee25a15a9c53d551a4bc4203618534b68308ab283206ddfc",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/InheritedAudit.lean",
+      "source_path": null,
+      "source_tag": null,
+      "source_commit": null,
+      "source_sha256": null,
+      "role": "v2 package integration and explicit claim audit",
+      "sha256": "d64b06a762d1cbc0229feafe74f66a384872ad8a1c18de7c46cf14c2e22c71aa"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/BalanceExecution.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/BalanceExecution.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "e6cc7ed712ab3b9acf778e159264fa0924941810a76715968d48e05871292f0b",
+      "sha256": "e6cc7ed712ab3b9acf778e159264fa0924941810a76715968d48e05871292f0b"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/CanonicalBlockNaming.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/CanonicalBlockNaming.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "2fdab40473d255bd9945178e22aff8937f522aa14191d6656455b3437a9a10d4",
+      "sha256": "1a1892e879ea81cc12d4cb79b10ee84c919ae20dc0bb03587dae1bd27204d2cf",
+      "adaptation": "v2 warning cleanup; prior instance hypotheses retained with explicit compatibility binders"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/CrossNextBlock.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/CrossNextBlock.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "02dd2f14cf75cad7cdcc2d10065f522b02f569a375ec600dc91e850e3eae2932",
+      "sha256": "02dd2f14cf75cad7cdcc2d10065f522b02f569a375ec600dc91e850e3eae2932"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/CyclicOrderAdmission.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/CyclicOrderAdmission.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "8e1f17a4c98b589fa6a6e3fb41db22d6df43479f43fc0b45d7c1c33f7c27d179",
+      "sha256": "8e1f17a4c98b589fa6a6e3fb41db22d6df43479f43fc0b45d7c1c33f7c27d179"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/Execution.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/Execution.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "d52c1cf26054b2f18d4e5ff7e1cd24763a4c90b821b9080b5764df8f6cf437a4",
+      "sha256": "d52c1cf26054b2f18d4e5ff7e1cd24763a4c90b821b9080b5764df8f6cf437a4"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/GapNamedPlacement.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/GapNamedPlacement.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "0e4701efdef660324c224f3b6f952552ce6ed8eed39b242f1c6e5d470dbb6d24",
+      "sha256": "0e4701efdef660324c224f3b6f952552ce6ed8eed39b242f1c6e5d470dbb6d24"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/GapPotential.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/GapPotential.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "5362bd5a54acd98ed130082111857a59805ff03ff5a08527cd4d21a8020847f9",
+      "sha256": "5362bd5a54acd98ed130082111857a59805ff03ff5a08527cd4d21a8020847f9"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/LocalMove.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/LocalMove.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "c4b41a9904eb4ea581ebfb5e48a8bbde8c0d07eef08d84729464a2b237ca3310",
+      "sha256": "c4b41a9904eb4ea581ebfb5e48a8bbde8c0d07eef08d84729464a2b237ca3310"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/NetTransfer.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/NetTransfer.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "e60d48fa8be79dd46a2a605e652f9d89cb2caa6f93668e52961b766cf7cb581b",
+      "sha256": "e60d48fa8be79dd46a2a605e652f9d89cb2caa6f93668e52961b766cf7cb581b"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/NoSplitting.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/NoSplitting.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "940c8634a57bf38de220afb09897a3ca80287b80a1692080f73392fe0a0d221f",
+      "sha256": "940c8634a57bf38de220afb09897a3ca80287b80a1692080f73392fe0a0d221f"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/PackedNamedPlacement.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/PackedNamedPlacement.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "d38e3db9094c98dac7aa3d41714a0c10432170370d56d36ca0a90bdfdc996c87",
+      "sha256": "d38e3db9094c98dac7aa3d41714a0c10432170370d56d36ca0a90bdfdc996c87"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/PhaseAlignment.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/PhaseAlignment.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "15a1315bbd619558c68926802bc825a626cce20e96f83709fcc5cffbeb7fe0b2",
+      "sha256": "15a1315bbd619558c68926802bc825a626cce20e96f83709fcc5cffbeb7fe0b2"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/PlacementFrame.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/PlacementFrame.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "3096a570648a4a6fa6358a8da7a571fde259f8aa561a4aac4624acd0afa251ff",
+      "sha256": "3096a570648a4a6fa6358a8da7a571fde259f8aa561a4aac4624acd0afa251ff"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/SourceOrderAdmission.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/SourceOrderAdmission.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "beff3f9c428f5f4d6f86ebd175c6c0e214bee51fe209e77a750bb7577a962a02",
+      "sha256": "beff3f9c428f5f4d6f86ebd175c6c0e214bee51fe209e77a750bb7577a962a02"
+    },
+    {
+      "path": "experiments/paper45/lean/RegisteredAbsorptionChains/SourceOrderInvariant.lean",
+      "source_path": "experiments/paper48/lean/RegisteredAbsorptionChains/SourceOrderInvariant.lean",
+      "source_tag": "paper48-v1.0",
+      "source_commit": "47894d37dd082e809287d72300c4bf79c53a456f",
+      "source_sha256": "333f506bda1376f86b651845497a2b8ff4f42955adbd45fd7ada537ac3232882",
+      "sha256": "333f506bda1376f86b651845497a2b8ff4f42955adbd45fd7ada537ac3232882"
+    }
+  ]
+}

@@ -1,0 +1,4084 @@
+{
+  "status": "PASS_STRICT_XLV_V2_LEAN",
+  "publication_identity": null,
+  "paper_version": "2.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "external_dependencies": [
+    {
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+      "name": "mathlib",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+      "inherited": false,
+      "configFile": "lakefile.lean"
+    },
+    {
+      "url": "https://github.com/leanprover-community/plausible",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "name": "plausible",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "name": "LeanSearchClient",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/import-graph",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "name": "importGraph",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "name": "proofwidgets",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.lean"
+    },
+    {
+      "url": "https://github.com/leanprover-community/aesop",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "name": "aesop",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "master",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/quote4",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "name": "Qq",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "master",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/batteries",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "name": "batteries",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover/lean4-cli",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover",
+      "rev": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "name": "Cli",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "v4.33.0",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    }
+  ],
+  "inputs": {
+    "experiments/paper45/claim-map.v2.json": "81e5ce3134e1906df6dced475cb3ff48c2eca44380f1a6617b5753b8e3e8513e",
+    "experiments/paper45/lean/FusionLogAllR/AllROptimality.lean": "8f007f3ef58fb57c0729835db094b604d38c454e146b86b1f78bb27786de0c0b",
+    "experiments/paper45/lean/FusionLogAllR/AllRSurplusIdentity.lean": "8c2f6bc201e443988117a095302a00445287c4f43f415f751514e4ccc0e415ac",
+    "experiments/paper45/lean/FusionLogAllR/AllRTraceExtraction.lean": "5bf307abfde7f1627d12fc4e856fce3130f1f578f44458a3e83a691631945067",
+    "experiments/paper45/lean/FusionLogAllR/AxiomAudit.lean": "edecbaaf418b9eee6e988da9a25a988af887c2ccf041bb127c2416d7474c3814",
+    "experiments/paper45/lean/FusionLogAllR/CarrierRotation.lean": "2e2c782102687f63f39ece1a55a59f56afb90af3b2832c4a4ec2f6c3f54bba13",
+    "experiments/paper45/lean/FusionLogAllR/HoleTrace.lean": "91fe0a7ff7c77c4d686873b41a1af6318e038acfaa065daeec71be5747169bdc",
+    "experiments/paper45/lean/FusionLogAllR/MinimalTraceRigidity.lean": "de3370890eddb006c1015811aebaf2407fd59ebbdb0ba0cad49c3db5d0f096db",
+    "experiments/paper45/lean/FusionLogAllR/MinimalWordRigidity.lean": "9044f0c731fbe929554679132484a06d516a496dbb95dd4706888a7373699b89",
+    "experiments/paper45/lean/FusionLogAllR/PhysicalGapSimulation.lean": "56ccc920b23a03dc60f0278263253d494383de9c125bf8b537740277e6adf954",
+    "experiments/paper45/lean/FusionLogAllR/RawAllRBridge.lean": "060171fb179f6dcdf027ff73531683bdd0c733c95721df309a202557a2eaf5d3",
+    "experiments/paper45/lean/FusionLogAllR/RawAllRCertificate.lean": "cc289b01c583b625730b04aa0a2082749ae255303bd909acba25426304261276",
+    "experiments/paper45/lean/FusionLogAllR/RawAllRLowerBound.lean": "1a6b5f938cc22e707026d611a154c92ce20192576f187f55b6a86c0be17f2ff9",
+    "experiments/paper45/lean/FusionLogAllR/RawAllRSegmentation.lean": "3791f809cdeb8f1a4ecb103362eae4f4f7571224cf5ca141f1fd8d39c90a9bca",
+    "experiments/paper45/lean/FusionLogAllR/RawAllRUniqueness.lean": "15a8cc6369291e0695b06b21e05b2627bfc635f7b7456832ffe384d234175c85",
+    "experiments/paper45/lean/FusionLogAllR/RawAllRUpperExecution.lean": "6197f5530b458f9f7a4574cb0ab9631a7054e6bc24292fd9a8cf94c61a6927d4",
+    "experiments/paper45/lean/FusionLogAllR/RawAllRUpperWitness.lean": "0c95fa569ec9f858f009066aab1c0d746e1adcdeb771b72840c435048b0cceb9",
+    "experiments/paper45/lean/FusionLogAllR/StageSlideRigidity.lean": "f487e4807d40b71c7e2db2da2d12924aedc5546a92f745c7c98f9a24ddc2378e",
+    "experiments/paper45/lean/FusionLogAllR.lean": "e9e21423714a3897a72a84e2d66fdb8a70729b83bdf3d9877d1207e0a7a66336",
+    "experiments/paper45/lean/FusionLogCompression/FullFusionLog.lean": "11a2fab05f743dbb3c6419573d8d5521aa32956e97f8b371275ca910d1c9587f",
+    "experiments/paper45/lean/FusionLogCompression/M1Batch.lean": "ed3b9ebeeede9e362119d4e85a4017a24fcbea75732591bb3631f6bcfdb96e6f",
+    "experiments/paper45/lean/FusionLogCompression/M2AdjacentFusion.lean": "284f51268623a2819388db6264b8279feff761f83ba8bf7b83b6ad8e90508959",
+    "experiments/paper45/lean/FusionLogCompression/M3BatchPlacement.lean": "b35ed8f68c37fe944db03f91a7589bd8a72f396cd590e7c4d7fa134edf699ea9",
+    "experiments/paper45/lean/FusionLogCompression/M3CyclicSchedule.lean": "609419744ab8498c4ea776326a104aa21579fa3f426407a6b5c9aad6d5eb6c5a",
+    "experiments/paper45/lean/FusionLogCompression/M3GapBatch.lean": "bfc9fdc28a28eb80f9c91939ddf069ad61596eb5210e28166d1638166a383b40",
+    "experiments/paper45/lean/FusionLogCompression/M3GapFlow.lean": "746883a0fb1c13ee89c4818d70981320391fdbd2925752a3e7884dc8b0f93229",
+    "experiments/paper45/lean/FusionLogCompression/M3LinearSchedule.lean": "b5ede6ce4d849fe8baf9e9455c553a65055eac300225392017036267444f735d",
+    "experiments/paper45/lean/FusionLogCompression/M3Placement.lean": "88d1edf39f2ee72b770988f8c686708c0ffc5d168f543b6c7299590c94ee90c9",
+    "experiments/paper45/lean/FusionLogCompression/SourceAdjacentGap.lean": "f3df598982861d13bb599e4391be3137dfd33bafbcc88749686d1fc85b2e66e7",
+    "experiments/paper45/lean/FusionLogCompression.lean": "c980095e3439d2343b4055f188ad0ec5e0125b5aa704c13be4651896ed1dd365",
+    "experiments/paper45/lean/FusionLogEn/ActualFlowTargets.lean": "2f0e7a4614885c0ef24aef1b0d1fb584d9f5d5441f40ecb16d7d0a68c0913b1e",
+    "experiments/paper45/lean/FusionLogEn/ActualLastPulls.lean": "d943163fc85ce293eb7791b557103de7a39056ba3ba78a24094de4e97902284a",
+    "experiments/paper45/lean/FusionLogEn/AllRAt.lean": "c393b2f0e17acaf3c33e66a53f3263317b020b59b558372b7f1490ca185cd63c",
+    "experiments/paper45/lean/FusionLogEn/AxiomAudit.lean": "f0d35ba039916ceb80e28fcc2cb4478c9007bdd5823af6095fbadeb578999402",
+    "experiments/paper45/lean/FusionLogEn/CarrierChain.lean": "f287d1b453cc3bc763ec90426064b88b3f048572b6e75d88c7a4a60acce89751",
+    "experiments/paper45/lean/FusionLogEn/CarrierPrefixDefectBound.lean": "dd215baa4812e9c3361331c26475bce413542b062287eb89338edd2e487a2029",
+    "experiments/paper45/lean/FusionLogEn/CarrierPrefixFinalDisplacements.lean": "d36636266868ae41b34e84e917feabe79957fbdd4cb5d8d632e93a9b0174c625",
+    "experiments/paper45/lean/FusionLogEn/CarrierPrefixFusionTimes.lean": "37806ae34a551144758f640b16d7b37fb27710a5a884c074fc689ee44d517e19",
+    "experiments/paper45/lean/FusionLogEn/CarrierPrefixLayoutTight.lean": "912d596a88d2ed2f080dd399798a55345924c021a05ed3f609394d05b60851bc",
+    "experiments/paper45/lean/FusionLogEn/CarrierPrefixRotationBound.lean": "3fc638b3bdb4a2b8fcf5a03a3819fa45521d399d6c5e7632c6cde105d82b43fe",
+    "experiments/paper45/lean/FusionLogEn/Checks.lean": "89a6b7539a8d8d78d9f218d924b62c687befaf2a63864457dba7e5cae2066147",
+    "experiments/paper45/lean/FusionLogEn/ChronologicalLayout.lean": "af76cf723eb23ded7b109e92c5ac9022dd0db7495867ecbd0fed569935c5c27b",
+    "experiments/paper45/lean/FusionLogEn/CursorTravelLowerBound.lean": "aa29b8ef41e48178f0328f48ab3d111cd3e1972880df00d056419921875aacb3",
+    "experiments/paper45/lean/FusionLogEn/DistinctAtomPulls.lean": "900ca007e7760551ecc7581ed5366fa1a20763a2330e1d318c24b0a01a1462b4",
+    "experiments/paper45/lean/FusionLogEn/Endpoint.lean": "522fd8bef769d32daceed41a7262fa32a6544cecf48dc8670ac3c51c457e01bf",
+    "experiments/paper45/lean/FusionLogEn/Far.lean": "2a4b903e34e355d9cde3bb3b780264abf6504971e72780083201d5455ae58f9d",
+    "experiments/paper45/lean/FusionLogEn/FlowFinish.lean": "d6278a2aa03c8940c06d600ee02824c1da54774479c43f6f37daf6f2af159e8e",
+    "experiments/paper45/lean/FusionLogEn/FlowFinishGeom.lean": "6bb8b25f8617d06b1837aefca769eaeaa20ce303dc1ae3e73a7b52914ee35319",
+    "experiments/paper45/lean/FusionLogEn/FlowFinishSchedule.lean": "f32685b43746531ba4b30e9866e73bb6ab0f12b810856560e23d86a6351cebc7",
+    "experiments/paper45/lean/FusionLogEn/FlowTargetInterface.lean": "d3a376421317937ad304d9c720e8f31cffc11b5141d95031b1133baf9f3cd4f7",
+    "experiments/paper45/lean/FusionLogEn/Forcing.lean": "5136ea73b4c6e00cc6ab14cd219d098f97b4ac067e9f646957f15d172cbf077e",
+    "experiments/paper45/lean/FusionLogEn/ForestGlue.lean": "97077947c16bb949913e8b394bd433cb9e709d342be50cffd533b34905f4133b",
+    "experiments/paper45/lean/FusionLogEn/ForestLayout.lean": "ff868d60768f836ef345aea816b83ab1a0ce98bbbdd0e115caf20d5ba27f2782",
+    "experiments/paper45/lean/FusionLogEn/FullRankDistance.lean": "5f0855da2747fd5bac39c9f48d583fbb8acf1bee4dad84e43c03d6648a0b94d5",
+    "experiments/paper45/lean/FusionLogEn/GapFlow.lean": "09f0883abd5d3adda7e39f89091352daaa43684e708464b4a7fc54d9fa5abe01",
+    "experiments/paper45/lean/FusionLogEn/GapFlowGeom.lean": "6ffc94cea9b08127746eed20470ead4a24d164af6f38dba60cb44891d00a6a06",
+    "experiments/paper45/lean/FusionLogEn/GapFlowInduction.lean": "9d3e2ede72ad41c9b283962bddbe10379d7397babc6901503fb65603ce8302b6",
+    "experiments/paper45/lean/FusionLogEn/GreedyStage.lean": "ad2e2c693af29b7f84d2550764aa7e6b3d99a2f89a82a758273c316584138fb0",
+    "experiments/paper45/lean/FusionLogEn/Interval.lean": "2fdc3e3fb5c6b640e00980bfeb2a6c34d25c6ad17e11d40c10e96616a2a60058",
+    "experiments/paper45/lean/FusionLogEn/IntervalChainedPreserve.lean": "d4b55c0ebcff68cfc4a9cf1b16098ffd4d52c931ccd090d8fecb80999c2ea802",
+    "experiments/paper45/lean/FusionLogEn/IntervalGeometry.lean": "ce44ac53e253ce3b7812dbc4ba52e5aee0a0172d9b9c88e82d35a9d8dc95c2e8",
+    "experiments/paper45/lean/FusionLogEn/IntervalSchedule.lean": "8933ce2a270b0673efc41939b66db56c55aa7677058c8697bfe055c262ee8ea1",
+    "experiments/paper45/lean/FusionLogEn/JointDistanceLayers.lean": "fd03a0ddaf7159733367eb60d68e839db675c91fb7c53c067b502aeec94c1c4e",
+    "experiments/paper45/lean/FusionLogEn/JointRadiusCompression.lean": "5e10bbfd6eee7a326dd14beae7b54c328c66471b903d4ddcb57ff25dac8b7a1a",
+    "experiments/paper45/lean/FusionLogEn/LastPullOrdering.lean": "08893577bdff10a8b956b4edfb94e0e6e35858a7094806c7010866f363b3739e",
+    "experiments/paper45/lean/FusionLogEn/Layout.lean": "57eeffa941f3c71e0282270531804af1ffbbb5e52f00ccb50285b6ed729bd04f",
+    "experiments/paper45/lean/FusionLogEn/LiftedPullAccounting.lean": "28ce79cd41671e7ab88b967ae67981a5be884ebaf69d55739d2e42128abb9289",
+    "experiments/paper45/lean/FusionLogEn/NearExtremalCounting.lean": "5337dd1c50f38fc383a5c7f6602bdaa4206b1fc549eb32ab23180fa252bb873c",
+    "experiments/paper45/lean/FusionLogEn/NearExtremalEncoding.lean": "68513dad999939f52efc87cbe65d82e4220c4f86e1e34eb7e7b09f2e23bc9486",
+    "experiments/paper45/lean/FusionLogEn/NearExtremalLocalization.lean": "cc448c603a52fd9d237a0a4fcee07b76a59f79b6ab49e83ad69fa2cb15c9271c",
+    "experiments/paper45/lean/FusionLogEn/NormalizedFlowExistence.lean": "8b16d6ceabcb1608e92561fae71ae35be3228c2a735d3ab8099f2b84dd943143",
+    "experiments/paper45/lean/FusionLogEn/PackedCarrierWitness.lean": "a0f1e7443d3399b490f0500dd65de28a1f0a66f22f0a60c4bbff810cc769e189",
+    "experiments/paper45/lean/FusionLogEn/PacketExtract.lean": "3fac5b8dff659483dc2e43b4bbd6c0af3f29710efd1e4c5f90de3e3db7b347d7",
+    "experiments/paper45/lean/FusionLogEn/Parked.lean": "c11e44db103feda6bbed3e9bcf9aeef02bbe6e529f8b4f870efb73cde3a61edc",
+    "experiments/paper45/lean/FusionLogEn/ParseIntervalLog.lean": "cd72d73a1b0642a851a9ab0b929d8ce37fa7fd805cca15e6bec63a92295c979f",
+    "experiments/paper45/lean/FusionLogEn/Potential.lean": "a985a2a0c5b1a38d6bbbf29dc61263638e59a43c87c5095283349009a911c378",
+    "experiments/paper45/lean/FusionLogEn/RadiusArith.lean": "7d21b97d8173bdca7a94e786f8b29f4c2ca3987aaa96e7bc9122b2f1eb99bb98",
+    "experiments/paper45/lean/FusionLogEn/RankLayerClassification.lean": "b60fd932a1c19fdcbef81e6db7692c5aea7f1c0e0926c08a335fd299fc33ab8b",
+    "experiments/paper45/lean/FusionLogEn/RankLayerExact.lean": "e1d9bb0e371e063c97ff430d0ba49c5c65f629f54575f791334d0284bc4dc503",
+    "experiments/paper45/lean/FusionLogEn/RankLayerUnique.lean": "c7ab9318b116d97b25c420755e18b314ac3df98b86a1cc97268ddc832e7cbfa7",
+    "experiments/paper45/lean/FusionLogEn/RankOneBound.lean": "7cd6c91ce3f09f5051b7574b893d05aeb21f218352ab5115b807a21d84ecd428",
+    "experiments/paper45/lean/FusionLogEn/RankOneCarrierDeficit.lean": "e9a75787e6d6b6d3662436c20dea5e09c59832d0d017732e8601c703e905ac8a",
+    "experiments/paper45/lean/FusionLogEn/RankOneInterval.lean": "2d2659053f99127d93326adfa0de08f734d1ae94e5e5e4a4e41d0d0fe647f335",
+    "experiments/paper45/lean/FusionLogEn/RankOneNearExtremal.lean": "21dc2b4fc62bdf59881a261655513229758359f0f32714e51ea248dae84b0867",
+    "experiments/paper45/lean/FusionLogEn/RidePortAccounting.lean": "8c341b49be2015bc180b530b25b592a6305834ea461e194a2965f343e0ba6962",
+    "experiments/paper45/lean/FusionLogEn/Stage.lean": "4fd2d6b6023dd56ae883ee43d3a9be1f0eda770b1679bbad9409c8db25cf9a9d",
+    "experiments/paper45/lean/FusionLogEn/StagedRankOne.lean": "704a56b7ad72d012f270c9be16bbb35cff9ed4f225518f112aa1a2079b4c4140",
+    "experiments/paper45/lean/FusionLogEn/StageParked.lean": "e35adc3eb28e0d95c34ce6366f9f48c1a4be2b36573f04ef27a8505143146448",
+    "experiments/paper45/lean/FusionLogEn/Support.lean": "00514d9e61739b897e5d0af95d90bf4e995f8adce399b5b077d96c2bf91debef",
+    "experiments/paper45/lean/FusionLogEn/TargetPhaseAlignment.lean": "a65c1a61bd5be4cc7e8376a216a092f4d590d6e0d575b8ff9059e33b31499f62",
+    "experiments/paper45/lean/FusionLogEn/TheoremA.lean": "c8e47cd8a9fdd852bd4a43f71c4a65e716786033fc578a7e492c86705af8d760",
+    "experiments/paper45/lean/FusionLogEn/TheoremAFinWords.lean": "8d40e795aeb59af59121b0eb5ff54661fd739f0f3fc9d7ecd31a21521b2ba5bb",
+    "experiments/paper45/lean/FusionLogEn/TheoremAGlue.lean": "4fea59b81cc62500fe9a549c24bc07a454531b2a05ab69fb9a2c1405fafefc6b",
+    "experiments/paper45/lean/FusionLogEn/TheoremAUncond.lean": "c2ff63e05cad1a84d0668204c403935556d02d21003ae0ce897e2947cacfdf35",
+    "experiments/paper45/lean/FusionLogEn.lean": "70bbaf153e47988de2c62dd043032db9c8b148545fe97ad11e5d780dbcec5a5f",
+    "experiments/paper45/lean/FusionLogEnumeration/ActualEndpointBridge.lean": "da8b6ab6c84aa75c8e15e338d73870d11715cef4e3b86f0eb6b04eca05a82022",
+    "experiments/paper45/lean/FusionLogEnumeration/ActualJointCounting.lean": "a061539f5a77ddec9739b277e948a2330a6cf50078644c17b229d1a00b9ef707",
+    "experiments/paper45/lean/FusionLogEnumeration/ActualLogFiber.lean": "fbeb0abfa71b28dc3c59340de380bb28b61bda1e290c986adcb7d0cda0af5542",
+    "experiments/paper45/lean/FusionLogEnumeration/BoundaryBijection.lean": "ff35c811f7a2e5a4a96f736e67aeead392f03bc04d29ad599ef16a77cfd36e70",
+    "experiments/paper45/lean/FusionLogEnumeration/Contraction.lean": "b8e29a5d546cc92d4a7694fa65172fae1ff8ba8e7a775afad4c09c1d62d7589f",
+    "experiments/paper45/lean/FusionLogEnumeration/DeletionFiber.lean": "963f0990bd74934e9b26c8cf519e19a8019910a87f71722549df71f32d1141cd",
+    "experiments/paper45/lean/FusionLogEnumeration/EndpointCounting.lean": "69803a355bbd45780cfee5f74c9cceff70aec0fab1bbfb45eb2fae19d4677556",
+    "experiments/paper45/lean/FusionLogEnumeration/EndpointGeometry.lean": "62d8a1ea87b2a149b0037b4caafed3ac08a7f06bf4f48ca64ae315753b526c76",
+    "experiments/paper45/lean/FusionLogEnumeration/EndpointInverse.lean": "c8f563dab73469707bb8733591bc5c168a0590389b55b11b9e06571db0202210",
+    "experiments/paper45/lean/FusionLogEnumeration/FixedScheduleEquiv.lean": "e574b18dba09e3438f33d05dae377f77e325b3416989a8ac969de116bf302d98",
+    "experiments/paper45/lean/FusionLogEnumeration/InitialCycleIndexing.lean": "2975c2790391f725ffba26aa953049f3de85f2b00fe766a07663dbc2e5aeb0d1",
+    "experiments/paper45/lean/FusionLogEnumeration/LiteralSurvivorConverse.lean": "58c28c53df8f228743f23053664f9004b3f34ac50509df1c92b38bf46b15466f",
+    "experiments/paper45/lean/FusionLogEnumeration/LiteralSurvivorRecovery.lean": "73dee53a4154b1fd83ff101059e1edbfcc38640578b577035dff1e572227a811",
+    "experiments/paper45/lean/FusionLogEnumeration/LogCompleteness.lean": "c4863f0684bdb4ea7aefcb4cc41239e311b23404457cdfd898d9bbe68a722105",
+    "experiments/paper45/lean/FusionLogEnumeration/MarkedCircle.lean": "6dc21866729da44a68a06f674d6e4f46210cb42ef85fb79139d2cc6d1fdf2899",
+    "experiments/paper45/lean/FusionLogEnumeration/RankOneEndpoint.lean": "1eb65636e35d7fa3f6fb55258fa68ba7b9242b7a90c92141c61b9b54cecb8b94",
+    "experiments/paper45/lean/FusionLogEnumeration/RawLogFiber.lean": "ebcc048f12cd464d121b6137c10b2722523038f1ea9db0fe538042e26788e44c",
+    "experiments/paper45/lean/FusionLogEnumeration/ScheduleAdmission.lean": "d3f253dc33fecf54cb79798273877d3af353f45ad1522b876766e01d4c90cf98",
+    "experiments/paper45/lean/FusionLogEnumeration/Schedules.lean": "da4e83bf4186c616582085d88e8756998be059fdebaaffec833905a649d0c88d",
+    "experiments/paper45/lean/FusionLogEnumeration/SurvivorConverse.lean": "1bf0c191e351542d566d5683c50f740fd918f62a40f2ec388898d62fcd06e778",
+    "experiments/paper45/lean/FusionLogEnumeration/SurvivorLogFiber.lean": "faae27ac1bd8d9d1420fe5abfa6381dec016f53310ca40513ec5318965eadb59",
+    "experiments/paper45/lean/FusionLogEnumeration/SurvivorRecovery.lean": "69c49dbafda51a668c451ce539c94e948435e7c114a2a94d2e7966326ef62dae",
+    "experiments/paper45/lean/FusionLogEnumeration/TerminalCycle.lean": "5b8453a09711095596dee561befd66ce404be3b06f8aab1359bfc02f4758bf4b",
+    "experiments/paper45/lean/FusionLogEnumeration.lean": "7cbdaeb84386706a1b3f77e2e4f70c87cc543af8dde777bdcc0afd3fc9a0a460",
+    "experiments/paper45/lean/FusionLogInterpretation/ArbitraryInitialReplay.lean": "7dd35e68ed70a6386aca1c2909af8d40137c59d75934db5955759b9eccc14211",
+    "experiments/paper45/lean/FusionLogInterpretation/InitialEncoding.lean": "6e7cf46d9fc3f40fcf41549591865d0e8612b0683fd3eead6ce96d2d95c6e865",
+    "experiments/paper45/lean/FusionLogInterpretation/PacketInterpretation.lean": "52da07dd94d8eb915bd097d68ebcd76ad9372a6cd095346d0537ff87474bdcf8",
+    "experiments/paper45/lean/FusionLogInterpretation/PhysicalRoutes.lean": "b973c061a11b0492445fc9ad4341a2a693f9790fe11d9c1f07d2b9086c434d4d",
+    "experiments/paper45/lean/FusionLogInterpretation.lean": "207bd5484b50346d31669316f716395bc4b89faa3b3282cba63739474241adaf",
+    "experiments/paper45/lean/FusionLogReplay/BudgetedReplay.lean": "017d743fd11804c88541bbcb9ec85cb518c07554af5c5a09b61196a58dadce43",
+    "experiments/paper45/lean/FusionLogReplay/EndpointAlignment.lean": "69ab7751a75fdb6ae2878febe26a24a90bc5a61dee525b47b86d80698c036b30",
+    "experiments/paper45/lean/FusionLogReplay/EndpointPlan.lean": "cd5b4a22451ae907298ad2a965a131d43815132d1b16a16b55727e99c406edd5",
+    "experiments/paper45/lean/FusionLogReplay/EventTrace.lean": "a52c5bc8de4c40dbf9dccd4a9b4fd27fe4666d2e0ffccd0002e5a52f558b0275",
+    "experiments/paper45/lean/FusionLogReplay/FirstEventRoute.lean": "8074aa6e92114692f04116696f9bb13a7abc7c94a93f0345c7498418adc7c146",
+    "experiments/paper45/lean/FusionLogReplay/FusionStage.lean": "a30bb2f44faf433e38015e6240a2fe87f8c281e7f10c82b8284261ac0545bd66",
+    "experiments/paper45/lean/FusionLogReplay/PacketSet.lean": "672fe41bd8def60162ab08c1044bd932cba9c2b1ed303ff97f522ad4f35a03ac",
+    "experiments/paper45/lean/FusionLogReplay/RankLedger.lean": "e5dc01a49429c611103e7734d8bd7c4b2208fa9c74138e8f219798dfdeaef511",
+    "experiments/paper45/lean/FusionLogReplay/ReplayInduction.lean": "8c04be5d1706927106ec20af094ce9ed30f1c56453fabcc5503a34bc29088d94",
+    "experiments/paper45/lean/FusionLogReplay/ReplayPlan.lean": "fa1b42b07eac1def96b5fa43f1608c6a79b40afab98a97624e48f6cdfe6d898b",
+    "experiments/paper45/lean/FusionLogReplay/SharpBudget.lean": "a1133ebef449e88573824fa2dadb497f4a0fc1792be25cd0246f43bec8ee6fab",
+    "experiments/paper45/lean/FusionLogReplay.lean": "9dc9eb40e31b338d1178466d4bf5760e14a1b25440fb07bb33d2e51c471e5edd",
+    "experiments/paper45/lean/FusionLogSchedule/AbstractTrace.lean": "d1f450ab77dbed55f9ba793c351e3ee56adab646f24f7a65830f8d7d8efb8119",
+    "experiments/paper45/lean/FusionLogSchedule/CanonicalRealization.lean": "2032c830000fa88f93db6dcd893e35542c0ba035543cf811fbe8459fac98746f",
+    "experiments/paper45/lean/FusionLogSchedule/JointClassification.lean": "46b479ef887835b7b63c13f84d67ab21ffc05534284b5a7492dc3436d2bf80ba",
+    "experiments/paper45/lean/FusionLogSchedule/LiteralClassification.lean": "2ca011239caab4c81de826d438e98fdeba68962dc8abcb089da45928e6998028",
+    "experiments/paper45/lean/FusionLogSchedule/OrderInterface.lean": "e1856426793e9d6f23d30b6b5f18fc4285a207343ac29f2bc0a4c4c5b41f4c6e",
+    "experiments/paper45/lean/FusionLogSchedule/PacketAddresses.lean": "b819d96c96bd0331ee25a15a9c53d551a4bc4203618534b68308ab283206ddfc",
+    "experiments/paper45/lean/FusionLogSchedule.lean": "a6093e4ed2f45847fc4bab1db0d7ba4b58875362ae5218a32716782af713bad4",
+    "experiments/paper45/lean/InheritedAudit.lean": "d64b06a762d1cbc0229feafe74f66a384872ad8a1c18de7c46cf14c2e22c71aa",
+    "experiments/paper45/lean/lake-manifest.json": "399a4e57f916da37e05b19585dc007ed93121867408b4c1b979c2bc7e0c92a3c",
+    "experiments/paper45/lean/lakefile.toml": "740bd628feef5512ff95e8b2daa970eaeecfc19a2e9f1ea789486cbbe19c871f",
+    "experiments/paper45/lean/lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/BalanceExecution.lean": "e6cc7ed712ab3b9acf778e159264fa0924941810a76715968d48e05871292f0b",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/CanonicalBlockNaming.lean": "1a1892e879ea81cc12d4cb79b10ee84c919ae20dc0bb03587dae1bd27204d2cf",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/CrossNextBlock.lean": "02dd2f14cf75cad7cdcc2d10065f522b02f569a375ec600dc91e850e3eae2932",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/CyclicOrderAdmission.lean": "8e1f17a4c98b589fa6a6e3fb41db22d6df43479f43fc0b45d7c1c33f7c27d179",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/Execution.lean": "d52c1cf26054b2f18d4e5ff7e1cd24763a4c90b821b9080b5764df8f6cf437a4",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/GapNamedPlacement.lean": "0e4701efdef660324c224f3b6f952552ce6ed8eed39b242f1c6e5d470dbb6d24",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/GapPotential.lean": "5362bd5a54acd98ed130082111857a59805ff03ff5a08527cd4d21a8020847f9",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/LocalMove.lean": "c4b41a9904eb4ea581ebfb5e48a8bbde8c0d07eef08d84729464a2b237ca3310",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/NetTransfer.lean": "e60d48fa8be79dd46a2a605e652f9d89cb2caa6f93668e52961b766cf7cb581b",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/NoSplitting.lean": "940c8634a57bf38de220afb09897a3ca80287b80a1692080f73392fe0a0d221f",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/PackedNamedPlacement.lean": "d38e3db9094c98dac7aa3d41714a0c10432170370d56d36ca0a90bdfdc996c87",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/PhaseAlignment.lean": "15a1315bbd619558c68926802bc825a626cce20e96f83709fcc5cffbeb7fe0b2",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/PlacementFrame.lean": "3096a570648a4a6fa6358a8da7a571fde259f8aa561a4aac4624acd0afa251ff",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/SourceOrderAdmission.lean": "beff3f9c428f5f4d6f86ebd175c6c0e214bee51fe209e77a750bb7577a962a02",
+    "experiments/paper45/lean/RegisteredAbsorptionChains/SourceOrderInvariant.lean": "333f506bda1376f86b651845497a2b8ff4f42955adbd45fd7ada537ac3232882",
+    "experiments/paper45/source-provenance.v2.json": "96da9fc2ff5be0da43ab0aee699f252dd53b04b34a0f8715d2489e072a8cb2dd",
+    "experiments/paper45/validation/replay_v2_lean.py": "042cd2f17743cfc77b1392471a9be739108231ba75d063212473495961973eb7"
+  },
+  "audited_declarations": [
+    {
+      "declaration": "FusionLogEn.supp_run",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.pot_le_sStep",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.tight_letter_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.tight_word_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.vWord_length",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.vWord_realizesEndpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.realizesEndpoint_iff_supp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.RealizesEndpoint.length_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.RealizesEndpoint.eq_vWord_of_length",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.En_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.endpoint_existsUnique_minimum_word",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.exact_distortion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.completeFusionLog_map",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.run_placed_map",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.farLength_closed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.farWord_realizes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.RealizesFar.decompose",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.RealizesFar.length_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.RealizesFar.eq_farWord_of_length",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.far_existsUnique_minimum_word",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.RadiusArith.greedy_phase_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.RadiusArith.greedy_phase_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.RadiusArith.total_identity",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.RadiusArith.twoM_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.RadiusArith.twoM_lt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.first_fusion_shape",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.first_fusion_offset",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.first_fusion_length",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.carrier_continuation_rotation_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.carrier_continuation_actual",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.tail_rotation_bound_at",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.tail_rotation_actual_at",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.allRBody_realizes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.allRAtWord_realizes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.RealizesAllRAt.length_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.carrierChainWord_realizes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.RealizesCarrierChain.length_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.carrier_chain_exact_distance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rideWord_length",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rideWord_one_fuses",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.carrier_chain_X_star_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.carrier_chain_cost_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.greedy_phase_max_double",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.greedy_stages_cost_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.greedy_rank_one_cost_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.RideInv.slide",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rideWord_spec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.stageWord_length",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.stageWord_zero_rot_spec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.cyclicInterval_union",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.AdjacentPorts.rideInv_after_rotate",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.stageWord_spec_of_adjacentPorts",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.first_stage_adjacent_singletons",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rankOne_finish_spec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rankOne_finish_to_endpointAt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.flow_finish_cost_le",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.theorem_A_rank_one_arithmetic",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.carrier_continuation_leg_eq_n",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.staged_rank_one_length_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.staged_rank_one_with_endpoint_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.seed_parked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.Parked.rotate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.fusion_k1_parked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.first_stage_parked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.spine_adjacentPorts",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.carrier_spine_legs_ok",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.carrier_spine_staged_length_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.all_flat_stages_length_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rideWord_preserves_off",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.seed_strongParked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.StrongParked.rotate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.strongParked_adjacentPorts",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.fusion_k1_strongParked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.stage_k1_preserves_parked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.stage_k1_preserves_strongParked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.fusion_at_ports_01_parked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rideWord_two_eq",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rideWord_two_restores_parked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.stage_k2_preserves_parked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.two_not_inCorridor",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rideWord_nat_port_empty",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rideWord_placement",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rideWord_restores_parked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.stage_preserves_parked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rideWord_restores_strongParked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.stage_preserves_strongParked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.left_le_two_LegOk",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.left_le_two_stages_length_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.legOk_of_adjacentPorts",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rank_one_layout_length_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.interval_stage_from_strongParked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.interval_stage_legOk",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.seed_layout_nil",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.seed_layout_first_digon",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.layoutChain_legOk",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.layoutChain_length_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalTree.asMerges_length",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.interval_stage_preserves_foreign",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.LayoutChain.append",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.layoutChain_preserves_foreign",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalTree.asMerges_kU_le",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalTree.first_merge_is_digon",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.intervalTree_build",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.intervalTree_layoutChain",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.intervalTree_length_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.intervalTree_layout_log",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.intervalTree_layout_with_endpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.intervalRankOneWord_realizes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.intervalRankOneWord_length_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.interval_rank_one_distance_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.forall_interval_rank_one_log_distance_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.attainable_interval_rank_one_distance_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.seed_cyclicAdjacent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.CyclicAdjacent.rotate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.cyclicAdjacent_fusion_record",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.completeFusionLog_first_isInterval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.run_pWord_cyclicAdjacent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.seed_intervalChained",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalChained.rotate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalChained.toCyclicAdjacent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.CyclicAdjacent.fusion_cyclic",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalChained.fusion_record",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.run_pWord_intervalChained",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.first_defect_after_rotations_isInterval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.cyclicInterval_start_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.cyclicInterval_adjacent_disjoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalChained.fusion_disjoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalChained.slide_cyclic_disjoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.cyclicInterval_triple_card_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalChained.slide_wrap_adjacent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalChained.slide_consecutive",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalChained.slide_to_cyclicAdjacent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalChained.fusion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalChained.slide",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalChained.right_hole",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalChained.fusionPlacement_preserve",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.intervalChained_step",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.intervalChained_run",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.completeFusionLog_records_isInterval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.seed_completeFusionLog_records_isInterval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.seed_intervalForested",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalForested.fusion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalForested.slide",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalForested.fusionPlacement_preserve",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.intervalForested_run",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.seed_run_intervalForested",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.endpoint_packet_tree",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.seed_endpoint_intervalTree",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.parse_seed_rank_one_to_intervalTree",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.forall_interval_rank_one_log_up_to_perm_distance_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.forall_attainable_rank_one_distance_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.forall_rank_one_endpoint_distance_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.fullLeftSpine",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.theorem_A_arithmetic_doubled",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.theorem_A_arithmetic_le_twoR",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.staged_rank_s_length_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.twoM_le_twoR",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.twoM_add_four_le_twoR",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rank_n_distance_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.slide_one_spec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.lemma_3_1_finish_budget",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.theorem_A_rank_one_le_twoR",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.flow_ride_length",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.OpenSlideInv.slide",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.openSlide_rideWord_spec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.openSlide_ride_pull_count",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.open_slide_rideWord_spec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.flowFinishSchedule_length_le_budget",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.flowRide_run_of_openSlide",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.staged_with_flow_finish_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.staged_with_flow_finish_le_twoR",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.openRideChain_fusionFree",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.flowFinish_openChain_fusionFree",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.singleRide_budget",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.multiRide_budget",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.RankS_iff_supp_card",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.staged_layout_with_finish_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.staged_layout_with_finish_le_twoR",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.attainable_staged_rank_s_distance_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalPacket.merges_length",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.forest_merge_count_of_sizes",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forest_merge_count",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forest_trees_merge_count",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalForested.occupied_packet_size",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.openSlide_one",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.emptyRides_finish_budget",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.singleHole_openRideChain",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rides_with_hypotheses_budget",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.forestMerges_kU_le",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forest_merges_length",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.intervalForest_build",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forest_layoutChain",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forest_layoutChain_zero_anchor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forest_layout_with_rot_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.seed_atoms_for_any",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.openSlide_corridor",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.openRideChain_of_specs",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.flow_pulls_le_budget",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.finishSchedule_of_specs_budget",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.finish_of_openRideSpecs",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.forestMerges_first_digon",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forest_first_leg_auto",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forest_layout_with_rot_le_twoM_auto",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forest_with_finish_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forest_layout_with_rot_le_twoR",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.theorem_A_covering_forest_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.theorem_A_covering_forest_with_specs_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.finish_of_openRideSpecs_length_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.IntervalForested.covering_packets",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.seed_run_covering_packets",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.supportUnion_card_of_disjoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.parkedGaps_sum_of_covering",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.GapFlowPlan.budget",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.finish_of_gapFlowPlan",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rotOnlyPlan_corridors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.openRideSpecsValid_nil",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forested_with_finish_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forested_rot_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forested_with_gapFlow_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.theorem_A_covering_forested_with_gapFlow_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.theorem_A_covering_forested_with_gapFlow_le_twoR",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.seed_run_covering_with_finish_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.openSlide_after_rotTo",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.strongParked_emptyBehind_of_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.openSlide_preserves_off",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.residual_gap_ge_flow",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.openRideSpecsValid_of_gapSteps",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.gapFlowCorridors_of_steps",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.realizes_emptyBehind_aligned",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.gapRideStepAt_ready",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.openRideSpecsValid_single_gapRide",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.gapFlowCorridors_single",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forested_with_gapSteps_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forested_single_gapRide_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.EmptyBehind.mono",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.list_sum_set",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.gaps_after_sum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.edge_ne_succ",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.realizes_flowForest_of_aligned",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.gapRideStepAtFF_ready",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.gapRideStepsValid_singleFF",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.gapRideStepsValid_of_chain",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rotFrame_not_inCorridor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.realizes_after_gapRide_ports",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.realizes_after_gapRide",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forested_of_gapRideSteps_le_twoM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.covering_forested_of_gapRideSteps_le_twoR",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.gapRideStepsValid_single_of_aligned",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.ForestPorts.Aligned.portsDistinct",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.FlowForest.ofAligned_portsDistinct",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.empty_preserved_off_corridor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.realizes_after_gapRide_empty_ridden",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.afterRide_gap_ride",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.afterRide_port_ride",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.afterRide_gap_other",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.afterRide_gap_grow",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.afterRide_portsDistinct",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.ofAligned_gapsMatchPorts",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.afterRide_gapsMatchPorts",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.inCorridor_rotFrame_iff",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.portsDistinct_card_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.cumGap_sRank",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.port_eq_cum",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.emptyBehind_site_of_match",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.foreign_empty_off_corridor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.realizes_after_gapRide_empty_rigid",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.realizes_after_gapRide_of_match",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.not_inCorridor_two",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.after_dp_site_two_empty",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.openSlide_rideWord_empties",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.realizes_after_gapRide_empty_grow",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.realizes_after_gapRide_uncond",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.gapAt_lt_n",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.flowForestRideChain_of_fit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.gapRideStepsValid_of_fit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.ridesSteps_length",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.ridesSteps_f_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.finRides_fit_aux",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.finRides_fit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.finRides_fit_of_balance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.gapRideStepsValid_finRides",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.NormalizedFlows.flowD_le",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.NormalizedFlows.exists_zero_base",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.theorem_A_rank_s_finWords",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.gapRideStepsValid_toFlowTarget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.gapRideStepsValid_toFlowTarget_budgeted",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.flowFinishSchedule_pCount_le_budget",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.GapRideStep.legOk_of_zero_occupied",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.GapRideStepsValid.legs_of_zero_occupied",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.theorem_A_rank_s_finWords_with_zero_anchor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.FlowTarget.phase_site_lt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.flowFinishSchedule_length_le_of_aggregate_pBudget",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.legOkControl_sameNamedPackets",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.legOkControlTargetFlow_balanced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.legOkControlTarget_bridge_instantiates",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.legOkControlGeneratedRide_notLegOk",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.legOkControlGeneratedRide_valid",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.legOkControlGeneratedRide_word",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.legOkControlSchedule_within_aggregate_budget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.legOkControlSchedule_matchesGeneratedRide",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.legOkControlRide_reachesTarget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.aggregateControlSource_realized",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.aggregateControlTarget_realized",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.aggregateControlTarget_bridge_instantiates",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.aggregateControlFlow_balanced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.aggregateControlFinRides",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.aggregateControlReachableSource_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.aggregateControlSource_site_zero_empty",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.aggregateControlReachableSource_toTarget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.aggregateControlSchedule_pCount",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.aggregateControlSchedule_exceeds_total_pBudget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.aggregateControlSchedule_exceeds_finish_length_budget",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.aggregateControlSchedule_reachesTarget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.aggregateControlSchedule_matchesGeneratedRide",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.aggregateControlTarget_balanced_schedule_no_pBudget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.exists_normalizedFlows_of_gap_sum_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.FlowTarget.exists_normalizedFlows",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.StrongParked.packet_at_start",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.packet_card_le_rank_loss",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.chronologicalLayout",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.chronologicalLayout_from_seed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.ridesSteps_endpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.finRides_displacement",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.ports_eq_of_gaps_eq_of_anchor_eq",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rotate_eq_of_flowForests",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.FlowTarget.finish_of_equal_gaps",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.FlowTarget.finish_of_zero_occupied",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.flowTargets_of_same_packets",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.finish_actual_endpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.joint_representative_le_rank_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.joint_representative_le_R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.joint_radius_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.joint_radius_unique_attainer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.two_distinct_joint_objects_at_R_sub_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.second_distinct_joint_distance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rank_triangular_bound_of_joint_deficit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rank_one_of_joint_distance_ge_R_sub_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.liftedAtomPosition_cast",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.run_singleton_placed_eq_liftedMap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.run_singleton_sourceOrdered",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.liftedAtomPosition_strict_of_mem_distinct_placed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.configurationAtomPosition_strict_of_mem_distinct_placed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.configurationAtomPosition_strict_at_prefix_of_final_sites_ne",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.prefix_sites_ne_of_final_sites_ne",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.cursorResidue_eq_configurationAtomPosition_of_site_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.cursorResidue_append",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.configurationAtomPosition_append_le_of_suffix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.configurationAtomPosition_periodic",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.firstTargetTimes_strictlyOrdered",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.nat_sub_ge_modulus_pred_of_neg_cursor_step",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.sum_stopped_configuration_displacements_le_count_d",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.configurationAtomPosition_packed_endpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.actual_firstTargetTimes_ordered",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.packed_endpoint_rotation_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.carrierPrefix_count_d_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.farLog_take_indexed_fusion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.farLog_take_p_count_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.farLog_prefix_count_d_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.packedCarrierWord_spec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.farLog_prefix_packed_letter_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.packedCarrierWord_exact_distance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.fullRank_joint_distance_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.fullRank_joint_unique_attainer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.joint_rank_radius_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rank_layer_radius_deficit",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rank_layer_radius_sub_succ",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.chronologicalLayout_with_finish",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.joint_intermediate_rank_unique_attainer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rankLayerWitness_rank",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.joint_rank_layer_unique_attainer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.carrier_chain_minimum_R_sub_one_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.layoutChain_length_add_two_le_of_left_size_deficit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.layoutChainWord_eq_carrier_body_of_size_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.exists_carrierChain_of_joint_distance_ge_R_sub_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.joint_minimum_R_sub_one_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.joint_R_sub_one_layer_ncard",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.layoutChain_first_size_deficit_cost_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.layoutChain_length_add_first_size_deficit_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.layoutChain_length_add_three_le_of_left_size_deficit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.first_size_deficit_le_joint_deficit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.rank_one_non_carrierChain_representative_le_R_sub_three",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.exists_carrierChain_of_joint_distance_ge_R_sub_two",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.carrier_chain_minimum_R_sub_two_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.joint_minimum_R_sub_two_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.joint_R_sub_two_layer_ncard",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.saturated_stage_resets_boundary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.undersized_stage_after_saturation_budget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.stage_slack_sum_after_saturation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.stage_index_bound_of_slack_after_saturation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.defect_interval_slack_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.fusion_stage_slack_ledger",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.near_extremal_canonical_slack_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.offset_le_fusion_stage_slack",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.merge_offset_le_stage_slack",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.near_extremal_stage_codes_bounded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.near_extremal_canonical_slack_witness",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.layoutChain_stage_saturated_of_slack_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.FlowFinishSchedule.deficitCode_length",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.FlowFinishSchedule.deficitCode_sum",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.FlowFinishSchedule.word_eq_of_deficitCode_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.near_extremal_rank_ncard_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.near_extremal_rank_ncard_pow_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.near_extremal_rank_ncard_weighted_pow_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.near_extremal_full_rank_ncard_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.near_extremal_joint_ncard_uniform_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.near_extremal_joint_ncard_geometric_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.rotation_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.holePotential_slide",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.holePotential_backslide",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.holePotential_fusion",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.hole_potential_identity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.carrierHeightRun_balance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.carrierHeightRun_site",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.actual_interFusion_rotation_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.actual_tail_rotation_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.executionCarrierReturns_eq_height",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RightFusionIntervals.run_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.actual_allR_rotation_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.HoleTrace.potential_balance",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.HoleTrace.fusion_budget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.HoleTrace.allR_slide_identity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.ExecutionTrace.slides_add_fusions_le_dLetters",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.AllRTraceExtraction.word_length_lower_bound_closed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.AllRTraceExtraction.word_length_surplus_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.AllRTraceExtraction.minimal_length_budget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.ExecutionTrace.defect_accounting",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.AllRTraceExtraction.minimal_allDefectsPaid",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.AllRTraceExtraction.minimal_executionCarrierReturns_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.gapRep_rotation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.gapRep_stationary_defect",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.gapRep_defect_of_site_image",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.gapRep_defect_complete",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.gapRep_defect_complete_accounted",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.gapRep_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.PhysicalTrace.terminal_eq_run",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.PhysicalTrace.toExecutionTrace_word",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.physicalTrace_exists",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.PhysicalTrace.backslides_eq_returns",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.runLogged_fullLog_eq_completeFusionLog",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.rightCarrierRun_of_completeFusionLog_left",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.rightCarrierRun",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.post_rightCarrierRun",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.registration_prefix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.registered_suffix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.fusion_intervals",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.allRTraceExtraction_of_realizes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.PhysicalTrace.backslideLevels_eq_execution",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.PhysicalTrace.idleSteps_eq_execution",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.surplus_ledgers",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.backslide_profile_total",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.rotation_excess_accounting",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.word_length_surplus_identity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.word_length_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.allRCanonicalWord_length",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.allRStage_execution",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.allRStages_placed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.allRStages_log",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.allRCanonicalWord_realizes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.allRCanonicalWord_is_shortest",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.AllRTraceExtraction.minimal_registrationPrefix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.minimal_starts_with_defect",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RightFusionIntervals.exact_rotation_segments",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.AllRTraceExtraction.minimal_interval_and_tail_rotations",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.AllRTraceExtraction.minimal_exact_rotation_segments",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.minimal_rotation_decomposition",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.atom_stage_word_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.allRStage_word_unique_of_active",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.PhysicalTrace.activeDefectsRun_of_paid",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.minimal_activeDefectsRun",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.completeLog_rotation_lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.allR_tail_word_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.allRRemainingWord_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.eq_canonical_of_minimum_length",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.RealizesAllR.minimal_word_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogAllR.allR_existsUnique_minimum_word",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogSchedule.abstract_schedule_endpoint_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogSchedule.abstract_schedule_bounded_realization",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogInterpretation.arbitrary_initial_log_endpoint_representative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEnumeration.rawJointEquivSigma",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEnumeration.rawJointEquivSigma_data",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEnumeration.card_rawJoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEnumeration.card_rawActualLogFiber_of_reachable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.near_extremal_canonical_encoding_witness",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FusionLogEn.canonical_word_eq_of_deficitCode_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "audit_count": 484,
+  "warnings_as_errors": true,
+  "warning_count": 0,
+  "runtime_receipt_separate_from_retained_evidence": true,
+  "scope": "all local proof libraries and all 484 audit targets; only pinned external dependency caches reused"
+}
