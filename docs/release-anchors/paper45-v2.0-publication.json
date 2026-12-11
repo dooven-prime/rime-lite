@@ -1,0 +1,98 @@
+{
+  "schema": "rime.paired-paper-lean-publication-anchor.v1",
+  "paper_id": "PAPER45",
+  "release_version": "2.0",
+  "status": "PUBLISHED_DEPOSIT_BYTES_VERIFIED",
+  "checked_on": "2026-12-11",
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "content_commit": "87861777a9fab135b2b9a8a8e2f5cceed2aa899d",
+  "release_tag": null,
+  "intended_release_tag": "paper45-v2.0",
+  "candidate_manifest": {
+    "path": "experiments/paper45/candidate-manifest.v2.json",
+    "sha256": "d3faab287384fbe5223fc8789e35e090414f9fd1aa19f99e0d87a97ebdeb7ff6",
+    "bound_files": 206,
+    "historical_status": "LOCAL_REVIEW_CANDIDATE"
+  },
+  "paper": {
+    "doi": "10.5281/zenodo.25091749",
+    "concept_doi": "10.5281/zenodo.24187196",
+    "record_id": "25091749",
+    "record_url": "https://zenodo.org/records/25091749",
+    "publication_date": "2026-12-11",
+    "version": "2.0",
+    "resource_type": "publication-preprint",
+    "license": "cc-by-4.0",
+    "deposited_files": [
+      {
+        "filename": "paper45_v2_arxiv.pdf",
+        "source_path": "papers/paper45/paper45_v2_arxiv.pdf",
+        "bytes": 166666,
+        "sha256": "66e4ef73a680dfdf90dbf81531d5241049b0098f5be781a694e792e7932c7998",
+        "zenodo_checksum": "md5:0e1f2ad7c0ec3cc85e98d03bfa76ee3f"
+      }
+    ]
+  },
+  "companion": {
+    "doi": "10.5281/zenodo.25092527",
+    "concept_doi": "10.5281/zenodo.24123626",
+    "record_id": "25092527",
+    "record_url": "https://zenodo.org/records/25092527",
+    "publication_date": "2026-12-11",
+    "version": "2.0",
+    "resource_type": "software",
+    "license": "mit-license",
+    "deposited_files": [
+      {
+        "filename": "Paper_XLV_v2.0_Companion.zip",
+        "bytes": 518209,
+        "sha256": "0a4796e875e832361fa5691bf1893e5b1b90d0e5c0b9a8169acf18ff8b57c06d",
+        "zenodo_checksum": "md5:4f486337c2f7df78960c13451568b828"
+      },
+      {
+        "filename": "Paper_XLV_v2.0_Companion.zip.sha256",
+        "bytes": 95,
+        "sha256": "410c00cc7b8128510b06235ba980523f24519843a62bf77f7ca2a8e2dd7f8eb6",
+        "zenodo_checksum": "md5:02e38c65f4b44aeafa5eb0e6fc00cfe5"
+      }
+    ],
+    "source_manifest_path": "experiments/paper45/companion-manifest.v2.json",
+    "source_manifest_sha256": "6bdf3c331fbfbc9dd38a95e4b571343418f726d48a1533351dbfb88e05615204",
+    "archive_members": 181,
+    "bound_files": 180,
+    "lean_source_files": 158,
+    "paper_pdf_bundled": false,
+    "formalization_entrypoint": "experiments/paper45/FORMALIZATION_MAP.v2.md"
+  },
+  "related_records": {
+    "companion_is_supplement_to_paper_verified": true,
+    "paper_is_supplemented_by_companion_verified": true,
+    "companion_continues_m5_version_series": true,
+    "previous_software_version_doi": "10.5281/zenodo.24123627",
+    "companion_is_derived_from_m4b_verified": true,
+    "m4b_source_doi": "10.5281/zenodo.23976349"
+  },
+  "accepted_ci": {
+    "run_id": "48789948968",
+    "attempt": 1,
+    "source_commit": "87861777a9fab135b2b9a8a8e2f5cceed2aa899d",
+    "url": "https://github.com/dooven-prime/rime-lite/actions/runs/48789948968",
+    "status": "PASS_GITHUB_XLV_V2_REPLAY",
+    "audited_declarations": 484,
+    "warning_count": 0,
+    "receipt_sha256": "0d33ee8b94276390791321475f8efe144145cf3df29cae7586f49bc2744237fc",
+    "fresh_lean_receipt_sha256": "548782c23ff72f80a63279a0bd6b6f1e9fe642a46747b6e25c7edf97991d64e0",
+    "receipt_archived_in_companion_zip": false,
+    "ci_archive_matches_deposited_zip": true,
+    "external_dependency_cache_reused": true,
+    "network_cold_mathlib_rebuild_claimed": false
+  },
+  "boundary": [
+    "The paper DOI identifies only the deposited PDF; the software DOI identifies the separate source ZIP and checksum sidecar.",
+    "This metadata binds the explicit accepted source commit. No paper45-v2.0 release tag has been created and no tag binding is claimed.",
+    "The software version continues the M5 series; M4-B remains a separately scoped source record rather than a merged DOI.",
+    "Frozen candidate files, proof sources, manifests, retained receipts, PDF and ZIP bytes remain unchanged. Their pre-publication metadata records the historical state.",
+    "The hosted Linux replay rebuilt the local proof closure and passed 484 declared audits with zero warnings; its runner receipts are separate GitHub Actions evidence, not archived ZIP members.",
+    "Corollaries 10.1 and 10.2 are paper deductions, not dedicated exported Lean declarations."
+  ]
+}

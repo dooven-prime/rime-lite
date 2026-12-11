@@ -30,6 +30,7 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 | Paper XLIII v1.0 | [paper43-v1.0.json](paper43-v1.0.json) |
 | Paper XLIV v1.0 | [paper44-v1.0.json](paper44-v1.0.json) |
 | Paper XLV v1.0 | [paper45-v1.0.json](paper45-v1.0.json) |
+| Paper XLV v2.0 and separate Lean companion | [paper45-v2.0-publication.json](paper45-v2.0-publication.json) |
 | Paper XLVI v1.0 | [paper46-v1.0.json](paper46-v1.0.json) |
 | Paper XLVII v1.0 | [paper47-v1.0.json](paper47-v1.0.json) |
 | Paper XLVII v1.1 | [paper47-v1.1.json](paper47-v1.1.json) |
@@ -67,10 +68,19 @@ is a post-release supplement checked by
 [`verify_paper44_state_search.py`](../../tools/release/verify_paper44_state_search.py).
 It binds a control dependency present in `paper44-v1.0` but omitted from the
 candidate manifest; it does not rewrite or retroactively complete that manifest.
-Paper XLV's anchor binds its first numbered reader PDF and tagged candidate
+Paper XLV v1.0's anchor binds its first numbered reader PDF and tagged candidate
 manifest to the Zenodo record. The PDF-only DOI does not separately archive
 the Lean sources or finite controls; their source evidence remains at the
 immutable content tag. Pre-release status in tagged files is historical.
+Paper XLV v2.0's paired publication record binds the separate reader PDF,
+181-member software ZIP and checksum sidecar to accepted content commit
+`87861777a9fab135b2b9a8a8e2f5cceed2aa899d`. Both deposited records are public
+and publish reciprocal supplement relations. The software v2.0 continues the
+M5 version series and cites M4-B as a source; neither historical record is
+rewritten. The release tag has not been created, so the record uses the
+explicit accepted commit and makes no tag-binding claim. Frozen candidate
+manifests, proof inputs, receipts and archive bytes remain unchanged.
+
 Paper XLVI's anchor binds its numbered reader PDF and tagged development
 manifest to the Zenodo record. The manifest's candidate status remains the
 state at content freeze; publication does not turn it into a Lean release

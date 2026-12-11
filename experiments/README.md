@@ -70,8 +70,15 @@ Paper-facing computations write generated records under the owning
 | XXXVIII | [paper38/README.md](paper38/README.md) | bounded return-layer controls, partial Lean spine, and paper-owned release-closure validation |
 | XXXIX | [paper39/README.md](paper39/README.md) | bounded three-model consumer replay, partial Lean spine, and paper-owned release-closure validation |
 | XL | [paper40/README.md](paper40/README.md) | finite generated-domain checks, exact source snapshot, rejection-witness replay, and paper-owned release-closure validation |
+| XLV v2.0 | [published archive navigation](../tools/release/paper45_v2/README.md) | unified Lean proof closure, exact rank radii and near-extremal controls; separate PDF and code deposits bound by the [publication record](../docs/release-anchors/paper45-v2.0-publication.json) |
 | XLVIII | [paper48/README.md](paper48/README.md) | complete-log composition, contextual quotient, exact count and distinguishing depth; fixed Lean import closure and finite controls; PDF publication bound by the [post-release anchor](../docs/release-anchors/paper48-v1.0.json) |
 | XLIX | [published archive navigation](../tools/release/paper49_lean/README.md) | generic Euclidean geometry, actual-model dimension bounds and finite controls; separate paper and code records bound by the [publication anchor](../docs/release-anchors/paper49-v1.0-publication.json) |
+
+Paper XLV v2.0's [fixed candidate package](paper45/README.md) retains its
+pre-publication status text. Its published archive navigation records the
+later paper and software DOIs without changing the manifest, proof inputs,
+retained receipts or standalone ZIP. `FORMALIZATION_MAP.v2.md` remains the
+version-specific proof entry point; the older map describes v1.0.
 
 Paper XLIX's [fixed candidate package](paper49/README.md) retains its
 pre-publication status text. The downstream navigation identifies the
