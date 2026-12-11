@@ -3,10 +3,14 @@
   "paper_id": "PAPER49",
   "release_version": "1.0",
   "status": "PUBLISHED_DEPOSIT_BYTES_VERIFIED",
-  "checked_on": "2026-12-10",
+  "checked_on": "2026-12-11",
   "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
   "content_commit": "d95f414e2a8b2996481e3a1c1ed1f17b324ad938",
-  "release_tag": null,
+  "release_tag": {
+    "name": "paper49-v1.0",
+    "tag_object_sha": "840e76d2e643f804409c52f27d2eae0a508e2675",
+    "commit": "d95f414e2a8b2996481e3a1c1ed1f17b324ad938"
+  },
   "candidate_manifest": {
     "path": "experiments/paper49/candidate-manifest.v1.json",
     "sha256": "9c4edadb255061e96dc81a9ae8f65bd7f1c79dfabdeb853001aeccacfa69ebf2",
@@ -61,8 +65,8 @@
   },
   "related_records": {
     "companion_is_supplement_to_paper_verified": true,
-    "paper_is_supplemented_by_companion_verified": false,
-    "note": "The software record publishes isSupplementTo. The reciprocal paper relation was absent when checked; this is not a claim that it must remain absent."
+    "paper_is_supplemented_by_companion_verified": true,
+    "note": "The software record publishes isSupplementTo and the paper record publishes the reciprocal isSupplementedBy relation."
   },
   "accepted_ci": {
     "run_id": "48513775702",
@@ -83,7 +87,7 @@
   },
   "boundary": [
     "The paper DOI identifies the deposited PDF; the companion DOI identifies the ZIP and checksum sidecar.",
-    "The source identity is the explicit accepted content commit. No release tag or later HEAD fallback is asserted.",
+    "The annotated release tag resolves to the explicit accepted content commit; no later HEAD fallback is used.",
     "Frozen candidate files, proof sources, local receipts and archive bytes remain unchanged. Their pre-publication metadata records the historical state.",
     "Archive support files are distinct from the earlier accepted proof snapshot; the archived CI receipt does not claim that the later wrapper was in that CI run.",
     "Continuous-ball extensions, local/hybrid constructions and the matching affine-margin lower bound retain their paper-proof scope."

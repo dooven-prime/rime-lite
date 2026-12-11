@@ -10,8 +10,10 @@ separate PDF-free ZIP and its SHA-256 sidecar. Their byte identities and
 the original accepted source commit are recorded in the
 [publication anchor](../../../docs/release-anchors/paper49-v1.0-publication.json).
 
-The proof source is commit
-`d95f414e2a8b2996481e3a1c1ed1f17b324ad938`; no release tag is asserted.
+The annotated content tag
+[`paper49-v1.0`](https://github.com/dooven-prime/rime-lite/tree/paper49-v1.0)
+fixes proof-source commit `d95f414e2a8b2996481e3a1c1ed1f17b324ad938`.
+Reciprocal supplement relations connect the paper and companion records.
 The published ZIP SHA-256 is
 `14f1e79de1d61ad064c82c0080c7c22c84cda22d72221c5d4d83109e3a0d4c4d`.
 Its 132 members include 107 Lean files and a source manifest binding 131

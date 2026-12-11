@@ -41,10 +41,24 @@ def read_url(url):
             time.sleep(5 * (attempt + 1))
 
 
+def verify_tag(anchor):
+    tag = anchor["release_tag"]
+    if tag is None:
+        return
+    require(tag["name"] == "paper49-v1.0", "wrong release tag name")
+    ref = f"refs/tags/{tag['name']}"
+    kind = subprocess.check_output(["git", "cat-file", "-t", ref], cwd=ROOT, text=True).strip()
+    require(kind == "tag", "release tag must be annotated")
+    object_sha = subprocess.check_output(["git", "rev-parse", "--verify", ref], cwd=ROOT, text=True).strip()
+    require(object_sha == tag["tag_object_sha"], "release tag object differs")
+    commit = subprocess.check_output(["git", "rev-parse", "--verify", f"{ref}^{{commit}}"], cwd=ROOT, text=True).strip()
+    require(commit == tag["commit"] == anchor["content_commit"], "release tag source differs")
+
+
 def verify_source(anchor):
     require(anchor["schema"] == "rime.paired-paper-lean-publication-anchor.v1", "wrong publication schema")
-    require(anchor["release_tag"] is None, "this record anchors a content commit, not a tag")
     require(anchor["content_commit"] == "d95f414e2a8b2996481e3a1c1ed1f17b324ad938", "wrong accepted source")
+    verify_tag(anchor)
     declaration = anchor["candidate_manifest"]
     frozen = subprocess.check_output(["git", "show", f"{anchor['content_commit']}:{declaration['path']}"], cwd=ROOT)
     require(sha(frozen) == declaration["sha256"] and (ROOT / declaration["path"]).read_bytes() == frozen,

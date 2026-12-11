@@ -96,13 +96,15 @@ tag and CI receipts remain separate GitHub Actions artifacts. Candidate-state te
 content tag records the pre-publication state and remains unchanged.
 
 Paper XLIX uses a paired paper/code anchor at the explicit accepted commit
-`d95f414e2a8b2996481e3a1c1ed1f17b324ad938`, without asserting a release tag.
+`d95f414e2a8b2996481e3a1c1ed1f17b324ad938`, also fixed by the annotated
+content tag `paper49-v1.0`. Reciprocal supplement relations connect the records.
 The paper DOI deposits only the reader PDF. The companion DOI deposits the
 132-member PDF-free ZIP and its checksum sidecar, including 107 Lean files
 and the original accepted CI evidence. The archive support and frozen proof
 inputs remain distinct. Use
 [`verify_paper49_publication.py`](../../tools/release/verify_paper49_publication.py)
-for this commit-based paired record; the older tag-based schema and
+for this paired record, including the tag object and its source commit;
+the older tag-based schema and
 validation contracts are unchanged.
 
 The Paper XL anchor binds a [post-release fixed-controls audit](../../tools/release/verify_paper40_fixed_controls.py)
