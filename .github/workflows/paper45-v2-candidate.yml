@@ -1,0 +1,99 @@
+name: Paper XLV v2 Candidate
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/paper45-v2-candidate.yml"
+      - "papers/paper45/**"
+      - "experiments/paper45/**"
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/paper45-v2-candidate.yml"
+      - "papers/paper45/**"
+      - "experiments/paper45/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: paper45-v2-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  PAPER45_V2_CANDIDATE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+
+jobs:
+  finite-controls-and-lean:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.13"
+
+      - name: Verify exact v2 source, reader and complete file inventory
+        run: python -O -B experiments/paper45/validation/validate_v2_candidate.py
+
+      - name: Test rejection paths and receipt isolation in optimized mode
+        run: python -O -B -m unittest discover -s experiments/paper45/tests -p 'test_v2*.py' -v
+
+      - name: Recompute the bounded raw-letter graphs and distance controls
+        run: python -O -B experiments/paper45/validation/replay_v2_controls.py
+
+      - name: Independently extract the separate source companion
+        run: python -O -B experiments/paper45/validation/package_v2_companion.py --output "$RUNNER_TEMP/Paper_XLV_v2.0_Companion.zip"
+
+      - name: Install the pinned Lean toolchain
+        uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64 # v1
+        with:
+          lake-package-directory: experiments/paper45/lean
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "false"
+          use-github-cache: "false"
+
+      - name: Fetch only the pinned external Mathlib cache
+        working-directory: experiments/paper45/lean
+        shell: bash
+        env:
+          MATHLIB_CACHE_GET_URL: https://cache.mathlib.org/mathlib4
+        run: |
+          for attempt in 1 2 3; do
+            if lake exe cache get; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              sleep "$((attempt * 15))"
+            fi
+          done
+          exit 1
+
+      - name: Strictly rebuild local proof libraries and all 484 audit targets
+        run: python -O -B experiments/paper45/validation/replay_v2_lean.py --receipt "$RUNNER_TEMP/paper45-v2-lean.run.json"
+
+      - name: Write fresh checkout-bound runner acceptance
+        run: python -O -B experiments/paper45/validation/write_v2_ci_receipt.py --lean-receipt "$RUNNER_TEMP/paper45-v2-lean.run.json" --output "$RUNNER_TEMP/paper45-v2-ci.run.json"
+
+      - name: Retain only evidence produced by this successful runner
+        if: success()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: paper45-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/paper45-v2-lean.run.json
+            ${{ runner.temp }}/paper45-v2-ci.run.json
+            ${{ runner.temp }}/Paper_XLV_v2.0_Companion.zip
+            ${{ runner.temp }}/Paper_XLV_v2.0_Companion.zip.sha256
+            ${{ runner.temp }}/Paper_XLV_v2.0_Companion.extraction.json
+          if-no-files-found: error

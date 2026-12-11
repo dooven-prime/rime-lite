@@ -60,12 +60,14 @@ predecessor.
 | Paper XLII | generated proper-arc registration chains and exact dependent placement fibers | <https://doi.org/10.5281/zenodo.24138941> |
 | Paper XLIII | future-event minimal quotients and constructive distinguishing words for a circular registered-absorption action | <https://doi.org/10.5281/zenodo.24148747> |
 | Paper XLIV | prefix-memory event observers, exact behavioral quotients, and their growth spectrum | <https://doi.org/10.5281/zenodo.24156272> |
-| Paper XLV | history-preserving quadratic normal forms, actual joint log--endpoint realizability, and exact surplus rigidity | <https://doi.org/10.5281/zenodo.24187197> |
+| Paper XLV v2.0 | history-preserving quadratic normal forms, exact rank radii, unique extremal joint objects, and near-extremal rigidity | <https://doi.org/10.5281/zenodo.25091749> |
+| Paper XLV v1.0 (historical) | actual joint log--endpoint realizability, quadratic normal forms, and exact all-right surplus rigidity | <https://doi.org/10.5281/zenodo.24187197> |
 | Paper XLVI | guarded two-ring packet fusion, Bell universality, retention geometry, and sharp endpoint costs | <https://doi.org/10.5281/zenodo.24272180> |
 | Paper XLVII v1.1 | fusion elimination and the exact global total history-cost premium on stacked rings | <https://doi.org/10.5281/zenodo.24667245> |
 | Paper XLVIII | complete-log composition, the minimum summary monoid, exact class count, and sharp distinguishing depth | <https://doi.org/10.5281/zenodo.24826632> |
 | Paper XLIX | static and nonexpansive Euclidean dimension, critical-gap crossover, and affine log-readout margin | <https://doi.org/10.5281/zenodo.25043370> |
 | Paper XLIX Lean companion v1.0 | separate PDF-free code archive, fixed proof inputs and standalone reproduction | [Zenodo DOI](https://doi.org/10.5281/zenodo.25045661) / [publication byte binding](docs/release-anchors/paper49-v1.0-publication.json) |
+| Paper XLV Lean companion v2.0 | unified M4/M5, all-right and exact-radius proof closure, finite controls, and standalone reproduction | [Zenodo DOI](https://doi.org/10.5281/zenodo.25092527) / [published archive navigation](tools/release/paper45_v2/README.md) |
 | Paper XLVII Lean companion v1.1 | versioned Lean proof closure and standalone reproduction package | [Zenodo DOI](https://doi.org/10.5281/zenodo.24667452) / [post-release byte binding](docs/release-anchors/paper47-lean-companion-v1.1.json) |
 | QMSG-2 Lean companion v1.0 | source-frozen finite Heisenberg geodesic-multiplicity proof companion; unnumbered manuscript | [Zenodo DOI](https://doi.org/10.5281/zenodo.24768146) / [source index](experiments/quotient_metric_spectral_geometry/README.md) |
 | QMSG-3 Lean companion v1.0 | source-frozen orbit-moment reconstruction proof companion; Appendix A.2 remains paper-only | [Zenodo DOI](https://doi.org/10.5281/zenodo.24770024) / [source index](experiments/quotient_metric_spectral_geometry/README.md) |
@@ -113,6 +115,10 @@ tagged release closure.
 | inspect optional reproducibility data, observations, open problems, and history | [`ccs/canonical_specification.md`](ccs/canonical_specification.md) |
 
 ## Papers
+
+Paper XLV v2.0 has separate published paper and Lean/software records. The
+[archive navigation](tools/release/paper45_v2/README.md) identifies both and
+the accepted source commit; frozen candidate-state text remains unchanged.
 
 Paper XLIX's paper PDF and code/Lean companion have separate published
 records. The [archive navigation](tools/release/paper49_lean/README.md)
@@ -234,11 +240,13 @@ spectrum. Its [post-release anchor](docs/release-anchors/paper44-v1.0.json)
 binds the numbered reader PDF to the tagged candidate and critical-window
 review; the Lean milestone and bounded controls are Git evidence, not files
 deposited under the paper DOI.
-Paper XLV proves joint realization of complete ordered fusion logs and literal
-endpoints, exact log--endpoint counts, and a sharp all-right normal form. Its
-[post-release anchor](docs/release-anchors/paper45-v1.0.json) binds the numbered
-reader PDF to the immutable content tag. The Lean sources and finite controls
-remain Git evidence, not files deposited under the paper DOI.
+Paper XLV v2.0 retains joint realization of complete ordered fusion logs and
+literal endpoints, exact joint counts and all-right rigidity, and adds exact
+rank radii, unique maximizing joint objects and uniform near-extremal bounds.
+Its [paired publication record](docs/release-anchors/paper45-v2.0-publication.json)
+binds the separately deposited PDF and Lean/software ZIP to the accepted
+content commit. The [v1.0 anchor](docs/release-anchors/paper45-v1.0.json) and
+earlier M4/M5 milestone identities remain unchanged.
 Paper XLVI studies guarded two-ring packet fusion, exact lower-ring retention,
 and literal endpoint costs. Its
 [post-release anchor](docs/release-anchors/paper46-v1.0.json) binds the numbered
@@ -300,7 +308,7 @@ continuous-ball extensions retain their paper-proof scope.
 | XLII | [`Paper XLII.md`](papers/paper42/Paper%20XLII.md) | [`experiments/paper42/`](experiments/paper42/) | actual proper-arc origin cuts, ternary selected chains, dependent placement fibers, and exact enumeration |
 | XLIII | [`Paper XLIII.md`](papers/paper43/Paper%20XLIII.md) | [`experiments/paper43/`](experiments/paper43/) | two observation-dependent minimal right congruences, exact state counts, and actual linear-length distinguishing words |
 | XLIV | [`Paper XLIV.md`](papers/paper44/Paper%20XLIV.md) | [`experiments/paper44/`](experiments/paper44/) | prefix-memory observer quotients, exact counts, asymptotic growth, and the critical window |
-| XLV | [`Paper XLV.md`](papers/paper45/Paper%20XLV.md) | [`experiments/paper45/`](experiments/paper45/) | actual joint log--endpoint realizability, exact dependent counts, quadratic normal forms, and all-right rigidity |
+| XLV v2.0 | [`Paper XLV.md`](papers/paper45/Paper%20XLV.md) | [published archive navigation](tools/release/paper45_v2/README.md) | exact rank radii, unique extremal joint objects, near-extremal rigidity, and history-preserving normal forms |
 | XLVI | [`Paper XLVI.md`](papers/paper46/Paper%20XLVI.md) | [`experiments/paper46/`](experiments/paper46/) | Bell endpoint universality, lower-ring retention criterion, and sharp costs in a guarded two-ring action |
 | XLVII | [`Paper XLVII.md`](papers/paper47/Paper%20XLVII.md) | [`experiments/paper47/`](experiments/paper47/) | exact global total history-cost premium, fusion elimination, strict lower-survivor domination, and signed partition slack |
 | XLVIII | [`Paper XLVIII.md`](papers/paper48/Paper%20XLVIII.md) | [`experiments/paper48/`](experiments/paper48/) | complete-log composition, minimum summary monoid, exact class count, and sharp distinguishing depth |

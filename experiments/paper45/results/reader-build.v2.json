@@ -1,0 +1,20 @@
+{
+  "status": "PASS_LOCAL_READER_V2",
+  "publication_identity": null,
+  "inputs": {
+    "papers/paper45/Paper XLV.md": "99ff0c410581b92f0684e34c6672b648a82a302e86be7fe121fa6d4041799811",
+    "papers/paper45/references-v2.bib": "511b197a8089c13d38279125d0cd64101a0c9ed157b8474137ab40f3f2746f90",
+    "experiments/paper45/reader-profile.v2.json": "712fc0dc6d3d140cc3b9b1c61a23b2788a43435f8f48ae333713a1b478a5b64d",
+    "experiments/paper45/validation/build_v2_reader.py": "79ed0fd1e163a07dd16032abb0dba40ee6433f544cad395b77d2f1162d174bd5",
+    "papers/tex/_build.py": "cf93be2143b2d1af079acad12b4ca41fce7e44e5557026e6a6e9bc90b0b8a835",
+    "papers/tex/_postprocess.py": "cda092d2109511e2d9570c0a45ae93b2548a6a79154523d226d61c060ba4c0cc",
+    "papers/tex/_clean_hrule.py": "dab41021d86aed7003259972e52e48712aa5d1c9b7a1e501e3607d17c9a72444"
+  },
+  "reader_pdf": "papers/paper45/paper45_v2_arxiv.pdf",
+  "reader_pdf_sha256": "66e4ef73a680dfdf90dbf81531d5241049b0098f5be781a694e792e7932c7998",
+  "named_statements": 21,
+  "proof_blocks": 22,
+  "max_overfull_pt": 0,
+  "bibliography_style": "plainurl",
+  "version": "2.0"
+}

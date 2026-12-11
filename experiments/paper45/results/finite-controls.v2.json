@@ -1,0 +1,164 @@
+{
+  "status": "PASS_BOUNDED_JOINT_RADIUS",
+  "cases": [
+    {
+      "n": 3,
+      "joint_objects": 39,
+      "checked_transitions": 78,
+      "radius": 10,
+      "ranks": {
+        "1": {
+          "objects": 18,
+          "radius": 10,
+          "maximizers": 1
+        },
+        "2": {
+          "objects": 18,
+          "radius": 8,
+          "maximizers": 1
+        },
+        "3": {
+          "objects": 3,
+          "radius": 2,
+          "maximizers": 1
+        }
+      },
+      "first_three_layers": [
+        1,
+        2,
+        4
+      ],
+      "endpoint_distance": 5,
+      "endpoint_minimum_words": 1,
+      "minimum_log_quotient_radius": 8,
+      "quotient_maximizers": 2
+    },
+    {
+      "n": 4,
+      "joint_objects": 292,
+      "checked_transitions": 584,
+      "radius": 20,
+      "ranks": {
+        "1": {
+          "objects": 96,
+          "radius": 20,
+          "maximizers": 1
+        },
+        "2": {
+          "objects": 144,
+          "radius": 18,
+          "maximizers": 1
+        },
+        "3": {
+          "objects": 48,
+          "radius": 15,
+          "maximizers": 1
+        },
+        "4": {
+          "objects": 4,
+          "radius": 3,
+          "maximizers": 1
+        }
+      },
+      "first_three_layers": [
+        1,
+        2,
+        4
+      ],
+      "endpoint_distance": 8,
+      "endpoint_minimum_words": 1,
+      "minimum_log_quotient_radius": 18,
+      "quotient_maximizers": 1
+    },
+    {
+      "n": 5,
+      "joint_objects": 2505,
+      "checked_transitions": 5010,
+      "radius": 33,
+      "ranks": {
+        "1": {
+          "objects": 600,
+          "radius": 33,
+          "maximizers": 1
+        },
+        "2": {
+          "objects": 1200,
+          "radius": 31,
+          "maximizers": 1
+        },
+        "3": {
+          "objects": 600,
+          "radius": 28,
+          "maximizers": 1
+        },
+        "4": {
+          "objects": 100,
+          "radius": 24,
+          "maximizers": 1
+        },
+        "5": {
+          "objects": 5,
+          "radius": 4,
+          "maximizers": 1
+        }
+      },
+      "first_three_layers": [
+        1,
+        2,
+        4
+      ],
+      "endpoint_distance": 11,
+      "endpoint_minimum_words": 1,
+      "minimum_log_quotient_radius": 31,
+      "quotient_maximizers": 1
+    },
+    {
+      "n": 6,
+      "joint_objects": 24306,
+      "checked_transitions": 48612,
+      "radius": 49,
+      "ranks": {
+        "1": {
+          "objects": 4320,
+          "radius": 49,
+          "maximizers": 1
+        },
+        "2": {
+          "objects": 10800,
+          "radius": 47,
+          "maximizers": 1
+        },
+        "3": {
+          "objects": 7200,
+          "radius": 44,
+          "maximizers": 1
+        },
+        "4": {
+          "objects": 1800,
+          "radius": 40,
+          "maximizers": 1
+        },
+        "5": {
+          "objects": 180,
+          "radius": 35,
+          "maximizers": 1
+        },
+        "6": {
+          "objects": 6,
+          "radius": 5,
+          "maximizers": 1
+        }
+      },
+      "first_three_layers": [
+        1,
+        2,
+        4
+      ],
+      "endpoint_distance": 14,
+      "endpoint_minimum_words": 1,
+      "minimum_log_quotient_radius": 47,
+      "quotient_maximizers": 1
+    }
+  ],
+  "scope": "raw p,d BFS; independent atom update; finite checks, not an all-parameter proof"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "rime.paper45.claim-map.v2",
+  "paper_version": "2.0",
+  "claims": [
+    {"claim": "Theorem 4.1", "evidence": "lean", "declarations": ["FusionLogSchedule.abstract_schedule_endpoint_iff", "FusionLogSchedule.abstract_schedule_bounded_realization"], "scope": "arbitrary legal named-packet start; complete ordered log and literal endpoint"},
+    {"claim": "Corollary 4.3", "evidence": "lean", "declarations": ["FusionLogInterpretation.arbitrary_initial_log_endpoint_representative"], "scope": "same actual log and endpoint, with B(n,t,s) budget"},
+    {"claim": "Theorem 5.2", "evidence": "lean", "declarations": ["FusionLogEnumeration.rawJointEquivSigma", "FusionLogEnumeration.rawJointEquivSigma_data", "FusionLogEnumeration.card_rawJoint"], "scope": "dependent actual-joint equivalence and exact count"},
+    {"claim": "Proposition 5.3", "evidence": "lean", "declarations": ["FusionLogEnumeration.card_rawActualLogFiber_of_reachable"], "scope": "literal endpoint fibres, with rank-one boundary"},
+    {"claim": "Theorem 6.4", "evidence": "lean", "declarations": ["FusionLogAllR.RealizesAllR.word_length_lower_bound", "FusionLogAllR.allRCanonicalWord_is_shortest", "FusionLogAllR.RealizesAllR.word_length_surplus_identity"], "scope": "specified all-right complete log and literal endpoint, n >= 3"},
+    {"claim": "Corollary 6.5 and Appendix A", "evidence": "lean", "declarations": ["FusionLogAllR.allRStage_word_unique_of_active", "FusionLogAllR.allRRemainingWord_unique", "FusionLogAllR.allR_existsUnique_minimum_word"], "scope": "uniqueness of the literal chronological word"},
+    {"claim": "Theorem 7.1", "evidence": "lean", "declarations": ["FusionLogEn.En_eq", "FusionLogEn.endpoint_existsUnique_minimum_word"], "scope": "full-carrier endpoint at n-1, from the singleton seed"},
+    {"claim": "Corollary 7.2", "evidence": "lean", "declarations": ["FusionLogEn.far_existsUnique_minimum_word"], "scope": "shifted all-right joint object; ratio is elementary arithmetic"},
+    {"claim": "Theorem 8.1", "evidence": "lean", "declarations": ["FusionLogEn.joint_representative_le_rank_bound", "FusionLogEn.joint_rank_radius_exact", "FusionLogEn.joint_rank_layer_unique_attainer", "FusionLogEn.joint_radius_exact", "FusionLogEn.joint_radius_unique_attainer"], "scope": "singleton-start rank radii and unique maximizing objects, not word uniqueness at every intermediate rank"},
+    {"claim": "Equation (9.2)", "evidence": "lean", "declarations": ["FusionLogEn.rank_triangular_bound_of_joint_deficit"], "scope": "rank restriction in the near-radius window"},
+    {"claim": "Equations (9.3)-(9.4)", "evidence": "lean", "declarations": ["FusionLogEn.near_extremal_canonical_encoding_witness", "FusionLogEn.layoutChain_stage_saturated_of_slack_le"], "scope": "one shared chronological witness and bounded defect prefix"},
+    {"claim": "Equations (9.5)-(9.6)", "evidence": "lean", "declarations": ["FusionLogEn.carrier_chain_exact_distance"], "scope": "exact carrier-chain distance; phase-pair counting consequences are paper arithmetic"},
+    {"claim": "Equation (9.7)", "evidence": "lean", "declarations": ["FusionLogEn.joint_R_sub_one_layer_ncard", "FusionLogEn.joint_R_sub_two_layer_ncard"], "scope": "exact distance layers at deficits one and two; deficit zero follows from the unique radius attainer"},
+    {"claim": "Equations (9.8)-(9.10)", "evidence": "lean", "declarations": ["FusionLogEn.canonical_word_eq_of_deficitCode_eq", "FusionLogEn.near_extremal_rank_ncard_bound"], "scope": "injective deficit encoding and rank-wise weak-composition bound"},
+    {"claim": "Equations (9.11)-(9.13)", "evidence": "lean", "declarations": ["FusionLogEn.near_extremal_rank_ncard_weighted_pow_bound", "FusionLogEn.near_extremal_joint_ncard_geometric_bound"], "scope": "weighted integer estimate and finite geometric sum"},
+    {"claim": "Corollary 10.1", "evidence": "paper-consequence", "declarations": [], "scope": "projection of a realized complete log; no separate Lean theorem is claimed"},
+    {"claim": "Corollary 10.2", "evidence": "paper-consequence", "declarations": [], "scope": "combines XLVIII v1.0 Theorem 3.2 with the exact XLV distances; no dedicated Lean theorem is claimed"}
+  ]
+}

@@ -1,0 +1,4 @@
+# Version 2 imports retain the exact source bytes, including historical CRLF.
+lean/*.lean -text whitespace=cr-at-eol
+lean/**/*.lean -text whitespace=cr-at-eol
+archive/LICENSE text eol=lf

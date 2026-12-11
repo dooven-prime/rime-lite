@@ -1,0 +1,38 @@
+{
+  "schema": "rime.paper45.control-provenance.v2",
+  "source_tag": "paper45-v1.0",
+  "source_commit": "4d9aaa31a9062c627d7655e3f2085215fe0a3434",
+  "byte_identical": true,
+  "files": [
+    {
+      "path": "experiments/paper45/controls/core.py",
+      "source_path": "experiments/fusion_log_compression/controls/core.py",
+      "source_sha256": "4a8cf76855ff979562bb75cdf688ec4ff9a8c7b35393f0f5f1b888f1563ab39f",
+      "sha256": "4a8cf76855ff979562bb75cdf688ec4ff9a8c7b35393f0f5f1b888f1563ab39f"
+    },
+    {
+      "path": "experiments/paper45/controls/fusion_log_arbitrary_start_control.py",
+      "source_path": "experiments/fusion_log_compression/controls/fusion_log_arbitrary_start_control.py",
+      "source_sha256": "dce332ea8efded11db25ffc0819334fcfcd130dbd7e6477b0f8f49cb73d27e25",
+      "sha256": "dce332ea8efded11db25ffc0819334fcfcd130dbd7e6477b0f8f49cb73d27e25"
+    },
+    {
+      "path": "experiments/paper45/controls/audit_math.py",
+      "source_path": "experiments/fusion_log_compression/controls/audit_math.py",
+      "source_sha256": "e086893f12021141f63d66ecac1025b038f4e56772645e9d9c0a959b5b7eae1d",
+      "sha256": "e086893f12021141f63d66ecac1025b038f4e56772645e9d9c0a959b5b7eae1d"
+    },
+    {
+      "path": "experiments/paper45/results/arbitrary-start.v1.json",
+      "source_path": "experiments/fusion_log_compression/controls/results/arbitrary-start.c2.json",
+      "source_sha256": "fb95827060753898bfb2a89c65dfb6a78a86c1d1db6018f409af0de3a5da41fa",
+      "sha256": "fb95827060753898bfb2a89c65dfb6a78a86c1d1db6018f409af0de3a5da41fa"
+    },
+    {
+      "path": "experiments/paper45/results/mathematical-controls.v1.json",
+      "source_path": "experiments/fusion_log_compression/controls/results/mathematical-controls.c2.json",
+      "source_sha256": "38aa008a2bed54d819075d07d91129fa5363d3ec87548e4f16886c0db6dfb7ca",
+      "sha256": "38aa008a2bed54d819075d07d91129fa5363d3ec87548e4f16886c0db6dfb7ca"
+    }
+  ]
+}
