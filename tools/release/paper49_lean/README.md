@@ -31,6 +31,44 @@ code-point bounds and affine upper bound are formalized; continuous-ball
 extensions, local/hybrid constructions and the matching affine-margin lower
 bound retain their paper-proof scope.
 
+## Reproduction
+
+The frozen package README's low-level Lean command omits `--receipt`.
+Without that option, `replay_lean.py` deletes and rewrites the retained
+`experiments/paper49/results/lean-replay.v1.json`, invalidating the frozen
+inventory even when the proof replay succeeds. Use the commands below;
+the historical README, manifest and published ZIP remain unchanged.
+
+### Git Checkout
+
+Run from the repository root with the pinned Lean toolchain and dependencies:
+
+```sh
+python -m pip install -r experiments/paper49/requirements-tests.txt
+python -O -B experiments/paper49/validation/replay_controls.py
+python -O -B experiments/paper49/validation/replay_lean.py --lake lake --receipt output/paper49-lean-replay.run.json
+python -O -B experiments/paper49/validation/validate_candidate.py
+python -B -m pytest -q -p no:cacheprovider experiments/paper49/tests
+```
+
+The fresh receipt belongs under `output/`, outside the frozen evidence
+inventory. Always pass `--receipt` when invoking the low-level Lean replay.
+
+### Standalone Lean Archive
+
+From the extracted published ZIP's root, use its top-level wrapper:
+
+```sh
+python -O -B replay.py --verify-inputs-only
+python -O -B replay.py --lake lake
+```
+
+The wrapper already passes a separate `--receipt` path and writes fresh
+receipts under `replay-output/`; it does not replace the retained evidence.
+Follow the archive README for dependency setup or matching-cache reuse.
+
+## Publication Verification
+
 From the repository root:
 
 ```sh
