@@ -77,6 +77,8 @@ Paper XLIX's [fixed candidate package](paper49/README.md) retains its
 pre-publication status text. The downstream navigation identifies the
 separate published PDF and code/Lean ZIP without changing those frozen
 inputs or substituting the combined integration ZIP for the code deposit.
+Use the [current reproduction commands](../tools/release/paper49_lean/README.md#reproduction),
+which keep fresh Lean receipts outside the frozen evidence inventory.
 
 Paper XLVIII's tagged package retains its accurate pre-publication candidate
 status. Publication is recorded by the downstream anchor, without changing
