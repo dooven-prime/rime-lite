@@ -55,7 +55,7 @@ Primary implementation checks:
 - `rime/cubie.py`
 - `rime/cubieoperator.py`
 
-## 2. Registered Six-Layer Census
+## 2. Exact Six-Layer Census (Paper I v3.0)
 
 For the standard generator family,
 
@@ -63,8 +63,8 @@ For the standard generator family,
 A_18 = (1/18) sum_{s in S} rho(s).
 ```
 
-The complex128 block computation registers six numerical eigenvalue layers
-against
+Paper I v3.0 proves the six eigenvalue layers and their multiplicities for
+this declared representation:
 
 ```text
 lambda = 1 - k/9,  k in {0, 1, 2, 3, 4, 6}.
@@ -76,8 +76,8 @@ The per-block census is:
 |-------|----------:|-----------------------|--------------------------------------|--------|
 | `cp` | 64 | `{0,4,6}` | `(8,24,32)` | analytic combinatorial reduction |
 | `ep` | 144 | `{0,2,3,4}` | `(12,36,24,72)` | analytic combinatorial reduction |
-| `co` | 8 | `{3,4,6}` | `(2,3,3)` | symmetry-guided computation; accidental degeneracy remains computational |
-| `eo` | 12 | `{1,2,4}` | `(2,3,7)` | numerical-representation observation |
+| `co` | 8 | `{3,4,6}` | `(2,3,3)` | exact doubled eigenbasis and inverse certificate |
+| `eo` | 12 | `{1,2,4}` | `(2,3,7)` | exact integer eigenbasis and inverse certificate |
 
 Combining the four blocks gives:
 
@@ -90,16 +90,23 @@ Combining the four blocks gives:
 | `V_5/9` | 106 | `cp(24) + ep(72) + co(3) + eo(7)` |
 | `V_1/3` | 35 | `cp(32) + co(3)` |
 
-The dimensions sum to 228. The value `k=5` is absent from every registered
-block spectrum. The `cp` and `ep` exclusions have exact combinatorial
-reductions; the `co` and `eo` exclusions retain their stated computational
-status.
+The dimensions sum to 228. The value `k=5` is absent from every block
+spectrum. The `cp` and `ep` exclusions have exact combinatorial reductions;
+the `co` and `eo` exclusions follow from the exact certified spectra.
 
-The displayed rational values are registered numerical matches. Paper I does
-not prove canonical Rubik rationality from partition integrality: the tested
-face partition fails the required integer compression-trace hypothesis.
+The exact canonical census does not prove rationality from partition
+integrality: the tested face partition fails that stronger compression-trace
+hypothesis. An EO eigenvector also yields the one-sided full-group bound
+`lambda_2 >= 8/9`, with eigenvalues ordered by value; a matching upper bound
+is not supplied. Numerical projector residuals and the broken-face field
+recognition retain their separate numerical status.
 
-Primary certificates:
+The owning source is Paper I v3.0 at `paper1-v3.0`; its
+[formalization map](../experiments/paper1/FORMALIZATION_MAP.v3.md) and
+[published archive navigation](../tools/release/paper1_v3/README.md) identify
+the exact declarations and version. Earlier consuming papers retain their
+own versioned inputs. The following inherited scripts remain numerical
+controls, not the source of the new exact proof status:
 
 - `experiments/paper1/validation/spectral_ladder.py`
 - `experiments/paper1/validation/k_absence.py`
