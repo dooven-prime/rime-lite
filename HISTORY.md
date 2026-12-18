@@ -9,6 +9,21 @@ The canonical publication list is the root
 their declared artifacts remain the authority for mathematical and
 computational claims.
 
+## 2026-12-18: Paper I Version 3.0
+
+Paper I v3.0 publishes the exact canonical four-block spectrum and
+multiplicities, the explicit generator-table bridge, and the one-sided
+full-group lower bound `lambda_2 >= 8/9`. The conditional arithmetic
+criteria retain their paper proofs; numerical residuals and broken-face
+field recognition remain numerical.
+
+The paper and Lean companion are separate published records, connected by
+reciprocal supplement relations. The annotated content tag `paper1-v3.0`
+fixes accepted commit `e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13`.
+The [publication anchor](docs/release-anchors/paper1-v3.0-publication.json)
+records deposited-file byte identity. Frozen candidate records and earlier
+paper versions remain unchanged; consuming papers keep their own inputs.
+
 ## 2026-11-12: Papers XLI-XLIII Numbered Editions
 
 The historical unnumbered HAL submissions were retained unchanged. Papers

@@ -7,6 +7,7 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 
 | Paper release | Anchor |
 |---|---|
+| Paper I v3.0 and separate Lean companion | [paper1-v3.0-publication.json](paper1-v3.0-publication.json) |
 | Paper XVI v1.0 | [paper16-v1.0.json](paper16-v1.0.json) |
 | Paper XVII v1.0 | [paper17-v1.0.json](paper17-v1.0.json) |
 | Paper XVIII v1.0 | [paper18-v1.0.json](paper18-v1.0.json) |
@@ -37,6 +38,16 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 | Paper XLVIII v1.0 | [paper48-v1.0.json](paper48-v1.0.json) |
 | Paper XLIX v1.0 and separate Lean companion | [paper49-v1.0-publication.json](paper49-v1.0-publication.json) |
 | Paper XLVII Lean companion v1.1 | [paper47-lean-companion-v1.1.json](paper47-lean-companion-v1.1.json) |
+
+Paper I v3.0's paired anchor binds the reader PDF, 37-member Lean source
+ZIP and checksum sidecar to the annotated content tag `paper1-v3.0` at
+`e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13`. Both records publish reciprocal
+supplement relations. The ZIP has 17 Lean files and 36 manifest-bound inputs;
+hosted runner receipts remain separate GitHub Actions evidence. Frozen
+import and candidate status text remains unchanged. Use the downstream
+[publication verifier](../../tools/release/paper1_v3/publication.py) and
+[archive navigation](../../tools/release/paper1_v3/README.md); later consumers
+retain their own versioned proof ownership and inputs.
 
 Paper XLI's anchor binds its tagged candidate manifest and local replay
 receipt to the single reader PDF deposited at Zenodo. The historical HAL

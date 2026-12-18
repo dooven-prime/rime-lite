@@ -17,7 +17,8 @@ predecessor.
 
 | Component | Topic | DOI / source |
 |-----------|-------|--------------|
-| Paper I | block spectral structure and a conditional rationality criterion | <https://doi.org/10.5281/zenodo.21571403> |
+| Paper I v3.0 | exact canonical spectrum, a one-sided full-walk eigenvalue bound, and conditional arithmetic criteria | <https://doi.org/10.5281/zenodo.25369020> |
+| Paper I v2.0 (historical) | earlier block spectral structure and conditional rationality criterion | <https://doi.org/10.5281/zenodo.21571403> |
 | Paper II | sector non-invariance, direct support, and transport channels | <https://doi.org/10.5281/zenodo.21581072> |
 | Paper III | support-graph reachability and matrix-composition obstructions | <https://doi.org/10.5281/zenodo.21583070> |
 | Paper IV | collision geometry of joint spectra | <https://doi.org/10.5281/zenodo.21972335> |
@@ -66,6 +67,7 @@ predecessor.
 | Paper XLVII v1.1 | fusion elimination and the exact global total history-cost premium on stacked rings | <https://doi.org/10.5281/zenodo.24667245> |
 | Paper XLVIII | complete-log composition, the minimum summary monoid, exact class count, and sharp distinguishing depth | <https://doi.org/10.5281/zenodo.24826632> |
 | Paper XLIX | static and nonexpansive Euclidean dimension, critical-gap crossover, and affine log-readout margin | <https://doi.org/10.5281/zenodo.25043370> |
+| Paper I Lean companion v3.0 | exact block certificates, generator-table bridge and one-sided full-walk bound | [Zenodo DOI](https://doi.org/10.5281/zenodo.25369364) / [published archive navigation](tools/release/paper1_v3/README.md) |
 | Paper XLIX Lean companion v1.0 | separate PDF-free code archive, fixed proof inputs and standalone reproduction | [Zenodo DOI](https://doi.org/10.5281/zenodo.25045661) / [publication byte binding](docs/release-anchors/paper49-v1.0-publication.json) |
 | Paper XLV Lean companion v2.0 | unified M4/M5, all-right and exact-radius proof closure, finite controls, and standalone reproduction | [Zenodo DOI](https://doi.org/10.5281/zenodo.25092527) / [published archive navigation](tools/release/paper45_v2/README.md) |
 | Paper XLVII Lean companion v1.1 | versioned Lean proof closure and standalone reproduction package | [Zenodo DOI](https://doi.org/10.5281/zenodo.24667452) / [post-release byte binding](docs/release-anchors/paper47-lean-companion-v1.1.json) |
@@ -115,6 +117,12 @@ tagged release closure.
 | inspect optional reproducibility data, observations, open problems, and history | [`ccs/canonical_specification.md`](ccs/canonical_specification.md) |
 
 ## Papers
+
+Paper I v3.0 has separate published paper and Lean/software records, fixed
+by the annotated content tag `paper1-v3.0`. The
+[archive navigation](tools/release/paper1_v3/README.md) identifies the exact
+deposits and source. Candidate-state text at the content tag remains
+historical; the downstream anchor records publication without rewriting it.
 
 Paper XLV v2.0 has separate published paper and Lean/software records. The
 [archive navigation](tools/release/paper45_v2/README.md) identifies both and

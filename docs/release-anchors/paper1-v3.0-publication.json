@@ -1,0 +1,102 @@
+{
+  "schema": "rime.paired-paper-lean-publication-anchor.v1",
+  "paper_id": "PAPER1",
+  "release_version": "3.0",
+  "status": "PUBLISHED_DEPOSIT_BYTES_VERIFIED",
+  "checked_on": "2026-12-18",
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "content_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+  "release_tag": {
+    "name": "paper1-v3.0",
+    "tag_object_sha": "4d61171905853cbab5bc752377af19807261d2e3",
+    "commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13"
+  },
+  "candidate_manifest": {
+    "path": "experiments/paper1/candidate-manifest.v3.json",
+    "sha256": "c5eeaec489bca1949afe6b1ef011a1bc8b70e7d37749976b6dc81fe0c573e182",
+    "bound_files": 72,
+    "historical_status": "REVIEW_CANDIDATE_NOT_PUBLISHED"
+  },
+  "paper": {
+    "doi": "10.5281/zenodo.25369020",
+    "concept_doi": "10.5281/zenodo.21571401",
+    "record_id": "25369020",
+    "record_url": "https://zenodo.org/records/25369020",
+    "publication_date": "2026-12-18",
+    "version": "3.0",
+    "resource_type": "publication-preprint",
+    "license": "cc-by-4.0",
+    "deposited_files": [
+      {
+        "filename": "paper1_v3_arxiv.pdf",
+        "source_path": "papers/paper1/paper1_v3_arxiv.pdf",
+        "bytes": 402300,
+        "sha256": "bed00314b25f8ea1581696b5015654fd37991e8301f9774ca95a56d0fbd20b0a",
+        "zenodo_checksum": "md5:46add6e22a7f4b303e69536dfeffba35"
+      }
+    ]
+  },
+  "companion": {
+    "doi": "10.5281/zenodo.25369364",
+    "concept_doi": "10.5281/zenodo.25369363",
+    "record_id": "25369364",
+    "record_url": "https://zenodo.org/records/25369364",
+    "publication_date": "2026-12-18",
+    "version": "3.0",
+    "resource_type": "software",
+    "license": "mit-license",
+    "deposited_files": [
+      {
+        "filename": "Paper_I_v3.0_Lean_Companion.zip",
+        "bytes": 86044,
+        "sha256": "8554d4c3bb1065ba077409978c4f576f1ec23960cafc5eb6e99c599a3523ee82",
+        "zenodo_checksum": "md5:2071d69f57ed2aa6e79289d467f62b90"
+      },
+      {
+        "filename": "Paper_I_v3.0_Lean_Companion.zip.sha256",
+        "bytes": 98,
+        "sha256": "7051383b242d10d1e6895c83eb851c2fb7b7598e4d63ea88d9f077806fe86a19",
+        "zenodo_checksum": "md5:56d24da11612d0454f4788ad511cb30e"
+      }
+    ],
+    "source_manifest_path": "experiments/paper1/companion-manifest.v3.json",
+    "source_manifest_sha256": "479ff33ae3c21e6168fb77c9d577aff43be811c6a81d85a6f245c40c297dc256",
+    "archive_members": 37,
+    "bound_files": 36,
+    "lean_source_files": 17,
+    "paper_pdf_bundled": false,
+    "formalization_entrypoint": "experiments/paper1/FORMALIZATION_MAP.v3.md"
+  },
+  "related_records": {
+    "companion_is_supplement_to_paper_verified": true,
+    "paper_is_supplemented_by_companion_verified": true,
+    "companion_is_derived_from_content_commit_verified": true
+  },
+  "accepted_ci": {
+    "run_id": "50231044066",
+    "attempt": 1,
+    "source_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+    "url": "https://github.com/dooven-prime/rime-lite/actions/runs/50231044066",
+    "status": "PASS_GITHUB_PAPER1_V3_REPLAY",
+    "audited_declarations": 48,
+    "warning_count": 0,
+    "rejection_tests": 25,
+    "numerical_controls": 6,
+    "receipt_sha256": "dcd56c5740fa1aa1aa9295aa1189a36da56d2b09761368b2da7879dd3fe4919d",
+    "fresh_lean_receipt_sha256": "b121839a844692a58055f9f120da0a7f9e6ef2b123cd72cf8fd679a3156db727",
+    "fresh_numerical_receipt_sha256": "fa13585711eade432d5c3d8ba021a230fcf6f98be2c4fa8195ed28d9bb036f00",
+    "receipt_archived_in_companion_zip": false,
+    "ci_archive_matches_deposited_zip": true,
+    "independent_extraction_rebuilt": true,
+    "external_dependency_cache_reused": true,
+    "network_cold_mathlib_rebuild_claimed": false
+  },
+  "boundary": [
+    "The paper DOI identifies only the deposited PDF; the software DOI identifies the separate source ZIP and checksum sidecar.",
+    "The annotated release tag resolves to the accepted content commit; this downstream anchor is not part of that tag.",
+    "Frozen proof sources, candidate and import manifests, retained receipts, PDF and ZIP bytes remain unchanged. Their pre-publication status is historical.",
+    "Hosted runner receipts remain separate GitHub Actions evidence and are not represented as archived ZIP members.",
+    "Exact represented spectra and the one-sided full-group bound are distinct from the conditional arithmetic criteria and retained numerical observations.",
+    "Earlier paper versions and consuming papers retain their own versioned definitions, evidence and claims."
+  ]
+}
