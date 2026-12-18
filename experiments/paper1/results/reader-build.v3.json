@@ -1,0 +1,28 @@
+{
+  "status": "PASS_LOCAL_PAPER1_V3_READER_BUILD",
+  "publication_identity": null,
+  "version": "3.0",
+  "inputs": {
+    "papers/paper1/Paper I.md": "6266c63c9067157c6e9d3a6119ecb894889a6a09e67c3029a885c934142b2eb4",
+    "papers/paper1/references-v3.bib": "102f843a0aa8a463f019edb298560ea0434789f38082056912f3710c4e68dea0",
+    "experiments/paper1/reader-profile.v3.json": "69464d32dde27edd81385b35f87b497f47ae3aede57c66c288a3c3fff3caf870",
+    "experiments/paper1/validation/build_v3_reader.py": "c2368f5fe63685bf3146476adb6f01f39efb92b55e04a42f0e9f216979d4fe3c",
+    "papers/tex/_build.py": "cf93be2143b2d1af079acad12b4ca41fce7e44e5557026e6a6e9bc90b0b8a835",
+    "papers/tex/_postprocess.py": "cda092d2109511e2d9570c0a45ae93b2548a6a79154523d226d61c060ba4c0cc",
+    "papers/tex/_clean_hrule.py": "dab41021d86aed7003259972e52e48712aa5d1c9b7a1e501e3607d17c9a72444",
+    "figures/paper1/render.py": "3413d4194a374b8953111a3866a14d5d1663efc59087b6a8f8af458bdfa7735a",
+    "figures/style.py": "aba77ffa75b832a8222c97e9d0295c7439d952699faf594b6f88a73c63930cc0",
+    "experiments/paper1/results/figure_data.json": "e2732e7dd0b1a1b5dc0645eae8e3194f65ea72d87a40063d273fe59e12f49b40",
+    "figures/paper1/fig1_spectral_collapse_v3.pdf": "f2c6af574ad26913995d49e064c8e1562adcf56ce6d332e25717e39d2aa945c4",
+    "figures/paper1/fig3_phase_cancellation.png": "0c966ab32e93c348126709073eea5edcfd02b6e3a4864d30cfd7260b35474c71",
+    "figures/paper1/fig4_symmetry_breaking.png": "f5846bd07d9c27358ec88aea11b630c7e4a55043925ac19270f031eaef71eb70"
+  },
+  "reader_pdf": "papers/paper1/paper1_v3_arxiv.pdf",
+  "reader_pdf_sha256": "bed00314b25f8ea1581696b5015654fd37991e8301f9774ca95a56d0fbd20b0a",
+  "named_statements": 11,
+  "proof_blocks": 12,
+  "figure_count": 3,
+  "max_overfull_pt": 0,
+  "bibliography_entries": 12,
+  "bibliography_style": "plainurl"
+}
