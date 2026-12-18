@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import hashlib
+import argparse
 from pathlib import Path
 import sys
 
@@ -45,7 +46,7 @@ def _load() -> dict:
     return data
 
 
-def spectral_census(data: dict) -> None:
+def spectral_census(data: dict, *, exact_v3: bool = False) -> None:
     layers = sorted(data["canonical_layers"], key=lambda row: row["lambda"])
     x = np.array([row["lambda"] for row in layers])
     width = 0.055
@@ -72,7 +73,8 @@ def spectral_census(data: dict) -> None:
 
     missing = 4 / 9
     ax.axvline(missing, color="#999999", linestyle="--", linewidth=1.2)
-    ax.text(missing, 120, "registered k=5 vacancy", ha="center", color="#777777", fontsize=9)
+    vacancy = "exact absence of k=5" if exact_v3 else "registered k=5 vacancy"
+    ax.text(missing, 120, vacancy, ha="center", color="#777777", fontsize=9)
     ax.annotate(
         "all four blocks contribute",
         xy=(5 / 9, 106),
@@ -87,13 +89,14 @@ def spectral_census(data: dict) -> None:
     ax.set_xticks(ticks, labels)
     ax.set_xlim(0.28, 1.04)
     ax.set_ylim(-13, 132)
-    ax.set_xlabel("registered eigenvalue label")
+    ax.set_xlabel("eigenvalue" if exact_v3 else "registered eigenvalue label")
     ax.set_ylabel("multiplicity")
     ax.set_title("Canonical blockwise spectral census", fontsize=17, fontweight="bold", pad=12)
     ax.text(
         0.5,
         1.01,
-        "six numerical clusters registered against the displayed values",
+        ("Six exact eigenvalue layers with certified multiplicities" if exact_v3 else
+         "six numerical clusters registered against the displayed values"),
         transform=ax.transAxes,
         ha="center",
         color="#666666",
@@ -102,7 +105,8 @@ def spectral_census(data: dict) -> None:
     ax.legend(frameon=False, ncol=4, loc="upper right")
     ax.spines[["top", "right"]].set_visible(False)
     ax.grid(axis="y", color="#eeeeee", linewidth=0.7)
-    save_figure(fig, OUT, "fig1_spectral_collapse")
+    stem = "fig1_spectral_collapse_v3" if exact_v3 else "fig1_spectral_collapse"
+    save_figure(fig, OUT, stem)
 
 
 def phase_identity() -> None:
@@ -197,7 +201,15 @@ def broken_face_contrast(data: dict) -> None:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--exact-census-v3", action="store_true",
+                        help="render only the v3 census with exact-status labels")
+    args = parser.parse_args()
     data = _load()
+    if args.exact_census_v3:
+        spectral_census(data, exact_v3=True)
+        print(f"Rendered exact v3 census from unchanged {DATA.relative_to(ROOT)}")
+        return
     spectral_census(data)
     phase_identity()
     broken_face_contrast(data)

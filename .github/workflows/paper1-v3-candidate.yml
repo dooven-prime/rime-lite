@@ -1,0 +1,106 @@
+name: Paper I v3 Candidate
+
+on:
+  pull_request:
+    paths:
+      - ".github/.gitattributes"
+      - ".github/workflows/paper1-v3-candidate.yml"
+      - "papers/paper1/**"
+      - "experiments/paper1/**"
+      - "figures/paper1/**"
+  push:
+    branches: [master]
+    paths:
+      - ".github/.gitattributes"
+      - ".github/workflows/paper1-v3-candidate.yml"
+      - "papers/paper1/**"
+      - "experiments/paper1/**"
+      - "figures/paper1/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: paper1-v3-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  PAPER1_V3_CANDIDATE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+
+jobs:
+  certificates-and-reader:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.13"
+
+      - name: Verify the complete candidate, reader and historical bindings
+        run: python -O -B experiments/paper1/validation/release_v3.py verify
+
+      - name: Test rejection paths and runtime evidence isolation
+        run: python -O -B -m unittest discover -s experiments/paper1/tests -p 'test_v3*.py' -v
+
+      - name: Install the pinned numerical-control dependencies
+        run: python -m pip install -r experiments/paper1/requirements-ci.v3.txt
+
+      - name: Recompute six historical numerical controls with assertions enabled
+        run: python -O -B experiments/paper1/validation/replay_v3_numerics.py
+
+      - name: Install the pinned Lean toolchain
+        uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64 # v1
+        with:
+          lake-package-directory: experiments/paper1/lean
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "false"
+          use-github-cache: "false"
+
+      - name: Fetch the pinned external Mathlib cache with bounded retries
+        working-directory: experiments/paper1/lean
+        shell: bash
+        env:
+          MATHLIB_CACHE_GET_URL: https://cache.mathlib.org/mathlib4
+        run: |
+          for attempt in 1 2 3; do
+            if lake exe cache get; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              sleep "$((attempt * 15))"
+            fi
+          done
+          exit 1
+
+      - name: Independently extract, strictly build and audit the separate Lean ZIP
+        run: >-
+          python -O -B experiments/paper1/validation/release_v3.py package
+          --lake lake --dependency-cache "$GITHUB_WORKSPACE/experiments/paper1/lean/.lake/packages"
+
+      - name: Write fresh checkout-bound acceptance
+        run: python -O -B experiments/paper1/validation/release_v3.py ci-receipt
+
+      - name: Retain only evidence produced by this successful runner
+        if: success()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: paper1-v3-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            output/paper1-v3/ci-acceptance.run.json
+            output/paper1-v3/numerical-replay.run.json
+            output/releases/Paper_I_v3.0_Lean_Companion.zip
+            output/releases/Paper_I_v3.0_Lean_Companion.zip.sha256
+            output/releases/Paper_I_v3.0_Lean_Companion.extraction.json
+            output/releases/Paper_I_v3.0_Lean_Companion.lean.run.json
+          if-no-files-found: error

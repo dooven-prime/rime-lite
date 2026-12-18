@@ -1,0 +1,52 @@
+import RubikSpectralCert
+
+/-! Axiom audit: every headline theorem depends only on propext, Classical.choice, Quot.sound. -/
+
+#print axioms RubikSpectralCert.move_eq_repo
+#print axioms RubikSpectralCert.exists_eoA_eigenvector_8_9
+#print axioms RubikSpectralCert.cubieWalkGenerators_card
+#print axioms RubikSpectralCert.cubieWalkGenerators_closure
+#print axioms RubikSpectralCert.cubieWalkGenerators_inv_mem
+#print axioms RubikSpectralCert.cubieEORepresentation_generator
+#print axioms RubikSpectralCert.cubieEORepresentation_average
+#print axioms RubikSpectralCert.cubieRightWalk_has_eigenfunction_eight_ninths
+#print axioms RubikSpectralCert.cubieRightWalk_secondEigenvalue_ge_eight_ninths
+#print axioms RubikSpectralCert.le_rightRegularWalk_secondEigenvalue
+#print axioms RubikSpectralCert.cpSum_eq_repo
+#print axioms RubikSpectralCert.epSum_eq_repo
+#print axioms RubikSpectralCert.eoSum_eq_repo
+#print axioms RubikSpectralCert.coSum2_eq_repo
+#print axioms RubikSpectralCert.ω_eq_exp
+#print axioms RubikSpectralCert.cpA_spectrum
+#print axioms RubikSpectralCert.cpA_charpoly
+#print axioms RubikSpectralCert.cpA_annihilator
+#print axioms RubikSpectralCert.cpQH_comm
+#print axioms RubikSpectralCert.cp_joint_spectrum
+#print axioms RubikSpectralCert.epA_spectrum
+#print axioms RubikSpectralCert.epA_charpoly
+#print axioms RubikSpectralCert.epA_annihilator
+#print axioms RubikSpectralCert.epQH_comm
+#print axioms RubikSpectralCert.ep_joint_spectrum
+#print axioms RubikSpectralCert.eoA_spectrum
+#print axioms RubikSpectralCert.eoA_charpoly
+#print axioms RubikSpectralCert.eoA_annihilator
+#print axioms RubikSpectralCert.eoQH_comm
+#print axioms RubikSpectralCert.eo_joint_spectrum
+#print axioms RubikSpectralCert.eo_spectrum
+#print axioms RubikSpectralCert.coA_spectrum
+#print axioms RubikSpectralCert.coA_charpoly
+#print axioms RubikSpectralCert.coA_annihilator
+#print axioms RubikSpectralCert.coQH_comm
+#print axioms RubikSpectralCert.co_joint_spectrum
+#print axioms RubikSpectralCert.census
+#print axioms RubikSpectralCert.missing_k5
+#print axioms RubikSpectralCert.joint_spectrum
+#print axioms RubikSpectralCert.QT_HT_comm
+#print axioms RubikSpectralCert.Aall_eigenvalues
+#print axioms RubikSpectralCert.Aall_charpoly
+#print axioms RubikSpectralCert.goodRoot_count
+#print axioms RubikSpectralCert.commutant_finrank
+#print axioms RubikSpectralCert.paper1_rubik_interface
+#print axioms RubikSpectralCert.representationMatrixCoefficient_rightWalk
+#print axioms RubikSpectralCert.representationMatrixCoefficient_ne_zero
+#print axioms RubikSpectralCert.exists_nonzero_rightWalk_eigenfunction_of_representation_eigenvector

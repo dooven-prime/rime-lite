@@ -1,0 +1,7 @@
+* -text whitespace=cr-at-eol
+lean/** -text whitespace=cr-at-eol
+provenance/generators/** -text whitespace=cr-at-eol
+source-manifest.v3.json -text whitespace=cr-at-eol
+# Preserve imported proof/provenance whitespace without rewriting its bytes.
+lean/RubikSpectralCert/RepoData.lean whitespace=cr-at-eol,-blank-at-eof
+provenance/generators/gen_commutant_main.py whitespace=cr-at-eol,-blank-at-eol

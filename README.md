@@ -127,7 +127,7 @@ pre-publication state and is not rewritten.
 
 | Paper | PDF | Source | Main question |
 |-------|-----|--------|---------------|
-| I | [`paper1_arxiv.pdf`](papers/paper1/paper1_arxiv.pdf) | [`Paper I.md`](papers/paper1/Paper%20I.md) | What is the blockwise canonical spectrum, and which conditional arithmetic criteria apply? |
+| I | [Versioned reading copies](papers/paper1/README.md) | [`Paper I.md`](papers/paper1/Paper%20I.md) | What is the blockwise canonical spectrum, and which conditional arithmetic criteria apply? |
 | II | [`paper2_arxiv.pdf`](papers/paper2/paper2_arxiv.pdf) | [`Paper II.md`](papers/paper2/Paper%20II.md) | Why does the nine-sector transport graph have its observed sparse structure? |
 | III | [`paper3_arxiv.pdf`](papers/paper3/paper3_arxiv.pdf) | [`Paper III.md`](papers/paper3/Paper%20III.md) | When does a path in the direct support graph represent a nonzero projected matrix composition? |
 | IV | [`paper4_arxiv.pdf`](papers/paper4/paper4_arxiv.pdf) | [`Paper IV.md`](papers/paper4/Paper%20IV.md) | How do fixed affine-branch collisions form quotient layers, and when may a numerical realization inherit that quotient? |
