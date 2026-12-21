@@ -1,0 +1,601 @@
+{
+  "schema": "rime.paper2.source-extraction.v3",
+  "paper_id": "PAPER2",
+  "version": "3.0",
+  "status": "LOCAL_PREPARATION_NOT_RELEASE_CANDIDATE",
+  "publication_identity": null,
+  "extracted_on": "2026-12-21",
+  "base_commit": "e65a29d7895aca3ab43740277802f327c5ab3207",
+  "archive_origin": {
+    "path": "E:\\Downloads\\paper2-v3-20261221.tar.gz",
+    "filename": "paper2-v3-20261221.tar.gz",
+    "sha256": "a21e97f582c6da12b8da00fd1fff2b2e6e00a95c1f603eda1a4b46246b0b0b4c",
+    "members": 54,
+    "regular_files": 45
+  },
+  "research_origin": {
+    "kind": "UNCOMMITTED_RESEARCH_INPUTS",
+    "source_git_commit": null,
+    "observed_checkout_head": "c569c4e508f54e0c473e6bf65c7704234a690965",
+    "note": "Observed HEAD is context, not a Git identity for these uncommitted inputs. All selected local copies match the supplied archive."
+  },
+  "upstream": {
+    "paper1_v3": {
+      "tag": "paper1-v3.0",
+      "commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "files": {
+        "experiments/paper2/lean/RubikSpectralCert.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert.lean",
+          "sha256": "f36ad93bf9f074fd2fbd5bdaf8746eca6f47bb4592ca1dbd466aba5dc076dceb"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/Blocks.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/Blocks.lean",
+          "sha256": "b4c97dc9fb7bbfab1a9ac769bc298908b629d1d8c11b1574471c7f324074e762"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/Certificates.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/Certificates.lean",
+          "sha256": "52b36c21c16fc85db999681ef37f46c1d7ea15f40ba19687a71e9a1131012db8"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/Commutant.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/Commutant.lean",
+          "sha256": "bd3b4c793c8ddc1af67911928c06c43fcd3cc4f5ccfe986b170178d3dd821047"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/CommutantBase.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/CommutantBase.lean",
+          "sha256": "bbe33640d345141caa119926fd06bd08b4f62ca736940a1d79b6dd588bc0ce86"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/CommutantData.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/CommutantData.lean",
+          "sha256": "f8c57f81036cace9dfd5ac3ec97426292ab70856059f04a6d32efe38576f9b97"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/CoreSpectra.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/CoreSpectra.lean",
+          "sha256": "4e66d4aa25fdfea3bea875432766bb4cfe08283b8bd87cd60698cd220305f624"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/DiagLemma.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/DiagLemma.lean",
+          "sha256": "43a2b74d734addcb13316c700140fe11801c05189bbab607ad4f3204af41a375"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/EOEigenvector.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/EOEigenvector.lean",
+          "sha256": "4ae313b4dd12efb850e325b8f91ecf70cb82845ab473089b60896111d9b02580"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/EOGroupWalk.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/EOGroupWalk.lean",
+          "sha256": "37c895510c94a8ca3574fb97a0739251a01e4d3810ae43222badfbbd158e1c58"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/Full.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/Full.lean",
+          "sha256": "d651281f7e03e122867b9deb74b1c484d018deb77bdaa45b3101ed36730c5440"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/MatrixCoefficientWalk.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/MatrixCoefficientWalk.lean",
+          "sha256": "0fd7afb9d8bed064c5fb2c914677fe29e0cbcc58d9f1397306d3322e1fc81328"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/Moves.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/Moves.lean",
+          "sha256": "16c91cd7807a222a958eede1093c9ca1a20035a7d8567abab8ac6f8042891dc5"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/Paper1Interface.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/Paper1Interface.lean",
+          "sha256": "58f3dadd55cde8e3ed99cf8f005f5b191aabb31aee4cde7b6304ad2941bf47bf"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/RepoData.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/RepoData.lean",
+          "sha256": "f1a79ee160cc994cb8b86dcc4db7d11cfe953badc13bf0d3adf9543fbe6f5588"
+        },
+        "experiments/paper2/lean/RubikSpectralCert/RightWalkSpectrum.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/RightWalkSpectrum.lean",
+          "sha256": "5af99e8c158c5098b8445b06c5b5317a5d31db501a752bc2a8f30195ffb4ccb8"
+        }
+      }
+    }
+  },
+  "files": {
+    "experiments/paper2/FORMALIZATION_MAP.v3.md": {
+      "archive_member": "paper2-next/companion-docs/FORMALIZATION_MAP.v3.md",
+      "source_path": "experiments/paper2/companion-docs/FORMALIZATION_MAP.v3.md",
+      "source_git_commit": null,
+      "source_sha256": "ac1ed039ff998074030fb921f4b4954aaa4be071698e2946ad8d9fb65028a471",
+      "sha256": "ac1ed039ff998074030fb921f4b4954aaa4be071698e2946ad8d9fb65028a471",
+      "bytes": 8697,
+      "role": "editable_companion_document"
+    },
+    "experiments/paper2/RELEASE_NOTES.v3.md": {
+      "archive_member": "paper2-next/companion-docs/RELEASE_NOTES.v3.md",
+      "source_path": "experiments/paper2/companion-docs/RELEASE_NOTES.v3.md",
+      "source_git_commit": null,
+      "source_sha256": "50d59e8c3dc061fdb214c396b87897a1471a8545f7745a6c9ee3f76d08933d14",
+      "sha256": "50d59e8c3dc061fdb214c396b87897a1471a8545f7745a6c9ee3f76d08933d14",
+      "bytes": 3757,
+      "role": "editable_companion_document"
+    },
+    "experiments/paper2/lean/Paper2.lean": {
+      "archive_member": "paper2-next/lean/Paper2.lean",
+      "source_path": "experiments/paper2/lean/Paper2.lean",
+      "source_git_commit": null,
+      "source_sha256": "9a2ec98f460ec2e7f8fc19b30757848bd519253d33251f136513791631f6ee05",
+      "sha256": "9a2ec98f460ec2e7f8fc19b30757848bd519253d33251f136513791631f6ee05",
+      "bytes": 1295,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/Paper2/CommutatorSupport.lean": {
+      "archive_member": "paper2-next/lean/Paper2/CommutatorSupport.lean",
+      "source_path": "experiments/paper2/lean/Paper2/CommutatorSupport.lean",
+      "source_git_commit": null,
+      "source_sha256": "8bdadc32236087cff08ed788b53cb3007909df9813fce16eec72fe85ede88505",
+      "sha256": "8bdadc32236087cff08ed788b53cb3007909df9813fce16eec72fe85ede88505",
+      "bytes": 35026,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/Paper2/DirectGraph.lean": {
+      "archive_member": "paper2-next/lean/Paper2/DirectGraph.lean",
+      "source_path": "experiments/paper2/lean/Paper2/DirectGraph.lean",
+      "source_git_commit": null,
+      "source_sha256": "b6b240aa3630f4f262788a5658eabdee6e6e39dc344c2fce80f931681ada57ca",
+      "sha256": "b6b240aa3630f4f262788a5658eabdee6e6e39dc344c2fce80f931681ada57ca",
+      "bytes": 22890,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/Paper2/Hermitian.lean": {
+      "archive_member": "paper2-next/lean/Paper2/Hermitian.lean",
+      "source_path": "experiments/paper2/lean/Paper2/Hermitian.lean",
+      "source_git_commit": null,
+      "source_sha256": "a9bc1df64c473f9703066b9a71f20a39c67bdf995106ae0603f39ed58bbbacc0",
+      "sha256": "a9bc1df64c473f9703066b9a71f20a39c67bdf995106ae0603f39ed58bbbacc0",
+      "bytes": 8251,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/Paper2/Interface.lean": {
+      "archive_member": "paper2-next/lean/Paper2/Interface.lean",
+      "source_path": "experiments/paper2/lean/Paper2/Interface.lean",
+      "source_git_commit": null,
+      "source_sha256": "a01f24b3b967565c398323bb146045c2efaff898259027835f0c3709351506df",
+      "sha256": "a01f24b3b967565c398323bb146045c2efaff898259027835f0c3709351506df",
+      "bytes": 5092,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/Paper2/Joint.lean": {
+      "archive_member": "paper2-next/lean/Paper2/Joint.lean",
+      "source_path": "experiments/paper2/lean/Paper2/Joint.lean",
+      "source_git_commit": null,
+      "source_sha256": "47228405db6e2ec112ff403b56809ae42359614c3501b9efd8dc0f9389c3ce0a",
+      "sha256": "47228405db6e2ec112ff403b56809ae42359614c3501b9efd8dc0f9389c3ce0a",
+      "bytes": 9828,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/Paper2/Projectors.lean": {
+      "archive_member": "paper2-next/lean/Paper2/Projectors.lean",
+      "source_path": "experiments/paper2/lean/Paper2/Projectors.lean",
+      "source_git_commit": null,
+      "source_sha256": "c71fb25a74f30915a1df6987947327196daab06b3730a215c745694759e9b637",
+      "sha256": "c71fb25a74f30915a1df6987947327196daab06b3730a215c745694759e9b637",
+      "bytes": 28076,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/Paper2AxiomAudit.lean": {
+      "archive_member": "paper2-next/lean/Paper2AxiomAudit.lean",
+      "source_path": "experiments/paper2/lean/Paper2AxiomAudit.lean",
+      "source_git_commit": null,
+      "source_sha256": "8e1c97bc7e35d1d35f4b9d187b25bcaad885d35b53e38ef1fb87083e6c80b6a5",
+      "sha256": "8e1c97bc7e35d1d35f4b9d187b25bcaad885d35b53e38ef1fb87083e6c80b6a5",
+      "bytes": 3566,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert.lean",
+      "source_git_commit": null,
+      "source_sha256": "f36ad93bf9f074fd2fbd5bdaf8746eca6f47bb4592ca1dbd466aba5dc076dceb",
+      "sha256": "f36ad93bf9f074fd2fbd5bdaf8746eca6f47bb4592ca1dbd466aba5dc076dceb",
+      "bytes": 557,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/Blocks.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/Blocks.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/Blocks.lean",
+      "source_git_commit": null,
+      "source_sha256": "b4c97dc9fb7bbfab1a9ac769bc298908b629d1d8c11b1574471c7f324074e762",
+      "sha256": "b4c97dc9fb7bbfab1a9ac769bc298908b629d1d8c11b1574471c7f324074e762",
+      "bytes": 2616,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/Certificates.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/Certificates.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/Certificates.lean",
+      "source_git_commit": null,
+      "source_sha256": "52b36c21c16fc85db999681ef37f46c1d7ea15f40ba19687a71e9a1131012db8",
+      "sha256": "52b36c21c16fc85db999681ef37f46c1d7ea15f40ba19687a71e9a1131012db8",
+      "bytes": 7143,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/Commutant.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/Commutant.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/Commutant.lean",
+      "source_git_commit": null,
+      "source_sha256": "bd3b4c793c8ddc1af67911928c06c43fcd3cc4f5ccfe986b170178d3dd821047",
+      "sha256": "bd3b4c793c8ddc1af67911928c06c43fcd3cc4f5ccfe986b170178d3dd821047",
+      "bytes": 40574,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/CommutantBase.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/CommutantBase.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/CommutantBase.lean",
+      "source_git_commit": null,
+      "source_sha256": "bbe33640d345141caa119926fd06bd08b4f62ca736940a1d79b6dd588bc0ce86",
+      "sha256": "bbe33640d345141caa119926fd06bd08b4f62ca736940a1d79b6dd588bc0ce86",
+      "bytes": 11509,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/CommutantData.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/CommutantData.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/CommutantData.lean",
+      "source_git_commit": null,
+      "source_sha256": "f8c57f81036cace9dfd5ac3ec97426292ab70856059f04a6d32efe38576f9b97",
+      "sha256": "f8c57f81036cace9dfd5ac3ec97426292ab70856059f04a6d32efe38576f9b97",
+      "bytes": 77260,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/CoreSpectra.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/CoreSpectra.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/CoreSpectra.lean",
+      "source_git_commit": null,
+      "source_sha256": "4e66d4aa25fdfea3bea875432766bb4cfe08283b8bd87cd60698cd220305f624",
+      "sha256": "4e66d4aa25fdfea3bea875432766bb4cfe08283b8bd87cd60698cd220305f624",
+      "bytes": 26057,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/DiagLemma.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/DiagLemma.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/DiagLemma.lean",
+      "source_git_commit": null,
+      "source_sha256": "43a2b74d734addcb13316c700140fe11801c05189bbab607ad4f3204af41a375",
+      "sha256": "43a2b74d734addcb13316c700140fe11801c05189bbab607ad4f3204af41a375",
+      "bytes": 15092,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/EOEigenvector.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/EOEigenvector.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/EOEigenvector.lean",
+      "source_git_commit": null,
+      "source_sha256": "4ae313b4dd12efb850e325b8f91ecf70cb82845ab473089b60896111d9b02580",
+      "sha256": "4ae313b4dd12efb850e325b8f91ecf70cb82845ab473089b60896111d9b02580",
+      "bytes": 1282,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/EOGroupWalk.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/EOGroupWalk.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/EOGroupWalk.lean",
+      "source_git_commit": null,
+      "source_sha256": "37c895510c94a8ca3574fb97a0739251a01e4d3810ae43222badfbbd158e1c58",
+      "sha256": "37c895510c94a8ca3574fb97a0739251a01e4d3810ae43222badfbbd158e1c58",
+      "bytes": 12313,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/Full.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/Full.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/Full.lean",
+      "source_git_commit": null,
+      "source_sha256": "d651281f7e03e122867b9deb74b1c484d018deb77bdaa45b3101ed36730c5440",
+      "sha256": "d651281f7e03e122867b9deb74b1c484d018deb77bdaa45b3101ed36730c5440",
+      "bytes": 19337,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/MatrixCoefficientWalk.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/MatrixCoefficientWalk.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/MatrixCoefficientWalk.lean",
+      "source_git_commit": null,
+      "source_sha256": "0fd7afb9d8bed064c5fb2c914677fe29e0cbcc58d9f1397306d3322e1fc81328",
+      "sha256": "0fd7afb9d8bed064c5fb2c914677fe29e0cbcc58d9f1397306d3322e1fc81328",
+      "bytes": 4079,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/Moves.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/Moves.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/Moves.lean",
+      "source_git_commit": null,
+      "source_sha256": "16c91cd7807a222a958eede1093c9ca1a20035a7d8567abab8ac6f8042891dc5",
+      "sha256": "16c91cd7807a222a958eede1093c9ca1a20035a7d8567abab8ac6f8042891dc5",
+      "bytes": 4277,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/Paper1Interface.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/Paper1Interface.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/Paper1Interface.lean",
+      "source_git_commit": null,
+      "source_sha256": "58f3dadd55cde8e3ed99cf8f005f5b191aabb31aee4cde7b6304ad2941bf47bf",
+      "sha256": "58f3dadd55cde8e3ed99cf8f005f5b191aabb31aee4cde7b6304ad2941bf47bf",
+      "bytes": 3419,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/RepoData.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/RepoData.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/RepoData.lean",
+      "source_git_commit": null,
+      "source_sha256": "f1a79ee160cc994cb8b86dcc4db7d11cfe953badc13bf0d3adf9543fbe6f5588",
+      "sha256": "f1a79ee160cc994cb8b86dcc4db7d11cfe953badc13bf0d3adf9543fbe6f5588",
+      "bytes": 5439,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/RubikSpectralCert/RightWalkSpectrum.lean": {
+      "archive_member": "paper2-next/lean/RubikSpectralCert/RightWalkSpectrum.lean",
+      "source_path": "experiments/paper2/lean/RubikSpectralCert/RightWalkSpectrum.lean",
+      "source_git_commit": null,
+      "source_sha256": "5af99e8c158c5098b8445b06c5b5317a5d31db501a752bc2a8f30195ffb4ccb8",
+      "sha256": "5af99e8c158c5098b8445b06c5b5317a5d31db501a752bc2a8f30195ffb4ccb8",
+      "bytes": 3962,
+      "role": "lean_source"
+    },
+    "experiments/paper2/lean/lake-manifest.json": {
+      "archive_member": "paper2-next/lean/lake-manifest.json",
+      "source_path": "experiments/paper2/lean/lake-manifest.json",
+      "source_git_commit": null,
+      "source_sha256": "a94a17d13b251840d97d8902a13652a38cd05aa4afd1a1c108960a1cd63d9111",
+      "sha256": "a94a17d13b251840d97d8902a13652a38cd05aa4afd1a1c108960a1cd63d9111",
+      "bytes": 3553,
+      "role": "lean_configuration"
+    },
+    "experiments/paper2/lean/lakefile.toml": {
+      "archive_member": "paper2-next/lean/lakefile.toml",
+      "source_path": "experiments/paper2/lean/lakefile.toml",
+      "source_git_commit": null,
+      "source_sha256": "4e062e572864bd3d9fa83d4e019eb976a17fe5978845f0e355283667b1cbee7e",
+      "sha256": "4e062e572864bd3d9fa83d4e019eb976a17fe5978845f0e355283667b1cbee7e",
+      "bytes": 346,
+      "role": "lean_configuration"
+    },
+    "experiments/paper2/lean/lean-toolchain": {
+      "archive_member": "paper2-next/lean/lean-toolchain",
+      "source_path": "experiments/paper2/lean/lean-toolchain",
+      "source_git_commit": null,
+      "source_sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "bytes": 25,
+      "role": "lean_configuration"
+    },
+    "papers/paper2/Paper II.md": {
+      "archive_member": "paper2-next/paper/Paper II.md",
+      "source_path": "papers/paper2/v3.0-draft/Paper II.md",
+      "source_git_commit": null,
+      "source_sha256": "a8f4913a74c082668a39d5bcbbe152451e16362ab65267d4451a870c424e6980",
+      "sha256": "a8f4913a74c082668a39d5bcbbe152451e16362ab65267d4451a870c424e6980",
+      "bytes": 40048,
+      "role": "editable_manuscript"
+    },
+    "papers/paper2/references-v3.bib": {
+      "archive_member": "paper2-next/paper/references-v1.bib",
+      "source_path": "papers/paper2/v3.0-draft/references-v1.bib",
+      "source_git_commit": null,
+      "source_sha256": "54c8cc2efda878d7351b33f0e3b148c9f198f83264ed318c3c5257b90f36a8ab",
+      "sha256": "54c8cc2efda878d7351b33f0e3b148c9f198f83264ed318c3c5257b90f36a8ab",
+      "bytes": 39252,
+      "role": "editable_bibliography"
+    }
+  },
+  "replaced_inputs": {
+    "papers/paper2/Paper II.md": {
+      "commit": "e65a29d7895aca3ab43740277802f327c5ab3207",
+      "sha256": "933d85824cd7d8cc313a84911c5f82f03c31f79865c49d8ab5dea45410496ba8"
+    },
+    "experiments/paper2/README.md": {
+      "commit": "e65a29d7895aca3ab43740277802f327c5ab3207",
+      "sha256": "20b9148896f368c9e99fe5e3d3e08f21e9e8d6043a423bae2c7531f6e222fa55"
+    }
+  },
+  "legacy_relocations": {
+    "papers/paper2/paper2_arxiv.pdf": "papers/paper2/paper2_v2_arxiv.pdf"
+  },
+  "historical_reader_additions": {
+    "papers/paper2/paper2_v1_arxiv.pdf": {
+      "sha256": "6c6c172a3b9e1463e1356a3a8e46ca3196d062abec9d90f610e118cf8af2b032",
+      "source": "USER_SUPPLIED_HISTORICAL_READER",
+      "source_git_commit": null
+    }
+  },
+  "unchanged_legacy_inputs": {
+    "experiments/paper2/archive/README.md": "99582ae8c2415d22f7774e5558bbcfa8a621f98a2edf7eec2d8426bf03ab2b70",
+    "experiments/paper2/archive/commutant_pi_map.py": "acfbbf7db62676e5c81a4877e966e03413d6214a243254807d9e76e4bd8a90c8",
+    "experiments/paper2/results/direct_transport.json": "1e15e7789654799331f9309e47d83b2ecda4da1a0325f051edb3d8a9db877402",
+    "experiments/paper2/validation/_bootstrap.py": "4bb4b5df612f40eb52953b066c8595def76cf4a8ce15ea25e4072fd40a47b997",
+    "experiments/paper2/validation/collision_geometry.py": "1e0ebb4273db7cdd7cc52f2eea913d00afd02845ef729eb2a52f6d52e5edb41b",
+    "experiments/paper2/validation/ep_algebra.py": "26d56cabc106e02ff0553b534ac648a19803ecaef5df3dc13ebef7cb4c4c8133",
+    "experiments/paper2/validation/generator_universality.py": "bf043c72899c02a08f33f0c6d18b2b985e275dfbd69d81c12d9a4de26663cdce",
+    "experiments/paper2/validation/joint_spectral_geometry.py": "1bfa1fe2f23d16ec5e428a4cb772414e419e3d3118a4e02ce57329f446eaccc3",
+    "experiments/paper2/validation/primitive_sectors.py": "0328c36d0b8a9548e7881881e018c93198eaa19d9da9237875e5989e88ec5c46",
+    "experiments/paper2/validation/supp_nc.py": "a439d9cb49c5c6f2fc6a5c5fe3108ae759319ea8b46a96f448fe9f6f80fe74e0",
+    "experiments/paper2/validation/symmetry_and_transport_audit.py": "40e7d00c07e0156620f08fdb6947c34174558080c0aa355111e0d9670fa8ba72",
+    "experiments/paper2/validation/transport_graph.py": "3884a86b70d561cf2b7abce55b14a9cf56708f4249dd61363b428eb9cf57c5aa",
+    "papers/paper2/paper2_arxiv.pdf": "115eb58c76a3de073f343e48c5dbcd8ba8bd1e1fc104b4c3f9b64dc44a075c75"
+  },
+  "omitted_archive_files": [
+    {
+      "archive_member": "paper2-next/lean/VENDOR_SHA256.txt",
+      "sha256": "65aab6e89416230d7c421f3e8166307a9da73035a1c5febbc02e0d580c2eea88",
+      "bytes": 3144,
+      "reason": "redundant inventory; source-manifest.v3.json owns all source hashes and upstream identities"
+    },
+    {
+      "archive_member": "paper2-next/draft/Paper II.diff",
+      "sha256": "7686d3edece7b3a78d5f49e1d10905b7e22d3f7d3ff2863eaf9483f2673d8488",
+      "bytes": 28202,
+      "reason": "duplicate draft or historical diff"
+    },
+    {
+      "archive_member": "paper2-next/draft/Paper II.md",
+      "sha256": "a8f4913a74c082668a39d5bcbbe152451e16362ab65267d4451a870c424e6980",
+      "bytes": 40048,
+      "reason": "duplicate draft or historical diff"
+    },
+    {
+      "archive_member": "paper2-next/logs/axiom-audit.log",
+      "sha256": "32f2170521df0b35d819774597b48a43ee3d8cdac483c61ea851228bf2cf19b5",
+      "bytes": 6988,
+      "reason": "provided historical log, not fresh acceptance"
+    },
+    {
+      "archive_member": "paper2-next/logs/lake-build.log",
+      "sha256": "72884ed2d88883e5530e29b48ae40879490898fa8c5bb292e0246d83306e7ed5",
+      "bytes": 9909,
+      "reason": "provided historical log, not fresh acceptance"
+    },
+    {
+      "archive_member": "paper2-next/logs/vendor-build.log",
+      "sha256": "9fa423821de57669049aa34cc302b2ceca08e4393da19140d01d96caee21eefe",
+      "bytes": 1169,
+      "reason": "provided historical log, not fresh acceptance"
+    },
+    {
+      "archive_member": "paper2-next/paper/Paper II.v2.0-to-v3.0.diff",
+      "sha256": "7686d3edece7b3a78d5f49e1d10905b7e22d3f7d3ff2863eaf9483f2673d8488",
+      "bytes": 28202,
+      "reason": "duplicate draft or historical diff"
+    },
+    {
+      "archive_member": "paper2-next/scratch/edit_paper.py",
+      "sha256": "8cc6d804e6cf8859be7e50131659677a6873b3eb8d736db9fdf1381af84dadc8",
+      "bytes": 10185,
+      "reason": "scratch development material"
+    },
+    {
+      "archive_member": "paper2-next/scratch/ev1.lean",
+      "sha256": "1aeee9b57749f54cc879b7cd53954bb5c3d32e4a2bf18d2ea622650547a83a43",
+      "bytes": 2455,
+      "reason": "scratch development material"
+    },
+    {
+      "archive_member": "paper2-next/scratch/ev1.log",
+      "sha256": "a07d2b9b99e65bf8a97ecd7c8c4f80b319a792f55530e8d40f95ef3d04af45c0",
+      "bytes": 114,
+      "reason": "scratch development material"
+    },
+    {
+      "archive_member": "paper2-next/scratch/review_edits.json",
+      "sha256": "59bc6c52532fad25576dafdcb350a9ef1f1c1563210be306f162a28540059e48",
+      "bytes": 18468,
+      "reason": "scratch development material"
+    },
+    {
+      "archive_member": "paper2-next/scratch/review_edits.py",
+      "sha256": "dc446a28ac62c81209d65ea2d721cb2db39d80abb6ddde4b0657642de37f4f64",
+      "bytes": 18867,
+      "reason": "scratch development material"
+    },
+    {
+      "archive_member": "paper2-next/scratch/supp.py",
+      "sha256": "aaa3ece1d7307430c7b32a3675be69e30f28d24a49b284061d85dce1bf5f8bde",
+      "bytes": 1700,
+      "reason": "scratch development material"
+    },
+    {
+      "archive_member": "paper2-next/scratch/supp2.py",
+      "sha256": "1367f32b87de3e3119fce62112cc57ff83b133788807f0bf6bd6aea4dbd3b40f",
+      "bytes": 1301,
+      "reason": "scratch development material"
+    }
+  ],
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib_revision": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "local_module_count": 24,
+    "vendor_module_count": 16,
+    "paper_owned_module_count": 8,
+    "audit_targets": [
+      "Paper2.Q_mul_self",
+      "Paper2.Q_mul_ne",
+      "Paper2.Q_sum",
+      "Paper2.QT_mul_Q",
+      "Paper2.HT_mul_Q",
+      "Paper2.Q_range_eq_E",
+      "Paper2.Q_isHermitian",
+      "Paper2.Q_ne_zero",
+      "Paper2.Q_mem_BQH",
+      "Paper2.BQH_mul_Q",
+      "Paper2.prop_5_1_primitive_idempotents",
+      "Paper2.cp_block_zero_iff",
+      "Paper2.ep_block_zero_iff",
+      "Paper2.co_block_zero_iff",
+      "Paper2.eo_block_zero_iff",
+      "Paper2.directEdge_iff_anyBlockEdge",
+      "Paper2.directEdge_symm",
+      "Paper2.cpEdge_table",
+      "Paper2.epEdge_table",
+      "Paper2.coEdge_table",
+      "Paper2.eoEdge_table",
+      "Paper2.exact_10_edge_direct_graph",
+      "Paper2.exact_edge_block_locality",
+      "Paper2.degreeK_eq_card",
+      "Paper2.exact_degree_sequence",
+      "Paper2.S1_offdiag_zero",
+      "Paper2.S1_exact_G_invariance",
+      "Paper2.axisQuarterMoves_spec",
+      "Paper2.QT_axis_eq",
+      "Paper2.QT_axis_cp_comm",
+      "Paper2.QT_axis_ep_noncomm",
+      "Paper2.QT_axis_co_noncomm",
+      "Paper2.QT_axis_eo_noncomm",
+      "Paper2.QT_axis_noncomm",
+      "Paper2.hasNoncommSupport_iff",
+      "Paper2.mem_suppNc_iff",
+      "Paper2.hasNoncommSupportB_eq",
+      "Paper2.suppNc_eq_table",
+      "Paper2.exact_sectorRestricted_action_support_table",
+      "Paper2.Qcp_eq_zero_iff",
+      "Paper2.Qep_eq_zero_iff",
+      "Paper2.Qco_eq_zero_iff",
+      "Paper2.Qeo_eq_zero_iff",
+      "Paper2.blockOccupied_iff",
+      "Paper2.mem_blockSupp_iff",
+      "Paper2.exact_blockSupp_table",
+      "Paper2.blockNoncomm_cp",
+      "Paper2.blockNoncomm_ep",
+      "Paper2.blockNoncomm_co",
+      "Paper2.blockNoncomm_eo",
+      "Paper2.blockNoncomm_iff",
+      "Paper2.hasRegisteredSupport_iff",
+      "Paper2.mem_suppNcReg_iff",
+      "Paper2.exact_suppNc_table",
+      "Paper2.registered_vs_action_support",
+      "Paper2.exact_overlap_15_decomposition",
+      "Paper2.typeI_edges_certified",
+      "Paper2.false_positive_nonedges_certified",
+      "Paper2.unique_typeII_edge",
+      "Paper2.action_support_overlap_count",
+      "Paper2.rho_conjTranspose",
+      "Paper2.QT_isHermitian",
+      "Paper2.HT_isHermitian",
+      "Paper2.QT_HT_commute",
+      "Paper2.R1_hermitian_commuting",
+      "Paper2.p9_injective",
+      "Paper2.finrank_E",
+      "Paper2.E_orthogonal",
+      "Paper2.E_iSup_eq_top",
+      "Paper2.jointSpace_eq_bot_of_not_p9",
+      "Paper2.R2_orthogonal_joint_decomposition",
+      "Paper2.QT_comm_HT",
+      "Paper2.p9Q_eq",
+      "Paper2.p9H_eq",
+      "Paper2.Q_complete_orthogonal_family",
+      "Paper2.Q_blockDiag4",
+      "Paper2.rho_blockDiag4",
+      "Paper2.QT_eq_sum_Q",
+      "Paper2.HT_eq_sum_Q",
+      "Paper2.directEdge_iff",
+      "Paper2.exact_10_edges"
+    ],
+    "fresh_build": "NOT_RUN",
+    "fresh_axiom_audit": "NOT_RUN",
+    "provided_log_reports_dirty_mathlib": true
+  },
+  "reader": {
+    "fresh_pdf_build": "NOT_RUN",
+    "existing_reader_path": "papers/paper2/paper2_v2_arxiv.pdf",
+    "original_reader_path": "papers/paper2/paper2_arxiv.pdf",
+    "existing_reader_is_v3": false,
+    "planned_reader_path": "papers/paper2/paper2_v3_arxiv.pdf"
+  },
+  "boundary": [
+    "This is source separation, not a frozen candidate or fresh Lean acceptance.",
+    "The new manuscript replaces the active Paper II Markdown only in this worktree; published historical Git and archive identities are unchanged.",
+    "Existing numerical controls and results retain their original scope; supplied scratch files, duplicate drafts and logs are not imported."
+  ]
+}
