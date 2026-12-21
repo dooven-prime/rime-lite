@@ -19,7 +19,8 @@ predecessor.
 |-----------|-------|--------------|
 | Paper I v3.0 | exact canonical spectrum, a one-sided full-walk eigenvalue bound, and conditional arithmetic criteria | <https://doi.org/10.5281/zenodo.25369020> |
 | Paper I v2.0 (historical) | earlier block spectral structure and conditional rationality criterion | <https://doi.org/10.5281/zenodo.21571403> |
-| Paper II | sector non-invariance, direct support, and transport channels | <https://doi.org/10.5281/zenodo.21581072> |
+| Paper II v3.0 | exact QH projectors, direct transport support, and sector non-invariance | <https://doi.org/10.5281/zenodo.25483122> |
+| Paper II v2.0 (historical) | earlier numerical sector and direct-transport census | <https://doi.org/10.5281/zenodo.21581072> |
 | Paper III | support-graph reachability and matrix-composition obstructions | <https://doi.org/10.5281/zenodo.21583070> |
 | Paper IV | collision geometry of joint spectra | <https://doi.org/10.5281/zenodo.21972335> |
 | Paper V | Boolean support and commutator accessibility | <https://doi.org/10.5281/zenodo.21634007> |
@@ -126,6 +127,13 @@ by the annotated content tag `paper1-v3.0`. The
 deposits and source. Candidate-state text at the content tag remains
 historical; the downstream anchor records publication without rewriting it.
 
+Paper II v3.0 is a PDF-only Zenodo publication, fixed by the annotated
+content tag `paper2-v3.0`. Its Lean sources and rational EP control remain
+in GitHub, without a separate software DOI or source ZIP. The
+[publication navigation](tools/release/paper2_v3/README.md) identifies the
+paper, immutable source, and successful runner acceptance. Candidate-state
+wording at the content tag remains historical.
+
 Paper XLV v2.0 has separate published paper and Lean/software records. The
 [archive navigation](tools/release/paper45_v2/README.md) identifies both and
 the accepted source commit; frozen candidate-state text remains unchanged.
@@ -143,7 +151,7 @@ and reader-build materials; the manuscript and build sources remain in Git.
 | Paper | PDF | Source | Main question |
 |-------|-----|--------|---------------|
 | I | [Versioned reading copies](papers/paper1/README.md) | [`Paper I.md`](papers/paper1/Paper%20I.md) | What is the blockwise canonical spectrum, and which conditional arithmetic criteria apply? |
-| II | [`paper2_arxiv.pdf`](papers/paper2/paper2_arxiv.pdf) | [`Paper II.md`](papers/paper2/Paper%20II.md) | Why does the nine-sector transport graph have its observed sparse structure? |
+| II | [Versioned reading copies](papers/paper2/README.md) | [`Paper II.md`](papers/paper2/Paper%20II.md) | How does projector non-invariance determine direct transport, and what does the exact Rubik census show? |
 | III | [`paper3_arxiv.pdf`](papers/paper3/paper3_arxiv.pdf) | [`Paper III.md`](papers/paper3/Paper%20III.md) | When does a path in the direct support graph represent a nonzero projected matrix composition? |
 | IV | [`paper4_arxiv.pdf`](papers/paper4/paper4_arxiv.pdf) | [`Paper IV.md`](papers/paper4/Paper%20IV.md) | How do fixed affine-branch collisions form quotient layers, and when may a numerical realization inherit that quotient? |
 | V | [`paper5_arxiv.pdf`](papers/paper5/paper5_arxiv.pdf) | [`Paper V.md`](papers/paper5/Paper%20V.md) | Why does Boolean support fail to determine commutator accessibility? |
