@@ -1,0 +1,121 @@
+'WitnessGeometry.ComparisonFourier.fourier_adjoint_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.ComparisonFourier.skew_mul_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.ComparisonFourier.tensor_centeredModes_compression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.ComparisonFourier.tensor_centeredModes_adjoint_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.ComparisonFourier.tensor_centeredModes_mul_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.SpectralSupportRank.interpolate_sum_prod_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.SpectralSupportRank.interpolateComplex_sum_prod_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.SpectralSupportRank.support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.SpectralSupportRank.matrix_rank_bound_of_psd_compression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.ProductVariance.interaction_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.ProductVariance.interaction_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.ProductVariance.total_influence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.ProductVariance.partialCenter_apply_eq_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.ProductVariance.exists_four_slice_of_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.ComparisonGramRank.gram_of_distanceMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.ComparisonGramRank.mode_compression_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.ComparisonGramRank.centered_rank_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.ComparisonGramRank.comparison_grid_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.ComparisonGramRank.comparison_grid_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.FiniteEuclideanPacking.card_le_of_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.FiniteEuclideanPacking.ceil_log_card_le_of_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.CriticalGramBound.rank_mul_trace_square_ge_trace_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.CriticalGramBound.trace_moments_rank_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.CriticalGramBound.near_critical_gram_rank_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.CriticalGramBound.near_critical_gram_rank_lower_bound_of_diag_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.CriticalGramBound.finite_family_dimension_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.CriticalGramBound.finite_family_dimension_lower_bound_of_unit_ball_and_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.CriticalGramBound.unit_sphere_gram_rank_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.RankBudgetEmbedding.encode_squared_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.RankBudgetEmbedding.blockSpace_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.RankBudgetEmbedding.encode_step_squared_nonexpansive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.RankBudgetEmbedding.encode_step_nonexpansive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.RankBudgetEmbedding.encode_runWord_nonexpansive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.RankBudgetEmbedding.conditional_embedding_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.NearOrthogonalCode.exponentialPotential_append_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.NearOrthogonalCode.exists_column_potential_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.NearOrthogonalCode.exists_low_potential_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.NearOrthogonalCode.exists_small_bias_sign_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.NearOrthogonalCode.binaryMessageEmbeddingOfCard_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.NearOrthogonalCode.exists_near_orthogonal_label_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.NearOrthogonalCode.exists_near_orthogonal_label_code' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.NearOrthogonalCode.exists_near_orthogonal_label_code_of_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.NearOrthogonalCode.exists_conditional_embedding_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.NearOrthogonalCode.exists_graded_signature_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.BranchingVariance.variance_eq_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.BranchingVariance.variance_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.BranchingVariance.variance_le_of_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeometry.BranchingVariance.between_child_variance_le_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.BranchingVariance.FairExperiment.margin_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.NearCriticalSphere.finite_family_dimension_lower_bound_near_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessGeometry.NearCriticalSphere.finite_family_dimension_lower_bound_at_orthogonality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

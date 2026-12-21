@@ -1,0 +1,20 @@
+{
+  "schema": "paper50-reader-builder-snapshot-v1",
+  "files": {
+    "_build.py": {
+      "source_path": "papers/tex/_build.py",
+      "source_commit": "887b18db400244947d951fdecf33801aaff3365f",
+      "sha256": "cf93be2143b2d1af079acad12b4ca41fce7e44e5557026e6a6e9bc90b0b8a835"
+    },
+    "_postprocess.py": {
+      "source_path": "papers/tex/_postprocess.py",
+      "source_commit": "887b18db400244947d951fdecf33801aaff3365f",
+      "sha256": "cda092d2109511e2d9570c0a45ae93b2548a6a79154523d226d61c060ba4c0cc"
+    },
+    "_clean_hrule.py": {
+      "source_path": "papers/tex/_clean_hrule.py",
+      "source_commit": "887b18db400244947d951fdecf33801aaff3365f",
+      "sha256": "dab41021d86aed7003259972e52e48712aa5d1c9b7a1e501e3607d17c9a72444"
+    }
+  }
+}

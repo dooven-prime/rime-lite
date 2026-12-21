@@ -1,0 +1,502 @@
+ℹ [3017/3078] Replayed FusionLogCompression.SourceAdjacentGap
+info: FusionLogCompression/SourceAdjacentGap.lean:349:50: Try this:
+  [apply] abel_nf
+ℹ [3055/3115] Replayed FilteredPacketInterpretation
+info: FilteredPacketInterpretation.lean:149:0: 'HistoryContextAlgebra.run_placement_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FilteredPacketInterpretation.lean:150:0: 'HistoryContextAlgebra.effectiveEvent_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FilteredPacketInterpretation.lean:151:0: 'HistoryContextAlgebra.contextual_fullLog_eq_append_filterMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3060/3115] Replayed AxiomAudit
+info: AxiomAudit.lean:3:0: 'HistoryContextAlgebra.summarize_fullLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:4:0: 'HistoryContextAlgebra.summarize_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:5:0: 'HistoryContextAlgebra.budget_prefix_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:6:0: 'HistoryContextAlgebra.isolateWordMap' depends on axioms: [propext, Quot.sound]
+info: AxiomAudit.lean:7:0: 'HistoryContextAlgebra.isolate_reads_packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:8:0: 'HistoryContextAlgebra.log_separating_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:9:0: 'HistoryContextAlgebra.all_rank_log_minimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:10:0: 'HistoryContextAlgebra.isConstant_iff_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:11:0: 'HistoryContextAlgebra.minimize_summarize_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:12:0: 'HistoryContextAlgebra.contextQuotientEquivActualMinimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:13:0: 'HistoryContextAlgebra.encoding_eq_implies_minimize_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3109/3149] Replayed CountingAudit
+info: CountingAudit.lean:3:0: 'HistoryContextAlgebra.actualRawSliceEquivXLV' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CountingAudit.lean:4:0: 'HistoryContextAlgebra.card_actualRawSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CountingAudit.lean:5:0: 'HistoryContextAlgebra.terminalLogsEquivXLV' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CountingAudit.lean:6:0: 'HistoryContextAlgebra.card_actualTerminalLogs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CountingAudit.lean:7:0: 'HistoryContextAlgebra.actualMinimalEquivRankSlices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CountingAudit.lean:8:0: 'HistoryContextAlgebra.card_logContextQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3113/3149] Replayed SharpDepthAudit
+info: SharpDepthAudit.lean:3:0: 'HistoryContextAlgebra.directedCost_le_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpDepthAudit.lean:4:0: 'HistoryContextAlgebra.directedStem_at_ports' depends on axioms: [propext, Quot.sound]
+info: SharpDepthAudit.lean:5:0: 'HistoryContextAlgebra.firstFusionCost_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpDepthAudit.lean:6:0: 'HistoryContextAlgebra.directedWord_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpDepthAudit.lean:7:0: 'HistoryContextAlgebra.two_packet_exact_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpDepthAudit.lean:8:0: 'HistoryContextAlgebra.firstFusionCost_le_sharpDepth' depends on axioms: [propext, Quot.sound]
+info: SharpDepthAudit.lean:9:0: 'HistoryContextAlgebra.exists_sharp_two_packet' depends on axioms: [propext, Quot.sound]
+info: SharpDepthAudit.lean:10:0: 'HistoryContextAlgebra.pairLog_eq_filtered_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpDepthAudit.lean:11:0: 'HistoryContextAlgebra.sharp_log_separating_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpDepthAudit.lean:12:0: 'HistoryContextAlgebra.reachable_twoPlacedMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpDepthAudit.lean:13:0: 'HistoryContextAlgebra.sharp_depth_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpDepthAudit.lean:14:0: 'HistoryContextAlgebra.sharp_right_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpDepthAudit.lean:15:0: 'HistoryContextAlgebra.sharp_twoSided_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8810/8867] Replayed ComposableWitnessGeometry.OrderedPathContraction
+info: ComposableWitnessGeometry/OrderedPathContraction.lean:159:0: 'ComposableWitnessGeometry.OrderedPathContraction.left_component_has_marker_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/OrderedPathContraction.lean:160:0: 'ComposableWitnessGeometry.OrderedPathContraction.right_component_has_marker_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/OrderedPathContraction.lean:161:0: 'ComposableWitnessGeometry.OrderedPathContraction.retained_event_iff_last_interval_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/OrderedPathContraction.lean:162:0: 'ComposableWitnessGeometry.OrderedPathContraction.retained_event_iff_time_maximum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8811/8867] Replayed ComposableWitnessGeometry.FactorialLeftFactor
+info: ComposableWitnessGeometry/FactorialLeftFactor.lean:118:0: 'ComposableWitnessGeometry.FactorialLeftFactor.injective_on_witnesses_of_context_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/FactorialLeftFactor.lean:119:0: 'ComposableWitnessGeometry.FactorialLeftFactor.card_image_ge_of_context_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/FactorialLeftFactor.lean:120:0: 'ComposableWitnessGeometry.FactorialLeftFactor.factorial_le_factor_image_of_context_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/FactorialLeftFactor.lean:121:0: 'ComposableWitnessGeometry.FactorialLeftFactor.factorial_le_full_factor_image_card_of_context_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8813/8867] Replayed ComposableWitnessGeometry.RelaxedJointMetric
+info: ComposableWitnessGeometry/RelaxedJointMetric.lean:386:0: 'ComposableWitnessGeometry.RelaxedJointMetric.joint_sq_lipschitz_of_distance_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/RelaxedJointMetric.lean:387:0: 'ComposableWitnessGeometry.RelaxedJointMetric.joint_sq_lipschitz_of_relative_distance_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/RelaxedJointMetric.lean:388:0: 'ComposableWitnessGeometry.RelaxedJointMetric.unit_inner_band_of_near_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/RelaxedJointMetric.lean:389:0: 'ComposableWitnessGeometry.RelaxedJointMetric.near_orthogonal_relaxed_joint_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/RelaxedJointMetric.lean:390:0: 'ComposableWitnessGeometry.RelaxedJointMetric.universalSlackEta_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/RelaxedJointMetric.lean:391:0: 'ComposableWitnessGeometry.RelaxedJointMetric.universal_slack_code_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/RelaxedJointMetric.lean:392:0: 'ComposableWitnessGeometry.RelaxedJointMetric.positiveSlackDelta_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/RelaxedJointMetric.lean:393:0: 'ComposableWitnessGeometry.RelaxedJointMetric.positive_slack_code_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8814/8867] Replayed ComposableWitnessGeometry.RelaxedJointExistence
+info: ComposableWitnessGeometry/RelaxedJointExistence.lean:65:0: 'ComposableWitnessGeometry.RelaxedJointExistence.exists_relaxed_finite_algebra_code' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8815/8867] Replayed ComposableWitnessGeometry.RelaxedJointDimension
+info: ComposableWitnessGeometry/RelaxedJointDimension.lean:103:0: 'ComposableWitnessGeometry.RelaxedJointDimension.relaxedJointDimension_mono_epsilon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8816/8867] Replayed ComposableWitnessGeometry.RelaxationPlateau
+info: ComposableWitnessGeometry/RelaxationPlateau.lean:111:0: 'ComposableWitnessGeometry.RelaxationPlateau.relaxedJointDimension_plateau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8817/8867] Replayed ComposableWitnessGeometry.QuantitativeAntipodalSupport
+info: ComposableWitnessGeometry/QuantitativeAntipodalSupport.lean:246:0: 'ComposableWitnessGeometry.QuantitativeAntipodalSupport.antipodal_support_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/QuantitativeAntipodalSupport.lean:247:0: 'ComposableWitnessGeometry.QuantitativeAntipodalSupport.antipodal_support_bound_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8818/8867] Replayed ComposableWitnessGeometry.RobustSpectralRank
+info: ComposableWitnessGeometry/RobustSpectralRank.lean:87:0: 'ComposableWitnessGeometry.RobustSpectralRank.rank_ge_card_of_quadratic_form_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8819/8867] Replayed ComposableWitnessGeometry.ComplexRobustSpectralRank
+info: ComposableWitnessGeometry/ComplexRobustSpectralRank.lean:165:0: 'ComposableWitnessGeometry.ComplexRobustSpectralRank.complex_rank_ge_card_of_quadratic_form_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8820/8867] Replayed ComposableWitnessGeometry.FourierQuadraticError
+info: ComposableWitnessGeometry/FourierQuadraticError.lean:123:0: 'ComposableWitnessGeometry.FourierQuadraticError.quadratic_form_error_of_entrywise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/FourierQuadraticError.lean:124:0: 'ComposableWitnessGeometry.FourierQuadraticError.compressed_quadratic_form_error_of_entrywise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8821/8867] Replayed ComposableWitnessGeometry.RobustComparisonGramRank
+info: ComposableWitnessGeometry/RobustComparisonGramRank.lean:77:0: 'ComposableWitnessGeometry.RobustComparisonGramRank.rank_ge_antipodal_support_of_quadratic_form_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8822/8867] Replayed ComposableWitnessGeometry.SingularRelaxation
+info: ComposableWitnessGeometry/SingularRelaxation.lean:103:0: 'ComposableWitnessGeometry.SingularRelaxation.tendsto_retentionRatio_one_of_plateau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/SingularRelaxation.lean:104:0: 'ComposableWitnessGeometry.SingularRelaxation.retentionRatio_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/SingularRelaxation.lean:105:0: 'ComposableWitnessGeometry.SingularRelaxation.retentionRatio_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/SingularRelaxation.lean:106:0: 'ComposableWitnessGeometry.SingularRelaxation.retentionRatio_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/SingularRelaxation.lean:107:0: 'ComposableWitnessGeometry.SingularRelaxation.retentionRatio_le_of_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/SingularRelaxation.lean:108:0: 'ComposableWitnessGeometry.SingularRelaxation.tendsto_zero_of_nonneg_le_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8824/8867] Replayed ComposableWitnessGeometry.ApproximateComparisonFourier
+info: ComposableWitnessGeometry/ApproximateComparisonFourier.lean:410:0: 'ComposableWitnessGeometry.ApproximateComparisonFourier.comparisonMatrix_mode_compression_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/ApproximateComparisonFourier.lean:412:0: 'ComposableWitnessGeometry.ApproximateComparisonFourier.robust_comparison_quadratic_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/ApproximateComparisonFourier.lean:413:0: 'ComposableWitnessGeometry.ApproximateComparisonFourier.canonical_comparison_error_of_pattern_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/ApproximateComparisonFourier.lean:414:0: 'ComposableWitnessGeometry.ApproximateComparisonFourier.robust_canonical_comparison_quadratic_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/ApproximateComparisonFourier.lean:415:0: 'ComposableWitnessGeometry.ApproximateComparisonFourier.gram_compression_sub_comparison_eq_projected_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8825/8867] Replayed ComposableWitnessGeometry.QuantitativeProductVariance
+info: ComposableWitnessGeometry/QuantitativeProductVariance.lean:195:0: 'ComposableWitnessGeometry.QuantitativeProductVariance.exists_high_order_interaction_of_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8826/8867] Replayed ComposableWitnessGeometry.ComparisonSpectrumMidpoint
+info: ComposableWitnessGeometry/ComparisonSpectrumMidpoint.lean:93:0: 'ComposableWitnessGeometry.ComparisonSpectrumMidpoint.spectrum_re_sample_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8827/8867] Replayed ComposableWitnessGeometry.ComparisonCompressionTrace
+info: ComposableWitnessGeometry/ComparisonCompressionTrace.lean:74:0: 'ComposableWitnessGeometry.ComparisonCompressionTrace.modeCompression_trace_eq_centered_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8829/8867] Replayed ComposableWitnessGeometry.QuantitativeCenteredSlice
+info: ComposableWitnessGeometry/QuantitativeCenteredSlice.lean:221:0: 'ComposableWitnessGeometry.QuantitativeCenteredSlice.exists_quantitative_centered_slice_of_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/QuantitativeCenteredSlice.lean:222:0: 'ComposableWitnessGeometry.QuantitativeCenteredSlice.centeredSliceEnergy_eq_centeredArray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8830/8867] Replayed ComposableWitnessGeometry.QuantitativeComparisonRank
+info: ComposableWitnessGeometry/QuantitativeComparisonRank.lean:114:0: 'ComposableWitnessGeometry.QuantitativeComparisonRank.card_width_lower_bound_of_gap_and_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8832/8867] Replayed ComposableWitnessGeometry.ZeroSlackComparisonRank
+info: ComposableWitnessGeometry/ZeroSlackComparisonRank.lean:88:0: 'ComposableWitnessGeometry.ZeroSlackComparisonRank.card_width_lower_bound_of_gap_and_exact_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8833/8867] Replayed ComposableWitnessGeometry.CriticalOrthoplex
+info: ComposableWitnessGeometry/CriticalOrthoplex.lean:103:0: 'ComposableWitnessGeometry.CriticalOrthoplex.exists_critical_joint_code' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ComposableWitnessGeometry/CriticalOrthoplex.lean:104:0: 'ComposableWitnessGeometry.CriticalOrthoplex.relaxedJointDimension_critical_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8836/8867] Replayed ActualGrid.ActualSurvivorCut
+info: ActualGrid/ActualSurvivorCut.lean:486:0: 'ComposableWitnessGeometry.ActualSurvivorCut.exists_terminal_survivor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualSurvivorCut.lean:487:0: 'ComposableWitnessGeometry.ActualSurvivorCut.terminal_survivor_not_deleted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualSurvivorCut.lean:488:0: 'ComposableWitnessGeometry.ActualSurvivorCut.cutDeletionOrder_toFinset_eq_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualSurvivorCut.lean:489:0: 'ComposableWitnessGeometry.ActualSurvivorCut.exists_complete_survivor_cut_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualSurvivorCut.lean:490:0: 'ComposableWitnessGeometry.ActualSurvivorCut.sharePacket_successor_iff_not_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualSurvivorCut.lean:491:0: 'ComposableWitnessGeometry.ActualSurvivorCut.terminal_successor_share_iff_deleted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualSurvivorCut.lean:492:0: 'ComposableWitnessGeometry.ActualSurvivorCut.sharePacket_iff_connectedByCutBoundaries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualSurvivorCut.lean:493:0: 'ComposableWitnessGeometry.ActualSurvivorCut.sharePacket_iff_connectedByDeleted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualSurvivorCut.lean:494:0: 'ComposableWitnessGeometry.ActualSurvivorCut.sharePacket_iff_firstSurvivingCutBoundary_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8837/8867] Replayed ActualGrid.RankFourFiltering
+info: ActualGrid/RankFourFiltering.lean:180:0: 'ComposableWitnessGeometry.RankFourFiltering.filteredRecord_singletonBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/RankFourFiltering.lean:181:0: 'ComposableWitnessGeometry.RankFourFiltering.filteredRecord_coarseRecord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/RankFourFiltering.lean:182:0: 'ComposableWitnessGeometry.RankFourFiltering.filterMap_two_selected_in_order' depends on axioms: [propext]
+info: ActualGrid/RankFourFiltering.lean:183:0: 'ComposableWitnessGeometry.RankFourFiltering.filterMap_phases_of_three_records' depends on axioms: [propext, Quot.sound]
+info: ActualGrid/RankFourFiltering.lean:184:0: 'ComposableWitnessGeometry.RankFourFiltering.filterMap_three_records_of_length' depends on axioms: [propext, Quot.sound]
+ℹ [8838/8867] Replayed ActualGrid.RankFourScheduleRecords
+info: ActualGrid/RankFourScheduleRecords.lean:296:0: 'ComposableWitnessGeometry.RankFourScheduleRecords.packet_atoms_eq_singleton_of_cut_neighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/RankFourScheduleRecords.lean:297:0: 'ComposableWitnessGeometry.RankFourScheduleRecords.event_eq_singletonBoundary_of_live_neighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/RankFourScheduleRecords.lean:298:0: 'ComposableWitnessGeometry.RankFourScheduleRecords.filtered_actual_singleton_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/RankFourScheduleRecords.lean:299:0: 'ComposableWitnessGeometry.RankFourScheduleRecords.filtered_actual_coarse_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8839/8867] Replayed ActualGrid.CurrentCircleEvents
+info: ActualGrid/CurrentCircleEvents.lean:192:0: 'ComposableWitnessGeometry.CurrentCircleEvents.packet_atoms_eq_singleton_of_live_neighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/CurrentCircleEvents.lean:193:0: 'ComposableWitnessGeometry.CurrentCircleEvents.event_eq_singletonBoundary_of_live_neighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8840/8867] Replayed ActualGrid.FixedVariablePhase
+info: ActualGrid/FixedVariablePhase.lean:340:0: 'ComposableWitnessGeometry.FixedVariablePhase.records_variable_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/FixedVariablePhase.lean:341:0: 'ComposableWitnessGeometry.FixedVariablePhase.filtered_records_variable_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/FixedVariablePhase.lean:342:0: 'ComposableWitnessGeometry.FixedVariablePhase.filtered_records_variable_phase_two_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/FixedVariablePhase.lean:343:0: 'ComposableWitnessGeometry.FixedVariablePhase.records_even_variable_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8841/8867] Replayed ActualGrid.RankFourSentinelPullback
+info: ActualGrid/RankFourSentinelPullback.lean:258:0: 'ComposableWitnessGeometry.RankFourSentinelPullback.selected_sentinel_filtered_record' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8842/8867] Replayed ActualGrid.FixedWitnessSchedule
+info: ActualGrid/FixedWitnessSchedule.lean:221:0: 'ComposableWitnessGeometry.FixedWitnessSchedule.exists_fixedWitnessSchedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8843/8867] Replayed ActualGrid.ScheduleEventSplit
+info: ActualGrid/ScheduleEventSplit.lean:606:0: 'ComposableWitnessGeometry.ScheduleEventSplit.exists_event_at_deletion_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ScheduleEventSplit.lean:607:0: 'ComposableWitnessGeometry.ScheduleEventSplit.exists_fixedWitness_sentinel_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ScheduleEventSplit.lean:608:0: 'ComposableWitnessGeometry.ScheduleEventSplit.exists_schedule_prefix_split_preserving_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ScheduleEventSplit.lean:609:0: 'ComposableWitnessGeometry.ScheduleEventSplit.fixedWitness_sentinel_liveBoundary_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ScheduleEventSplit.lean:610:0: 'ComposableWitnessGeometry.ScheduleEventSplit.exists_fixedWitness_sentinel_event_preserving_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ScheduleEventSplit.lean:611:0: 'ComposableWitnessGeometry.ScheduleEventSplit.fixedWitness_sentinel_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ScheduleEventSplit.lean:612:0: 'ComposableWitnessGeometry.ScheduleEventSplit.fixedWitness_selected_sentinel_filtered_record' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8844/8867] Replayed ActualGrid.ActualRankFourProduct
+info: ActualGrid/ActualRankFourProduct.lean:284:0: 'ComposableWitnessGeometry.ActualRankFourProduct.exists_word_of_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualRankFourProduct.lean:285:0: 'ComposableWitnessGeometry.ActualRankFourProduct.fixedWitness_filterMap_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualRankFourProduct.lean:286:0: 'ComposableWitnessGeometry.ActualRankFourProduct.fixedWitness_product_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8845/8867] Replayed ActualGrid.ActualFactorialContexts
+info: ActualGrid/ActualFactorialContexts.lean:394:0: 'ComposableWitnessGeometry.ActualFactorialContexts.exists_marked_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualFactorialContexts.lean:395:0: 'ComposableWitnessGeometry.ActualFactorialContexts.exists_terminal_context_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualFactorialContexts.lean:396:0: 'ComposableWitnessGeometry.ActualFactorialContexts.terminal_actualMul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualFactorialContexts.lean:397:0: 'ComposableWitnessGeometry.ActualFactorialContexts.actual_factorial_terminal_image_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualFactorialContexts.lean:398:0: 'ComposableWitnessGeometry.ActualFactorialContexts.actual_factorial_left_factor_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8846/8867] Replayed ActualGrid.LeftGeneratorFactor
+info: ActualGrid/LeftGeneratorFactor.lean:106:0: 'ComposableWitnessGeometry.LeftGeneratorFactor.leftWordUpdate_compatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/LeftGeneratorFactor.lean:107:0: 'ComposableWitnessGeometry.LeftGeneratorFactor.exists_left_context_updates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/LeftGeneratorFactor.lean:108:0: 'ComposableWitnessGeometry.LeftGeneratorFactor.actual_factorial_left_generator_terminal_image_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8847/8867] Replayed ActualGrid.OneHotFactorDimension
+info: ActualGrid/OneHotFactorDimension.lean:103:0: 'ComposableWitnessGeometry.OneHotFactorDimension.exists_positive_separating_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/OneHotFactorDimension.lean:104:0: 'ComposableWitnessGeometry.OneHotFactorDimension.weightedOneHot_factorial_dimension_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/OneHotFactorDimension.lean:105:0: 'ComposableWitnessGeometry.OneHotFactorDimension.identity_oneHotCode_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/OneHotFactorDimension.lean:106:0: 'ComposableWitnessGeometry.OneHotFactorDimension.identity_oneHotCode_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8848/8867] Replayed ActualGrid.ActualRelaxedExistence
+info: ActualGrid/ActualRelaxedExistence.lean:171:0: 'ComposableWitnessGeometry.ActualRelaxedExistence.exists_actual_relaxed_joint_code' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8849/8867] Replayed ActualGrid.ActualRelaxedDimension
+info: ActualGrid/ActualRelaxedDimension.lean:93:0: 'ComposableWitnessGeometry.ActualRelaxedDimension.actualRelaxedJointDimension_le_constructed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8850/8867] Replayed ActualComparisonGrid
+info: upstream/paper49/actual_grid/ActualComparisonGrid.lean:678:0: 'WitnessGeometry.ActualComparisonGrid.route_of_sameComparisons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/ActualComparisonGrid.lean:679:0: 'WitnessGeometry.ActualComparisonGrid.common_silent_grid_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/ActualComparisonGrid.lean:680:0: 'WitnessGeometry.ActualComparisonGrid.exists_ranked_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: upstream/paper49/actual_grid/ActualComparisonGrid.lean:681:0: 'WitnessGeometry.ActualComparisonGrid.exists_actual_comparison_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/ActualComparisonGrid.lean:682:0: 'WitnessGeometry.ActualComparisonGrid.exists_floor_comparison_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/ActualComparisonGrid.lean:683:0: 'WitnessGeometry.ActualComparisonGrid.ActualGrid.common_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: upstream/paper49/actual_grid/ActualComparisonGrid.lean:684:0: 'WitnessGeometry.ActualComparisonGrid.ActualGrid.distance_eq_of_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/ActualComparisonGrid.lean:685:0: 'WitnessGeometry.ActualComparisonGrid.ActualGrid.squared_distance_tensor_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/ActualComparisonGrid.lean:686:0: 'WitnessGeometry.ActualComparisonGrid.ActualGrid.terminal_directions_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8852/8867] Replayed ActualGrid.ActualRelaxedRankBound
+info: ActualGrid/ActualRelaxedRankBound.lean:119:0: 'ComposableWitnessGeometry.ActualRelaxedRankBound.actual_relaxed_code_rank_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualRelaxedRankBound.lean:120:0: 'ComposableWitnessGeometry.ActualRelaxedRankBound.actualRelaxedJointDimension_rank_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualRelaxedRankBound.lean:121:0: 'ComposableWitnessGeometry.ActualRelaxedRankBound.actualRelaxedJointDimension_packing_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8853/8867] Replayed ActualGrid.ActualSingularRelaxation
+info: ActualGrid/ActualSingularRelaxation.lean:163:0: 'ComposableWitnessGeometry.ActualSingularRelaxation.actualRelaxedJointDimension_plateau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualSingularRelaxation.lean:164:0: 'ComposableWitnessGeometry.ActualSingularRelaxation.exact_dimension_exponential_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualSingularRelaxation.lean:165:0: 'ComposableWitnessGeometry.ActualSingularRelaxation.actual_retention_iterated_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8860/8867] Replayed ActualGrid.ActualRefinements
+info: ActualGrid/ActualRefinements.lean:215:0: 'ComposableWitnessGeometry.ActualRefinements.actual_exact_right_embedding_rank_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualRefinements.lean:216:0: 'ComposableWitnessGeometry.ActualRefinements.actualRelaxedJointDimension_exact_rank_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualRefinements.lean:217:0: 'ComposableWitnessGeometry.ActualRefinements.exact_dimension_strengthened_exponential_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualRefinements.lean:218:0: 'ComposableWitnessGeometry.ActualRefinements.strengthened_retention_majorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualRefinements.lean:219:0: 'ComposableWitnessGeometry.ActualRefinements.strengthened_retention_at_exponential_slack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualRefinements.lean:220:0: 'ComposableWitnessGeometry.ActualRefinements.strengthened_first_drop_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid/ActualRefinements.lean:221:0: 'ComposableWitnessGeometry.ActualRefinements.actualRelaxedJointDimension_critical_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8861/8867] Replayed DynamicalLowerBound
+info: upstream/paper49/actual_grid/DynamicalLowerBound.lean:129:0: 'WitnessGeometry.DynamicalLowerBound.actual_exponential_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/DynamicalLowerBound.lean:130:0: 'WitnessGeometry.DynamicalLowerBound.actual_additive_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8862/8867] Replayed ActualRankBudget
+info: upstream/paper49/actual_grid/ActualRankBudget.lean:374:0: 'WitnessGeometry.ActualRankBudget.position_eq_of_history_and_signature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/ActualRankBudget.lean:375:0: 'WitnessGeometry.ActualRankBudget.gradedSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: upstream/paper49/actual_grid/ActualRankBudget.lean:376:0: 'WitnessGeometry.ActualRankBudget.quotientCard_le_bitBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: upstream/paper49/actual_grid/ActualRankBudget.lean:377:0: 'WitnessGeometry.ActualRankBudget.exists_actual_rank_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8863/8867] Replayed DynamicalDimensionScale
+info: upstream/paper49/actual_grid/DynamicalDimensionScale.lean:571:0: 'WitnessGeometry.DynamicalDimensionScale.dynamicalDimension_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/DynamicalDimensionScale.lean:572:0: 'WitnessGeometry.DynamicalDimensionScale.dynamicalDimension_le_rank_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/DynamicalDimensionScale.lean:573:0: 'WitnessGeometry.DynamicalDimensionScale.dynamicalDimension_polynomial_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/DynamicalDimensionScale.lean:574:0: 'WitnessGeometry.DynamicalDimensionScale.dynamicalDimension_at_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/DynamicalDimensionScale.lean:575:0: 'WitnessGeometry.DynamicalDimensionScale.dynamicalDimension_logarithmic_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/DynamicalDimensionScale.lean:576:0: 'WitnessGeometry.DynamicalDimensionScale.fixed_gap_static_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/DynamicalDimensionScale.lean:577:0: 'WitnessGeometry.DynamicalDimensionScale.fixed_gap_dynamical_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8864/8867] Replayed ActualBranchingVariance
+info: upstream/paper49/actual_grid/ActualBranchingVariance.lean:359:0: '_private.ActualBranchingVariance.0.WitnessGeometry.ActualBranchingVariance.stage_history' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: upstream/paper49/actual_grid/ActualBranchingVariance.lean:360:0: 'WitnessGeometry.ActualBranchingVariance.actual_affine_readout_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8866/8867] Replayed ActualGrid
+info: ActualGrid.lean:23:0: 'ComposableWitnessGeometry.ActualSlackScale.uniform_log_dimension_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid.lean:24:0: 'ComposableWitnessGeometry.ActualSlackThresholds.matching_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid.lean:25:0: 'ComposableWitnessGeometry.ActualSlackConsequences.subexponential_dimension_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid.lean:26:0: 'ComposableWitnessGeometry.ActualSlackConsequences.polynomial_dimension_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid.lean:27:0: 'ComposableWitnessGeometry.ActualSlackConsequences.fixed_slack_dimension_theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid.lean:28:0: 'ComposableWitnessGeometry.ActualSlackConsequences.log_exponential_schedule_theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid.lean:29:0: 'ComposableWitnessGeometry.ActualSlackConsequences.log_carrier_theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid.lean:30:0: 'ComposableWitnessGeometry.ActualSlackConsequences.actual_oneHot_log_dimension_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid.lean:31:0: 'ComposableWitnessGeometry.ActualSlackRetention.retention_at_exponential_slack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid.lean:32:0: 'ComposableWitnessGeometry.ActualSlackRetention.first_drop_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ActualGrid.lean:33:0: 'ComposableWitnessGeometry.ActualSlackRetention.critical_retention' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (8867 jobs).

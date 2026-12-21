@@ -1,0 +1,15 @@
+import ComposableWitnessGeometry.OrderedPathContraction
+import ComposableWitnessGeometry.FactorialLeftFactor
+import ComposableWitnessGeometry.SurvivorCut
+import ComposableWitnessGeometry.RelaxedJointMetric
+import ComposableWitnessGeometry.RelaxedJointExistence
+import ComposableWitnessGeometry.RelaxedJointDimension
+import ComposableWitnessGeometry.RelaxationPlateau
+import ComposableWitnessGeometry.QuantitativeAntipodalSupport
+import ComposableWitnessGeometry.RobustSpectralRank
+import ComposableWitnessGeometry.ComplexRobustSpectralRank
+import ComposableWitnessGeometry.FourierQuadraticError
+import ComposableWitnessGeometry.RobustComparisonGramRank
+import ComposableWitnessGeometry.SingularRelaxation
+
+/-! Reusable finite geometry and matrix tools without the XLVIII circle model. -/
