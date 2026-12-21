@@ -1,0 +1,33 @@
+import ComposableWitnessGeometry.GenericFiniteGeometry
+import ActualGrid.ActualSurvivorCut
+import ActualGrid.RankFourFiltering
+import ActualGrid.RankFourScheduleRecords
+import ActualGrid.CurrentCircleEvents
+import ActualGrid.FixedVariablePhase
+import ActualGrid.RankFourSentinelPullback
+import ActualGrid.FixedWitnessSchedule
+import ActualGrid.ScheduleEventSplit
+import ActualGrid.ActualRankFourProduct
+import ActualGrid.ActualFactorialContexts
+import ActualGrid.LeftGeneratorFactor
+import ActualGrid.OneHotFactorDimension
+import ActualGrid.ActualRelaxedExistence
+import ActualGrid.ActualRelaxedDimension
+import ActualGrid.ActualRelaxedRankBound
+import ActualGrid.ActualSingularRelaxation
+import ActualGrid.ActualSlackConsequences
+import ActualGrid.ActualRefinements
+
+/-! Actual circular-history adapters for the frozen XLVIII summary model. -/
+
+#print axioms ComposableWitnessGeometry.ActualSlackScale.uniform_log_dimension_bounds
+#print axioms ComposableWitnessGeometry.ActualSlackThresholds.matching_window
+#print axioms ComposableWitnessGeometry.ActualSlackConsequences.subexponential_dimension_iff
+#print axioms ComposableWitnessGeometry.ActualSlackConsequences.polynomial_dimension_iff
+#print axioms ComposableWitnessGeometry.ActualSlackConsequences.fixed_slack_dimension_theta
+#print axioms ComposableWitnessGeometry.ActualSlackConsequences.log_exponential_schedule_theta
+#print axioms ComposableWitnessGeometry.ActualSlackConsequences.log_carrier_theta
+#print axioms ComposableWitnessGeometry.ActualSlackConsequences.actual_oneHot_log_dimension_lower
+#print axioms ComposableWitnessGeometry.ActualSlackRetention.retention_at_exponential_slack
+#print axioms ComposableWitnessGeometry.ActualSlackRetention.first_drop_upper_bound
+#print axioms ComposableWitnessGeometry.ActualSlackRetention.critical_retention

@@ -1,0 +1,37 @@
+{
+  "status": "PASS_LOCAL_PAPER50_READER_BUILD",
+  "publication_identity": null,
+  "version": "1.0",
+  "inputs": {
+    "papers/paper50/Paper L.md": "0b48606e08ff9cfcb693cccc9aa5e54a3888bdb9cf956c37019f447371b90f67",
+    "papers/paper50/references-v1.bib": "322ff46440119a0d8d381f5e9d04e5333c490d18d2f5aa0346e70c57a53cab8f",
+    "experiments/paper50/reader-profile.v1.json": "7dcb7ba24ba3f152f1bfee479b9c764f830a1bde9fc41b411e4e10d8e03bffa9",
+    "experiments/paper50/FORMALIZATION_MAP.md": "cae0a4bd0b28c1c2215589792f40ada83f8098b5c455613a83c17395101606a0",
+    "experiments/paper50/source-manifest.v1.json": "d3040fa7df1f2ac29a66e83794569909d8bfdd801165e59d90ce6bfa36b8c823",
+    "experiments/paper50/validation/build_reader.py": "718260112a2b2f75f113f3f7cee5f65da6d150af1af795459f4778c028da5918",
+    "experiments/paper50/reader-build/_build.py": "cf93be2143b2d1af079acad12b4ca41fce7e44e5557026e6a6e9bc90b0b8a835",
+    "experiments/paper50/reader-build/_postprocess.py": "cda092d2109511e2d9570c0a45ae93b2548a6a79154523d226d61c060ba4c0cc",
+    "experiments/paper50/reader-build/_clean_hrule.py": "dab41021d86aed7003259972e52e48712aa5d1c9b7a1e501e3607d17c9a72444",
+    "experiments/paper50/reader-build/provenance.v1.json": "86d7fc87f050511cd1bbcad7043d722504cd424b93fde17bf27048d584815685"
+  },
+  "reader_pdf": "papers/paper50/paper50_v1_arxiv.pdf",
+  "reader_pdf_sha256": "f74d18c231d3fdb037437f1d788178b7a418931514c4bd4c77732d7b5b02bd6c",
+  "display_math_count": 27,
+  "named_statements": 9,
+  "statement_numbers": [
+    "2.1",
+    "2.2",
+    "3.1",
+    "4.1",
+    "4.2",
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4"
+  ],
+  "proof_blocks": 8,
+  "max_overfull_pt": 0,
+  "bibliography_entries": 12,
+  "bibliography_style": "plainurl",
+  "scope": "Reader conversion and layout checks; not Lean build or proof acceptance."
+}

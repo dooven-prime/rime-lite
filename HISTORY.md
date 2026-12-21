@@ -9,6 +9,21 @@ The canonical publication list is the root
 their declared artifacts remain the authority for mathematical and
 computational claims.
 
+## 2026-12-21: Paper L Version 1.0
+
+Paper L studies factorial obstructions for deterministic left-action
+factors and metric relaxation of exact complete-log composition. Its
+results include finite dimension bounds, logarithmic slack scales,
+noncommuting retention limits, and the critical-gap orthoplex optimum.
+The open asymptotic questions retain their stated scope.
+
+The paper and proof-only Lean companion are separate published records,
+linked by reciprocal supplement relations and fixed by `paper50-v1.0`.
+The [publication anchor](docs/release-anchors/paper50-v1.0-publication.json)
+records deposited-byte identity without changing frozen proof inputs,
+candidate evidence or upstream ownership. Paper and reader-build materials
+remain in Git and are not included in the Lean archive.
+
 ## 2026-12-18: Paper I Version 3.0
 
 Paper I v3.0 publishes the exact canonical four-block spectrum and

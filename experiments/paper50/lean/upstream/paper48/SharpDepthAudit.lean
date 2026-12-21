@@ -1,0 +1,15 @@
+import SharpDistinguishingDepth
+
+#print axioms HistoryContextAlgebra.directedCost_le_step
+#print axioms HistoryContextAlgebra.directedStem_at_ports
+#print axioms HistoryContextAlgebra.firstFusionCost_exact
+#print axioms HistoryContextAlgebra.directedWord_rigid
+#print axioms HistoryContextAlgebra.two_packet_exact_separation
+#print axioms HistoryContextAlgebra.firstFusionCost_le_sharpDepth
+#print axioms HistoryContextAlgebra.exists_sharp_two_packet
+#print axioms HistoryContextAlgebra.pairLog_eq_filtered_actual
+#print axioms HistoryContextAlgebra.sharp_log_separating_suffix
+#print axioms HistoryContextAlgebra.reachable_twoPlacedMap
+#print axioms HistoryContextAlgebra.sharp_depth_witness
+#print axioms HistoryContextAlgebra.sharp_right_depth
+#print axioms HistoryContextAlgebra.sharp_twoSided_depth

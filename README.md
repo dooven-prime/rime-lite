@@ -10,7 +10,7 @@ finite representation laboratory, not as a puzzle-solving problem.
 
 The current public release contains Papers I--XV, the independently scoped
 Papers XVI--XVIII computational studies and research reports, and Papers
-XX--XLIX mathematical lines.
+XX--L mathematical lines.
 CCS v2.1 is published separately as an optional non-paper Computational
 Companion Archive; the immutable first combined record retains its historical
 predecessor.
@@ -67,6 +67,8 @@ predecessor.
 | Paper XLVII v1.1 | fusion elimination and the exact global total history-cost premium on stacked rings | <https://doi.org/10.5281/zenodo.24667245> |
 | Paper XLVIII | complete-log composition, the minimum summary monoid, exact class count, and sharp distinguishing depth | <https://doi.org/10.5281/zenodo.24826632> |
 | Paper XLIX | static and nonexpansive Euclidean dimension, critical-gap crossover, and affine log-readout margin | <https://doi.org/10.5281/zenodo.25043370> |
+| Paper L | factorial left-action factors, joint metric relaxation, and noncommuting dimension-retention limits | <https://doi.org/10.5281/zenodo.25471997> |
+| Paper L Lean companion v1.0 | proof-only archive with pinned dependencies, declaration correspondence and finite controls; no paper or reader-build files | [Zenodo DOI](https://doi.org/10.5281/zenodo.25472312) / [publication byte binding](docs/release-anchors/paper50-v1.0-publication.json) |
 | Paper I Lean companion v3.0 | exact block certificates, generator-table bridge and one-sided full-walk bound | [Zenodo DOI](https://doi.org/10.5281/zenodo.25369364) / [published archive navigation](tools/release/paper1_v3/README.md) |
 | Paper XLIX Lean companion v1.0 | separate PDF-free code archive, fixed proof inputs and standalone reproduction | [Zenodo DOI](https://doi.org/10.5281/zenodo.25045661) / [publication byte binding](docs/release-anchors/paper49-v1.0-publication.json) |
 | Paper XLV Lean companion v2.0 | unified M4/M5, all-right and exact-radius proof closure, finite controls, and standalone reproduction | [Zenodo DOI](https://doi.org/10.5281/zenodo.25092527) / [published archive navigation](tools/release/paper45_v2/README.md) |
@@ -80,7 +82,7 @@ predecessor.
 
 This is the repository's canonical DOI index. It identifies immutable
 published records; other public documents link here instead of duplicating the
-list. Papers VII--XVIII and Papers XX--XLIX now match their published
+list. Papers VII--XVIII and Papers XX--L now match their published
 records. Their listed DOIs identify immutable published versions, and frozen
 historical contracts remain unchanged.
 
@@ -132,6 +134,11 @@ Paper XLIX's paper PDF and code/Lean companion have separate published
 records. The [archive navigation](tools/release/paper49_lean/README.md)
 identifies both; candidate-state text in the fixed source records the
 pre-publication state and is not rewritten.
+
+Paper L also has separate published paper and Lean records. Its
+[publication anchor](docs/release-anchors/paper50-v1.0-publication.json)
+binds both to `paper50-v1.0`. The companion omits the entire `papers/` tree
+and reader-build materials; the manuscript and build sources remain in Git.
 
 | Paper | PDF | Source | Main question |
 |-------|-----|--------|---------------|
@@ -286,6 +293,13 @@ to their immutable bytes and accepted source commit. Archive support files
 remain separately identified; the matching affine-margin construction and
 continuous-ball extensions retain their paper-proof scope.
 
+Paper L studies deterministic left factors and metric relaxation of exact
+composition on the complete-log monoid. Its
+[publication anchor](docs/release-anchors/paper50-v1.0-publication.json)
+binds the reader PDF and the separate proof-only Lean archive to the
+accepted content commit. The three open asymptotic questions in Section 6
+remain separate from the proved bounds and noncommuting retention limits.
+
 | Paper | Manuscript | Evidence | Scope |
 |---|---|---|---|
 | XVI | [`Paper XVI.md`](papers/paper16/Paper%20XVI.md) | [`experiments/paper16/`](experiments/paper16/) | source-addressed MaleCNS audits of structural liftability, signed dynamics, observation visibility, and coarse-state closure |
@@ -321,6 +335,7 @@ continuous-ball extensions retain their paper-proof scope.
 | XLVII | [`Paper XLVII.md`](papers/paper47/Paper%20XLVII.md) | [`experiments/paper47/`](experiments/paper47/) | exact global total history-cost premium, fusion elimination, strict lower-survivor domination, and signed partition slack |
 | XLVIII | [`Paper XLVIII.md`](papers/paper48/Paper%20XLVIII.md) | [`experiments/paper48/`](experiments/paper48/) | complete-log composition, minimum summary monoid, exact class count, and sharp distinguishing depth |
 | XLIX | [`Paper XLIX.md`](papers/paper49/Paper%20XLIX.md) | [published companion navigation](tools/release/paper49_lean/README.md) | Euclidean dimension inflation, critical-gap crossover and affine readout margin |
+| L | [`Paper L.md`](papers/paper50/Paper%20L.md) | [companion entry](experiments/paper50/README.md) / [publication anchor](docs/release-anchors/paper50-v1.0-publication.json) | factorial left-action factors, metric slack scales and noncommuting dimension-retention limits |
 
 Thematic index, not a paper dependency order:
 

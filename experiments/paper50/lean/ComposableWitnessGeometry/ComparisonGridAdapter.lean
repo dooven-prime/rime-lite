@@ -1,0 +1,7 @@
+import ComposableWitnessGeometry.GenericFiniteGeometry
+import ComposableWitnessGeometry.ApproximateComparisonFourier
+import ComposableWitnessGeometry.QuantitativeProductVariance
+import ComposableWitnessGeometry.RobustComparisonGrid
+import ComposableWitnessGeometry.QuantitativeComparisonRank
+
+/-! Four-point comparison-grid Fourier adapters built on the generic layer. -/

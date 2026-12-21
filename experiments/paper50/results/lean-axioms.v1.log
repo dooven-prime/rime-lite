@@ -1,0 +1,354 @@
+'ComposableWitnessGeometry.ActualSlackScale.uniform_log_dimension_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSlackThresholds.matching_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSlackConsequences.subexponential_dimension_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSlackConsequences.polynomial_dimension_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSlackConsequences.fixed_slack_dimension_theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSlackConsequences.log_exponential_schedule_theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSlackConsequences.log_carrier_theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSlackConsequences.actual_oneHot_log_dimension_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSlackRetention.retention_at_exponential_slack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSlackRetention.first_drop_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSlackRetention.critical_retention' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualFactorialContexts.exists_marked_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualFactorialContexts.exists_terminal_context_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualFactorialContexts.terminal_actualMul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualFactorialContexts.actual_factorial_terminal_image_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualFactorialContexts.actual_factorial_left_factor_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRankFourProduct.exists_word_of_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRankFourProduct.fixedWitness_filterMap_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRankFourProduct.fixedWitness_product_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRefinements.actual_exact_right_embedding_rank_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRefinements.actualRelaxedJointDimension_exact_rank_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRefinements.exact_dimension_strengthened_exponential_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRefinements.strengthened_retention_majorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRefinements.strengthened_retention_at_exponential_slack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRefinements.strengthened_first_drop_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRefinements.actualRelaxedJointDimension_critical_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRelaxedDimension.actualRelaxedJointDimension_le_constructed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRelaxedExistence.exists_actual_relaxed_joint_code' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRelaxedRankBound.actual_relaxed_code_rank_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRelaxedRankBound.actualRelaxedJointDimension_rank_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualRelaxedRankBound.actualRelaxedJointDimension_packing_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSingularRelaxation.actualRelaxedJointDimension_plateau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSingularRelaxation.exact_dimension_exponential_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSingularRelaxation.actual_retention_iterated_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSurvivorCut.exists_terminal_survivor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSurvivorCut.terminal_survivor_not_deleted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSurvivorCut.cutDeletionOrder_toFinset_eq_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSurvivorCut.exists_complete_survivor_cut_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSurvivorCut.sharePacket_successor_iff_not_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSurvivorCut.terminal_successor_share_iff_deleted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSurvivorCut.sharePacket_iff_connectedByCutBoundaries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSurvivorCut.sharePacket_iff_connectedByDeleted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ActualSurvivorCut.sharePacket_iff_firstSurvivingCutBoundary_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.CurrentCircleEvents.packet_atoms_eq_singleton_of_live_neighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.CurrentCircleEvents.event_eq_singletonBoundary_of_live_neighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.FixedVariablePhase.records_variable_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.FixedVariablePhase.filtered_records_variable_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.FixedVariablePhase.filtered_records_variable_phase_two_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.FixedVariablePhase.records_even_variable_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.FixedWitnessSchedule.exists_fixedWitnessSchedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.LeftGeneratorFactor.leftWordUpdate_compatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.LeftGeneratorFactor.exists_left_context_updates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.LeftGeneratorFactor.actual_factorial_left_generator_terminal_image_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.OneHotFactorDimension.exists_positive_separating_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.OneHotFactorDimension.weightedOneHot_factorial_dimension_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.OneHotFactorDimension.identity_oneHotCode_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.OneHotFactorDimension.identity_oneHotCode_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RankFourFiltering.filteredRecord_singletonBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RankFourFiltering.filteredRecord_coarseRecord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RankFourFiltering.filterMap_two_selected_in_order' depends on axioms: [propext]
+'ComposableWitnessGeometry.RankFourFiltering.filterMap_phases_of_three_records' depends on axioms: [propext, Quot.sound]
+'ComposableWitnessGeometry.RankFourFiltering.filterMap_three_records_of_length' depends on axioms: [propext, Quot.sound]
+'ComposableWitnessGeometry.RankFourScheduleRecords.packet_atoms_eq_singleton_of_cut_neighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RankFourScheduleRecords.event_eq_singletonBoundary_of_live_neighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RankFourScheduleRecords.filtered_actual_singleton_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RankFourScheduleRecords.filtered_actual_coarse_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RankFourSentinelPullback.selected_sentinel_filtered_record' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ScheduleEventSplit.exists_event_at_deletion_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ScheduleEventSplit.exists_fixedWitness_sentinel_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ScheduleEventSplit.exists_schedule_prefix_split_preserving_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ScheduleEventSplit.fixedWitness_sentinel_liveBoundary_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ScheduleEventSplit.exists_fixedWitness_sentinel_event_preserving_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ScheduleEventSplit.fixedWitness_sentinel_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ScheduleEventSplit.fixedWitness_selected_sentinel_filtered_record' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ApproximateComparisonFourier.comparisonMatrix_mode_compression_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ApproximateComparisonFourier.robust_comparison_quadratic_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ApproximateComparisonFourier.canonical_comparison_error_of_pattern_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ApproximateComparisonFourier.robust_canonical_comparison_quadratic_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ApproximateComparisonFourier.gram_compression_sub_comparison_eq_projected_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ComparisonCompressionTrace.modeCompression_trace_eq_centered_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ComparisonSpectrumMidpoint.spectrum_re_sample_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ComplexRobustSpectralRank.complex_rank_ge_card_of_quadratic_form_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.CriticalOrthoplex.exists_critical_joint_code' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.CriticalOrthoplex.relaxedJointDimension_critical_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.FactorialLeftFactor.injective_on_witnesses_of_context_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.FactorialLeftFactor.card_image_ge_of_context_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.FactorialLeftFactor.factorial_le_factor_image_of_context_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.FactorialLeftFactor.factorial_le_full_factor_image_card_of_context_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.FourierQuadraticError.quadratic_form_error_of_entrywise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.FourierQuadraticError.compressed_quadratic_form_error_of_entrywise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.OrderedPathContraction.left_component_has_marker_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.OrderedPathContraction.right_component_has_marker_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.OrderedPathContraction.retained_event_iff_last_interval_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.OrderedPathContraction.retained_event_iff_time_maximum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.QuantitativeAntipodalSupport.antipodal_support_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.QuantitativeAntipodalSupport.antipodal_support_bound_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.QuantitativeCenteredSlice.exists_quantitative_centered_slice_of_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.QuantitativeCenteredSlice.centeredSliceEnergy_eq_centeredArray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.QuantitativeComparisonRank.card_width_lower_bound_of_gap_and_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.QuantitativeProductVariance.exists_high_order_interaction_of_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RelaxationPlateau.relaxedJointDimension_plateau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RelaxedJointDimension.relaxedJointDimension_mono_epsilon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RelaxedJointExistence.exists_relaxed_finite_algebra_code' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RelaxedJointMetric.joint_sq_lipschitz_of_distance_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RelaxedJointMetric.joint_sq_lipschitz_of_relative_distance_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RelaxedJointMetric.unit_inner_band_of_near_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RelaxedJointMetric.near_orthogonal_relaxed_joint_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RelaxedJointMetric.universalSlackEta_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RelaxedJointMetric.universal_slack_code_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RelaxedJointMetric.positiveSlackDelta_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RelaxedJointMetric.positive_slack_code_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RobustComparisonGramRank.rank_ge_antipodal_support_of_quadratic_form_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.RobustSpectralRank.rank_ge_card_of_quadratic_form_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.SingularRelaxation.tendsto_retentionRatio_one_of_plateau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.SingularRelaxation.retentionRatio_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.SingularRelaxation.retentionRatio_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.SingularRelaxation.retentionRatio_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.SingularRelaxation.retentionRatio_le_of_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.SingularRelaxation.tendsto_zero_of_nonneg_le_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ComposableWitnessGeometry.ZeroSlackComparisonRank.card_width_lower_bound_of_gap_and_exact_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

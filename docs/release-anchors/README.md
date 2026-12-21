@@ -37,6 +37,7 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 | Paper XLVII v1.1 | [paper47-v1.1.json](paper47-v1.1.json) |
 | Paper XLVIII v1.0 | [paper48-v1.0.json](paper48-v1.0.json) |
 | Paper XLIX v1.0 and separate Lean companion | [paper49-v1.0-publication.json](paper49-v1.0-publication.json) |
+| Paper L v1.0 and separate Lean companion | [paper50-v1.0-publication.json](paper50-v1.0-publication.json) |
 | Paper XLVII Lean companion v1.1 | [paper47-lean-companion-v1.1.json](paper47-lean-companion-v1.1.json) |
 
 Paper I v3.0's paired anchor binds the reader PDF, 37-member Lean source
@@ -127,6 +128,15 @@ inputs remain distinct. Use
 for this paired record, including the tag object and its source commit;
 the older tag-based schema and
 validation contracts are unchanged.
+
+Paper L's paired anchor binds its nine-page reader PDF and the separate
+189-member Lean ZIP and checksum sidecar to `paper50-v1.0` at accepted
+commit `b8c7f587c95ddfde3acef6bb83db872fdb6dc89d`. The ZIP contains all 157
+local and vendored Lean source files but excludes `papers/` and reader-only
+build materials. The hosted CI receipt remains separate evidence, not an
+archived ZIP member. Both Zenodo records publish reciprocal supplement
+relations. Frozen candidate and extraction-state text remains historical;
+the DOI backfill does not alter proof ownership, source bytes or receipts.
 
 The Paper XL anchor binds a [post-release fixed-controls audit](../../tools/release/verify_paper40_fixed_controls.py)
 as a supplement outside its immutable tag. The audit checks the nine retained
