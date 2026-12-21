@@ -1,0 +1,807 @@
+{
+  "status": "PASS_STRICT_PAPER2_V3_LOCAL_REPLAY",
+  "publication_identity": null,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "inputs": {
+    "experiments/paper2/lean/Paper2.lean": "9a2ec98f460ec2e7f8fc19b30757848bd519253d33251f136513791631f6ee05",
+    "experiments/paper2/lean/Paper2/CommutatorSupport.lean": "8bdadc32236087cff08ed788b53cb3007909df9813fce16eec72fe85ede88505",
+    "experiments/paper2/lean/Paper2/DirectGraph.lean": "b6b240aa3630f4f262788a5658eabdee6e6e39dc344c2fce80f931681ada57ca",
+    "experiments/paper2/lean/Paper2/Hermitian.lean": "a9bc1df64c473f9703066b9a71f20a39c67bdf995106ae0603f39ed58bbbacc0",
+    "experiments/paper2/lean/Paper2/Interface.lean": "a01f24b3b967565c398323bb146045c2efaff898259027835f0c3709351506df",
+    "experiments/paper2/lean/Paper2/Joint.lean": "47228405db6e2ec112ff403b56809ae42359614c3501b9efd8dc0f9389c3ce0a",
+    "experiments/paper2/lean/Paper2/Projectors.lean": "c71fb25a74f30915a1df6987947327196daab06b3730a215c745694759e9b637",
+    "experiments/paper2/lean/Paper2AxiomAudit.lean": "8e1c97bc7e35d1d35f4b9d187b25bcaad885d35b53e38ef1fb87083e6c80b6a5",
+    "experiments/paper2/lean/RubikSpectralCert.lean": "f36ad93bf9f074fd2fbd5bdaf8746eca6f47bb4592ca1dbd466aba5dc076dceb",
+    "experiments/paper2/lean/RubikSpectralCert/Blocks.lean": "b4c97dc9fb7bbfab1a9ac769bc298908b629d1d8c11b1574471c7f324074e762",
+    "experiments/paper2/lean/RubikSpectralCert/Certificates.lean": "52b36c21c16fc85db999681ef37f46c1d7ea15f40ba19687a71e9a1131012db8",
+    "experiments/paper2/lean/RubikSpectralCert/Commutant.lean": "bd3b4c793c8ddc1af67911928c06c43fcd3cc4f5ccfe986b170178d3dd821047",
+    "experiments/paper2/lean/RubikSpectralCert/CommutantBase.lean": "bbe33640d345141caa119926fd06bd08b4f62ca736940a1d79b6dd588bc0ce86",
+    "experiments/paper2/lean/RubikSpectralCert/CommutantData.lean": "f8c57f81036cace9dfd5ac3ec97426292ab70856059f04a6d32efe38576f9b97",
+    "experiments/paper2/lean/RubikSpectralCert/CoreSpectra.lean": "4e66d4aa25fdfea3bea875432766bb4cfe08283b8bd87cd60698cd220305f624",
+    "experiments/paper2/lean/RubikSpectralCert/DiagLemma.lean": "43a2b74d734addcb13316c700140fe11801c05189bbab607ad4f3204af41a375",
+    "experiments/paper2/lean/RubikSpectralCert/EOEigenvector.lean": "4ae313b4dd12efb850e325b8f91ecf70cb82845ab473089b60896111d9b02580",
+    "experiments/paper2/lean/RubikSpectralCert/EOGroupWalk.lean": "37c895510c94a8ca3574fb97a0739251a01e4d3810ae43222badfbbd158e1c58",
+    "experiments/paper2/lean/RubikSpectralCert/Full.lean": "d651281f7e03e122867b9deb74b1c484d018deb77bdaa45b3101ed36730c5440",
+    "experiments/paper2/lean/RubikSpectralCert/MatrixCoefficientWalk.lean": "0fd7afb9d8bed064c5fb2c914677fe29e0cbcc58d9f1397306d3322e1fc81328",
+    "experiments/paper2/lean/RubikSpectralCert/Moves.lean": "16c91cd7807a222a958eede1093c9ca1a20035a7d8567abab8ac6f8042891dc5",
+    "experiments/paper2/lean/RubikSpectralCert/Paper1Interface.lean": "58f3dadd55cde8e3ed99cf8f005f5b191aabb31aee4cde7b6304ad2941bf47bf",
+    "experiments/paper2/lean/RubikSpectralCert/RepoData.lean": "f1a79ee160cc994cb8b86dcc4db7d11cfe953badc13bf0d3adf9543fbe6f5588",
+    "experiments/paper2/lean/RubikSpectralCert/RightWalkSpectrum.lean": "5af99e8c158c5098b8445b06c5b5317a5d31db501a752bc2a8f30195ffb4ccb8",
+    "experiments/paper2/lean/lake-manifest.json": "a94a17d13b251840d97d8902a13652a38cd05aa4afd1a1c108960a1cd63d9111",
+    "experiments/paper2/lean/lakefile.toml": "4e062e572864bd3d9fa83d4e019eb976a17fe5978845f0e355283667b1cbee7e",
+    "experiments/paper2/lean/lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "experiments/paper2/source-manifest.v3.json": "d1a981939e354d6a19d8edafb9070f82165300c5d590cdc62358cb7998b82d4a",
+    "experiments/paper2/validation/replay_v3_lean.py": "378eea991b3ed624a05d21ee6615231c93277a15add93e5697454b642e729439",
+    "experiments/paper2/validation/validate_sources_v3.py": "29fe6fffef426d6c53a6a51d96c9a9e8ddf1aa1f7cef6fa703449729df082f71"
+  },
+  "external_dependencies": [
+    {
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+      "name": "mathlib",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+      "inherited": false,
+      "configFile": "lakefile.lean"
+    },
+    {
+      "url": "https://github.com/leanprover-community/plausible",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "name": "plausible",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "name": "LeanSearchClient",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/import-graph",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "name": "importGraph",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "name": "proofwidgets",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.lean"
+    },
+    {
+      "url": "https://github.com/leanprover-community/aesop",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "name": "aesop",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "master",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/quote4",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "name": "Qq",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "master",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/batteries",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "name": "batteries",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover/lean4-cli",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover",
+      "rev": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "name": "Cli",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "v4.33.0",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    }
+  ],
+  "audit_count": 81,
+  "audited_declarations": [
+    {
+      "declaration": "Paper2.Q_mul_self",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.Q_mul_ne",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.Q_sum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.QT_mul_Q",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.HT_mul_Q",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.Q_range_eq_E",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.Q_isHermitian",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.Q_ne_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.Q_mem_BQH",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.BQH_mul_Q",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.prop_5_1_primitive_idempotents",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.cp_block_zero_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.ep_block_zero_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.co_block_zero_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.eo_block_zero_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.directEdge_iff_anyBlockEdge",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.directEdge_symm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.cpEdge_table",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.epEdge_table",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.coEdge_table",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.eoEdge_table",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.exact_10_edge_direct_graph",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.exact_edge_block_locality",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.degreeK_eq_card",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.exact_degree_sequence",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.S1_offdiag_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.S1_exact_G_invariance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.axisQuarterMoves_spec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.QT_axis_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.QT_axis_cp_comm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.QT_axis_ep_noncomm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.QT_axis_co_noncomm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.QT_axis_eo_noncomm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.QT_axis_noncomm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.hasNoncommSupport_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.mem_suppNc_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.hasNoncommSupportB_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.suppNc_eq_table",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.exact_sectorRestricted_action_support_table",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.Qcp_eq_zero_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.Qep_eq_zero_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.Qco_eq_zero_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.Qeo_eq_zero_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.blockOccupied_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.mem_blockSupp_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.exact_blockSupp_table",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.blockNoncomm_cp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.blockNoncomm_ep",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.blockNoncomm_co",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.blockNoncomm_eo",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.blockNoncomm_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.hasRegisteredSupport_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.mem_suppNcReg_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.exact_suppNc_table",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.registered_vs_action_support",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.exact_overlap_15_decomposition",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.typeI_edges_certified",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.false_positive_nonedges_certified",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.unique_typeII_edge",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.action_support_overlap_count",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.rho_conjTranspose",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.QT_isHermitian",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.HT_isHermitian",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.QT_HT_commute",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.R1_hermitian_commuting",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.p9_injective",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.finrank_E",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.E_orthogonal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.E_iSup_eq_top",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.jointSpace_eq_bot_of_not_p9",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.R2_orthogonal_joint_decomposition",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.QT_comm_HT",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.p9Q_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.p9H_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.Q_complete_orthogonal_family",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.Q_blockDiag4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.rho_blockDiag4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.QT_eq_sum_Q",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.HT_eq_sum_Q",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.directEdge_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "Paper2.exact_10_edges",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "warnings_as_errors": true,
+  "warning_count": 0,
+  "build_targets": [
+    "RubikSpectralCert",
+    "Paper2",
+    "Paper2AxiomAudit"
+  ],
+  "build_log_sha256": "6a6f91df135dab38c29cb9857e2189fb686795a4407c13d87763bb5565ef5bb5",
+  "audit_log_sha256": "1f30cf3f4c7ed49cf3f9f937255fa2806cb9732e725692cc43a6d7e371fcb1f4",
+  "local_build_cache_present_at_start": true,
+  "runtime_receipt_separate_from_retained_evidence": true,
+  "network_cold_mathlib_build_claimed": false,
+  "scope": "Paper II and vendored Paper I sources; 81-target kernel audit, not reader/release acceptance."
+}
