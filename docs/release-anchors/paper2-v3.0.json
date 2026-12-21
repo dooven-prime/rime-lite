@@ -1,0 +1,100 @@
+{
+  "schema": "rime.paper-post-release-anchor.v1",
+  "paper_id": "PAPER2",
+  "release_version": "3.0",
+  "publication_status": "PUBLISHED",
+  "release_identity_claimed": true,
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "release_tag": {
+    "name": "paper2-v3.0",
+    "tag_object_sha": "f2d78d889f73cbfdf75a5bc9327546fc0ec29948",
+    "target_commit_sha": "c09b83d97ac8f21b0ab7e681f99cad98e2fcfede"
+  },
+  "pre_release_evidence": [
+    {
+      "role": "release-manifest",
+      "path": "experiments/paper2/candidate-manifest.v3.json",
+      "sha256_at_tag": "6e6b8bd29b23ce44d637cdb7a9755d80ed24889eb0ef8a60e03ba00cbdc3cefa",
+      "size_at_tag": 9089,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "schema": "rime.paper2.review-candidate.v3",
+        "status": "REVIEW_CANDIDATE_NOT_PUBLISHED"
+      }
+    },
+    {
+      "role": "local-reader-build",
+      "path": "experiments/paper2/results/reader-build.v3.json",
+      "sha256_at_tag": "79ceff23d1c135e3070775f6e5629a04fbe42d0a50272647a9791d005c5d49dc",
+      "size_at_tag": 1334,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "status": "PASS_LOCAL_PAPER2_V3_READER_BUILD"
+      }
+    },
+    {
+      "role": "local-lean-replay",
+      "path": "experiments/paper2/results/lean-replay.v3.json",
+      "sha256_at_tag": "677d729bf4285897855ab7fb607b52ae40ee0efdbc92f86794bda846c7b1818e",
+      "size_at_tag": 20602,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "status": "PASS_STRICT_PAPER2_V3_LOCAL_REPLAY"
+      }
+    },
+    {
+      "role": "exact-ep-control",
+      "path": "experiments/paper2/results/ep-algebra.v3.json",
+      "sha256_at_tag": "e241d8a593099499974dfb14d68bc159475ee21b029d3f40f4ce352963088c9f",
+      "size_at_tag": 29909,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "status": "PASS_EXACT_RATIONAL_EP_ALGEBRA_CHECK"
+      }
+    }
+  ],
+  "post_release_supplements": [
+    {
+      "role": "github-acceptance",
+      "path": "tools/release/paper2_v3/ci-acceptance.json",
+      "sha256": "5432de992d459afe8ea6fd98b274215940bc71235a7f539419b85c118f21d293",
+      "size": 816,
+      "release_role": "POST_RELEASE_SUPPLEMENT_NOT_IN_RELEASE_TAG"
+    }
+  ],
+  "external_anchor": {
+    "provider": "Zenodo",
+    "doi": "10.5281/zenodo.25483122",
+    "record_id": "25483122",
+    "record_url": "https://zenodo.org/records/25483122",
+    "publication_date": "2026-12-21",
+    "deposited_files": [
+      {
+        "remote_name": "paper2_v3_arxiv.pdf",
+        "source_path_at_tag": "papers/paper2/paper2_v3_arxiv.pdf",
+        "sha256": "c7aa4dee569d45f2d40adb6b2552353761fbf3d2642414fa55d965130ba1dad9",
+        "size": 241977
+      }
+    ]
+  },
+  "versioned_repin_policy": {
+    "pre_release_manifest_mutation_allowed": false,
+    "pre_release_receipt_mutation_allowed": false,
+    "current_head_fallback_allowed": false,
+    "owner_change_requires_new_owner_version": true,
+    "consumer_change_requires_new_consumer_version_and_repin": true,
+    "shared_file_in_place_update_allowed": false
+  },
+  "authority_boundary": [
+    "The anchor establishes release-tag, evidence-root, and deposited-file byte identity only.",
+    "A DOI anchors only files actually deposited in that record.",
+    "Local closure verification is not independent mathematical validation.",
+    "Publication anchoring does not establish theorem truth or scientific adequacy.",
+    "The anchor is downstream metadata and is not part of the release tag it records."
+  ],
+  "notes": [
+    "This DOI deposits the reader PDF only. Lean sources and exact rational controls remain Git evidence fixed at paper2-v3.0; no separate software DOI or Lean ZIP is assigned.",
+    "The hosted runner acceptance is a downstream supplement, not a deposited PDF member or frozen candidate input. It verifies the accepted content commit, 67 bound files, the exact EP result and 81 strict Lean axiom audits.",
+    "The frozen candidate and intake preparation statuses remain historical. Publication is recorded here without rewriting paper, proofs, manifests or retained receipts."
+  ]
+}

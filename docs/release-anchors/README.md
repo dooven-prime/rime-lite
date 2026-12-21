@@ -8,6 +8,7 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 | Paper release | Anchor |
 |---|---|
 | Paper I v3.0 and separate Lean companion | [paper1-v3.0-publication.json](paper1-v3.0-publication.json) |
+| Paper II v3.0, PDF only | [paper2-v3.0.json](paper2-v3.0.json) |
 | Paper XVI v1.0 | [paper16-v1.0.json](paper16-v1.0.json) |
 | Paper XVII v1.0 | [paper17-v1.0.json](paper17-v1.0.json) |
 | Paper XVIII v1.0 | [paper18-v1.0.json](paper18-v1.0.json) |
@@ -49,6 +50,13 @@ import and candidate status text remains unchanged. Use the downstream
 [publication verifier](../../tools/release/paper1_v3/publication.py) and
 [archive navigation](../../tools/release/paper1_v3/README.md); later consumers
 retain their own versioned proof ownership and inputs.
+
+Paper II v3.0's anchor binds the single reader PDF to `paper2-v3.0`, along
+with the candidate manifest, local reader and Lean receipts, and exact EP
+control. Lean sources remain in GitHub; no software deposit or Lean ZIP is
+represented by the paper DOI. The separate hosted acceptance receipt is a
+downstream supplement, not a PDF member or part of the frozen candidate.
+Use the [publication navigation](../../tools/release/paper2_v3/README.md).
 
 Paper XLI's anchor binds its tagged candidate manifest and local replay
 receipt to the single reader PDF deposited at Zenodo. The historical HAL
