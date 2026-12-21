@@ -1,0 +1,102 @@
+{
+  "schema": "rime.paired-paper-lean-publication-anchor.v1",
+  "paper_id": "PAPER50",
+  "release_version": "1.0",
+  "status": "PUBLISHED_DEPOSIT_BYTES_VERIFIED",
+  "checked_on": "2026-12-21",
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "content_commit": "b8c7f587c95ddfde3acef6bb83db872fdb6dc89d",
+  "release_tag": {
+    "name": "paper50-v1.0",
+    "tag_object_sha": "92e9215a0a49902701a391f06f999ea1b84187bf",
+    "commit": "b8c7f587c95ddfde3acef6bb83db872fdb6dc89d"
+  },
+  "candidate_manifest": {
+    "path": "experiments/paper50/candidate-manifest.v1.json",
+    "sha256": "a0773e000424a9c826336a6b3d72242a0f3cf374c35edd7915b1b9cfb13395a0",
+    "bound_files": 201,
+    "historical_status": "PREPUBLICATION_CANDIDATE"
+  },
+  "paper": {
+    "doi": "10.5281/zenodo.25471997",
+    "record_id": "25471997",
+    "record_url": "https://zenodo.org/records/25471997",
+    "publication_date": "2026-12-21",
+    "version": "1.0",
+    "resource_type": "publication-preprint",
+    "license": "cc-by-4.0",
+    "deposited_files": [
+      {
+        "filename": "paper50_v1_arxiv.pdf",
+        "bytes": 116945,
+        "sha256": "f74d18c231d3fdb037437f1d788178b7a418931514c4bd4c77732d7b5b02bd6c",
+        "zenodo_checksum": "md5:f9fd816c7d12653e72c99fd3c3054e21",
+        "source_path": "papers/paper50/paper50_v1_arxiv.pdf"
+      }
+    ]
+  },
+  "companion": {
+    "doi": "10.5281/zenodo.25472312",
+    "record_id": "25472312",
+    "record_url": "https://zenodo.org/records/25472312",
+    "publication_date": "2026-12-21",
+    "version": "1.0",
+    "resource_type": "software",
+    "license": "mit-license",
+    "deposited_files": [
+      {
+        "filename": "Paper_L_v1.0_Lean_Companion.zip",
+        "bytes": 487577,
+        "sha256": "5f5ca9aec0b02033c78514e8ca2bce43f0536c35f9fca61e1b2c854f07049adf",
+        "zenodo_checksum": "md5:65109e6ccccb24072d65afa9fe814e3e"
+      },
+      {
+        "filename": "Paper_L_v1.0_Lean_Companion.zip.sha256",
+        "bytes": 98,
+        "sha256": "a8f7d80c35b9f061f61d8174432c387e26251c4b95bd64cf31fb15f0f2400f48",
+        "zenodo_checksum": "md5:9dd772dfb934974adb01354260991137"
+      }
+    ],
+    "source_manifest_path": "experiments/paper50/source-manifest.v1.json",
+    "source_manifest_sha256": "d3040fa7df1f2ac29a66e83794569909d8bfdd801165e59d90ce6bfa36b8c823",
+    "candidate_manifest_path": "experiments/paper50/candidate-manifest.v1.json",
+    "archive_members": 189,
+    "bound_files": 188,
+    "lean_source_files": 157,
+    "paper_materials_bundled": false,
+    "reader_build_materials_bundled": false
+  },
+  "related_records": {
+    "companion_is_supplement_to_paper_verified": true,
+    "paper_is_supplemented_by_companion_verified": true
+  },
+  "accepted_ci": {
+    "run_id": "50731977804",
+    "attempt": 1,
+    "source_commit": "b8c7f587c95ddfde3acef6bb83db872fdb6dc89d",
+    "url": "https://github.com/dooven-prime/rime-lite/actions/runs/50731977804",
+    "paper_l_audited_declarations": 120,
+    "inherited_xlix_audited_declarations": 51,
+    "receipt_sha256": "d0b603e71372e77a7c924ce1a2f983afb1a19a190e18f6313f05cb7144c566cd",
+    "receipt_archived_in_companion_zip": false,
+    "artifact_id": "17409441283",
+    "artifact_name": "paper50-candidate-50731977804-1"
+  },
+  "independent_companion_acceptance": {
+    "exact_inventory_and_hashes_verified": true,
+    "finite_controls_passed": true,
+    "regression_test_cases": 22,
+    "reader_only_test_cases_skipped": 1,
+    "fresh_kernel_rebuild_of_deposited_zip": false,
+    "all_157_lean_source_bytes_match_accepted_ci_source": true,
+    "external_dependency_cache_reused": true,
+    "network_cold_mathlib_rebuild_claimed": false
+  },
+  "boundary": [
+    "The paper DOI identifies the PDF; the companion DOI identifies the proof-only ZIP and checksum sidecar.",
+    "The annotated content tag targets the explicit CI-accepted source commit, not a later metadata or merge commit.",
+    "The frozen candidate, proof sources, upstream ownership and retained receipts remain unchanged; their pre-publication status is historical.",
+    "The deposited ZIP excludes papers/ and reader-only build materials. Its proof sources match the accepted CI source; hosted CI evidence is not bundled in the ZIP.",
+    "The three open asymptotic questions in Section 6 retain their stated mathematical scope."
+  ]
+}
