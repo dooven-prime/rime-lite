@@ -49,8 +49,11 @@ input family, arithmetic mode, and claim status.
 | `test_sofaudit_v2.py` | Validated source-report receipts, source-addressed alignment, sparse comparison states, wall-input ownership, and shared status guards | Paper XIII SOFAUDIT v2 contract |
 | `archive/test_commutant_gap.py` | First-version candidate commutant dimensions | Provenance only |
 | `archive/test_f3.py` | First-version compressed-centralizer computation | Withdrawn interpretation; provenance only |
-| `archive/test_generator_families.py` | First-version generator-family T7 counts | Graph-square provenance only |
 | `archive/test_hybrid_sectors.py` | First-version hybrid/T7 mediation labels | Graph-incidence provenance only |
+
+The retired Paper III generator-family T7 test and its scripts are retained
+in [Git history](https://github.com/dooven-prime/rime-lite/tree/ef2dedd33be762f8def49a4bee187c1a4424a927/experiments/paper3/archive),
+not in the current Paper III package or test targets.
 
 ## Reproducibility
 
