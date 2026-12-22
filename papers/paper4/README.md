@@ -18,3 +18,12 @@ publication identity is implied by the reader build.
 ```sh
 python -B experiments/paper4/validation/build_v3_reader.py
 ```
+
+The build uses the shared `papers/tex` pipeline and the package-local
+`reader-profile.v3.json`. Its receipt is written under
+`output/paper4-v3/reader-build.run.json`, separately from proof evidence.
+
+Candidate CI checks the retained PDF and its inputs, isolated numerical
+controls, and a fresh strict four-library Lean build with 34 declaration
+audits. Source/PDF validation alone is not full Lean acceptance. The
+[companion README](../../experiments/paper4/README.md) documents the boundary.

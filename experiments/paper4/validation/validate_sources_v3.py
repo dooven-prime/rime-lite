@@ -38,6 +38,12 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def safe_name(name):
+    path = PurePosixPath(name)
+    require(not path.is_absolute() and ".." not in path.parts and
+            "\\" not in name and ":" not in name, f"unsafe source path: {name}")
+
+
 def verify(root=ROOT, *, check_git=True, editorial_baseline=False):
     root = Path(root).resolve()
     record = json.loads((root / MANIFEST).read_bytes())

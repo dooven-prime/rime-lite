@@ -3,8 +3,24 @@
 The [canonical manuscript](../../papers/paper4/Paper%20IV.md),
 [v3 reading copy](../../papers/paper4/paper4_v3_arxiv.pdf) and
 [paper-owned bibliography](../../papers/paper4/references-v3.bib) use the
-current mathematical statement numbering. This remains local preparation,
+current mathematical statement numbering. This remains a review candidate,
 not a frozen release or publication assignment.
+
+## Candidate and Publication
+
+The [candidate manifest](candidate-manifest.v3.json) binds the reader PDF,
+manuscript, bibliography, proof sources, numerical controls, retained local
+evidence, and candidate workflow. Shared reader-build inputs are bound to
+their historical Git objects, not to later mutable files on `master`.
+
+```sh
+python -O -B experiments/paper4/validation/release_v3.py verify
+```
+
+Zenodo publication for this version is **PDF only**. Lean sources and
+numerical controls remain in the repository package. Candidate verification
+checks retained bytes and does not by itself constitute Lean acceptance.
+Fresh runner evidence is required for the candidate CI gate.
 
 The [v1](../../papers/paper4/paper4_v1_arxiv.pdf),
 [v2](../../papers/paper4/paper4_v2_arxiv.pdf) and
@@ -54,6 +70,7 @@ the proof sources.
 ```sh
 python -O -B experiments/paper4/validation/validate_sources_v3.py
 python -B -m unittest discover -s experiments/paper4/tests -v
+python -B experiments/paper4/validation/replay_v3_lean.py --serial --lake lake
 ```
 
 The validator checks the included sources and does not require a private
@@ -97,13 +114,15 @@ source checkouts, builds all four library targets with warnings as errors,
 and executes the 34-request audit:
 
 ```sh
-python -O -B experiments/paper4/validation/replay_v3_lean.py --lake lake
+python -O -B experiments/paper4/validation/replay_v3_lean.py --serial --lake lake
 ```
 
-It writes logs and `dependency-replay.run.json` under `output/paper4-v3/`,
-separate from retained inputs. A successful receipt concerns this dependency
-adaptation, not reader, CI or release acceptance. Matching external caches
-may be reused; this is not a network-cold Mathlib rebuild.
+It writes logs and `lean-replay.run.json` under `output/paper4-v3/`,
+separate from retained inputs. Serial mode builds local modules in import
+order; the audit uses one elaboration thread. A successful receipt concerns
+this dependency adaptation, not reader, CI or release acceptance. Matching
+external caches may be reused; this is not a network-cold Mathlib rebuild.
+CI and publication identity remain separate from this local reading copy.
 
 ## Legacy Computational Support
 
