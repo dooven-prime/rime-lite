@@ -21,7 +21,8 @@ predecessor.
 | Paper I v2.0 (historical) | earlier block spectral structure and conditional rationality criterion | <https://doi.org/10.5281/zenodo.21571403> |
 | Paper II v3.0 | exact QH projectors, direct transport support, and sector non-invariance | <https://doi.org/10.5281/zenodo.25483122> |
 | Paper II v2.0 (historical) | earlier numerical sector and direct-transport census | <https://doi.org/10.5281/zenodo.21581072> |
-| Paper III | support-graph reachability and matrix-composition obstructions | <https://doi.org/10.5281/zenodo.21583070> |
+| Paper III v3.0 | exact support-graph reachability, composition obstructions, and disjoint-support distance census | <https://doi.org/10.5281/zenodo.25516456> |
+| Paper III v2.0 (historical) | earlier support-graph reachability and matrix-composition obstructions | <https://doi.org/10.5281/zenodo.21583070> |
 | Paper IV | collision geometry of joint spectra | <https://doi.org/10.5281/zenodo.21972335> |
 | Paper V | Boolean support and commutator accessibility | <https://doi.org/10.5281/zenodo.21634007> |
 | Paper VI | linearized commutativity geometry, normality gates, and typed spectral registrations | <https://doi.org/10.5281/zenodo.21973224> |
@@ -131,6 +132,13 @@ Paper II v3.0 is a PDF-only Zenodo publication, fixed by the annotated
 content tag `paper2-v3.0`. Its Lean sources and rational EP control remain
 in GitHub, without a separate software DOI or source ZIP. The
 [publication navigation](tools/release/paper2_v3/README.md) identifies the
+paper, immutable source, and successful runner acceptance. Candidate-state
+wording at the content tag remains historical.
+
+Paper III v3.0 is a PDF-only Zenodo publication, fixed by the annotated
+content tag `paper3-v3.0`. Its Lean sources and numerical controls remain
+in GitHub, without a separate software DOI or source ZIP. The
+[publication navigation](tools/release/paper3_v3/README.md) identifies the
 paper, immutable source, and successful runner acceptance. Candidate-state
 wording at the content tag remains historical.
 
