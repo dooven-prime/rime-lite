@@ -45,6 +45,6 @@ length hypotheses explicit, and adds the neighbor-layer census check and
 the proof of Proposition 5.1. Formulas, result numbering, and the distinction
 between exact statements and numerical comparisons are retained.
 
-The reader build has its own receipt. It does not promote the memory-limited
-local Lean attempt to a complete proof replay, freeze a release candidate,
-or assign a new publication identity.
+The reader build has its own receipt. It does not promote a local Lean
+rebuild to a complete proof replay, freeze a release candidate, or assign a
+new publication identity.

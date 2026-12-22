@@ -254,6 +254,15 @@ def adjB (s t : Fin 9) : Bool := Paper2.anyBlockEdge s t
 theorem adjB_iff (s t : Fin 9) : adjB s t = true ↔ SupportEdge s t :=
   (Paper2.directEdge_iff_anyBlockEdge s t).symm
 
+/-- Canonical-edge form of `adjB`. Paper II already reduced the four block-edge
+tables to this boolean. Census proofs decide this form, so the kernel does not
+re-expand `anyBlockEdge` through the conjugacy sums. -/
+def adjCanon (s t : Fin 9) : Bool :=
+  Paper2.isCanonicalEdge s t || Paper2.isCanonicalEdge t s
+
+theorem adjB_eq_adjCanon (s t : Fin 9) : adjB s t = adjCanon s t :=
+  Paper2.anyBlockEdge_symm_canonical s t
+
 /-! ### Disjoint block support, decidably -/ 
 
 def disjointB (s t : Fin 9) : Bool :=
@@ -312,6 +321,10 @@ def isCanonicalFive (s t : Fin 9) : Bool :=
 /-- **Exhaustive classification.** Among all unordered sector pairs, the pairs with disjoint
 physical-block support that are joined by a two-step support path are exactly the canonical five. -/
 theorem graphOnlyPairB_eq_canonicalFive : ∀ s t : Fin 9, graphOnlyPairB s t = isCanonicalFive s t := by
+  intro s t
+  unfold graphOnlyPairB
+  simp only [adjB_eq_adjCanon]
+  revert s t
   decide +kernel
 
 /-- All sector pairs with disjoint physical-block support (unordered), for the record. -/
@@ -336,6 +349,13 @@ def disjointTwoStepRouteB (s k t : Fin 9) : Bool :=
 theorem canonicalSixRoutes_spec :
     ∀ s k t : Fin 9, s < t →
       (disjointTwoStepRouteB s k t = true ↔ (s, k, t) ∈ canonicalSixRoutes) := by
+  intro s k t hst
+  unfold disjointTwoStepRouteB
+  simp only [adjB_eq_adjCanon]
+  revert hst
+  revert t
+  revert k
+  revert s
   decide +kernel
 
 theorem canonicalSixRoutes_length : canonicalSixRoutes.length = 6 := by
@@ -351,6 +371,16 @@ def directedDisjointTwoStepRoutes : Finset (Fin 9 × Fin 9 × Fin 9) :=
     adjB route.2.1 route.2.2 = true
 
 theorem directedDisjointTwoStepRoutes_card : directedDisjointTwoStepRoutes.card = 12 := by
+  have hset :
+      directedDisjointTwoStepRoutes =
+        Finset.univ.filter (fun route : Fin 9 × Fin 9 × Fin 9 =>
+          disjointB route.1 route.2.2 = true ∧
+          adjCanon route.1 route.2.1 = true ∧
+          adjCanon route.2.1 route.2.2 = true) := by
+    ext route
+    simp only [directedDisjointTwoStepRoutes, Finset.mem_filter, Finset.mem_univ, true_and,
+      adjB_eq_adjCanon]
+  rw [hset]
   decide +kernel
 
 
@@ -424,11 +454,13 @@ theorem canonicalFive_graph_data :
     revert ht; revert t; decide +kernel
   refine ⟨hd, fun g => direct_vanishing_of_disjoint hd g, ?_, ?_⟩
   · apply supportEdge_of_adjB
-    have hb : ∀ t ∈ canonicalFive, adjB t.1 t.2.1 = true := by decide +kernel
-    exact hb t ht
+    have hb : ∀ t ∈ canonicalFive, adjCanon t.1 t.2.1 = true := by decide +kernel
+    have hcanon := hb t ht
+    rwa [← adjB_eq_adjCanon] at hcanon
   · apply supportEdge_of_adjB
-    have hb : ∀ t ∈ canonicalFive, adjB t.2.1 t.2.2 = true := by decide +kernel
-    exact hb t ht
+    have hb : ∀ t ∈ canonicalFive, adjCanon t.2.1 t.2.2 = true := by decide +kernel
+    have hcanon := hb t ht
+    rwa [← adjB_eq_adjCanon] at hcanon
 
 /-- Both adjacent edges are strictly nonzero, with explicit generator witnesses. -/
 theorem canonicalFive_adjacent_edges_nonzero :
@@ -517,6 +549,9 @@ theorem canonicalFive_two_step_vanishing_any_intermediate :
 
 /-- The pair `S6--S9` has exactly two intermediates in the support graph, `S4` and `S7`. -/
 theorem S6_S9_intermediates : ∀ k : Fin 9, (adjB 5 k && adjB k 8) = true ↔ (k = 3 ∨ k = 6) := by
+  intro k
+  simp only [adjB_eq_adjCanon]
+  revert k
   decide +kernel
 
 /-- Every canonical pair is a path-level obstruction through every intermediate that realizes a

@@ -16,12 +16,16 @@ modules retain the published content from `paper1-v3.0` and `paper2-v3.0`.
 The former Paper IV development bridge is not used, and no sibling checkout
 is needed. Compiler and Mathlib revisions remain locked.
 
-Reader construction and Lean acceptance are separate. A full local strict
-replay is not yet accepted: `Paper3.RubikObstructions` exhausted available
-memory, including a single-thread retry stopped near system exhaustion.
-The published Paper II closure and `Paper3.LinearMapKernel` / `Paper3.Abstract`
-built successfully; the full 63-target audit remains incomplete. No complete
-Lean PASS receipt or release acceptance is claimed for this preparation.
+Reader construction and Lean acceptance are separate. An earlier local
+attempt stopped in `Paper3.RubikObstructions` after kernel reduction of
+`Paper2.anyBlockEdge` exhausted memory, including a single-thread retry.
+The census proofs now rewrite that predicate to Paper II's certified
+canonical edge table before `decide +kernel`. The official local serial
+replay then completed on this machine: strict build and 63 axiom audits,
+with runtime receipt `output/paper3-v3/lean-replay.run.json`. That receipt
+is local runtime evidence. It is not runner acceptance, and it does not
+change the candidate status. No release acceptance is claimed for this
+preparation.
 
 - [Source manifest](source-manifest.v3.json): original archive, newer local
   inputs, published owners, adaptations, and unchanged legacy evidence.
@@ -75,8 +79,8 @@ The [candidate manifest](candidate-manifest.v3.json) binds the paper-owned
 source set, PDF, retained reader receipt, and workflow. Shared TeX inputs
 and numerical runtime sources have fixed historical Git owners rather than
 current hashes of mutable global files. There is no retained local Lean
-PASS record: the memory-limited attempt and fresh runner acceptance have
-different identities.
+PASS record: a local runtime replay receipt and fresh runner acceptance
+have different identities.
 
 ```sh
 python -O -B experiments/paper3/validation/release_v3.py verify

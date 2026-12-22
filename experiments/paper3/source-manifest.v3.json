@@ -605,13 +605,13 @@
       "source_path": "experiments/paper3/lean/Paper3/RubikObstructions.lean",
       "source_git_commit": null,
       "source_sha256": "0c599a69526a57061e60a1e131a4aba30602708a16c032472967ad79cb60106d",
-      "sha256": "02e57af32970c50809eeba12ab176bc8898ba931be710a45f5b29621f6cdf5cb",
-      "bytes": 24797,
+      "sha256": "56bf2ecf61c5ccefff377c9d6f32b7ce7e69ffe479139acfdce346d9ec78d729",
+      "bytes": 25996,
       "role": "lean_source",
       "archive_member": "paper3-v3/lean/Paper3/RubikObstructions.lean",
       "archive_sha256": "612efbfac1cbcdca076063cc8eb826ed03b2a460eec1e4416945718ba6e77201",
       "archive_relation": "UPDATED_SINCE_ARCHIVE",
-      "adaptation": "Import Paper2.Interface and open Paper2 instead of the development Paper4 namespace; proof statements and bodies retained."
+      "adaptation": "Import Paper2.Interface and open Paper2 instead of the development Paper4 namespace. Census proofs rewrite adjB to Paper II's certified canonical edge table before decide +kernel, so the kernel does not re-expand anyBlockEdge."
     },
     "experiments/paper3/lean/Paper3AxiomAudit.lean": {
       "source_kind": "UNCOMMITTED_RESEARCH_INPUT",
@@ -885,13 +885,13 @@
       "source_path": null,
       "source_git_commit": null,
       "source_sha256": "d308266ccf328aaaa03c3963ae0ec06ec57a35d924eec9c2d9cdc27baae994df",
-      "sha256": "20198429a56cb4d87ee38cf0d3a10fc5bd050a7d7a5ef54e0bc1dc7f97e479a4",
-      "bytes": 2619,
+      "sha256": "8f5c7778f553abc0f17a529398327f8c86b2a896b1eb3972f8857e8948bfd759",
+      "bytes": 2602,
       "role": "editable_companion_document",
       "archive_member": null,
       "archive_sha256": null,
       "archive_relation": "ABSENT_FROM_ARCHIVE",
-      "adaptation": "Record the versioned v2 reader, retirement of v1 scripts, portable provenance, and the v3 reading-copy edit."
+      "adaptation": "Record the versioned v2 reader, retirement of v1 scripts, portable provenance, the v3 reading-copy edit, and that a local Lean rebuild is not a complete proof replay."
     },
     "experiments/paper3/validation/transport_regression_v3.py": {
       "source_kind": "PUBLISHED_GIT_SOURCE",
