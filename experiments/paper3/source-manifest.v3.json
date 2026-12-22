@@ -1,0 +1,1093 @@
+{
+  "schema": "rime.paper3.source-extraction.v3",
+  "paper_id": "PAPER3",
+  "version": "3.0",
+  "status": "LOCAL_PREPARATION_NOT_RELEASE_CANDIDATE",
+  "publication_identity": null,
+  "extracted_on": "2026-12-22",
+  "base_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927",
+  "archive_origin": {
+    "filename": "paper3-v3-20261221.tar.gz",
+    "sha256": "fd9204d3486a213fc968946235608397530ad23dcf540e8b6a586a87fd9011b7",
+    "members": 49,
+    "regular_files": 39,
+    "availability": "Author-supplied provenance input; not required to reproduce the included sources."
+  },
+  "archive_inventory": {
+    "paper3-v3/check/PaperIII-source.md": {
+      "sha256": "217920c38b48cb1ea80566d3bbe95d085f29037815768bb24a45252a743f1bda",
+      "bytes": 29322,
+      "disposition": "OMITTED_RESEARCH_SCRATCH"
+    },
+    "paper3-v3/check/decls.txt": {
+      "sha256": "984183f3234741478cca28c3258b589dac0ca72c4b14e4ff3d9006c4318837e3",
+      "bytes": 26064,
+      "disposition": "OMITTED_RESEARCH_SCRATCH"
+    },
+    "paper3-v3/check/edit_paper3.py": {
+      "sha256": "232d6ba5db3bef01433d115d5a094b946ba88c5189165cb782532ae0d852b99c",
+      "bytes": 15795,
+      "disposition": "OMITTED_RESEARCH_SCRATCH"
+    },
+    "paper3-v3/check/ev.lean": {
+      "sha256": "cbbdff8b8529779d92aa4aa7138640e78a1be68c3e482785a422f10474918ca1",
+      "bytes": 217,
+      "disposition": "OMITTED_RESEARCH_SCRATCH"
+    },
+    "paper3-v3/check/independent_census.out": {
+      "sha256": "d13343592fb65ef16b59fcbabe52e3bc5fb2208eaede001731a0a4cc1d3a613b",
+      "bytes": 1600,
+      "disposition": "OMITTED_RESEARCH_SCRATCH"
+    },
+    "paper3-v3/check/independent_census.py": {
+      "sha256": "7e19554cf8c5d6b4d684a7c37c3009e9505ae9591ab9ba74dafbc5ade5917c88",
+      "bytes": 1800,
+      "disposition": "OMITTED_RESEARCH_SCRATCH"
+    },
+    "paper3-v3/companion-docs/FORMALIZATION_MAP.md": {
+      "sha256": "40899d671b22b24ca22b672728a2124d69c8f8bf565748bf8dfb109f107099fa",
+      "bytes": 6695,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/draft/Paper III.diff": {
+      "sha256": "3693c746c510a8cdc381772ff3443b006a74137d8d4e237afe258a6db56ce1c1",
+      "bytes": 18820,
+      "disposition": "HISTORICAL_DIFF_NOT_IMPORTED"
+    },
+    "paper3-v3/draft/Paper III.md": {
+      "sha256": "b385dc173cbcf9c5db488c70a6079f8a0b8fd1d684dfa65b5dae0161b2351c88",
+      "bytes": 35648,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/Paper2/DirectGraph.lean": {
+      "sha256": "4ed3203459bed3aa224a68af7139a6fa57ff130d1db6554edef4b8f0f271a2b8",
+      "bytes": 22897,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/Paper2/Projectors.lean": {
+      "sha256": "35ccd851cb4e1c733b2c55dea644e714f6af8a37744b2da45b97404b129c68e2",
+      "bytes": 28083,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/Paper3.lean": {
+      "sha256": "b74023e26d9736adfd6d3c4b536c91525a05f5ddc86be2faef809b2a71a5377d",
+      "bytes": 55,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/Paper3/Abstract.lean": {
+      "sha256": "bba7422cfd4bf435595e7a9c435a22d176c9b3f8acfb57756eb2286e67d7d36e",
+      "bytes": 27772,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/Paper3/RubikObstructions.lean": {
+      "sha256": "612efbfac1cbcdca076063cc8eb826ed03b2a460eec1e4416945718ba6e77201",
+      "bytes": 23406,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/Paper3AxiomAudit.lean": {
+      "sha256": "73b2ea2e3a9e4deb1c4508f067044f8fa69d23eb4c0ade6092569a5d52d5714a",
+      "bytes": 2805,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/Paper4/Hermitian.lean": {
+      "sha256": "ac79bf3a62b5886d52f0e6fa1e09c6acf9ea44eec66a4b7bee10c7225c7b25d4",
+      "bytes": 7545,
+      "disposition": "SUPERSEDED_DEVELOPMENT_BRIDGE_NOT_IMPORTED"
+    },
+    "paper3-v3/lean/Paper4/Joint.lean": {
+      "sha256": "bb759dd4bfc1fb53851df761b2e52aa5a5766789a8d8a635058e06ead6479375",
+      "bytes": 9310,
+      "disposition": "SUPERSEDED_DEVELOPMENT_BRIDGE_NOT_IMPORTED"
+    },
+    "paper3-v3/lean/RubikSpectralCert.lean": {
+      "sha256": "f36ad93bf9f074fd2fbd5bdaf8746eca6f47bb4592ca1dbd466aba5dc076dceb",
+      "bytes": 557,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/Blocks.lean": {
+      "sha256": "b4c97dc9fb7bbfab1a9ac769bc298908b629d1d8c11b1574471c7f324074e762",
+      "bytes": 2616,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/Certificates.lean": {
+      "sha256": "52b36c21c16fc85db999681ef37f46c1d7ea15f40ba19687a71e9a1131012db8",
+      "bytes": 7143,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/Commutant.lean": {
+      "sha256": "bd3b4c793c8ddc1af67911928c06c43fcd3cc4f5ccfe986b170178d3dd821047",
+      "bytes": 40574,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/CommutantBase.lean": {
+      "sha256": "bbe33640d345141caa119926fd06bd08b4f62ca736940a1d79b6dd588bc0ce86",
+      "bytes": 11509,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/CommutantData.lean": {
+      "sha256": "f8c57f81036cace9dfd5ac3ec97426292ab70856059f04a6d32efe38576f9b97",
+      "bytes": 77260,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/CoreSpectra.lean": {
+      "sha256": "4e66d4aa25fdfea3bea875432766bb4cfe08283b8bd87cd60698cd220305f624",
+      "bytes": 26057,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/DiagLemma.lean": {
+      "sha256": "43a2b74d734addcb13316c700140fe11801c05189bbab607ad4f3204af41a375",
+      "bytes": 15092,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/EOEigenvector.lean": {
+      "sha256": "4ae313b4dd12efb850e325b8f91ecf70cb82845ab473089b60896111d9b02580",
+      "bytes": 1282,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/EOGroupWalk.lean": {
+      "sha256": "37c895510c94a8ca3574fb97a0739251a01e4d3810ae43222badfbbd158e1c58",
+      "bytes": 12313,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/Full.lean": {
+      "sha256": "d651281f7e03e122867b9deb74b1c484d018deb77bdaa45b3101ed36730c5440",
+      "bytes": 19337,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/MatrixCoefficientWalk.lean": {
+      "sha256": "0fd7afb9d8bed064c5fb2c914677fe29e0cbcc58d9f1397306d3322e1fc81328",
+      "bytes": 4079,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/Moves.lean": {
+      "sha256": "16c91cd7807a222a958eede1093c9ca1a20035a7d8567abab8ac6f8042891dc5",
+      "bytes": 4277,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/Paper1Interface.lean": {
+      "sha256": "58f3dadd55cde8e3ed99cf8f005f5b191aabb31aee4cde7b6304ad2941bf47bf",
+      "bytes": 3419,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/RepoData.lean": {
+      "sha256": "f1a79ee160cc994cb8b86dcc4db7d11cfe953badc13bf0d3adf9543fbe6f5588",
+      "bytes": 5439,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/RubikSpectralCert/RightWalkSpectrum.lean": {
+      "sha256": "5af99e8c158c5098b8445b06c5b5317a5d31db501a752bc2a8f30195ffb4ccb8",
+      "bytes": 3962,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/VENDOR_SHA256.txt": {
+      "sha256": "15be76cbd0561621f4589bc50f208e47ad5bf25e43015ca4c0bf210d7b2d3bbc",
+      "bytes": 2233,
+      "disposition": "REDUNDANT_VENDOR_INVENTORY_NOT_IMPORTED"
+    },
+    "paper3-v3/lean/lake-manifest.json": {
+      "sha256": "a94a17d13b251840d97d8902a13652a38cd05aa4afd1a1c108960a1cd63d9111",
+      "bytes": 3553,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/lakefile.toml": {
+      "sha256": "9a51c20cd6f592502a0c9e725182140ac425967ff13188a013126a66ec5d8b70",
+      "bytes": 406,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/lean/lean-toolchain": {
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "bytes": 25,
+      "disposition": "BASELINE_FOR_SELECTED_INPUT"
+    },
+    "paper3-v3/logs/axiom-audit.log": {
+      "sha256": "393501ad052c9d49d17f674cd32e05d2b4b4f21450ad94aaffe7227f1099931a",
+      "bytes": 4677,
+      "disposition": "HISTORICAL_LOG_NOT_ACCEPTANCE"
+    },
+    "paper3-v3/logs/lake-build.log": {
+      "sha256": "42dc34ca5e14b3e9d6b9f99f50527fa75a4742ce6d2e25fcdc35af845322d30d",
+      "bytes": 6452,
+      "disposition": "HISTORICAL_LOG_NOT_ACCEPTANCE"
+    }
+  },
+  "research_origin": {
+    "kind": "UNCOMMITTED_RESEARCH_INPUTS",
+    "source_git_commit": null,
+    "observed_checkout_head": "c569c4e508f54e0c473e6bf65c7704234a690965",
+    "note": "The latest local manuscript and Paper III sources supersede the older archive where they differ. The observed checkout HEAD is context, not a Git identity for uncommitted inputs.",
+    "availability": "Author-supplied local research inputs; no private directory is required by the public package."
+  },
+  "research_inventory": {
+    "experiments/paper3/lean/lake-manifest.json": {
+      "sha256": "a94a17d13b251840d97d8902a13652a38cd05aa4afd1a1c108960a1cd63d9111",
+      "bytes": 3553
+    },
+    "experiments/paper3/lean/lakefile.toml": {
+      "sha256": "9a51c20cd6f592502a0c9e725182140ac425967ff13188a013126a66ec5d8b70",
+      "bytes": 406
+    },
+    "experiments/paper3/lean/lean-toolchain": {
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "bytes": 25
+    },
+    "experiments/paper3/lean/Paper2/DirectGraph.lean": {
+      "sha256": "4ed3203459bed3aa224a68af7139a6fa57ff130d1db6554edef4b8f0f271a2b8",
+      "bytes": 22897
+    },
+    "experiments/paper3/lean/Paper2/Projectors.lean": {
+      "sha256": "35ccd851cb4e1c733b2c55dea644e714f6af8a37744b2da45b97404b129c68e2",
+      "bytes": 28083
+    },
+    "experiments/paper3/lean/Paper3/Abstract.lean": {
+      "sha256": "9abe65f82e0907db86b3a6d6954053d59a6813c01530728ed8ca05acd52109b5",
+      "bytes": 28400
+    },
+    "experiments/paper3/lean/Paper3/DisjointPairCensus.lean": {
+      "sha256": "187a9ba81180db7a31e784af426daec230e793e2ba19ca43173441214b2b6ee2",
+      "bytes": 5219
+    },
+    "experiments/paper3/lean/Paper3/LinearMapKernel.lean": {
+      "sha256": "4640232ffb136fe39b75bf0e22f09853d8ec510c2404d02630418877065f0e26",
+      "bytes": 3166
+    },
+    "experiments/paper3/lean/Paper3/RubikObstructions.lean": {
+      "sha256": "0c599a69526a57061e60a1e131a4aba30602708a16c032472967ad79cb60106d",
+      "bytes": 24799
+    },
+    "experiments/paper3/lean/Paper3.lean": {
+      "sha256": "b662da1b2b56544ed3986b286f7d62fad908250511373e40f90ce480b68b17f4",
+      "bytes": 118
+    },
+    "experiments/paper3/lean/Paper3AxiomAudit.lean": {
+      "sha256": "40f0c66a175c365cc2fad7d5018f97a0e95d270b0402959fd0f66548a8edf65b",
+      "bytes": 3729
+    },
+    "experiments/paper3/lean/Paper4/Hermitian.lean": {
+      "sha256": "ac79bf3a62b5886d52f0e6fa1e09c6acf9ea44eec66a4b7bee10c7225c7b25d4",
+      "bytes": 7545
+    },
+    "experiments/paper3/lean/Paper4/Joint.lean": {
+      "sha256": "bb759dd4bfc1fb53851df761b2e52aa5a5766789a8d8a635058e06ead6479375",
+      "bytes": 9310
+    },
+    "experiments/paper3/lean/README.md": {
+      "sha256": "6818cbe20d34d97e3232fb44b8039bfd80f0761e55b19f945577a444cbc32736",
+      "bytes": 3358
+    },
+    "experiments/paper3/lean/RubikSpectralCert/Blocks.lean": {
+      "sha256": "b4c97dc9fb7bbfab1a9ac769bc298908b629d1d8c11b1574471c7f324074e762",
+      "bytes": 2616
+    },
+    "experiments/paper3/lean/RubikSpectralCert/Certificates.lean": {
+      "sha256": "52b36c21c16fc85db999681ef37f46c1d7ea15f40ba19687a71e9a1131012db8",
+      "bytes": 7143
+    },
+    "experiments/paper3/lean/RubikSpectralCert/Commutant.lean": {
+      "sha256": "bd3b4c793c8ddc1af67911928c06c43fcd3cc4f5ccfe986b170178d3dd821047",
+      "bytes": 40574
+    },
+    "experiments/paper3/lean/RubikSpectralCert/CommutantBase.lean": {
+      "sha256": "bbe33640d345141caa119926fd06bd08b4f62ca736940a1d79b6dd588bc0ce86",
+      "bytes": 11509
+    },
+    "experiments/paper3/lean/RubikSpectralCert/CommutantData.lean": {
+      "sha256": "f8c57f81036cace9dfd5ac3ec97426292ab70856059f04a6d32efe38576f9b97",
+      "bytes": 77260
+    },
+    "experiments/paper3/lean/RubikSpectralCert/CoreSpectra.lean": {
+      "sha256": "4e66d4aa25fdfea3bea875432766bb4cfe08283b8bd87cd60698cd220305f624",
+      "bytes": 26057
+    },
+    "experiments/paper3/lean/RubikSpectralCert/DiagLemma.lean": {
+      "sha256": "43a2b74d734addcb13316c700140fe11801c05189bbab607ad4f3204af41a375",
+      "bytes": 15092
+    },
+    "experiments/paper3/lean/RubikSpectralCert/EOEigenvector.lean": {
+      "sha256": "4ae313b4dd12efb850e325b8f91ecf70cb82845ab473089b60896111d9b02580",
+      "bytes": 1282
+    },
+    "experiments/paper3/lean/RubikSpectralCert/EOGroupWalk.lean": {
+      "sha256": "37c895510c94a8ca3574fb97a0739251a01e4d3810ae43222badfbbd158e1c58",
+      "bytes": 12313
+    },
+    "experiments/paper3/lean/RubikSpectralCert/Full.lean": {
+      "sha256": "d651281f7e03e122867b9deb74b1c484d018deb77bdaa45b3101ed36730c5440",
+      "bytes": 19337
+    },
+    "experiments/paper3/lean/RubikSpectralCert/MatrixCoefficientWalk.lean": {
+      "sha256": "0fd7afb9d8bed064c5fb2c914677fe29e0cbcc58d9f1397306d3322e1fc81328",
+      "bytes": 4079
+    },
+    "experiments/paper3/lean/RubikSpectralCert/Moves.lean": {
+      "sha256": "16c91cd7807a222a958eede1093c9ca1a20035a7d8567abab8ac6f8042891dc5",
+      "bytes": 4277
+    },
+    "experiments/paper3/lean/RubikSpectralCert/Paper1Interface.lean": {
+      "sha256": "58f3dadd55cde8e3ed99cf8f005f5b191aabb31aee4cde7b6304ad2941bf47bf",
+      "bytes": 3419
+    },
+    "experiments/paper3/lean/RubikSpectralCert/RepoData.lean": {
+      "sha256": "f1a79ee160cc994cb8b86dcc4db7d11cfe953badc13bf0d3adf9543fbe6f5588",
+      "bytes": 5439
+    },
+    "experiments/paper3/lean/RubikSpectralCert/RightWalkSpectrum.lean": {
+      "sha256": "5af99e8c158c5098b8445b06c5b5317a5d31db501a752bc2a8f30195ffb4ccb8",
+      "bytes": 3962
+    },
+    "experiments/paper3/lean/RubikSpectralCert.lean": {
+      "sha256": "f36ad93bf9f074fd2fbd5bdaf8746eca6f47bb4592ca1dbd466aba5dc076dceb",
+      "bytes": 557
+    },
+    "papers/paper3/v3.0-draft/Paper III.md": {
+      "sha256": "3788be56489ca3e1a8ccbf64f407e6190987c54f1abcee753b9cea22e3e19ec6",
+      "bytes": 37929
+    },
+    "experiments/paper3/FORMALIZATION_MAP.md": {
+      "sha256": "40899d671b22b24ca22b672728a2124d69c8f8bf565748bf8dfb109f107099fa",
+      "bytes": 6695
+    }
+  },
+  "upstream": {
+    "paper1_v3": {
+      "tag": "paper1-v3.0",
+      "commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "files": {
+        "experiments/paper3/lean/RubikSpectralCert.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert.lean",
+          "sha256": "f36ad93bf9f074fd2fbd5bdaf8746eca6f47bb4592ca1dbd466aba5dc076dceb"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/Blocks.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/Blocks.lean",
+          "sha256": "b4c97dc9fb7bbfab1a9ac769bc298908b629d1d8c11b1574471c7f324074e762"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/Certificates.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/Certificates.lean",
+          "sha256": "52b36c21c16fc85db999681ef37f46c1d7ea15f40ba19687a71e9a1131012db8"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/Commutant.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/Commutant.lean",
+          "sha256": "bd3b4c793c8ddc1af67911928c06c43fcd3cc4f5ccfe986b170178d3dd821047"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/CommutantBase.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/CommutantBase.lean",
+          "sha256": "bbe33640d345141caa119926fd06bd08b4f62ca736940a1d79b6dd588bc0ce86"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/CommutantData.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/CommutantData.lean",
+          "sha256": "f8c57f81036cace9dfd5ac3ec97426292ab70856059f04a6d32efe38576f9b97"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/CoreSpectra.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/CoreSpectra.lean",
+          "sha256": "4e66d4aa25fdfea3bea875432766bb4cfe08283b8bd87cd60698cd220305f624"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/DiagLemma.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/DiagLemma.lean",
+          "sha256": "43a2b74d734addcb13316c700140fe11801c05189bbab607ad4f3204af41a375"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/EOEigenvector.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/EOEigenvector.lean",
+          "sha256": "4ae313b4dd12efb850e325b8f91ecf70cb82845ab473089b60896111d9b02580"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/EOGroupWalk.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/EOGroupWalk.lean",
+          "sha256": "37c895510c94a8ca3574fb97a0739251a01e4d3810ae43222badfbbd158e1c58"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/Full.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/Full.lean",
+          "sha256": "d651281f7e03e122867b9deb74b1c484d018deb77bdaa45b3101ed36730c5440"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/MatrixCoefficientWalk.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/MatrixCoefficientWalk.lean",
+          "sha256": "0fd7afb9d8bed064c5fb2c914677fe29e0cbcc58d9f1397306d3322e1fc81328"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/Moves.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/Moves.lean",
+          "sha256": "16c91cd7807a222a958eede1093c9ca1a20035a7d8567abab8ac6f8042891dc5"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/Paper1Interface.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/Paper1Interface.lean",
+          "sha256": "58f3dadd55cde8e3ed99cf8f005f5b191aabb31aee4cde7b6304ad2941bf47bf"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/RepoData.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/RepoData.lean",
+          "sha256": "f1a79ee160cc994cb8b86dcc4db7d11cfe953badc13bf0d3adf9543fbe6f5588"
+        },
+        "experiments/paper3/lean/RubikSpectralCert/RightWalkSpectrum.lean": {
+          "path": "experiments/paper1/lean/RubikSpectralCert/RightWalkSpectrum.lean",
+          "sha256": "5af99e8c158c5098b8445b06c5b5317a5d31db501a752bc2a8f30195ffb4ccb8"
+        }
+      }
+    },
+    "paper2_v3": {
+      "tag": "paper2-v3.0",
+      "commit": "c09b83d97ac8f21b0ab7e681f99cad98e2fcfede",
+      "files": {
+        "experiments/paper3/lean/Paper2.lean": {
+          "path": "experiments/paper2/lean/Paper2.lean",
+          "sha256": "9a2ec98f460ec2e7f8fc19b30757848bd519253d33251f136513791631f6ee05"
+        },
+        "experiments/paper3/lean/Paper2/CommutatorSupport.lean": {
+          "path": "experiments/paper2/lean/Paper2/CommutatorSupport.lean",
+          "sha256": "8bdadc32236087cff08ed788b53cb3007909df9813fce16eec72fe85ede88505"
+        },
+        "experiments/paper3/lean/Paper2/DirectGraph.lean": {
+          "path": "experiments/paper2/lean/Paper2/DirectGraph.lean",
+          "sha256": "b6b240aa3630f4f262788a5658eabdee6e6e39dc344c2fce80f931681ada57ca"
+        },
+        "experiments/paper3/lean/Paper2/Hermitian.lean": {
+          "path": "experiments/paper2/lean/Paper2/Hermitian.lean",
+          "sha256": "a9bc1df64c473f9703066b9a71f20a39c67bdf995106ae0603f39ed58bbbacc0"
+        },
+        "experiments/paper3/lean/Paper2/Interface.lean": {
+          "path": "experiments/paper2/lean/Paper2/Interface.lean",
+          "sha256": "a01f24b3b967565c398323bb146045c2efaff898259027835f0c3709351506df"
+        },
+        "experiments/paper3/lean/Paper2/Joint.lean": {
+          "path": "experiments/paper2/lean/Paper2/Joint.lean",
+          "sha256": "47228405db6e2ec112ff403b56809ae42359614c3501b9efd8dc0f9389c3ce0a"
+        },
+        "experiments/paper3/lean/Paper2/Projectors.lean": {
+          "path": "experiments/paper2/lean/Paper2/Projectors.lean",
+          "sha256": "c71fb25a74f30915a1df6987947327196daab06b3730a215c745694759e9b637"
+        }
+      }
+    }
+  },
+  "files": {
+    "experiments/paper3/FORMALIZATION_MAP.v3.md": {
+      "source_kind": "UNCOMMITTED_RESEARCH_INPUT",
+      "source_path": "experiments/paper3/FORMALIZATION_MAP.md",
+      "source_git_commit": null,
+      "source_sha256": "40899d671b22b24ca22b672728a2124d69c8f8bf565748bf8dfb109f107099fa",
+      "sha256": "e4c4f14aa548b0f4de91efb222abfe71851c795da7b737007d6330b68eb85c58",
+      "bytes": 7512,
+      "role": "editable_companion_document",
+      "archive_member": "paper3-v3/companion-docs/FORMALIZATION_MAP.md",
+      "archive_sha256": "40899d671b22b24ca22b672728a2124d69c8f8bf565748bf8dfb109f107099fa",
+      "archive_relation": "IDENTICAL",
+      "adaptation": "Reflect all four latest modules, the 63-request audit, and the published Paper I/II source closure; remove stale historical build claims."
+    },
+    "experiments/paper3/lean/Paper2.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper2/lean/Paper2.lean",
+      "source_git_commit": "c09b83d97ac8f21b0ab7e681f99cad98e2fcfede",
+      "source_sha256": "9a2ec98f460ec2e7f8fc19b30757848bd519253d33251f136513791631f6ee05",
+      "sha256": "9a2ec98f460ec2e7f8fc19b30757848bd519253d33251f136513791631f6ee05",
+      "bytes": 1295,
+      "role": "lean_source",
+      "archive_member": null,
+      "archive_sha256": null,
+      "archive_relation": "ABSENT_FROM_ARCHIVE"
+    },
+    "experiments/paper3/lean/Paper2/CommutatorSupport.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper2/lean/Paper2/CommutatorSupport.lean",
+      "source_git_commit": "c09b83d97ac8f21b0ab7e681f99cad98e2fcfede",
+      "source_sha256": "8bdadc32236087cff08ed788b53cb3007909df9813fce16eec72fe85ede88505",
+      "sha256": "8bdadc32236087cff08ed788b53cb3007909df9813fce16eec72fe85ede88505",
+      "bytes": 35026,
+      "role": "lean_source",
+      "archive_member": null,
+      "archive_sha256": null,
+      "archive_relation": "ABSENT_FROM_ARCHIVE"
+    },
+    "experiments/paper3/lean/Paper2/DirectGraph.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper2/lean/Paper2/DirectGraph.lean",
+      "source_git_commit": "c09b83d97ac8f21b0ab7e681f99cad98e2fcfede",
+      "source_sha256": "b6b240aa3630f4f262788a5658eabdee6e6e39dc344c2fce80f931681ada57ca",
+      "sha256": "b6b240aa3630f4f262788a5658eabdee6e6e39dc344c2fce80f931681ada57ca",
+      "bytes": 22890,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/Paper2/DirectGraph.lean",
+      "archive_sha256": "4ed3203459bed3aa224a68af7139a6fa57ff130d1db6554edef4b8f0f271a2b8",
+      "archive_relation": "SUPERSEDED_BY_PUBLISHED_OWNER"
+    },
+    "experiments/paper3/lean/Paper2/Hermitian.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper2/lean/Paper2/Hermitian.lean",
+      "source_git_commit": "c09b83d97ac8f21b0ab7e681f99cad98e2fcfede",
+      "source_sha256": "a9bc1df64c473f9703066b9a71f20a39c67bdf995106ae0603f39ed58bbbacc0",
+      "sha256": "a9bc1df64c473f9703066b9a71f20a39c67bdf995106ae0603f39ed58bbbacc0",
+      "bytes": 8251,
+      "role": "lean_source",
+      "archive_member": null,
+      "archive_sha256": null,
+      "archive_relation": "ABSENT_FROM_ARCHIVE"
+    },
+    "experiments/paper3/lean/Paper2/Interface.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper2/lean/Paper2/Interface.lean",
+      "source_git_commit": "c09b83d97ac8f21b0ab7e681f99cad98e2fcfede",
+      "source_sha256": "a01f24b3b967565c398323bb146045c2efaff898259027835f0c3709351506df",
+      "sha256": "a01f24b3b967565c398323bb146045c2efaff898259027835f0c3709351506df",
+      "bytes": 5092,
+      "role": "lean_source",
+      "archive_member": null,
+      "archive_sha256": null,
+      "archive_relation": "ABSENT_FROM_ARCHIVE"
+    },
+    "experiments/paper3/lean/Paper2/Joint.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper2/lean/Paper2/Joint.lean",
+      "source_git_commit": "c09b83d97ac8f21b0ab7e681f99cad98e2fcfede",
+      "source_sha256": "47228405db6e2ec112ff403b56809ae42359614c3501b9efd8dc0f9389c3ce0a",
+      "sha256": "47228405db6e2ec112ff403b56809ae42359614c3501b9efd8dc0f9389c3ce0a",
+      "bytes": 9828,
+      "role": "lean_source",
+      "archive_member": null,
+      "archive_sha256": null,
+      "archive_relation": "ABSENT_FROM_ARCHIVE"
+    },
+    "experiments/paper3/lean/Paper2/Projectors.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper2/lean/Paper2/Projectors.lean",
+      "source_git_commit": "c09b83d97ac8f21b0ab7e681f99cad98e2fcfede",
+      "source_sha256": "c71fb25a74f30915a1df6987947327196daab06b3730a215c745694759e9b637",
+      "sha256": "c71fb25a74f30915a1df6987947327196daab06b3730a215c745694759e9b637",
+      "bytes": 28076,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/Paper2/Projectors.lean",
+      "archive_sha256": "35ccd851cb4e1c733b2c55dea644e714f6af8a37744b2da45b97404b129c68e2",
+      "archive_relation": "SUPERSEDED_BY_PUBLISHED_OWNER"
+    },
+    "experiments/paper3/lean/Paper3.lean": {
+      "source_kind": "UNCOMMITTED_RESEARCH_INPUT",
+      "source_path": "experiments/paper3/lean/Paper3.lean",
+      "source_git_commit": null,
+      "source_sha256": "b662da1b2b56544ed3986b286f7d62fad908250511373e40f90ce480b68b17f4",
+      "sha256": "b662da1b2b56544ed3986b286f7d62fad908250511373e40f90ce480b68b17f4",
+      "bytes": 118,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/Paper3.lean",
+      "archive_sha256": "b74023e26d9736adfd6d3c4b536c91525a05f5ddc86be2faef809b2a71a5377d",
+      "archive_relation": "UPDATED_SINCE_ARCHIVE"
+    },
+    "experiments/paper3/lean/Paper3/Abstract.lean": {
+      "source_kind": "UNCOMMITTED_RESEARCH_INPUT",
+      "source_path": "experiments/paper3/lean/Paper3/Abstract.lean",
+      "source_git_commit": null,
+      "source_sha256": "9abe65f82e0907db86b3a6d6954053d59a6813c01530728ed8ca05acd52109b5",
+      "sha256": "9abe65f82e0907db86b3a6d6954053d59a6813c01530728ed8ca05acd52109b5",
+      "bytes": 28400,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/Paper3/Abstract.lean",
+      "archive_sha256": "bba7422cfd4bf435595e7a9c435a22d176c9b3f8acfb57756eb2286e67d7d36e",
+      "archive_relation": "UPDATED_SINCE_ARCHIVE"
+    },
+    "experiments/paper3/lean/Paper3/DisjointPairCensus.lean": {
+      "source_kind": "UNCOMMITTED_RESEARCH_INPUT",
+      "source_path": "experiments/paper3/lean/Paper3/DisjointPairCensus.lean",
+      "source_git_commit": null,
+      "source_sha256": "187a9ba81180db7a31e784af426daec230e793e2ba19ca43173441214b2b6ee2",
+      "sha256": "9076031a3bfa0efacc3432005766c026a192e8d1096d2487b26501b5685b963b",
+      "bytes": 5217,
+      "role": "lean_source",
+      "archive_member": null,
+      "archive_sha256": null,
+      "archive_relation": "ABSENT_FROM_ARCHIVE",
+      "adaptation": "Import the published Paper2.Interface in place of the development DirectGraph bridge."
+    },
+    "experiments/paper3/lean/Paper3/LinearMapKernel.lean": {
+      "source_kind": "UNCOMMITTED_RESEARCH_INPUT",
+      "source_path": "experiments/paper3/lean/Paper3/LinearMapKernel.lean",
+      "source_git_commit": null,
+      "source_sha256": "4640232ffb136fe39b75bf0e22f09853d8ec510c2404d02630418877065f0e26",
+      "sha256": "4640232ffb136fe39b75bf0e22f09853d8ec510c2404d02630418877065f0e26",
+      "bytes": 3166,
+      "role": "lean_source",
+      "archive_member": null,
+      "archive_sha256": null,
+      "archive_relation": "ABSENT_FROM_ARCHIVE"
+    },
+    "experiments/paper3/lean/Paper3/RubikObstructions.lean": {
+      "source_kind": "UNCOMMITTED_RESEARCH_INPUT",
+      "source_path": "experiments/paper3/lean/Paper3/RubikObstructions.lean",
+      "source_git_commit": null,
+      "source_sha256": "0c599a69526a57061e60a1e131a4aba30602708a16c032472967ad79cb60106d",
+      "sha256": "02e57af32970c50809eeba12ab176bc8898ba931be710a45f5b29621f6cdf5cb",
+      "bytes": 24797,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/Paper3/RubikObstructions.lean",
+      "archive_sha256": "612efbfac1cbcdca076063cc8eb826ed03b2a460eec1e4416945718ba6e77201",
+      "archive_relation": "UPDATED_SINCE_ARCHIVE",
+      "adaptation": "Import Paper2.Interface and open Paper2 instead of the development Paper4 namespace; proof statements and bodies retained."
+    },
+    "experiments/paper3/lean/Paper3AxiomAudit.lean": {
+      "source_kind": "UNCOMMITTED_RESEARCH_INPUT",
+      "source_path": "experiments/paper3/lean/Paper3AxiomAudit.lean",
+      "source_git_commit": null,
+      "source_sha256": "40f0c66a175c365cc2fad7d5018f97a0e95d270b0402959fd0f66548a8edf65b",
+      "sha256": "40f0c66a175c365cc2fad7d5018f97a0e95d270b0402959fd0f66548a8edf65b",
+      "bytes": 3729,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/Paper3AxiomAudit.lean",
+      "archive_sha256": "73b2ea2e3a9e4deb1c4508f067044f8fa69d23eb4c0ade6092569a5d52d5714a",
+      "archive_relation": "UPDATED_SINCE_ARCHIVE"
+    },
+    "experiments/paper3/lean/RubikSpectralCert.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "f36ad93bf9f074fd2fbd5bdaf8746eca6f47bb4592ca1dbd466aba5dc076dceb",
+      "sha256": "f36ad93bf9f074fd2fbd5bdaf8746eca6f47bb4592ca1dbd466aba5dc076dceb",
+      "bytes": 557,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert.lean",
+      "archive_sha256": "f36ad93bf9f074fd2fbd5bdaf8746eca6f47bb4592ca1dbd466aba5dc076dceb",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/Blocks.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/Blocks.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "b4c97dc9fb7bbfab1a9ac769bc298908b629d1d8c11b1574471c7f324074e762",
+      "sha256": "b4c97dc9fb7bbfab1a9ac769bc298908b629d1d8c11b1574471c7f324074e762",
+      "bytes": 2616,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/Blocks.lean",
+      "archive_sha256": "b4c97dc9fb7bbfab1a9ac769bc298908b629d1d8c11b1574471c7f324074e762",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/Certificates.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/Certificates.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "52b36c21c16fc85db999681ef37f46c1d7ea15f40ba19687a71e9a1131012db8",
+      "sha256": "52b36c21c16fc85db999681ef37f46c1d7ea15f40ba19687a71e9a1131012db8",
+      "bytes": 7143,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/Certificates.lean",
+      "archive_sha256": "52b36c21c16fc85db999681ef37f46c1d7ea15f40ba19687a71e9a1131012db8",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/Commutant.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/Commutant.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "bd3b4c793c8ddc1af67911928c06c43fcd3cc4f5ccfe986b170178d3dd821047",
+      "sha256": "bd3b4c793c8ddc1af67911928c06c43fcd3cc4f5ccfe986b170178d3dd821047",
+      "bytes": 40574,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/Commutant.lean",
+      "archive_sha256": "bd3b4c793c8ddc1af67911928c06c43fcd3cc4f5ccfe986b170178d3dd821047",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/CommutantBase.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/CommutantBase.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "bbe33640d345141caa119926fd06bd08b4f62ca736940a1d79b6dd588bc0ce86",
+      "sha256": "bbe33640d345141caa119926fd06bd08b4f62ca736940a1d79b6dd588bc0ce86",
+      "bytes": 11509,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/CommutantBase.lean",
+      "archive_sha256": "bbe33640d345141caa119926fd06bd08b4f62ca736940a1d79b6dd588bc0ce86",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/CommutantData.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/CommutantData.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "f8c57f81036cace9dfd5ac3ec97426292ab70856059f04a6d32efe38576f9b97",
+      "sha256": "f8c57f81036cace9dfd5ac3ec97426292ab70856059f04a6d32efe38576f9b97",
+      "bytes": 77260,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/CommutantData.lean",
+      "archive_sha256": "f8c57f81036cace9dfd5ac3ec97426292ab70856059f04a6d32efe38576f9b97",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/CoreSpectra.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/CoreSpectra.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "4e66d4aa25fdfea3bea875432766bb4cfe08283b8bd87cd60698cd220305f624",
+      "sha256": "4e66d4aa25fdfea3bea875432766bb4cfe08283b8bd87cd60698cd220305f624",
+      "bytes": 26057,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/CoreSpectra.lean",
+      "archive_sha256": "4e66d4aa25fdfea3bea875432766bb4cfe08283b8bd87cd60698cd220305f624",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/DiagLemma.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/DiagLemma.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "43a2b74d734addcb13316c700140fe11801c05189bbab607ad4f3204af41a375",
+      "sha256": "43a2b74d734addcb13316c700140fe11801c05189bbab607ad4f3204af41a375",
+      "bytes": 15092,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/DiagLemma.lean",
+      "archive_sha256": "43a2b74d734addcb13316c700140fe11801c05189bbab607ad4f3204af41a375",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/EOEigenvector.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/EOEigenvector.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "4ae313b4dd12efb850e325b8f91ecf70cb82845ab473089b60896111d9b02580",
+      "sha256": "4ae313b4dd12efb850e325b8f91ecf70cb82845ab473089b60896111d9b02580",
+      "bytes": 1282,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/EOEigenvector.lean",
+      "archive_sha256": "4ae313b4dd12efb850e325b8f91ecf70cb82845ab473089b60896111d9b02580",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/EOGroupWalk.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/EOGroupWalk.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "37c895510c94a8ca3574fb97a0739251a01e4d3810ae43222badfbbd158e1c58",
+      "sha256": "37c895510c94a8ca3574fb97a0739251a01e4d3810ae43222badfbbd158e1c58",
+      "bytes": 12313,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/EOGroupWalk.lean",
+      "archive_sha256": "37c895510c94a8ca3574fb97a0739251a01e4d3810ae43222badfbbd158e1c58",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/Full.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/Full.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "d651281f7e03e122867b9deb74b1c484d018deb77bdaa45b3101ed36730c5440",
+      "sha256": "d651281f7e03e122867b9deb74b1c484d018deb77bdaa45b3101ed36730c5440",
+      "bytes": 19337,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/Full.lean",
+      "archive_sha256": "d651281f7e03e122867b9deb74b1c484d018deb77bdaa45b3101ed36730c5440",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/MatrixCoefficientWalk.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/MatrixCoefficientWalk.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "0fd7afb9d8bed064c5fb2c914677fe29e0cbcc58d9f1397306d3322e1fc81328",
+      "sha256": "0fd7afb9d8bed064c5fb2c914677fe29e0cbcc58d9f1397306d3322e1fc81328",
+      "bytes": 4079,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/MatrixCoefficientWalk.lean",
+      "archive_sha256": "0fd7afb9d8bed064c5fb2c914677fe29e0cbcc58d9f1397306d3322e1fc81328",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/Moves.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/Moves.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "16c91cd7807a222a958eede1093c9ca1a20035a7d8567abab8ac6f8042891dc5",
+      "sha256": "16c91cd7807a222a958eede1093c9ca1a20035a7d8567abab8ac6f8042891dc5",
+      "bytes": 4277,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/Moves.lean",
+      "archive_sha256": "16c91cd7807a222a958eede1093c9ca1a20035a7d8567abab8ac6f8042891dc5",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/Paper1Interface.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/Paper1Interface.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "58f3dadd55cde8e3ed99cf8f005f5b191aabb31aee4cde7b6304ad2941bf47bf",
+      "sha256": "58f3dadd55cde8e3ed99cf8f005f5b191aabb31aee4cde7b6304ad2941bf47bf",
+      "bytes": 3419,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/Paper1Interface.lean",
+      "archive_sha256": "58f3dadd55cde8e3ed99cf8f005f5b191aabb31aee4cde7b6304ad2941bf47bf",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/RepoData.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/RepoData.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "f1a79ee160cc994cb8b86dcc4db7d11cfe953badc13bf0d3adf9543fbe6f5588",
+      "sha256": "f1a79ee160cc994cb8b86dcc4db7d11cfe953badc13bf0d3adf9543fbe6f5588",
+      "bytes": 5439,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/RepoData.lean",
+      "archive_sha256": "f1a79ee160cc994cb8b86dcc4db7d11cfe953badc13bf0d3adf9543fbe6f5588",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/RubikSpectralCert/RightWalkSpectrum.lean": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "experiments/paper1/lean/RubikSpectralCert/RightWalkSpectrum.lean",
+      "source_git_commit": "e12eabe6f1bd44ce534cd6d93b5cf4ba156a5c13",
+      "source_sha256": "5af99e8c158c5098b8445b06c5b5317a5d31db501a752bc2a8f30195ffb4ccb8",
+      "sha256": "5af99e8c158c5098b8445b06c5b5317a5d31db501a752bc2a8f30195ffb4ccb8",
+      "bytes": 3962,
+      "role": "lean_source",
+      "archive_member": "paper3-v3/lean/RubikSpectralCert/RightWalkSpectrum.lean",
+      "archive_sha256": "5af99e8c158c5098b8445b06c5b5317a5d31db501a752bc2a8f30195ffb4ccb8",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/lake-manifest.json": {
+      "source_kind": "UNCOMMITTED_RESEARCH_INPUT",
+      "source_path": "experiments/paper3/lean/lake-manifest.json",
+      "source_git_commit": null,
+      "source_sha256": "a94a17d13b251840d97d8902a13652a38cd05aa4afd1a1c108960a1cd63d9111",
+      "sha256": "a94a17d13b251840d97d8902a13652a38cd05aa4afd1a1c108960a1cd63d9111",
+      "bytes": 3553,
+      "role": "lean_configuration",
+      "archive_member": "paper3-v3/lean/lake-manifest.json",
+      "archive_sha256": "a94a17d13b251840d97d8902a13652a38cd05aa4afd1a1c108960a1cd63d9111",
+      "archive_relation": "IDENTICAL"
+    },
+    "experiments/paper3/lean/lakefile.toml": {
+      "source_kind": "UNCOMMITTED_RESEARCH_INPUT",
+      "source_path": "experiments/paper3/lean/lakefile.toml",
+      "source_git_commit": null,
+      "source_sha256": "9a51c20cd6f592502a0c9e725182140ac425967ff13188a013126a66ec5d8b70",
+      "sha256": "4e0cd2c059227dfc9b90f55c312aaafd36d9717d960f689a571ab1e7e9d5bfb3",
+      "bytes": 399,
+      "role": "lean_configuration",
+      "archive_member": "paper3-v3/lean/lakefile.toml",
+      "archive_sha256": "9a51c20cd6f592502a0c9e725182140ac425967ff13188a013126a66ec5d8b70",
+      "archive_relation": "IDENTICAL",
+      "adaptation": "Remove the obsolete Paper4 library and consume the published Paper II interface; weakLeanArgs -j1 limits elaboration concurrency without altering proof statements."
+    },
+    "experiments/paper3/lean/lean-toolchain": {
+      "source_kind": "UNCOMMITTED_RESEARCH_INPUT",
+      "source_path": "experiments/paper3/lean/lean-toolchain",
+      "source_git_commit": null,
+      "source_sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "bytes": 25,
+      "role": "lean_configuration",
+      "archive_member": "paper3-v3/lean/lean-toolchain",
+      "archive_sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "archive_relation": "IDENTICAL"
+    },
+    "papers/paper3/Paper III.md": {
+      "source_kind": "UNCOMMITTED_RESEARCH_INPUT",
+      "source_path": "papers/paper3/v3.0-draft/Paper III.md",
+      "source_git_commit": null,
+      "source_sha256": "3788be56489ca3e1a8ccbf64f407e6190987c54f1abcee753b9cea22e3e19ec6",
+      "sha256": "25af41991daf24201f2d453081db3f303b415179e97399e054a9a977b2632534",
+      "bytes": 24142,
+      "role": "editable_manuscript",
+      "archive_member": "paper3-v3/draft/Paper III.md",
+      "archive_sha256": "b385dc173cbcf9c5db488c70a6079f8a0b8fd1d684dfa65b5dae0161b2351c88",
+      "archive_relation": "UPDATED_SINCE_ARCHIVE",
+      "adaptation": "Reader edit: condense abstract and revision narrative, preserve numbered results and proofs, make unitarity and positive length explicit, add the direct neighbor-layer census argument and the proof of Proposition 5.1, and separate singular values from subspace directions."
+    },
+    "papers/paper3/references-v3.bib": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "papers/tex/trilogy.bib",
+      "source_git_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927",
+      "source_sha256": "777f7b0ba5bbbe956a2ae9846c487874b6272443418bbe6235298b6a7dd727bc",
+      "sha256": "f3a2b488847b9c53f094953d0db8bef80675f8230a400747134b951dc8fa7ade",
+      "bytes": 2639,
+      "role": "editable_bibliography",
+      "archive_member": null,
+      "archive_sha256": null,
+      "archive_relation": "ABSENT_FROM_ARCHIVE",
+      "adaptation": "Retain only cited entries, with Paper I/II v3 publication identities and numbered plainurl bibliography."
+    },
+    "experiments/paper3/RELEASE_NOTES.v3.md": {
+      "source_kind": "AUTHORED_PREPARATION_DOCUMENT",
+      "source_path": null,
+      "source_git_commit": null,
+      "source_sha256": "d308266ccf328aaaa03c3963ae0ec06ec57a35d924eec9c2d9cdc27baae994df",
+      "sha256": "20198429a56cb4d87ee38cf0d3a10fc5bd050a7d7a5ef54e0bc1dc7f97e479a4",
+      "bytes": 2619,
+      "role": "editable_companion_document",
+      "archive_member": null,
+      "archive_sha256": null,
+      "archive_relation": "ABSENT_FROM_ARCHIVE",
+      "adaptation": "Record the versioned v2 reader, retirement of v1 scripts, portable provenance, and the v3 reading-copy edit."
+    },
+    "experiments/paper3/validation/transport_regression_v3.py": {
+      "source_kind": "PUBLISHED_GIT_SOURCE",
+      "source_path": "tests/test_transport.py",
+      "source_git_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927",
+      "source_sha256": "6545a5bdee27bdc426ef3551ddc0de23fb6408a38ec625da358e5e5d4e478200",
+      "sha256": "b136f19e6bd32fcea0004837830a10332ba5084693332ded80433560ff2a2388",
+      "bytes": 4398,
+      "role": "numerical_control",
+      "archive_member": null,
+      "archive_sha256": null,
+      "archive_relation": "ABSENT_FROM_ARCHIVE",
+      "adaptation": "Package-owned copy of the shared regression: adjust repository-root depth, update the docstring, and replace assert in check() with an explicit AssertionError; mathematical checks unchanged."
+    }
+  },
+  "dependency_boundary": {
+    "direction": [
+      "RubikSpectralCert (Paper I v3)",
+      "Paper2.Interface (Paper II v3)",
+      "Paper3"
+    ],
+    "removed_development_modules": [
+      "Paper4.Hermitian",
+      "Paper4.Joint"
+    ],
+    "sibling_path_dependency": false,
+    "note": "No unpublished Paper IV package is required. Upstream source copies resolve to published content commits, not the latest sibling checkout."
+  },
+  "previous_manuscript": {
+    "path": "papers/paper3/Paper III.md",
+    "commit": "ef2dedd33be762f8def49a4bee187c1a4424a927",
+    "sha256": "217920c38b48cb1ea80566d3bbe95d085f29037815768bb24a45252a743f1bda"
+  },
+  "unchanged_legacy_inputs": {
+    "experiments/paper3/results/composition_obstruction.observation.json": "4c67455eeff62dbe31656004b2713c45cc32484af00185fc638f8c64420f6b77",
+    "experiments/paper3/validation/_bootstrap.py": "4bb4b5df612f40eb52953b066c8595def76cf4a8ce15ea25e4072fd40a47b997",
+    "experiments/paper3/validation/composition_obstruction.py": "c4a2ab527b3af35c6fd891bfb3ec8312317711d2a2b255da4e00d0b3b99086d1",
+    "figures/paper3/fig1_composition_obstruction.png": "3c7932953c5fe621df45f1737a331f6e928808b012d9536a08925ecd337efc46",
+    "figures/paper3/render.py": "c1e59ff2f0aa13ea811e1ccd8e4c77d01c1f38fa85b072c67fcc72b0911a0c91",
+    "papers/paper3/paper3_arxiv.pdf": "b5ff073480212052ac4fdcf71e8c390400add44e557eacca37cb73aa7f1e30d6"
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib_revision": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "local_module_count": 29,
+    "configuration_count": 3,
+    "default_targets": [
+      "Paper3",
+      "Paper3AxiomAudit"
+    ],
+    "audit_targets": [
+      "Paper3.linearMap_comp_eq_zero_iff_range_le_ker",
+      "Paper3.linearMap_comp_ne_zero_iff_exists_range",
+      "Paper3.linearMap_comp_ne_zero_of_injective_on_range",
+      "Paper3.linearMap_comp_ne_zero_of_range_eq",
+      "Paper3.OrthogonalProjectorFamily.transport_noninvariance",
+      "Paper3.OrthogonalProjectorFamily.frobSq_commutator_eq_two_mul_outgoing",
+      "Paper3.OrthogonalProjectorFamily.frobSq_outgoing",
+      "Paper3.OrthogonalProjectorFamily.incoming_eq_outgoing",
+      "Paper3.OrthogonalProjectorFamily.no_outgoing_edge_iff_commute",
+      "Paper3.composition_ne_zero_imp_factors",
+      "Paper3.twoStepComposition_imp_twoStepSupport",
+      "Paper3.compositionGraph_subset_supportGraphSq",
+      "Paper3.image_kernel_criterion",
+      "Paper3.mul_eq_zero_iff_forall_mulVec",
+      "Paper3.mul_ne_zero_iff_not_range_le_ker",
+      "Paper3.promotion_criterion",
+      "Paper3.promotion_of_injective_on_range",
+      "Paper3.promotion_of_range_eq",
+      "Paper3.block_component_eq_zero",
+      "Paper3.no_block_switching",
+      "Paper3.routedComposition_nil",
+      "Paper3.routedComposition_cons",
+      "Paper3.all_length_block_obstruction",
+      "Paper3.direct_block_obstruction",
+      "Paper3.two_step_block_obstruction",
+      "Paper3.PiB_blockDecomposition",
+      "Paper3.Q_blockPreserving",
+      "Paper3.rho_blockPreserving",
+      "Paper3.rubikProjectors",
+      "Paper3.blockSupported_iff",
+      "Paper3.mem_blockSupp_iff",
+      "Paper3.exact_blockSupp_table",
+      "Paper3.supportEdge_iff_directEdge",
+      "Paper3.exact_10_edge_support_graph",
+      "Paper3.supportEdge_symm",
+      "Paper3.disjointB_iff",
+      "Paper3.graphOnlyPairB_eq_canonicalFive",
+      "Paper3.disjoint_pairs_census",
+      "Paper3.direct_vanishing_of_disjoint",
+      "Paper3.all_length_vanishing_of_disjoint",
+      "Paper3.all_length_vanishing_indexed",
+      "Paper3.canonicalFive_disjoint",
+      "Paper3.canonicalFive_graph_data",
+      "Paper3.canonicalFive_adjacent_edges_nonzero",
+      "Paper3.canonicalFive_two_step_vanishing",
+      "Paper3.canonicalFive_all_length_vanishing",
+      "Paper3.canonicalFive_pathObstruction",
+      "Paper3.graph_only_pairs_classification",
+      "Paper3.canonicalFive_two_step_vanishing_any_intermediate",
+      "Paper3.S6_S9_intermediates",
+      "Paper3.canonicalFive_pathObstruction_any_intermediate",
+      "Paper3.censusDistanceTwoPairs_exact",
+      "Paper3.censusDistanceThreePairs_exact",
+      "Paper3.censusDistanceFourPairs_exact",
+      "Paper3.censusDisconnectedPairs_exact",
+      "Paper3.censusDistanceTwoPairs_card",
+      "Paper3.censusDistanceThreePairs_card",
+      "Paper3.censusDistanceFourPairs_card",
+      "Paper3.censusDisconnectedPairs_card",
+      "Paper3.censusDisjointPairs_exact",
+      "Paper3.censusDistanceClasses_exhaust_disjointPairs",
+      "Paper3.censusReachableDisjointPairs_card",
+      "Paper3.censusDisjointPairs_card"
+    ],
+    "fresh_build": "NOT_RUN",
+    "fresh_axiom_audit": "NOT_RUN"
+  },
+  "reader": {
+    "fresh_pdf_build": "NOT_RUN",
+    "existing_pdf": "papers/paper3/paper3_v2_arxiv.pdf",
+    "note": "The byte-identical inherited v2 reader is version-named; fresh v3 reader construction has its own receipt.",
+    "current_reader": "papers/paper3/paper3_v3_arxiv.pdf",
+    "build_script": "experiments/paper3/validation/build_v3_reader.py",
+    "profile": "experiments/paper3/reader-profile.v3.json"
+  },
+  "retired_legacy_inputs": {
+    "experiments/paper3/archive/generator_defect_taxonomy.py": {
+      "sha256": "4dd8befe8ba44c889b4dddc38f8498d720562fcddd982e62e6a96f1dbd7c1503",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    },
+    "experiments/paper3/archive/kappa_depth.py": {
+      "sha256": "7c0bdcc77f095e6af92ae07821b73f47a97575e971e49081ae2cc13990d011e4",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    },
+    "experiments/paper3/archive/kappa_hierarchy_search.py": {
+      "sha256": "1859456fe870cbd948cad781c1e1944acad999aada20bf72b10e552d79f683d3",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    },
+    "experiments/paper3/archive/persistence_bridge.py": {
+      "sha256": "b254cbb64a96582693bfc51c15f6b347abc31aa888513341ce0fbc751054cd9f",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    },
+    "experiments/paper3/archive/spectral_triple_t7.py": {
+      "sha256": "7d57637fcf11de46e0d20622ec24d1b1dd4c7f308b62f4a38c8f7ee193f19388",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    },
+    "experiments/paper3/archive/spectral_utils.py": {
+      "sha256": "b34c6980a1d7d3c86f6e106968e267c9c807ff08b55c7434cdea9aabcf73a998",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    },
+    "experiments/paper3/archive/stability_sweep.py": {
+      "sha256": "0b6acbc544ef76af1d7a5251634b0452a08f84cc58e2306c01937451101464d9",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    },
+    "experiments/paper3/archive/t7_detection.py": {
+      "sha256": "d5f3e9e2deb63d4daf32f29c7733ed82c3f1f2ad0ffdf3dd6adeae228a5e9185",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    },
+    "experiments/paper3/archive/t7_necessity.py": {
+      "sha256": "4e9823ea0475e5bef45e8dec3725ea9c75d57dfb461dab3265f6fe7af7d9a57e",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    },
+    "experiments/paper3/archive/t7_refined.py": {
+      "sha256": "6ba53c1cd22e1f556b045c3fa3ac832302dbc651293ea04c64f20419518b1ebc",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    },
+    "experiments/paper3/archive/t7_reg_reg.py": {
+      "sha256": "5664e8b61de02293812a687d1a60efc9882f196cc075c0e65b28298a4cc305b5",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    },
+    "experiments/paper3/archive/t7_threshold_sensitivity.py": {
+      "sha256": "3f5c1cc2ac5856a0bbb244a759e2e61258876904f749ef29e5d56016b7de346f",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    },
+    "experiments/paper3/archive/transport_9sector.py": {
+      "sha256": "0f7a93c71e63d26ca4d936b984b7fb496bf72ca7f5c190c9086325d89a101aef",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    },
+    "experiments/paper3/archive/transport_closure.py": {
+      "sha256": "6fb29c37d2b32d5f744a5db202c2e895725729a78ac524e058a424203c4f0ec1",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    },
+    "tests/archive/test_generator_families.py": {
+      "sha256": "547dc0b46ab871ae24b843502c5679e5cf6aec7a476daf6402018b136400756f",
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927"
+    }
+  },
+  "legacy_relocations": {
+    "papers/paper3/paper3_arxiv.pdf": "papers/paper3/paper3_v2_arxiv.pdf"
+  },
+  "historical_legacy_inputs": {
+    "tests/test_transport.py": {
+      "source_commit": "ef2dedd33be762f8def49a4bee187c1a4424a927",
+      "sha256": "6545a5bdee27bdc426ef3551ddc0de23fb6408a38ec625da358e5e5d4e478200",
+      "intake_checkout_sha256": "6545a5bdee27bdc426ef3551ddc0de23fb6408a38ec625da358e5e5d4e478200"
+    }
+  }
+}

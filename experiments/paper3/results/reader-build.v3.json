@@ -1,0 +1,25 @@
+{
+  "status": "PASS_LOCAL_PAPER3_V3_READER_BUILD",
+  "publication_identity": null,
+  "version": "3.0",
+  "inputs": {
+    "papers/paper3/Paper III.md": "25af41991daf24201f2d453081db3f303b415179e97399e054a9a977b2632534",
+    "papers/paper3/references-v3.bib": "f3a2b488847b9c53f094953d0db8bef80675f8230a400747134b951dc8fa7ade",
+    "figures/paper3/fig1_composition_obstruction.png": "3c7932953c5fe621df45f1737a331f6e928808b012d9536a08925ecd337efc46",
+    "papers/paper3/paper3_v2_arxiv.pdf": "b5ff073480212052ac4fdcf71e8c390400add44e557eacca37cb73aa7f1e30d6",
+    "experiments/paper3/reader-profile.v3.json": "6c12d29ec7b205b124b32580d1a2dc4f7595261c011a16475f77d6c890757454",
+    "experiments/paper3/validation/build_v3_reader.py": "2c671651d2c00cee80dfc87e092468aa1c560b9497710979d73e39d1c1945ac5",
+    "papers/tex/_build.py": "cf93be2143b2d1af079acad12b4ca41fce7e44e5557026e6a6e9bc90b0b8a835",
+    "papers/tex/_postprocess.py": "cda092d2109511e2d9570c0a45ae93b2548a6a79154523d226d61c060ba4c0cc",
+    "papers/tex/_clean_hrule.py": "dab41021d86aed7003259972e52e48712aa5d1c9b7a1e501e3607d17c9a72444"
+  },
+  "reader_pdf": "papers/paper3/paper3_v3_arxiv.pdf",
+  "reader_pdf_sha256": "02bc83bf0b44b0d726cf70c6a5140bf64a4ab524320801f22482b435b3e8e726",
+  "named_statements": 14,
+  "proof_blocks": 6,
+  "figure_count": 1,
+  "max_overfull_pt": 0,
+  "bibliography_entries": 9,
+  "bibliography_style": "plainurl",
+  "lean_acceptance": "NOT_ASSESSED_BY_READER_BUILD"
+}
