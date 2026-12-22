@@ -23,7 +23,8 @@ predecessor.
 | Paper II v2.0 (historical) | earlier numerical sector and direct-transport census | <https://doi.org/10.5281/zenodo.21581072> |
 | Paper III v3.0 | exact support-graph reachability, composition obstructions, and disjoint-support distance census | <https://doi.org/10.5281/zenodo.25516456> |
 | Paper III v2.0 (historical) | earlier support-graph reachability and matrix-composition obstructions | <https://doi.org/10.5281/zenodo.21583070> |
-| Paper IV | collision geometry of joint spectra | <https://doi.org/10.5281/zenodo.21972335> |
+| Paper IV v3.0 | exact collision quotient of joint spectra and Rubik spectral realization | <https://doi.org/10.5281/zenodo.25520674> |
+| Paper IV v2.1 (historical) | earlier collision geometry of joint spectra | <https://doi.org/10.5281/zenodo.21972335> |
 | Paper V | Boolean support and commutator accessibility | <https://doi.org/10.5281/zenodo.21634007> |
 | Paper VI | linearized commutativity geometry, normality gates, and typed spectral registrations | <https://doi.org/10.5281/zenodo.21973224> |
 | Paper VII | incidence geometry, rank protection, and composition-promotion limits | <https://doi.org/10.5281/zenodo.21976516> |
@@ -139,6 +140,13 @@ Paper III v3.0 is a PDF-only Zenodo publication, fixed by the annotated
 content tag `paper3-v3.0`. Its Lean sources and numerical controls remain
 in GitHub, without a separate software DOI or source ZIP. The
 [publication navigation](tools/release/paper3_v3/README.md) identifies the
+paper, immutable source, and successful runner acceptance. Candidate-state
+wording at the content tag remains historical.
+
+Paper IV v3.0 is a PDF-only Zenodo publication, fixed by the annotated
+content tag `paper4-v3.0`. Its Lean sources and numerical controls remain
+in GitHub, without a separate software DOI or source ZIP. The
+[publication navigation](tools/release/paper4_v3/README.md) identifies the
 paper, immutable source, and successful runner acceptance. Candidate-state
 wording at the content tag remains historical.
 
