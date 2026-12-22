@@ -161,7 +161,7 @@ and reader-build materials; the manuscript and build sources remain in Git.
 | I | [Versioned reading copies](papers/paper1/README.md) | [`Paper I.md`](papers/paper1/Paper%20I.md) | What is the blockwise canonical spectrum, and which conditional arithmetic criteria apply? |
 | II | [Versioned reading copies](papers/paper2/README.md) | [`Paper II.md`](papers/paper2/Paper%20II.md) | How does projector non-invariance determine direct transport, and what does the exact Rubik census show? |
 | III | [`paper3_v3_arxiv.pdf`](papers/paper3/paper3_v3_arxiv.pdf) | [`Paper III.md`](papers/paper3/Paper%20III.md) | When does a path in the direct support graph represent a nonzero projected matrix composition? |
-| IV | [`paper4_arxiv.pdf`](papers/paper4/paper4_arxiv.pdf) | [`Paper IV.md`](papers/paper4/Paper%20IV.md) | How do fixed affine-branch collisions form quotient layers, and when may a numerical realization inherit that quotient? |
+| IV | [`paper4_v3_arxiv.pdf`](papers/paper4/paper4_v3_arxiv.pdf) | [`Paper IV.md`](papers/paper4/Paper%20IV.md) | How do fixed affine-branch collisions form quotient layers, and when may a numerical realization inherit that quotient? |
 | V | [`paper5_arxiv.pdf`](papers/paper5/paper5_arxiv.pdf) | [`Paper V.md`](papers/paper5/Paper%20V.md) | Why does Boolean support fail to determine commutator accessibility? |
 | VI | [`paper6_arxiv.pdf`](papers/paper6/paper6_arxiv.pdf) | [`Paper VI.md`](papers/paper6/Paper%20VI.md) | Which linearized directions preserve the constraints, and which samples pass the spectral gates? |
 | VII | [`paper7_arxiv.pdf`](papers/paper7/paper7_arxiv.pdf) | [`Paper VII.md`](papers/paper7/Paper%20VII.md) | When do nonzero projected factors compose, and what limits stronger promotions? |

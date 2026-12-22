@@ -1,0 +1,26 @@
+{
+  "status": "PASS_LOCAL_PAPER4_V3_READER_BUILD",
+  "publication_identity": null,
+  "version": "3.0",
+  "inputs": {
+    "papers/paper4/Paper IV.md": "86c84a016caf84d17f3ea574f9397c9b30b8d2056ff0fd86cac66d33b24157b1",
+    "papers/paper4/references-v3.bib": "bd2b671a4a8716564041d8f392f071f8d0d78b55fd1c747f3413801f9e4fa8a4",
+    "experiments/paper4/reader-profile.v3.json": "4dd037101e8fb8089fc8e1eadc6bd0998c58303e653b7e0350d7abb9eeabbcb0",
+    "experiments/paper4/validation/build_v3_reader.py": "4dc1ce58b71b22783a48be81b9ff52a2bc79f6415cd8787e4f5f63a0593b86f8",
+    "papers/tex/_build.py": "cf93be2143b2d1af079acad12b4ca41fce7e44e5557026e6a6e9bc90b0b8a835",
+    "papers/tex/_postprocess.py": "cda092d2109511e2d9570c0a45ae93b2548a6a79154523d226d61c060ba4c0cc",
+    "papers/tex/_clean_hrule.py": "dab41021d86aed7003259972e52e48712aa5d1c9b7a1e501e3607d17c9a72444",
+    "figures/paper4/fig1_joint_spectral_points.png": "925c7ad2d6c6bbf9721d03f6635ceed13f7a9ffed6b91e144403301d9c0be405",
+    "figures/paper4/fig2_affine_branch_arrangement.png": "b8d4389573d7d28944f308fc11efbef5dfe9a33fe5f03e92a64e16ab28f1420f",
+    "figures/paper4/fig3_collision_graph.png": "74c71e453297806b1613d5acfac398c11dee3ab38bb6eb250af79afab9ba6312"
+  },
+  "reader_pdf": "papers/paper4/paper4_v3_arxiv.pdf",
+  "reader_pdf_sha256": "c8e54a25faf3e2271646f4fb25f92be09b5461894dff38d577dd21c7ca7d622d",
+  "named_statements": 18,
+  "proof_blocks": 14,
+  "figure_count": 3,
+  "max_overfull_pt": 0,
+  "bibliography_entries": 12,
+  "bibliography_style": "plainurl",
+  "lean_acceptance": "NOT_ASSESSED_BY_READER_BUILD"
+}
