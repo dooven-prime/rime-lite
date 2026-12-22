@@ -1,0 +1,87 @@
+{
+  "schema": "rime.paper-post-release-anchor.v1",
+  "paper_id": "PAPER3",
+  "release_version": "3.0",
+  "publication_status": "PUBLISHED",
+  "release_identity_claimed": true,
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "release_tag": {
+    "name": "paper3-v3.0",
+    "tag_object_sha": "d63d678042db69e4c99ae7564a4d2d237ae921b8",
+    "target_commit_sha": "15529e0cd8e848d13dde339bd7bfd032eba37e4d"
+  },
+  "pre_release_evidence": [
+    {
+      "role": "release-manifest",
+      "path": "experiments/paper3/candidate-manifest.v3.json",
+      "sha256_at_tag": "3d269b9da449b387142200374ab6e01002151b7431e1f2d5c7b3227d1c36d53b",
+      "size_at_tag": 9570,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "schema": "rime.paper3.review-candidate.v3",
+        "status": "REVIEW_CANDIDATE_NOT_PUBLISHED"
+      }
+    },
+    {
+      "role": "local-reader-build",
+      "path": "experiments/paper3/results/reader-build.v3.json",
+      "sha256_at_tag": "cb2aafd5c9a1835a86f0c6a7b28691d15591bce8453d584f8e6dc78bd462c21f",
+      "size_at_tag": 1458,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "status": "PASS_LOCAL_PAPER3_V3_READER_BUILD"
+      }
+    },
+    {
+      "role": "composition-observation",
+      "path": "experiments/paper3/results/composition_obstruction.observation.json",
+      "sha256_at_tag": "4c67455eeff62dbe31656004b2713c45cc32484af00185fc638f8c64420f6b77",
+      "size_at_tag": 9819,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES"
+    }
+  ],
+  "post_release_supplements": [
+    {
+      "role": "github-acceptance",
+      "path": "tools/release/paper3_v3/ci-acceptance.json",
+      "sha256": "f193a65ba96bfdddf9c8a180e7b2a1407b9318c304e4bc3f4cc4a7302317b53a",
+      "size": 838,
+      "release_role": "POST_RELEASE_SUPPLEMENT_NOT_IN_RELEASE_TAG"
+    }
+  ],
+  "external_anchor": {
+    "provider": "Zenodo",
+    "doi": "10.5281/zenodo.25516456",
+    "record_id": "25516456",
+    "record_url": "https://zenodo.org/records/25516456",
+    "publication_date": "2026-12-22",
+    "deposited_files": [
+      {
+        "remote_name": "paper3_v3_arxiv.pdf",
+        "source_path_at_tag": "papers/paper3/paper3_v3_arxiv.pdf",
+        "sha256": "02bc83bf0b44b0d726cf70c6a5140bf64a4ab524320801f22482b435b3e8e726",
+        "size": 283957
+      }
+    ]
+  },
+  "versioned_repin_policy": {
+    "pre_release_manifest_mutation_allowed": false,
+    "pre_release_receipt_mutation_allowed": false,
+    "current_head_fallback_allowed": false,
+    "owner_change_requires_new_owner_version": true,
+    "consumer_change_requires_new_consumer_version_and_repin": true,
+    "shared_file_in_place_update_allowed": false
+  },
+  "authority_boundary": [
+    "The anchor establishes release-tag, evidence-root, and deposited-file byte identity only.",
+    "A DOI anchors only files actually deposited in that record.",
+    "Local closure verification is not independent mathematical validation.",
+    "Publication anchoring does not establish theorem truth or scientific adequacy.",
+    "The anchor is downstream metadata and is not part of the release tag it records."
+  ],
+  "notes": [
+    "This DOI deposits the reader PDF only. Lean sources and numerical controls remain Git evidence fixed at paper3-v3.0; no separate software DOI or Lean ZIP is assigned.",
+    "The hosted runner acceptance is a downstream supplement, not a deposited PDF member or frozen candidate input. It verifies the accepted content commit, 60 bound files, two isolated numerical controls, and 63 strict Lean axiom audits.",
+    "The frozen candidate and intake preparation statuses remain historical. Publication is recorded here without rewriting paper, proofs, manifests or retained receipts."
+  ]
+}
