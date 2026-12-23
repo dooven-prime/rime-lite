@@ -8,7 +8,7 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 | Paper release | Anchor |
 |---|---|
 | Paper I v3.0 and separate Lean companion | [paper1-v3.0-publication.json](paper1-v3.0-publication.json) |
-| Paper II v3.0, PDF only | [paper2-v3.0.json](paper2-v3.0.json) |
+| Paper II v3.0 and separate Lean companion | [paper2-v3.0-publication.json](paper2-v3.0-publication.json) |
 | Paper III v3.0, PDF only | [paper3-v3.0.json](paper3-v3.0.json) |
 | Paper IV v3.0, PDF only | [paper4-v3.0.json](paper4-v3.0.json) |
 | Paper XVI v1.0 | [paper16-v1.0.json](paper16-v1.0.json) |
@@ -53,12 +53,16 @@ import and candidate status text remains unchanged. Use the downstream
 [archive navigation](../../tools/release/paper1_v3/README.md); later consumers
 retain their own versioned proof ownership and inputs.
 
-Paper II v3.0's anchor binds the single reader PDF to `paper2-v3.0`, along
-with the candidate manifest, local reader and Lean receipts, and exact EP
-control. Lean sources remain in GitHub; no software deposit or Lean ZIP is
-represented by the paper DOI. The separate hosted acceptance receipt is a
-downstream supplement, not a PDF member or part of the frozen candidate.
-Use the [publication navigation](../../tools/release/paper2_v3/README.md).
+Paper II v3.0's paired anchor binds the reader PDF, 37-member Lean source
+ZIP and checksum sidecar to the annotated content tag `paper2-v3.0` at
+`c09b83d97ac8f21b0ab7e681f99cad98e2fcfede`. Both records publish reciprocal
+supplement relations. The ZIP has 24 Lean files and 36 manifest-bound inputs.
+The earlier [PDF-only anchor](paper2-v3.0.json) still binds the original
+paper deposit. Hosted runner receipts remain separate GitHub Actions
+evidence. Frozen candidate status text remains unchanged. Use the downstream
+[publication verifier](../../tools/release/paper2_v3/publication.py) and
+[archive navigation](../../tools/release/paper2_v3/README.md); later consumers
+retain their own versioned proof ownership and inputs.
 
 Paper III v3.0's anchor binds the single reader PDF to `paper3-v3.0`, along
 with the candidate manifest, local reader receipt, and retained composition
