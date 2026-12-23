@@ -1,0 +1,26 @@
+{
+  "status": "PASS_LOCAL_PAPER19_V1_READER_BUILD",
+  "publication_identity": null,
+  "version": "1.0",
+  "inputs": {
+    "papers/paper19/Paper XIX.md": "9f2ef8d7aeb921e078f787720d3b4e5ec0d808a6a6c659239004341f43bcb7da",
+    "papers/paper19/references-v1.bib": "ee177abfd91ab996382c7d7f44f2335ee6c41136de6d749958067b17dc0ce7ca",
+    "experiments/paper19/reader-profile.v1.json": "953f0e564c36d3ed3d1eaa490de784069a6b22cc535189ab2d38c9e627a61304",
+    "experiments/paper19/validation/build_v1_reader.py": "725af223722ed8a6e5579232ad6bc2deeb70ef3bb3b51650076b56f9e29350d0",
+    "papers/tex/_build.py": "cf93be2143b2d1af079acad12b4ca41fce7e44e5557026e6a6e9bc90b0b8a835",
+    "papers/tex/_postprocess.py": "cda092d2109511e2d9570c0a45ae93b2548a6a79154523d226d61c060ba4c0cc",
+    "papers/tex/_clean_hrule.py": "dab41021d86aed7003259972e52e48712aa5d1c9b7a1e501e3607d17c9a72444",
+    "figures/paper19/fig1_spectral_aggregation_gram_defect.pdf": "148cf7e6cb21f7df3a7593291ab418628152e88c4ca242f6ef4415df61679f68",
+    "figures/paper19/fig1_spectral_aggregation_gram_defect.png": "36ce25c8a6a7c4d457d803b6e1940e43d567858f1b7223e7710be2764275f910"
+  },
+  "reader_pdf": "papers/paper19/paper19_arxiv.pdf",
+  "reader_pdf_sha256": "8a59ccd3d02ced2244370acafd8199a19367b716ace0d312773d3d3a54d3d0d0",
+  "named_statements": 18,
+  "proof_blocks": 8,
+  "figure_count": 1,
+  "max_overfull_pt": 0,
+  "bibliography_entries": 14,
+  "bibliography_style": "plainurl",
+  "margin_mm": 22,
+  "lean_acceptance": "NOT_ASSESSED_BY_READER_BUILD"
+}
