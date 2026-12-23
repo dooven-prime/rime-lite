@@ -1,0 +1,102 @@
+{
+  "schema": "rime.paired-paper-lean-publication-anchor.v1",
+  "paper_id": "PAPER2",
+  "release_version": "3.0",
+  "status": "PUBLISHED_DEPOSIT_BYTES_VERIFIED",
+  "checked_on": "2026-12-23",
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "content_commit": "c09b83d97ac8f21b0ab7e681f99cad98e2fcfede",
+  "release_tag": {
+    "name": "paper2-v3.0",
+    "tag_object_sha": "f2d78d889f73cbfdf75a5bc9327546fc0ec29948",
+    "commit": "c09b83d97ac8f21b0ab7e681f99cad98e2fcfede"
+  },
+  "candidate_manifest": {
+    "path": "experiments/paper2/candidate-manifest.v3.json",
+    "sha256": "6e6b8bd29b23ce44d637cdb7a9755d80ed24889eb0ef8a60e03ba00cbdc3cefa",
+    "bound_files": 67,
+    "historical_status": "REVIEW_CANDIDATE_NOT_PUBLISHED"
+  },
+  "paper": {
+    "doi": "10.5281/zenodo.25483122",
+    "concept_doi": "10.5281/zenodo.21581071",
+    "record_id": "25483122",
+    "record_url": "https://zenodo.org/records/25483122",
+    "publication_date": "2026-12-21",
+    "version": "3.0",
+    "resource_type": "publication-preprint",
+    "license": "cc-by-4.0",
+    "deposited_files": [
+      {
+        "filename": "paper2_v3_arxiv.pdf",
+        "source_path": "papers/paper2/paper2_v3_arxiv.pdf",
+        "bytes": 241977,
+        "sha256": "c7aa4dee569d45f2d40adb6b2552353761fbf3d2642414fa55d965130ba1dad9",
+        "zenodo_checksum": "md5:2fdabb6c58b4fde564c8c58be0d23e89"
+      }
+    ]
+  },
+  "companion": {
+    "doi": "10.5281/zenodo.25548781",
+    "concept_doi": "10.5281/zenodo.25548780",
+    "record_id": "25548781",
+    "record_url": "https://zenodo.org/records/25548781",
+    "publication_date": "2026-12-23",
+    "version": "3.0",
+    "resource_type": "software",
+    "license": "mit-license",
+    "deposited_files": [
+      {
+        "filename": "Paper_II_v3.0_Lean_Companion.zip",
+        "bytes": 95145,
+        "sha256": "906905d63c874d641acda2d2405a634723487c97f34d32344a79ee5338fc215a",
+        "zenodo_checksum": "md5:75a7fef998f39318cfd028560055855b"
+      },
+      {
+        "filename": "Paper_II_v3.0_Lean_Companion.zip.sha256",
+        "bytes": 99,
+        "sha256": "3a0d455d700dc3f1299201ff91cb89d113bf2fc24b104df082464ab4f4107732",
+        "zenodo_checksum": "md5:126848c7af4e909d4a960235499c97a8"
+      }
+    ],
+    "source_manifest_path": "experiments/paper2/companion-manifest.v3.json",
+    "source_manifest_sha256": "4a466ac9149e370d35fa7558837bf80ddd75d18ca15591d8100bc0dbc6d9a331",
+    "provenance_path": "experiments/paper2/companion-provenance.v3.json",
+    "archive_members": 37,
+    "bound_files": 36,
+    "lean_source_files": 24,
+    "paper_pdf_bundled": false,
+    "formalization_entrypoint": "experiments/paper2/FORMALIZATION_MAP.v3.md"
+  },
+  "related_records": {
+    "companion_is_supplement_to_paper_verified": true,
+    "paper_is_supplemented_by_companion_verified": true,
+    "companion_is_derived_from_content_commit_verified": true
+  },
+  "accepted_ci": {
+    "run_id": "50778124010",
+    "attempt": 1,
+    "source_commit": "c09b83d97ac8f21b0ab7e681f99cad98e2fcfede",
+    "url": "https://github.com/dooven-prime/rime-lite/actions/runs/50778124010",
+    "status": "PASS_GITHUB_PAPER2_V3_CANDIDATE",
+    "audited_declarations": 81,
+    "warning_count": 0,
+    "bound_files": 67,
+    "receipt_sha256": "5432de992d459afe8ea6fd98b274215940bc71235a7f539419b85c118f21d293",
+    "fresh_lean_receipt_sha256": "ce2e86ad55ff9538a735a4f89c310f96eb9a58bb4edab211961d313b113d9525",
+    "receipt_archived_in_companion_zip": false,
+    "ci_archive_matches_deposited_zip": false,
+    "independent_extraction_rebuilt": true,
+    "external_dependency_cache_reused": true,
+    "network_cold_mathlib_rebuild_claimed": false
+  },
+  "boundary": [
+    "The paper DOI identifies only the deposited PDF; the software DOI identifies the separate source ZIP and checksum sidecar.",
+    "The annotated release tag resolves to the accepted content commit; this downstream anchor is not part of that tag.",
+    "Frozen proof sources, candidate manifests, retained receipts, PDF and ZIP bytes remain unchanged. Their pre-publication status is historical.",
+    "Hosted runner receipts remain separate GitHub Actions evidence and are not represented as archived ZIP members.",
+    "The hosted Paper II candidate CI verified the tagged Git checkout; it did not package or deposit this Lean ZIP.",
+    "Exact projectors, direct support and the two support censuses are distinct from numerical Frobenius tables and the separate exact EP algebra check.",
+    "Earlier paper versions and consuming papers retain their own versioned definitions, evidence and claims."
+  ]
+}

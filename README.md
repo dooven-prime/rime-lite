@@ -73,6 +73,7 @@ predecessor.
 | Paper L | factorial left-action factors, joint metric relaxation, and noncommuting dimension-retention limits | <https://doi.org/10.5281/zenodo.25471997> |
 | Paper L Lean companion v1.0 | proof-only archive with pinned dependencies, declaration correspondence and finite controls; no paper or reader-build files | [Zenodo DOI](https://doi.org/10.5281/zenodo.25472312) / [publication byte binding](docs/release-anchors/paper50-v1.0-publication.json) |
 | Paper I Lean companion v3.0 | exact block certificates, generator-table bridge and one-sided full-walk bound | [Zenodo DOI](https://doi.org/10.5281/zenodo.25369364) / [published archive navigation](tools/release/paper1_v3/README.md) |
+| Paper II Lean companion v3.0 | exact QH projectors, direct transport support and the two support censuses | [Zenodo DOI](https://doi.org/10.5281/zenodo.25548781) / [published archive navigation](tools/release/paper2_v3/README.md) |
 | Paper XLIX Lean companion v1.0 | separate PDF-free code archive, fixed proof inputs and standalone reproduction | [Zenodo DOI](https://doi.org/10.5281/zenodo.25045661) / [publication byte binding](docs/release-anchors/paper49-v1.0-publication.json) |
 | Paper XLV Lean companion v2.0 | unified M4/M5, all-right and exact-radius proof closure, finite controls, and standalone reproduction | [Zenodo DOI](https://doi.org/10.5281/zenodo.25092527) / [published archive navigation](tools/release/paper45_v2/README.md) |
 | Paper XLVII Lean companion v1.1 | versioned Lean proof closure and standalone reproduction package | [Zenodo DOI](https://doi.org/10.5281/zenodo.24667452) / [post-release byte binding](docs/release-anchors/paper47-lean-companion-v1.1.json) |
@@ -129,12 +130,11 @@ by the annotated content tag `paper1-v3.0`. The
 deposits and source. Candidate-state text at the content tag remains
 historical; the downstream anchor records publication without rewriting it.
 
-Paper II v3.0 is a PDF-only Zenodo publication, fixed by the annotated
-content tag `paper2-v3.0`. Its Lean sources and rational EP control remain
-in GitHub, without a separate software DOI or source ZIP. The
-[publication navigation](tools/release/paper2_v3/README.md) identifies the
-paper, immutable source, and successful runner acceptance. Candidate-state
-wording at the content tag remains historical.
+Paper II v3.0 has separate published paper and Lean/software records, fixed
+by the annotated content tag `paper2-v3.0`. The
+[archive navigation](tools/release/paper2_v3/README.md) identifies the exact
+deposits and source. Candidate-state text at the content tag remains
+historical; the downstream anchor records publication without rewriting it.
 
 Paper III v3.0 is a PDF-only Zenodo publication, fixed by the annotated
 content tag `paper3-v3.0`. Its Lean sources and numerical controls remain
