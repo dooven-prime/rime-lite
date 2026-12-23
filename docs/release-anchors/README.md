@@ -14,6 +14,7 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 | Paper XVI v1.0 | [paper16-v1.0.json](paper16-v1.0.json) |
 | Paper XVII v1.0 | [paper17-v1.0.json](paper17-v1.0.json) |
 | Paper XVIII v1.0 | [paper18-v1.0.json](paper18-v1.0.json) |
+| Paper XIX v1.0, PDF only | [paper19-v1.0.json](paper19-v1.0.json) |
 | Paper XXIII v1.0 | [paper23-v1.0.json](paper23-v1.0.json) |
 | Paper XXVII v1.0 | [paper27-v1.0.json](paper27-v1.0.json) |
 | Paper XXVIII v1.0 | [paper28-v1.0.json](paper28-v1.0.json) |
@@ -77,6 +78,13 @@ observation. Lean sources remain in GitHub; no software deposit or Lean ZIP
 is represented by the paper DOI. The separate hosted acceptance receipt is a
 downstream supplement, not a PDF member or part of the frozen candidate.
 Use the [publication navigation](../../tools/release/paper4_v3/README.md).
+
+Paper XIX v1.0's anchor binds the single reader PDF to `paper19-v1.0`, along
+with the candidate manifest and local reader receipt. Lean sources and the
+exact rational control remain in GitHub; no software deposit or Lean ZIP is
+represented by the paper DOI. The separate hosted acceptance receipt is a
+downstream supplement, not a PDF member or part of the frozen candidate.
+Use the [publication navigation](../../tools/release/paper19_v1/README.md).
 
 Paper XLI's anchor binds its tagged candidate manifest and local replay
 receipt to the single reader PDF deposited at Zenodo. The historical HAL

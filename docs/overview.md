@@ -124,7 +124,7 @@ research target; Paper VII does not assert a generic completion theorem.
 ### Papers XX--XL: Independent Post-Protocol Mathematics
 
 Paper XVIII is a published research report on exact unit-source predictive
-refinement; Paper XIX remains unused in the public numbered sequence.
+refinement; Paper XIX is a published post-protocol transport-coarse-graining line.
 Paper XX begins a separately scoped mathematical line with all-depth
 carrierwise factorization, survivor recursion, and exact image--kernel tests
 for routed composition. Paper XXI develops the finite-field route branch
