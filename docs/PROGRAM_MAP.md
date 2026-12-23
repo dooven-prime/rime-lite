@@ -127,7 +127,7 @@ authority chain.
 
 Paper XVIII is published as a v1.0 research report with an independently
 anchored Zenodo record; its tagged content remains immutable.
-Paper XIX remains unused in the public numbered sequence.
+Paper XIX is a published post-protocol transport-coarse-graining line.
 Paper XX begins an independently scoped mathematical line, and Paper XXI
 develops its finite-field route branch. Paper XXII develops the fixed-deficit
 rational branch and treats Paper XXI as a precursor rather than a theorem

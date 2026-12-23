@@ -39,6 +39,7 @@ predecessor.
 | Paper XVI | structural and dynamic descent in the Male Drosophila CNS | <https://doi.org/10.5281/zenodo.22931881> |
 | Paper XVII | post-transient coarse factorization, drive-off fibers, and transition-layer contrast | <https://doi.org/10.5281/zenodo.23275058> |
 | Paper XVIII | exact one-step predictive refinement of fixed MaleCNS partitions | <https://doi.org/10.5281/zenodo.23653831> |
+| Paper XIX v1.0 | exact transport coarse-graining, spectral commutator energy, and the six-layer Rubik intertwining Gram defect | <https://doi.org/10.5281/zenodo.25551533> |
 | Paper XX | all-depth carrier accessibility, survivor recursion, and image--kernel obstructions | <https://doi.org/10.5281/zenodo.22076736> |
 | Paper XXI | finite-field route profiles, prefix-pole semantics, and characteristic-aware stability | <https://doi.org/10.5281/zenodo.22078884> |
 | Paper XXII | fixed-deficit rational dynamics, anchored Farey classification, and Catalan-Fibonacci envelopes | <https://doi.org/10.5281/zenodo.22109140> |
@@ -150,6 +151,13 @@ in GitHub, without a separate software DOI or source ZIP. The
 paper, immutable source, and successful runner acceptance. Candidate-state
 wording at the content tag remains historical.
 
+Paper XIX v1.0 is a PDF-only Zenodo publication, fixed by the annotated
+content tag `paper19-v1.0`. Its Lean sources and exact rational control
+remain in GitHub, without a separate software DOI or source ZIP. The
+[publication navigation](tools/release/paper19_v1/README.md) identifies the
+paper, immutable source, and successful runner acceptance. Candidate-state
+wording at the content tag remains historical.
+
 Paper XLV v2.0 has separate published paper and Lean/software records. The
 [archive navigation](tools/release/paper45_v2/README.md) identifies both and
 the accepted source commit; frozen candidate-state text remains unchanged.
@@ -192,8 +200,12 @@ does not continue the SOF protocol authority chain closed by Paper XV. Paper
 XVII is a published, independently scoped computational follow-up. Paper
 XVIII is a published fixed-connectome predictive-refinement research report,
 with its [post-release anchor](docs/release-anchors/paper18-v1.0.json) binding
-the immutable tag to the deposited PDFs. Paper XIX remains unused. Paper XX
-begins an independently scoped post-protocol mathematical line, and
+the immutable tag to the deposited PDFs. Paper XIX is a published,
+independently scoped post-protocol mathematical line on exact transport
+coarse-graining and the Rubik intertwining Gram defect, with its
+[post-release anchor](docs/release-anchors/paper19-v1.0.json) binding the
+immutable tag to the deposited reader PDF. Paper XX begins another
+independently scoped post-protocol mathematical line, and
 Paper XXI develops its finite-field route branch. Paper XXII develops the
 fixed-deficit rational branch through anchored Farey classification and
 Catalan-Fibonacci envelopes. Paper XXIII begins a separate synchronizing-
@@ -329,6 +341,7 @@ remain separate from the proved bounds and noncommuting retention limits.
 | XVI | [`Paper XVI.md`](papers/paper16/Paper%20XVI.md) | [`experiments/paper16/`](experiments/paper16/) | source-addressed MaleCNS audits of structural liftability, signed dynamics, observation visibility, and coarse-state closure |
 | XVII | [`Paper XVII.md`](papers/paper17/Paper%20XVII.md) | [`experiments/paper17/00_START_HERE.md`](experiments/paper17/00_START_HERE.md) | finite post-transient coarse factorization and its effective-drive boundary; no SOF protocol succession |
 | XVIII | [`Paper XVIII.md`](papers/paper18/Paper%20XVIII.md) | [`experiments/paper18/`](experiments/paper18/) | exact unit-source predictive refinement, full-domain profile census, and separately owned structural and reached-set comparisons |
+| XIX | [`Paper XIX.md`](papers/paper19/Paper%20XIX.md) | [`experiments/paper19/`](experiments/paper19/) | exact transport coarse-graining, spectral commutator energy, exact Rubik transport weights, and the six-layer intertwining Gram defect |
 | XX | [`Paper XX.md`](papers/paper20/Paper%20XX.md) | [`experiments/paper20/`](experiments/paper20/) | all-depth carrier accessibility, survivor recursion, and exact shared-carrier controls |
 | XXI | [`Paper XXI.md`](papers/paper21/Paper%20XXI.md) | [`experiments/paper21/`](experiments/paper21/) | prefix-pole route classification, finite-field automata, and characteristic-aware stability |
 | XXII | [`Paper XXII.md`](papers/paper22/Paper%20XXII.md) | [`experiments/paper22/`](experiments/paper22/) | fixed-deficit rational dynamics, anchored Farey classification, and Catalan-Fibonacci envelopes |

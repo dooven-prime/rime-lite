@@ -1,0 +1,135 @@
+import TransportCoarseGraining
+
+/-!
+# Axiom Audit for `TransportCoarseGraining`
+
+Every audited declaration below must depend only on the standard Lean 4 axioms
+`[propext, Classical.choice, Quot.sound]` (or a subset thereof), with zero `sorryAx`,
+zero `Lean.ofReduceBool`, and zero custom axioms.
+-/
+
+-- Abstract finite-dimensional theorems (4 core theorems)
+#print axioms TransportCoarseGraining.frobSq_eq_trace_re
+#print axioms TransportCoarseGraining.frobSq_eq_zero_iff
+#print axioms TransportCoarseGraining.OrthogonalProjectorFamily.frobSq_coarse_block
+#print axioms TransportCoarseGraining.OrthogonalProjectorFamily.unitary_sector_leakage
+#print axioms TransportCoarseGraining.OrthogonalProjectorFamily.Q_mul_commutator_mul_Q
+#print axioms TransportCoarseGraining.OrthogonalProjectorFamily.frobSq_commutator_spectralOp
+#print axioms TransportCoarseGraining.energyT_eq_quad
+#print axioms TransportCoarseGraining.quadA_nonneg
+#print axioms TransportCoarseGraining.energyT_complete_square
+#print axioms TransportCoarseGraining.energyT_unique_minimizer
+
+-- Exact Rubik transport weights (9x9 matrix, block breakdown, conservation, graph support)
+#print axioms TransportCoarseGraining.rubikProjectors
+#print axioms TransportCoarseGraining.Mcp_eq_lit
+#print axioms TransportCoarseGraining.Mep_eq_lit
+#print axioms TransportCoarseGraining.Meo_eq_lit
+#print axioms TransportCoarseGraining.Mco_eq_lit
+#print axioms TransportCoarseGraining.W_eq_exact
+#print axioms TransportCoarseGraining.W_symm
+#print axioms TransportCoarseGraining.W_nonneg
+#print axioms TransportCoarseGraining.W_row_sum
+#print axioms TransportCoarseGraining.W_total_sum
+#print axioms TransportCoarseGraining.W_ne_zero_iff_directEdge
+#print axioms TransportCoarseGraining.exact_10_edge_weights
+#print axioms TransportCoarseGraining.exact_9_diagonal_weights
+#print axioms TransportCoarseGraining.exact_edge_block_weights
+
+-- Exact T(α), α_min = 72/115, unique internal edge-hiding collision, 6-layer coarse-graining
+#print axioms TransportCoarseGraining.rubikA_eq_spectralOp
+#print axioms TransportCoarseGraining.rubikT_eq_energyT
+#print axioms TransportCoarseGraining.rubik_quadA
+#print axioms TransportCoarseGraining.rubik_quadB
+#print axioms TransportCoarseGraining.rubik_quadC
+#print axioms TransportCoarseGraining.rubikT_eq
+#print axioms TransportCoarseGraining.rubikT_unique_min
+#print axioms TransportCoarseGraining.rubikT_key_values
+#print axioms TransportCoarseGraining.hiddenDirectEdge_iff
+#print axioms TransportCoarseGraining.unique_internal_edge_hiding_collision
+#print axioms TransportCoarseGraining.hidden_edges_at_two_thirds
+#print axioms TransportCoarseGraining.hidden_edges_mass_at_two_thirds
+#print axioms TransportCoarseGraining.hidden_edges_at_zero
+#print axioms TransportCoarseGraining.hidden_edges_at_one
+#print axioms TransportCoarseGraining.no_hidden_edges_at_other_internal_collisions
+#print axioms TransportCoarseGraining.layerSectors_eig
+#print axioms TransportCoarseGraining.W6_eq_sum_W
+#print axioms TransportCoarseGraining.W6_eq_exact
+#print axioms TransportCoarseGraining.W6_row_sum
+#print axioms TransportCoarseGraining.exact_5_coarse_edges
+#print axioms TransportCoarseGraining.exact_6_coarse_diagonals
+
+-- TransportMarkov.lean: three-layer coarse-graining (mass -> energy -> dynamics), Table 2 block diagonals
+#print axioms TransportCoarseGraining.R_comp_J
+#print axioms TransportCoarseGraining.P_idempotent
+#print axioms TransportCoarseGraining.P_lift
+#print axioms TransportCoarseGraining.R_adjoint_J
+#print axioms TransportCoarseGraining.P_selfAdjoint
+#print axioms TransportCoarseGraining.K_selfAdjoint
+#print axioms TransportCoarseGraining.coarseKernel_fun_eq
+#print axioms TransportCoarseGraining.twoStep_gram_defect
+#print axioms TransportCoarseGraining.twoStep_gram_defect_nonneg
+#print axioms TransportCoarseGraining.stronglyLumpable_iff_KJ_fiber_const
+#print axioms TransportCoarseGraining.twoStep_defect_zero_iff_stronglyLumpable
+#print axioms TransportCoarseGraining.closureDefect_eq_trace_twoStepDefect
+#print axioms TransportCoarseGraining.closureDefect_nonneg
+#print axioms TransportCoarseGraining.closureDefect_eq_zero_iff_stronglyLumpable
+#print axioms TransportCoarseGraining.collision_energy_invariance
+#print axioms TransportCoarseGraining.rubikLayerOf_surjective
+#print axioms TransportCoarseGraining.rubikW6_eq_exactW6
+#print axioms TransportCoarseGraining.rubikK6_eq_coarseKernel
+#print axioms TransportCoarseGraining.rubikPi6_eq_coarseMass
+#print axioms TransportCoarseGraining.rubik_offdiag_mass
+#print axioms TransportCoarseGraining.rubik_total_mass
+#print axioms TransportCoarseGraining.rubik_hidden_directed_mass
+#print axioms TransportCoarseGraining.rubik_hidden_mass_eq_diagonal_gain
+#print axioms TransportCoarseGraining.rubik_hidden_cross_sector_ratio
+#print axioms TransportCoarseGraining.rubik_internalization_ratio
+#print axioms TransportCoarseGraining.rubikPi_pos
+#print axioms TransportCoarseGraining.rubikPi_sum
+#print axioms TransportCoarseGraining.rubikK_nonneg
+#print axioms TransportCoarseGraining.rubikK_row_sum
+#print axioms TransportCoarseGraining.rubikK_detailed_balance
+#print axioms TransportCoarseGraining.rubikK_detailed_balance'
+#print axioms TransportCoarseGraining.rubikK_stationary
+#print axioms TransportCoarseGraining.rubikTQ_eq_cast
+#print axioms TransportCoarseGraining.dirichlet_rubikK_eq
+#print axioms TransportCoarseGraining.T_eq_8208_dirichlet
+#print axioms TransportCoarseGraining.rubikLamQ_two_thirds_eq_layer
+#print axioms TransportCoarseGraining.rubik_collision_energy_preserved
+#print axioms TransportCoarseGraining.rubik_collision_energy_preserved_real
+#print axioms TransportCoarseGraining.hasDerivAt_rubikLam
+#print axioms TransportCoarseGraining.hasDerivAt_edgeEnergyTerm
+#print axioms TransportCoarseGraining.rubikT_eq_sum_edgeEnergyTerm
+#print axioms TransportCoarseGraining.hasDerivAt_rubikT
+#print axioms TransportCoarseGraining.rubikT_deriv
+#print axioms TransportCoarseGraining.rubikT_deriv_two_thirds
+#print axioms TransportCoarseGraining.edgeDeriv_two_thirds_values
+#print axioms TransportCoarseGraining.edgeDeriv_36_add_37_eq_zero
+#print axioms TransportCoarseGraining.edgeDeriv_competition_signs
+#print axioms TransportCoarseGraining.sum_edgeDeriv_two_thirds
+#print axioms TransportCoarseGraining.rubikK_block_probs_L5_to_L2
+#print axioms TransportCoarseGraining.rubikK_not_strongly_lumpable
+#print axioms TransportCoarseGraining.rubik_two_step_L2_fine
+#print axioms TransportCoarseGraining.rubik_two_step_L2_coarse
+#print axioms TransportCoarseGraining.rubik_two_step_L2_defect
+#print axioms TransportCoarseGraining.rubik_two_step_L2_fine_eq_layer_observed
+#print axioms TransportCoarseGraining.rubik_closureDefect_eq
+#print axioms TransportCoarseGraining.rubik_closureDefect_pos
+#print axioms TransportCoarseGraining.rubik_closureDefect_eq_trace
+#print axioms TransportCoarseGraining.rubik_closureDefect_eq_zero_iff
+#print axioms TransportCoarseGraining.rubik_twoStep_gram_defect
+#print axioms TransportCoarseGraining.exact_diagonal_block_weights
+#print axioms TransportCoarseGraining.diagonal_eq_sum_blocks
+
+-- v1.1 additions: Table 7.6 diagonal & row-sum bindings, and maximal-rank closure-defect corollary
+#print axioms TransportCoarseGraining.twoStepDefect_row_sum
+#print axioms TransportCoarseGraining.rubik_twoStepDefect_row_sum
+#print axioms TransportCoarseGraining.rubik_twoStepDefect_diagonal_values
+#print axioms TransportCoarseGraining.rubikEMinor_eq
+#print axioms TransportCoarseGraining.rubikEMinor_det
+#print axioms TransportCoarseGraining.rubikE_range_le_ker_P
+#print axioms TransportCoarseGraining.rubikP_ker_finrank
+#print axioms TransportCoarseGraining.rubikD_rank_eq_rubikE_rank
+#print axioms TransportCoarseGraining.rubikE_rank_eq_three
+#print axioms TransportCoarseGraining.rubikD_rank_eq_three
