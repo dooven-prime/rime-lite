@@ -80,7 +80,7 @@
     "The anchor is downstream metadata and is not part of the release tag it records."
   ],
   "notes": [
-    "This DOI deposits the reader PDF only. Lean sources and numerical controls remain Git evidence fixed at paper3-v3.0; no separate software DOI or Lean ZIP is assigned.",
+    "This DOI deposits the reader PDF only. The separate Lean companion is recorded at 10.5281/zenodo.25703249 and in docs/release-anchors/paper3-v3.0-publication.json; numerical controls remain separate Git evidence.",
     "The hosted runner acceptance is a downstream supplement, not a deposited PDF member or frozen candidate input. It verifies the accepted content commit, 60 bound files, two isolated numerical controls, and 63 strict Lean axiom audits.",
     "The frozen candidate and intake preparation statuses remain historical. Publication is recorded here without rewriting paper, proofs, manifests or retained receipts."
   ]

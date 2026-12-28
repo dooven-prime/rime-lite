@@ -16,6 +16,9 @@ frozen candidate closure.
 The paper record contains only `paper2_v3_arxiv.pdf`. The software record
 contains `Paper_II_v3.0_Lean_Companion.zip` and its checksum sidecar, without
 paper files, compiled project outputs or external dependency caches.
+The packager materializes `LICENSE` from the fixed content tag using the
+deposited CRLF bytes and verifies their SHA-256. It does not read the
+worktree license or depend on `core.autocrlf`.
 The ZIP has 37 members, including 24 Lean files and a manifest binding 36
 inputs. Its SHA-256 is
 `906905d63c874d641acda2d2405a634723487c97f34d32344a79ee5338fc215a`.
