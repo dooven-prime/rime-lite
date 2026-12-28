@@ -1,0 +1,109 @@
+{
+  "schema": "rime.paired-paper-lean-publication-anchor.v1",
+  "paper_id": "PAPER3",
+  "release_version": "3.0",
+  "status": "PUBLISHED_DEPOSIT_BYTES_VERIFIED",
+  "checked_on": "2026-12-28",
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "content_commit": "15529e0cd8e848d13dde339bd7bfd032eba37e4d",
+  "release_tag": {
+    "name": "paper3-v3.0",
+    "tag_object_sha": "d63d678042db69e4c99ae7564a4d2d237ae921b8",
+    "commit": "15529e0cd8e848d13dde339bd7bfd032eba37e4d"
+  },
+  "candidate_manifest": {
+    "path": "experiments/paper3/candidate-manifest.v3.json",
+    "sha256": "3d269b9da449b387142200374ab6e01002151b7431e1f2d5c7b3227d1c36d53b",
+    "bound_files": 60,
+    "historical_status": "REVIEW_CANDIDATE_NOT_PUBLISHED"
+  },
+  "paper": {
+    "doi": "10.5281/zenodo.25516456",
+    "concept_doi": "10.5281/zenodo.21583069",
+    "record_id": "25516456",
+    "record_url": "https://zenodo.org/records/25516456",
+    "publication_date": "2026-12-22",
+    "version": "3.0",
+    "resource_type": "publication-preprint",
+    "license": "cc-by-4.0",
+    "deposited_files": [
+      {
+        "filename": "paper3_v3_arxiv.pdf",
+        "source_path": "papers/paper3/paper3_v3_arxiv.pdf",
+        "bytes": 283957,
+        "sha256": "02bc83bf0b44b0d726cf70c6a5140bf64a4ab524320801f22482b435b3e8e726",
+        "zenodo_checksum": "md5:1e6a2003e556dfea95e312b3da37c56f"
+      }
+    ]
+  },
+  "companion": {
+    "doi": "10.5281/zenodo.25703249",
+    "concept_doi": "10.5281/zenodo.25703248",
+    "record_id": "25703249",
+    "record_url": "https://zenodo.org/records/25703249",
+    "publication_date": "2026-12-28",
+    "version": "3.0",
+    "resource_type": "software",
+    "license": "mit-license",
+    "deposited_files": [
+      {
+        "filename": "Paper_III_v3.0_Lean_Companion.zip",
+        "bytes": 108117,
+        "sha256": "24bb51f77477da05f888a6c41762ba59ae30a6d2fe1a892c9a560aef31d2f85c",
+        "zenodo_checksum": "md5:12c788c0e72f5bdddc341dc4798cea18"
+      },
+      {
+        "filename": "Paper_III_v3.0_Lean_Companion.zip.sha256",
+        "bytes": 100,
+        "sha256": "d361f02b6c9bb661986c4a2cad29ba955d1032d13fc5ee8f7513683423f9d2cf",
+        "zenodo_checksum": "md5:fedeb911e73fd549931fb2157bb9438c"
+      }
+    ],
+    "source_manifest_path": "experiments/paper3/companion-manifest.v3.json",
+    "source_manifest_sha256": "a6f90747bf4cf114ec18376284ce1b9aececb61217d6cf5682282fee59ac4114",
+    "provenance_path": "experiments/paper3/companion-provenance.v3.json",
+    "archive_members": 39,
+    "bound_files": 38,
+    "lean_source_files": 29,
+    "paper_pdf_bundled": false,
+    "formalization_entrypoint": "experiments/paper3/FORMALIZATION_MAP.v3.md"
+  },
+  "related_records": {
+    "companion_is_supplement_to_paper_verified": true,
+    "paper_is_supplemented_by_companion_verified": true,
+    "companion_is_derived_from_content_tag_verified": true
+  },
+  "accepted_ci": {
+    "run_id": "51011325732",
+    "attempt": 1,
+    "source_commit": "15529e0cd8e848d13dde339bd7bfd032eba37e4d",
+    "url": "https://github.com/dooven-prime/rime-lite/actions/runs/51011325732",
+    "status": "PASS_GITHUB_PAPER3_V3_CANDIDATE",
+    "audited_declarations": 63,
+    "warning_count": 0,
+    "bound_files": 60,
+    "receipt_sha256": "f193a65ba96bfdddf9c8a180e7b2a1407b9318c304e4bc3f4cc4a7302317b53a",
+    "fresh_lean_receipt_sha256": "14cc9a0f1ef0b4cabb275548bda4c50b1acac06dc59763b0fe3a38803b83f2c2",
+    "receipt_archived_in_companion_zip": false,
+    "ci_archive_matches_deposited_zip": false
+  },
+  "independent_extraction": {
+    "strict_build_passed": true,
+    "local_module_count": 29,
+    "audited_declarations": 63,
+    "warning_count": 0,
+    "project_build_cache_present_at_start": false,
+    "external_dependency_cache_reused": true,
+    "network_cold_mathlib_rebuild_claimed": false,
+    "runtime_receipts_archived_in_source_zip": false
+  },
+  "boundary": [
+    "The paper DOI identifies only its deposited PDF; the software DOI identifies the separate source ZIP and checksum sidecar.",
+    "The annotated release tag resolves to the accepted content commit; this paired anchor is downstream metadata, not part of that tag.",
+    "Frozen proof sources, candidate manifests, retained evidence, PDF and ZIP bytes remain unchanged. Their pre-publication status remains historical.",
+    "Hosted runner receipts remain separate GitHub Actions evidence; that run verified the tagged checkout, not the later Lean ZIP.",
+    "Independent extraction rebuilt the distributed project sources using matching locked external dependency caches, not a network-cold Mathlib rebuild.",
+    "The numerical composition observation remains outside the Lean source archive and is not relabelled as a Lean declaration.",
+    "Earlier paper versions and consuming papers retain their own definitions, evidence and proof ownership."
+  ]
+}

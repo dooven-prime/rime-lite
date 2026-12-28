@@ -22,6 +22,7 @@ TAG = "paper2-v3.0"
 COMMIT = "c09b83d97ac8f21b0ab7e681f99cad98e2fcfede"
 PDF = "papers/paper2/paper2_v3_arxiv.pdf"
 PDF_SHA256 = "c7aa4dee569d45f2d40adb6b2552353761fbf3d2642414fa55d965130ba1dad9"
+DEPOSITED_LICENSE_SHA256 = "bf51b916c70077be75f09c4d3a3ff43be88d37f318d28d10e5bb25890c1cc58b"
 ARCHIVE_DATE = (2026, 12, 21, 0, 0, 0)
 GIT_ONLY_FILES = (
     TAGGED_MANIFEST,
@@ -63,7 +64,6 @@ TAGGED_FILES = (
     f"{PACKAGE}/lean/lean-toolchain",
 )
 LOCAL_FILES = {
-    "LICENSE": "LICENSE",
     "README.md": "tools/release/paper2_v3/ARCHIVE_README.md",
     f"{PACKAGE}/validation/replay_companion_v3.py": "tools/release/paper2_v3/replay_companion_v3.py",
 }
@@ -99,6 +99,7 @@ def safe_path(name):
 def source_map():
     mapping = {name: ("tag", name) for name in TAGGED_FILES}
     mapping.update({name: ("local", source) for name, source in LOCAL_FILES.items()})
+    mapping["LICENSE"] = ("deposited-license", "LICENSE")
     return dict(sorted(mapping.items()))
 
 
@@ -107,6 +108,14 @@ def payload(kind, source):
         return frozen(source)
     if kind == "generated":
         return source
+    if kind == "deposited-license":
+        require(source == "LICENSE", "unexpected deposited license source")
+        # Preserve the deposited CRLF bytes without consulting checkout conversion.
+        data = frozen(source).replace(b"\r\n", b"\n")
+        require(b"\r" not in data, "unexpected bare carriage return in tagged license")
+        data = data.replace(b"\n", b"\r\n")
+        require(sha(data) == DEPOSITED_LICENSE_SHA256, "deposited license bytes differ")
+        return data
     return (ROOT / source).read_bytes()
 
 
