@@ -18,10 +18,12 @@ manuscript.
 changing its bytes. It is not the current reading copy. The published v2.1
 DOI remains [10.5281/zenodo.21976516](https://doi.org/10.5281/zenodo.21976516).
 
-This is a release candidate. No publication DOI or release tag is assigned
-to this version. The planned Zenodo deposit is the reader PDF only; Lean
-sources remain in the repository companion. Candidate verification and
-strict CI use [the paper-local release entry point](../../experiments/paper7/README.md#candidate-and-ci).
+The v3.0 reader PDF is published at
+[10.5281/zenodo.25708565](https://doi.org/10.5281/zenodo.25708565).
+That record deposits the PDF only; no separate Lean archive or release tag
+has yet been assigned. Lean sources remain in the repository companion.
+Candidate verification and strict CI use
+[the paper-local release entry point](../../experiments/paper7/README.md#candidate-and-ci).
 
 ```sh
 python -B experiments/paper7/validation/build_v3_reader.py

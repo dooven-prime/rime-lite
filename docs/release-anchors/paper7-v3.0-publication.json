@@ -1,0 +1,48 @@
+{
+  "schema": "rime.paper-pretag-publication.v1",
+  "paper_id": "PAPER7",
+  "release_version": "3.0",
+  "status": "PUBLISHED_PDF_METADATA_VERIFIED_SOURCE_TAG_PENDING",
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "release_tag": null,
+  "paper": {
+    "doi": "10.5281/zenodo.25708565",
+    "record_id": "25708565",
+    "record_url": "https://zenodo.org/records/25708565",
+    "title": "Incidence Geometry of Projected Operator Composition",
+    "version": "3.0",
+    "publication_date": "2026-12-28",
+    "publication_payload": "PDF_ONLY",
+    "filename": "paper7_v3_arxiv.pdf",
+    "source_path": "papers/paper7/paper7_v3_arxiv.pdf",
+    "bytes": 185098,
+    "local_sha256": "b8c552cedccc1af410d733db518e27235c5f3d4e6c5381cd315a721621f35e16",
+    "zenodo_checksum": "md5:6893954eda618dca8d668b4b412ef706",
+    "verification": "PUBLIC_ZENODO_API_FILENAME_VERSION_SIZE_AND_MD5_MATCH",
+    "remote_sha256_download_verified": false
+  },
+  "accepted_content_ci": {
+    "source_commit": "d522ffc6d605a58dc3a65c6d368a146cef9a0d32",
+    "run_id": "52243456247",
+    "run_attempt": 1,
+    "run_url": "https://github.com/dooven-prime/rime-lite/actions/runs/52243456247",
+    "status": "PASS_GITHUB_PAPER7_V3_CANDIDATE",
+    "bound_files": 89,
+    "candidate_manifest_sha256": "73a98aad817631fa106a75da2530f1a7742b48563893241fb827be399d98e4c5",
+    "receipt_sha256": "ac98f48d578e39fb2535b6444bef2c691df1eaf3dfadad77e753323169cbb62a",
+    "strict_lean_library_count": 5,
+    "local_lean_modules": 34,
+    "audited_declarations": 53,
+    "warning_count": 0,
+    "isolated_exact_control_passed": true,
+    "network_cold_mathlib_rebuild_claimed": false
+  },
+  "companion_archive": null,
+  "boundary": [
+    "The public DOI identifies only the deposited reader PDF, not the repository or a Lean source archive.",
+    "The cited CI run validates its explicit accepted content commit, not a later branch head.",
+    "Companion documentation has subsequently been cleaned without changing the paper, proof, exact-control or retained-certificate bytes; the current candidate requires its own fresh runner receipt.",
+    "No source release tag, software DOI, standalone extraction replay, or later-head CI success is claimed here.",
+    "API-reported checksum matching is distinguished from downloading the deposited PDF and checking its SHA-256."
+  ]
+}

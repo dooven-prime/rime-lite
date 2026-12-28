@@ -8,10 +8,11 @@ manuscript focuses on rank protection, carrier incidence geometry, and the
 exact fixed-frame $2/9$ theorem. Historical numerical controls, the complete
 finite family census, and the certificate summaries are recorded here.
 
-This is a v3.0 release candidate, not a publication assignment. The
-publication payload is the reader PDF; the repository supplies the Lean
-and exact-control source closure. The published v2.1 reader bytes remain
-unchanged.
+The reader PDF is published at
+[10.5281/zenodo.25708565](https://doi.org/10.5281/zenodo.25708565).
+This repository companion is a source candidate; that DOI does not archive
+its Lean or control files. No separate Lean archive or release tag is
+assigned yet. The published v2.1 reader bytes remain unchanged.
 
 ## Candidate and CI
 
@@ -43,8 +44,7 @@ diagnostic logs, never the checked-in reader receipt presented as runner
 acceptance. CI verifies retained PDF bytes; it does not rebuild the PDF or
 claim a network-cold Mathlib build.
 
-See [RELEASE_NOTES.v3.md](RELEASE_NOTES.v3.md) and the
-[VII -> XX -> V reference transition](REFERENCE_TRANSITION.v3.md).
+See [RELEASE_NOTES.v3.md](RELEASE_NOTES.v3.md).
 
 ## Reading Copy
 

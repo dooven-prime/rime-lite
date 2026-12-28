@@ -27,7 +27,7 @@ predecessor.
 | Paper IV v2.1 (historical) | earlier collision geometry of joint spectra | <https://doi.org/10.5281/zenodo.21972335> |
 | Paper V | Boolean support and commutator accessibility | <https://doi.org/10.5281/zenodo.21634007> |
 | Paper VI | linearized commutativity geometry, normality gates, and typed spectral registrations | <https://doi.org/10.5281/zenodo.21973224> |
-| Paper VII | incidence geometry, rank protection, and composition-promotion limits | <https://doi.org/10.5281/zenodo.21976516> |
+| Paper VII v3.0 | incidence geometry, rank protection, and the exact fixed-frame 2/9 law | <https://doi.org/10.5281/zenodo.25708565> |
 | Paper VIII | sectorized observable framework | <https://doi.org/10.5281/zenodo.21977464> |
 | Paper IX | observable dynamics of sectorized observable frameworks | <https://doi.org/10.5281/zenodo.21991080> |
 | Paper X | capability-aware compilation for Sectorized Observable Frameworks and Registry evidence | <https://doi.org/10.5281/zenodo.21768257> |

@@ -16,6 +16,8 @@ formalized arithmetic and natural-weight result are identified in
 The bibliography retains the published inputs I--III and seven external
 references. Context-only references to IV, V, XX, and XXI are omitted.
 
-The publication payload is the reader PDF. The repository holds the source
-closure and reproduction entry points. No new DOI, release tag, remote CI
-acceptance, or standalone Lean archive is claimed by this candidate.
+The reader PDF is published at
+[10.5281/zenodo.25708565](https://doi.org/10.5281/zenodo.25708565).
+The repository holds the source closure and reproduction entry points.
+The PDF DOI does not identify a standalone Lean archive. Publication and
+accepted CI identities are recorded separately from the candidate manifest.
