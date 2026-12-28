@@ -76,6 +76,7 @@ predecessor.
 | Paper I Lean companion v3.0 | exact block certificates, generator-table bridge and one-sided full-walk bound | [Zenodo DOI](https://doi.org/10.5281/zenodo.25369364) / [published archive navigation](tools/release/paper1_v3/README.md) |
 | Paper II Lean companion v3.0 | exact QH projectors, direct transport support and the two support censuses | [Zenodo DOI](https://doi.org/10.5281/zenodo.25548781) / [published archive navigation](tools/release/paper2_v3/README.md) |
 | Paper III Lean companion v3.0 | image--kernel and all-length composition obstructions, exact direct support and disjoint-support distance census | [Zenodo DOI](https://doi.org/10.5281/zenodo.25703249) / [published archive navigation](tools/release/paper3_v3/README.md) |
+| Paper VII Lean companion v3.0 | rank protection, carrier decomposition, and the exact fixed-frame 2/9 route classification | [Zenodo DOI](https://doi.org/10.5281/zenodo.25709529) / [published archive navigation](tools/release/paper7_v3/README.md) |
 | Paper XLIX Lean companion v1.0 | separate PDF-free code archive, fixed proof inputs and standalone reproduction | [Zenodo DOI](https://doi.org/10.5281/zenodo.25045661) / [publication byte binding](docs/release-anchors/paper49-v1.0-publication.json) |
 | Paper XLV Lean companion v2.0 | unified M4/M5, all-right and exact-radius proof closure, finite controls, and standalone reproduction | [Zenodo DOI](https://doi.org/10.5281/zenodo.25092527) / [published archive navigation](tools/release/paper45_v2/README.md) |
 | Paper XLVII Lean companion v1.1 | versioned Lean proof closure and standalone reproduction package | [Zenodo DOI](https://doi.org/10.5281/zenodo.24667452) / [post-release byte binding](docs/release-anchors/paper47-lean-companion-v1.1.json) |
@@ -151,6 +152,13 @@ in GitHub, without a separate software DOI or source ZIP. The
 [publication navigation](tools/release/paper4_v3/README.md) identifies the
 paper, immutable source, and successful runner acceptance. Candidate-state
 wording at the content tag remains historical.
+
+Paper VII v3.0 has separate published paper and Lean/software records,
+fixed by the annotated content tag `paper7-v3.0`. The
+[archive navigation](tools/release/paper7_v3/README.md) identifies both
+deposits and the accepted source. Pre-publication wording in the tagged
+READMEs remains historical; the publication anchor records the later archive
+identity without changing the frozen reader, proof or certificate bytes.
 
 Paper XIX v1.0 is a PDF-only Zenodo publication, fixed by the annotated
 content tag `paper19-v1.0`. Its Lean sources and exact rational control

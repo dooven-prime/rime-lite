@@ -11,7 +11,7 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 | Paper II v3.0 and separate Lean companion | [paper2-v3.0-publication.json](paper2-v3.0-publication.json) |
 | Paper III v3.0 and separate Lean companion | [paper3-v3.0-publication.json](paper3-v3.0-publication.json) |
 | Paper IV v3.0, PDF only | [paper4-v3.0.json](paper4-v3.0.json) |
-| Paper VII v3.0, published PDF; source tag pending | [paper7-v3.0-publication.json](paper7-v3.0-publication.json) |
+| Paper VII v3.0 and separate Lean companion | [paper7-v3.0-publication.json](paper7-v3.0-publication.json) |
 | Paper XVI v1.0 | [paper16-v1.0.json](paper16-v1.0.json) |
 | Paper XVII v1.0 | [paper17-v1.0.json](paper17-v1.0.json) |
 | Paper XVIII v1.0 | [paper18-v1.0.json](paper18-v1.0.json) |
