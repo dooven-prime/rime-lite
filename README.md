@@ -40,7 +40,8 @@ predecessor.
 | Paper XVII | post-transient coarse factorization, drive-off fibers, and transition-layer contrast | <https://doi.org/10.5281/zenodo.23275058> |
 | Paper XVIII | exact one-step predictive refinement of fixed MaleCNS partitions | <https://doi.org/10.5281/zenodo.23653831> |
 | Paper XIX v1.0 | exact transport coarse-graining, spectral commutator energy, and the six-layer Rubik intertwining Gram defect | <https://doi.org/10.5281/zenodo.25551533> |
-| Paper XX | all-depth carrier accessibility, survivor recursion, and image--kernel obstructions | <https://doi.org/10.5281/zenodo.22076736> |
+| Paper XX v2.0 | all-depth carrier accessibility, exact Rubik endpoint activity, and complete depth profiles | <https://doi.org/10.5281/zenodo.25716506> |
+| Paper XX v1.0 (historical) | carrier factorization, survivor recursion, and bounded image--kernel controls | <https://doi.org/10.5281/zenodo.22076736> |
 | Paper XXI | finite-field route profiles, prefix-pole semantics, and characteristic-aware stability | <https://doi.org/10.5281/zenodo.22078884> |
 | Paper XXII | fixed-deficit rational dynamics, anchored Farey classification, and Catalan-Fibonacci envelopes | <https://doi.org/10.5281/zenodo.22109140> |
 | Paper XXIII | pair hitting, marked-kernel corridors, Schreier waiting, and exact binary clean depth | <https://doi.org/10.5281/zenodo.22136087> |
@@ -165,6 +166,13 @@ content tag `paper19-v1.0`. Its Lean sources and exact rational control
 remain in GitHub, without a separate software DOI or source ZIP. The
 [publication navigation](tools/release/paper19_v1/README.md) identifies the
 paper, immutable source, and successful runner acceptance. Candidate-state
+wording at the content tag remains historical.
+
+Paper XX v2.0 is a PDF-only Zenodo publication, fixed by the annotated
+content tag `paper20-v2.0`. Its Lean sources and computational controls
+remain in GitHub, without a separate software DOI or source ZIP. The
+[publication navigation](tools/release/paper20_v2/README.md) identifies the
+paper, accepted source, and successful runner evidence. Candidate-state
 wording at the content tag remains historical.
 
 Paper XLV v2.0 has separate published paper and Lean/software records. The
