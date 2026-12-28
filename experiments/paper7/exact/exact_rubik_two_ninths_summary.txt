@@ -1,0 +1,125 @@
+Paper VII v3.0 Phase 1 - exact Z[zeta_3] Rubik certificate
+========================================================================
+arithmetic: numpy object arrays of arbitrary-precision Python ints; routes: exact modular float64 (<2^20 primes, partial sums < 2^53) + Python-int CRT with certified bounds
+
+[a] representation / generators
+  zero-skew generator indices: [2, 5, 8, 11, 14, 17]  half-turn indices: [2, 5, 8, 11, 14, 17]
+  six half turns vanish: True; twelve quarter turns nonzero: True
+  all unitary: True; all preserve carriers: True; carrier dims: {'cp': 64, 'ep': 144, 'co': 8, 'eo': 12}
+
+[b] canonical joint QT/HT projectors
+  QT/HT commute: True; idempotent: True; self-adjoint: True; eigen-equations: True
+  pairwise orthogonal: True; completeness: True (common denominator 184320)
+  dimensions: [20, 2, 39, 26, 1, 39, 66, 8, 27] sum=228; carrier masks match: True
+  denominators: [36864, -7680, 3840, -4608, 12288, 2304, 4096, -184320, 12288]
+  projectors preserve carriers: True; operative numerators preserve carriers: True
+
+[c] 18-full family routes
+  supported: 2592; exact zero: 576; exact nonzero: 2016
+  zero triples: {'[2, 6, 8]': 144, '[5, 6, 8]': 144, '[8, 6, 2]': 144, '[8, 6, 5]': 144}
+  zeros outside the four canonical triples: 0
+  exact-zero carrier mechanism: {'carrier_disjoint': 576}
+  class counts (exact ranks): {'unprotected_nonzero': 2016, 'unprotected_zero': 576}; protected routes: 0
+  rank methods: {'exact_fraction_elimination': 96}
+  zero/supported = 576/2592; exactly 2/9: True
+
+[c] all 63 labelled axis-balanced families / 19 orbits
+  labelled families: 63; active: 56; without supported routes: 7 (all pure half-turn: True)
+  orbits: 19 (size sum 63); active orbits: 16; inactive: 3
+  all active labelled families exact 2/9: True; all orbits uniform: True
+  aggregate active labelled zero/supported: {'zero': 12288, 'supported': 55296, 'ratio_is_two_ninths': True}
+  aggregate active orbit representatives zero/supported: {'zero': 4224, 'supported': 19008, 'ratio_is_two_ninths': True}
+  total protected routes across all families: 0
+
+  orbit | ops | members | supported | zero | nonzero | protected | 2/9
+  axis-balanced-00 |  2 |  3 |     0 |    0 |     0 | 0 | inactive
+  axis-balanced-01 |  4 |  3 |   288 |   64 |   224 | 0 | True
+  axis-balanced-02 |  4 |  3 |     0 |    0 |     0 | 0 | inactive
+  axis-balanced-03 |  6 |  3 |   288 |   64 |   224 | 0 | True
+  axis-balanced-04 |  6 |  6 |   288 |   64 |   224 | 0 | True
+  axis-balanced-05 |  6 |  1 |     0 |    0 |     0 | 0 | inactive
+  axis-balanced-06 |  8 |  6 |   288 |   64 |   224 | 0 | True
+  axis-balanced-07 |  8 |  3 |  1152 |  256 |   896 | 0 | True
+  axis-balanced-08 |  8 |  3 |   288 |   64 |   224 | 0 | True
+  axis-balanced-09 | 10 |  6 |  1152 |  256 |   896 | 0 | True
+  axis-balanced-10 | 10 |  3 |   288 |   64 |   224 | 0 | True
+  axis-balanced-11 | 10 |  3 |  1152 |  256 |   896 | 0 | True
+  axis-balanced-12 | 12 |  3 |  1152 |  256 |   896 | 0 | True
+  axis-balanced-13 | 12 |  6 |  1152 |  256 |   896 | 0 | True
+  axis-balanced-14 | 12 |  1 |  2592 |  576 |  2016 | 0 | True
+  axis-balanced-15 | 14 |  3 |  1152 |  256 |   896 | 0 | True
+  axis-balanced-16 | 14 |  3 |  2592 |  576 |  2016 | 0 | True
+  axis-balanced-17 | 16 |  3 |  2592 |  576 |  2016 | 0 | True
+  axis-balanced-18 | 18 |  1 |  2592 |  576 |  2016 | 0 | True
+
+  labelled family (axis states qt=1,ht=2) | orbit | ops | active QT | supported | zero | nonzero | 2/9
+  (0, 0, 1) | axis-balanced-01 |  4 |  4 |   288 |   64 |   224 | True
+  (0, 0, 2) | axis-balanced-00 |  2 |  0 |     0 |    0 |     0 | inactive
+  (0, 0, 3) | axis-balanced-03 |  6 |  4 |   288 |   64 |   224 | True
+  (0, 1, 0) | axis-balanced-01 |  4 |  4 |   288 |   64 |   224 | True
+  (0, 1, 1) | axis-balanced-07 |  8 |  8 |  1152 |  256 |   896 | True
+  (0, 1, 2) | axis-balanced-04 |  6 |  4 |   288 |   64 |   224 | True
+  (0, 1, 3) | axis-balanced-09 | 10 |  8 |  1152 |  256 |   896 | True
+  (0, 2, 0) | axis-balanced-00 |  2 |  0 |     0 |    0 |     0 | inactive
+  (0, 2, 1) | axis-balanced-04 |  6 |  4 |   288 |   64 |   224 | True
+  (0, 2, 2) | axis-balanced-02 |  4 |  0 |     0 |    0 |     0 | inactive
+  (0, 2, 3) | axis-balanced-06 |  8 |  4 |   288 |   64 |   224 | True
+  (0, 3, 0) | axis-balanced-03 |  6 |  4 |   288 |   64 |   224 | True
+  (0, 3, 1) | axis-balanced-09 | 10 |  8 |  1152 |  256 |   896 | True
+  (0, 3, 2) | axis-balanced-06 |  8 |  4 |   288 |   64 |   224 | True
+  (0, 3, 3) | axis-balanced-12 | 12 |  8 |  1152 |  256 |   896 | True
+  (1, 0, 0) | axis-balanced-01 |  4 |  4 |   288 |   64 |   224 | True
+  (1, 0, 1) | axis-balanced-07 |  8 |  8 |  1152 |  256 |   896 | True
+  (1, 0, 2) | axis-balanced-04 |  6 |  4 |   288 |   64 |   224 | True
+  (1, 0, 3) | axis-balanced-09 | 10 |  8 |  1152 |  256 |   896 | True
+  (1, 1, 0) | axis-balanced-07 |  8 |  8 |  1152 |  256 |   896 | True
+  (1, 1, 1) | axis-balanced-14 | 12 | 12 |  2592 |  576 |  2016 | True
+  (1, 1, 2) | axis-balanced-11 | 10 |  8 |  1152 |  256 |   896 | True
+  (1, 1, 3) | axis-balanced-16 | 14 | 12 |  2592 |  576 |  2016 | True
+  (1, 2, 0) | axis-balanced-04 |  6 |  4 |   288 |   64 |   224 | True
+  (1, 2, 1) | axis-balanced-11 | 10 |  8 |  1152 |  256 |   896 | True
+  (1, 2, 2) | axis-balanced-08 |  8 |  4 |   288 |   64 |   224 | True
+  (1, 2, 3) | axis-balanced-13 | 12 |  8 |  1152 |  256 |   896 | True
+  (1, 3, 0) | axis-balanced-09 | 10 |  8 |  1152 |  256 |   896 | True
+  (1, 3, 1) | axis-balanced-16 | 14 | 12 |  2592 |  576 |  2016 | True
+  (1, 3, 2) | axis-balanced-13 | 12 |  8 |  1152 |  256 |   896 | True
+  (1, 3, 3) | axis-balanced-17 | 16 | 12 |  2592 |  576 |  2016 | True
+  (2, 0, 0) | axis-balanced-00 |  2 |  0 |     0 |    0 |     0 | inactive
+  (2, 0, 1) | axis-balanced-04 |  6 |  4 |   288 |   64 |   224 | True
+  (2, 0, 2) | axis-balanced-02 |  4 |  0 |     0 |    0 |     0 | inactive
+  (2, 0, 3) | axis-balanced-06 |  8 |  4 |   288 |   64 |   224 | True
+  (2, 1, 0) | axis-balanced-04 |  6 |  4 |   288 |   64 |   224 | True
+  (2, 1, 1) | axis-balanced-11 | 10 |  8 |  1152 |  256 |   896 | True
+  (2, 1, 2) | axis-balanced-08 |  8 |  4 |   288 |   64 |   224 | True
+  (2, 1, 3) | axis-balanced-13 | 12 |  8 |  1152 |  256 |   896 | True
+  (2, 2, 0) | axis-balanced-02 |  4 |  0 |     0 |    0 |     0 | inactive
+  (2, 2, 1) | axis-balanced-08 |  8 |  4 |   288 |   64 |   224 | True
+  (2, 2, 2) | axis-balanced-05 |  6 |  0 |     0 |    0 |     0 | inactive
+  (2, 2, 3) | axis-balanced-10 | 10 |  4 |   288 |   64 |   224 | True
+  (2, 3, 0) | axis-balanced-06 |  8 |  4 |   288 |   64 |   224 | True
+  (2, 3, 1) | axis-balanced-13 | 12 |  8 |  1152 |  256 |   896 | True
+  (2, 3, 2) | axis-balanced-10 | 10 |  4 |   288 |   64 |   224 | True
+  (2, 3, 3) | axis-balanced-15 | 14 |  8 |  1152 |  256 |   896 | True
+  (3, 0, 0) | axis-balanced-03 |  6 |  4 |   288 |   64 |   224 | True
+  (3, 0, 1) | axis-balanced-09 | 10 |  8 |  1152 |  256 |   896 | True
+  (3, 0, 2) | axis-balanced-06 |  8 |  4 |   288 |   64 |   224 | True
+  (3, 0, 3) | axis-balanced-12 | 12 |  8 |  1152 |  256 |   896 | True
+  (3, 1, 0) | axis-balanced-09 | 10 |  8 |  1152 |  256 |   896 | True
+  (3, 1, 1) | axis-balanced-16 | 14 | 12 |  2592 |  576 |  2016 | True
+  (3, 1, 2) | axis-balanced-13 | 12 |  8 |  1152 |  256 |   896 | True
+  (3, 1, 3) | axis-balanced-17 | 16 | 12 |  2592 |  576 |  2016 | True
+  (3, 2, 0) | axis-balanced-06 |  8 |  4 |   288 |   64 |   224 | True
+  (3, 2, 1) | axis-balanced-13 | 12 |  8 |  1152 |  256 |   896 | True
+  (3, 2, 2) | axis-balanced-10 | 10 |  4 |   288 |   64 |   224 | True
+  (3, 2, 3) | axis-balanced-15 | 14 |  8 |  1152 |  256 |   896 | True
+  (3, 3, 0) | axis-balanced-12 | 12 |  8 |  1152 |  256 |   896 | True
+  (3, 3, 1) | axis-balanced-17 | 16 | 12 |  2592 |  576 |  2016 | True
+  (3, 3, 2) | axis-balanced-15 | 14 |  8 |  1152 |  256 |   896 | True
+  (3, 3, 3) | axis-balanced-18 | 18 | 12 |  2592 |  576 |  2016 | True
+
+[d] axes02_qt (n=8) exact spectrum
+  annihilator verified entrywise: True; multiplicities: [8, 32, 31, 26, 26, 84, 21] (match: True); sum 228
+
+verdict: {"representation_ok": true, "projectors_ok": true, "crt_cross_checks_ok": true, "full_family_supported_2592": true, "full_family_576_zero_2016_nonzero": true, "full_family_exact_two_ninths": true, "full_family_protected_zero": true, "all_63_families_checked": true, "all_active_families_exact_two_ninths": true, "n8_spectrum_ok": true, "all_pass": true}
+timings (s): {"representation": 17.3, "projectors": 66.54, "modular_conversion": 1.99, "n8_spectrum": 5.98, "factors": 73.13, "full_route_products": 145.42, "families": 0.61, "total": 314.75}
+crt: {"reconstructions": 1448, "max_conservative_bound": "2379684099107164520448", "prime_product": "1460871746226286805701224672854432851398080406157"}

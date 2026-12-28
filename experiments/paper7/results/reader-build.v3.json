@@ -1,0 +1,27 @@
+{
+  "status": "PASS_LOCAL_PAPER7_V3_READER_BUILD",
+  "publication_identity": null,
+  "version": "3.0",
+  "inputs": {
+    "papers/paper7/Paper VII.md": "c2d869cdb7ef8d57244791e1e81693e631f79ce613d48b4722bedb3bafa30648",
+    "papers/paper7/references-v3.bib": "b8b5cd615765308a8178cb620be842fd555f6500b5f45564e4718dbafc3c01bf",
+    "experiments/paper7/reader-profile.v3.json": "868ac4e84eb85cf3d9a4bff5529de2b7a4fe6fb4c719f3d2d91eba3f6a03174a",
+    "experiments/paper7/validation/build_v3_reader.py": "ba7c798e1c44457ad497677be50c44f6c935a144837895cd42f840e734f34b2c",
+    "papers/tex/_build.py": "cf93be2143b2d1af079acad12b4ca41fce7e44e5557026e6a6e9bc90b0b8a835",
+    "papers/tex/_postprocess.py": "cda092d2109511e2d9570c0a45ae93b2548a6a79154523d226d61c060ba4c0cc",
+    "papers/tex/_clean_hrule.py": "dab41021d86aed7003259972e52e48712aa5d1c9b7a1e501e3607d17c9a72444",
+    "figures/paper7/fig1_incidence_codimension.pdf": "12fbee9faa978d4d7594dcd35a3d72fb6d0d767ef757bfa9b0e5a8f90c7b1853",
+    "figures/paper7/fig3_structured_incidence_layers.pdf": "ff45a641bc1c31c5b877c1e8ff1b75579692654687e9771d6613d4c5ef843a68",
+    "figures/paper7/fig2_rubik_incidence_census.pdf": "c6e54bd6e9691ffb94c5bf46f658d1fcd81de72c8d76378d4cc7c430aa4cd500"
+  },
+  "reader_pdf": "papers/paper7/paper7_v3_arxiv.pdf",
+  "reader_pdf_sha256": "b8c552cedccc1af410d733db518e27235c5f3d4e6c5381cd315a721621f35e16",
+  "named_statements": 16,
+  "proof_blocks": 14,
+  "figure_count": 3,
+  "max_overfull_pt": 0,
+  "bibliography_entries": 10,
+  "bibliography_style": "plainurl",
+  "margin_mm": 22,
+  "lean_acceptance": "NOT_ASSESSED_BY_READER_BUILD"
+}
