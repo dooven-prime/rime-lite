@@ -27,7 +27,7 @@ predecessor.
 | Paper IV v2.1 (historical) | earlier collision geometry of joint spectra | <https://doi.org/10.5281/zenodo.21972335> |
 | Paper V | Boolean support and commutator accessibility | <https://doi.org/10.5281/zenodo.21634007> |
 | Paper VI | linearized commutativity geometry, normality gates, and typed spectral registrations | <https://doi.org/10.5281/zenodo.21973224> |
-| Paper VII | incidence geometry, rank protection, and composition-promotion limits | <https://doi.org/10.5281/zenodo.21976516> |
+| Paper VII v3.0 | incidence geometry, rank protection, and the exact fixed-frame 2/9 law | <https://doi.org/10.5281/zenodo.25708565> |
 | Paper VIII | sectorized observable framework | <https://doi.org/10.5281/zenodo.21977464> |
 | Paper IX | observable dynamics of sectorized observable frameworks | <https://doi.org/10.5281/zenodo.21991080> |
 | Paper X | capability-aware compilation for Sectorized Observable Frameworks and Registry evidence | <https://doi.org/10.5281/zenodo.21768257> |
@@ -181,7 +181,7 @@ and reader-build materials; the manuscript and build sources remain in Git.
 | IV | [`paper4_v3_arxiv.pdf`](papers/paper4/paper4_v3_arxiv.pdf) | [`Paper IV.md`](papers/paper4/Paper%20IV.md) | How do fixed affine-branch collisions form quotient layers, and when may a numerical realization inherit that quotient? |
 | V | [`paper5_arxiv.pdf`](papers/paper5/paper5_arxiv.pdf) | [`Paper V.md`](papers/paper5/Paper%20V.md) | Why does Boolean support fail to determine commutator accessibility? |
 | VI | [`paper6_arxiv.pdf`](papers/paper6/paper6_arxiv.pdf) | [`Paper VI.md`](papers/paper6/Paper%20VI.md) | Which linearized directions preserve the constraints, and which samples pass the spectral gates? |
-| VII | [`paper7_arxiv.pdf`](papers/paper7/paper7_arxiv.pdf) | [`Paper VII.md`](papers/paper7/Paper%20VII.md) | When do nonzero projected factors compose, and what limits stronger promotions? |
+| VII | [Versioned reading copies](papers/paper7/README.md) | [`Paper VII.md`](papers/paper7/Paper%20VII.md) | When do nonzero projected factors compose, and what limits stronger promotions? |
 | VIII | [`paper8_arxiv.pdf`](papers/paper8/paper8_arxiv.pdf) | [`Paper VIII.md`](papers/paper8/Paper%20VIII.md) | What is the marked static sectorized observable object? |
 | IX | [`paper9_arxiv.pdf`](papers/paper9/paper9_arxiv.pdf) | [`Paper IX.md`](papers/paper9/Paper%20IX.md) | How do comparable typed SOF fields evolve under a declared deformation? |
 | X | [`paper10_arxiv.pdf`](papers/paper10/paper10_arxiv.pdf) | [`Paper X.md`](papers/paper10/Paper%20X.md) | Under which contracts can typed claims be compiled without manufacturing evidence or crossing carriers? |
