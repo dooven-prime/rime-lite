@@ -9,7 +9,7 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 |---|---|
 | Paper I v3.0 and separate Lean companion | [paper1-v3.0-publication.json](paper1-v3.0-publication.json) |
 | Paper II v3.0 and separate Lean companion | [paper2-v3.0-publication.json](paper2-v3.0-publication.json) |
-| Paper III v3.0, PDF only | [paper3-v3.0.json](paper3-v3.0.json) |
+| Paper III v3.0 and separate Lean companion | [paper3-v3.0-publication.json](paper3-v3.0-publication.json) |
 | Paper IV v3.0, PDF only | [paper4-v3.0.json](paper4-v3.0.json) |
 | Paper XVI v1.0 | [paper16-v1.0.json](paper16-v1.0.json) |
 | Paper XVII v1.0 | [paper17-v1.0.json](paper17-v1.0.json) |
@@ -65,12 +65,16 @@ evidence. Frozen candidate status text remains unchanged. Use the downstream
 [archive navigation](../../tools/release/paper2_v3/README.md); later consumers
 retain their own versioned proof ownership and inputs.
 
-Paper III v3.0's anchor binds the single reader PDF to `paper3-v3.0`, along
-with the candidate manifest, local reader receipt, and retained composition
-observation. Lean sources remain in GitHub; no software deposit or Lean ZIP
-is represented by the paper DOI. The separate hosted acceptance receipt is a
-downstream supplement, not a PDF member or part of the frozen candidate.
-Use the [publication navigation](../../tools/release/paper3_v3/README.md).
+Paper III v3.0's paired anchor binds the reader PDF, 39-member Lean source
+ZIP and checksum sidecar to the annotated content tag `paper3-v3.0` at
+`15529e0cd8e848d13dde339bd7bfd032eba37e4d`. Both records publish reciprocal
+supplement relations. The ZIP has 29 Lean files and 38 manifest-bound inputs.
+The earlier [PDF-only anchor](paper3-v3.0.json) still binds the original
+paper deposit and retained composition observation. Hosted runner receipts
+and numerical controls remain outside the Lean archive. Frozen candidate
+status text remains historical. Use the downstream
+[publication verifier](../../tools/release/paper3_v3/publication.py) and
+[archive navigation](../../tools/release/paper3_v3/README.md).
 
 Paper IV v3.0's anchor binds the single reader PDF to `paper4-v3.0`, along
 with the candidate manifest, local reader receipt, and retained registration
