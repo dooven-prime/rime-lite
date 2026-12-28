@@ -11,7 +11,7 @@ import tempfile
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[3]
-MANUSCRIPT = ROOT / "papers" / "paper20" / "Paper XX.md"
+COMPANION = ROOT / "experiments" / "paper20" / "README.md"
 sys.path.insert(0, str(ROOT))
 
 from experiments.paper20.adapters import z2_double_regular_engine
@@ -37,8 +37,8 @@ from experiments.paper20.validation.validate_release import (
 
 
 def test_paper21_is_not_promoted_to_a_corollary() -> None:
-    manuscript = " ".join(MANUSCRIPT.read_text(encoding="utf-8").split())
-    assert "Paper XXI is not a corollary of the carrier factorization proved here" in manuscript
+    companion = " ".join(COMPANION.read_text(encoding="utf-8").split())
+    assert "Paper XXI is not a corollary of the carrier factorization proved here" in companion
 
 
 def test_boolean_power_does_not_overflow_path_counts() -> None:
@@ -203,6 +203,8 @@ def test_published_receipt_rejects_boundary_overpromotion() -> None:
 
 
 if __name__ == "__main__":
+    if not __debug__:
+        raise RuntimeError("Run these assertion-based controls without -O or PYTHONOPTIMIZE")
     test_paper21_is_not_promoted_to_a_corollary()
     test_boolean_power_does_not_overflow_path_counts()
     test_z2_census_preserves_the_relation_sandwich()

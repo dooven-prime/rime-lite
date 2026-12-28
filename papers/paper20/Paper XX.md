@@ -1,50 +1,27 @@
 # All-Depth Carrier Accessibility for Routed Composition
+
 ### Factorization, Survivor Recursion, and Image--Kernel Obstructions
 
 **WuJun Chen**
 
-Independent Researcher | RIME Program | 2026
+Independent Researcher
 
-*Paper XX of the RIME program. This independently scoped theorem paper begins
-the post-protocol carrier/route line; it does not continue or reopen the SOF
-protocol sequence closed by Paper XV.*
+*RIME Paper XX, version 2.0. Carrier-resolved routed composition, survivor
+recursion, and exact Rubik endpoint activity.*
 
 ***
 
 ## Abstract
 
-**Problem.** Boolean support paths generally overapproximate nonzero routed
-operator compositions: consecutive supported blocks may lie on different
-invariant carriers, or a routed prefix may land in the kernel of the remaining
-suffix.
+Boolean support paths need not yield nonzero routed operator products. For transports and sector idempotents preserving a finite direct-sum carrier decomposition, we factor every routed product carrierwise. Disjoint endpoint carrier support forces vanishing at every finite depth; on a shared carrier, image--kernel containment and a survivor recursion give exact route-level tests.
 
-**Approach.** We consider a finite-dimensional vector space with a declared
-finite direct-sum carrier decomposition, a complete family of sector
-idempotents, and transport maps and sector projectors that preserve every
-carrier. Routed products are resolved carrierwise at every finite depth and at
-every internal cut.
+For the canonical 228-dimensional Rubik realization with the original face-turn transports, the 81 ordered sector pairs split as $81=9+20+14+38$, with minimum active depths $0,1,2,\infty$. The active distance-two class contains 14 of the 24 graph-distance-two pairs; the other 10 vanish by carrier separation. A sector-return span criterion makes activity upward closed in depth. Half-turn return identities therefore give the complete profile $|\mathcal R_d|=9,29,43$ for $d=0$, $d=1$, and $d\ge2$, respectively.
 
-**Results.** Every finite routed product factors over the declared carriers.
-Routed reachability therefore lies inside carrier-resolved support-path
-reachability; images and ranks decompose over common endpoint carriers; and
-disjoint endpoint carrier support forces exact vanishing at every finite
-depth. Vanishing at a cut is equivalent to carrierwise image--kernel
-containment, while a survivor recursion gives the complementary exact activity
-criterion. An exact four-dimensional $Z_2$ construction separates support from
-composition, and a complete one-carrier depth-two census records eight strict
-within-carrier obstructions among 24 supported candidates.
+**Keywords:** carrier decomposition; routed operator products; support graphs; image--kernel containment; survivor recursion; endpoint activity.
 
-**Boundary.** Carrier factorization and image--kernel equivalence are standard
-linear algebra, and the all-length disjoint-carrier obstruction already appears
-in Paper III. Shared carrier support is necessary for possible activity but is
-not sufficient for a nonzero composition. The accompanying Rubik calculations
-are bounded numerical observations, not theorem premises, exact-zero
-certificates, or an all-depth classification.
+---
 
-**Keywords:** invariant direct sums; routed operator products; carrier
-support; image--kernel obstruction; Boolean reachability; sector projectors.
-
-## Notation Table {.unnumbered}
+## Notation {.unnumbered}
 
 | Symbol | Meaning |
 |---|---|
@@ -58,88 +35,49 @@ support; image--kernel obstruction; Boolean reachability; sector projectors.
 | $\mathcal P_d^{(b)}$, $\mathcal P_d$, $\mathcal R_d$ | carrier paths, aggregate support paths, and active routed pairs |
 | $A_r$, $B_r$ | suffix and prefix at an internal route cut |
 | $W_r^{(b)}$ | carrier-local propagated survivor subspace at step $r$ |
-| $D_{\mathrm{act}}(i,j)$ | minimum finite active depth, or $\infty$ |
+| $D_{\mathrm{act}}(i,j)$ | minimum positive active depth, or $\infty$ |
+| $\widehat D_{\mathrm{act}}(i,j)$ | minimum active depth including depth zero, or $\infty$ |
+| $D_2$, $D_2^{\mathrm{act}}$ | ordered graph-distance-two pairs, and the active subclass with shared carrier support |
 
-## Introduction
+---
 
-This paper develops a carrier-resolved formulation of finite-depth routed
-composition on a vector space with a declared direct-sum carrier decomposition,
-carrier-preserving transport maps, and carrier-preserving sector projectors.
+## 1. Problem and Main Results
 
-The intended lift is
+### 1.1 The Support--Composition Gap
 
-$$
-\text{two-step obstruction}
-+\text{carrier-resolved incidence}
-\quad\Longrightarrow\quad
-\text{all-depth carrier accessibility}.
-$$
+A path in a graph of nonzero one-step blocks need not correspond to a nonzero product of the associated operators. Consecutive factors can act on different invariant carriers, or a routed prefix can land in the kernel of the remaining suffix. The question studied here is the all-depth form of that gap for a declared finite carrier decomposition:
 
-Here *accessibility* means exact activity of declared routed products, not
-Boolean graph reachability. It requires a carrier-local survival or
-image--kernel test after support admission.
+> **When does a support path witness a nonzero routed product, and when does carrier separation or image--kernel containment force vanishing?**
 
-The main theorem factors every finite routed product carrierwise. This
-separates support admission from exact activity: disjoint endpoint carrier
-support gives an all-depth zero obstruction, whereas carrier overlap leaves an
-exact image--kernel or survivor test inside each common carrier.
+The central result is an exact carrierwise factorization of every routed product. Operator activity then lies inside carrier-resolved support paths, which in turn lie inside the aggregate support graph. Disjoint endpoint carrier support forces vanishing at every finite depth. Overlap leaves a carrier-local image--kernel or survivor test.
 
-No Rubik-specific numerical fact or search convention enters the theorem. The
-contribution is the unified depth-indexed carrier formulation and its explicit
-separation of aggregate support paths, carrier-resolved paths, and routed
-operator products.
+**Table 1.1: Support admission, carrier factorization, and the Rubik endpoint census.**
 
-## Related Work and Novelty Boundary
+| Observable | Status | Exact statement |
+|---|---|---|
+| Aggregate support path | Necessary admission | $\mathcal R_d\subseteq\mathcal P_d$ |
+| Carrier-resolved path | Intermediate layer | $\mathcal R_d\subseteq\bigcup_b\mathcal P_d^{(b)}\subseteq\mathcal P_d$ |
+| Disjoint endpoint carriers | All-depth vanishing | $\operatorname{Supp}_B(i)\cap\operatorname{Supp}_B(j)=\varnothing\Rightarrow\mathcal C_d(i,j)=\{0\}$ |
+| Shared carrier support | Exact local test | image--kernel containment or survivor recursion |
+| Rubik ordered pairs | Finite endpoint census | $81=9+20+14+38$; depths $0,1,2,\infty$; $|\mathcal R_d|=9,29,43$ |
 
-Paper III \cite{paper3} already proves that a common block decomposition preserved by every
-transport and sector projector prevents any finite routed sequence from
-connecting sectors with disjoint endpoint block support (Theorem 4.2 and
-Corollary 4.4). It also gives the two-factor image--kernel criterion and a
-recursive longer-path test. Paper VII \cite{paper7} develops the corresponding
-carrier-resolved zero-product locus, rank strata, and represented incidence
-profiles in its Section 6.
+### 1.2 Related work
 
-This paper does not reclaim those results. It places them in one
-depth-indexed routed-composition object and makes four additional pieces
-explicit:
+Paper I v3.0 \cite{paper1} constructs the exact 228-dimensional canonical Rubik representation and its spectral certificates. Paper II v3.0 \cite{paper2} certifies the nine joint-spectral projections and the exact ten-edge direct-support graph. Paper III v3.0 \cite{paper3} proves the all-length disjoint-support obstruction and develops image--kernel tests. These supply the Rubik inputs below. Paper VII v3.0 \cite{paper7} studies related carrier-resolved incidence and rank protection for anti-Hermitian generators, rather than the original transports used here.
 
-1. the blockwise factorization of each complete routed product;
-2. the containment from operator activity to carrier-resolved path support to
-   aggregate support-path reachability;
-3. the image--kernel criterion and survivor recursion at every internal cut,
-   carrier by carrier; and
-4. exact four-dimensional disjoint- and shared-carrier controls with a finite
-   reproducibility package.
+Matrix support patterns and their graph interpretations belong to combinatorial matrix theory and algebraic graph theory \cite{brualdiRyser1991,godsilRoyle2001}. Invariant direct sums and blockwise operator products are standard linear algebra \cite{hornJohnson2013}. The present contribution is the typed, depth-indexed organization of these facts for routed products, including the distinction between aggregate support, carrier-resolved paths, and operator activity.
 
-Thus Paper XX is a consolidation and extension of the Paper III--VII
-carrier/route line, not a replacement proof or a new claim to the underlying
-block-diagonal and zero-product facts.
+Finite Markov-chain aggregation asks when a state partition yields an exact reduced chain \cite{kemenySnell1976,buchholz1994}. Paper XIX v1.0 \cite{paper19} aggregates Rubik Frobenius transport weights into a scalar Markov chain and measures the failure of coarse dynamics to intertwine with fine dynamics by a Gram defect. The two papers record different losses: XIX shows that exact aggregate mass and energy need not give dynamic closure, while XX shows that exact one-step support need not give a nonzero matrix-valued composition.
 
-Two ingredients are standard linear algebra: products of maps preserving a
-common finite direct-sum decomposition remain block diagonal, and $AB=0$ if
-and only if $\operatorname{im}B\subseteq\ker A$. This paper does not claim
-either ingredient as a new general theorem, nor does it claim that invariant
-carriers or sectorizations are canonical.
+### 1.3 Organization
 
-Standard treatments of invariant subspaces, direct-sum decompositions, and
-block matrices are given by Horn and Johnson \cite{hornJohnson2013}. The
-relation between matrix support patterns and directed graph structure belongs
-to combinatorial matrix theory \cite{brualdiRyser1991}. Those backgrounds do
-not supply the depth-indexed typed route interface or the exact finite controls
-given here.
+Sections 2--3 define the carrier data, routed products, and sector-return criterion. Sections 4--5 prove carrier factorization and the image--kernel and survivor tests. Section 6 gives sharpness examples. Section 7 determines the Rubik endpoint classes and depth profiles, and compares them with scalar Markov activity. Appendix A lists the exact distance-two witnesses.
 
-The contribution is the combined depth-indexed interface. Routed
-products retain one carrier through every factor; carrier-resolved path
-support remains distinct from operator activity and aggregate graph support;
-the inherited endpoint obstruction becomes a direct factorization corollary;
-and shared-carrier activity is decided by an exact survivor recursion and
-cutwise image--kernel test. The exact finite controls exhibit both disjoint-
-carrier and strict within-carrier obstruction.
+---
 
-## Carrier data
+## 2. Carrier Data
 
-Let $V$ be a finite-dimensional vector space over a field $K$. Fix a finite
-carrier index set $B$ and a direct-sum decomposition
+Let $V$ be a finite-dimensional vector space over a field $K$. Fix a finite carrier index set $B$ and a direct-sum decomposition
 
 $$
 V=\bigoplus_{b\in B}V_b.
@@ -153,17 +91,17 @@ $$
 \sum_{b\in B}\Pi_b=I_V.
 $$
 
-Let $G$ be a set of declared transport labels. For each $g\in G$, let
-$R_g\in\operatorname{End}_K(V)$ satisfy
+Let $G$ be a set of declared transport labels. For each $g\in G$, let $R_g\in\operatorname{End}_K(V)$ satisfy
 
 $$
 [R_g,\Pi_b]=0 \quad\text{for every }b\in B.
 $$
 
-Let $I$ be a finite sector index set. A sectorization is a family of
-idempotents $Q_i\in\operatorname{End}_K(V)$ satisfying
+Let $I$ be a finite sector index set. A sectorization is a family of idempotents $Q_i\in\operatorname{End}_K(V)$ satisfying
 
 $$
+Q_i\ne0,
+\qquad
 Q_iQ_j=0\ (i\ne j),
 \qquad \sum_{i\in I}Q_i=I_V,
 $$
@@ -174,9 +112,9 @@ $$
 [Q_i,\Pi_b]=0 \quad\text{for every }i\in I,\ b\in B.
 $$
 
-Orthogonality or self-adjointness of the $Q_i$ is not needed for the
-algebraic theorem. If the data are Hilbert-space projections, the same proof
-applies with orthogonal direct sums.
+The nonzero hypothesis is used below: it makes every diagonal pair active at depth zero.
+
+Orthogonality or self-adjointness of the $Q_i$ is not required. If the data are Hilbert-space projections, the same argument applies with orthogonal direct sums.
 
 Define the carrier component of an operator by
 
@@ -193,8 +131,7 @@ $$
  :=\{b\in B:Q_i^{(b)}\ne0\}.
 $$
 
-This is an operator support label, not a statement that every vector in
-$V_b$ belongs to sector $i$.
+This is an operator support label: it records the carriers on which $Q_i$ acts nontrivially.
 
 We identify
 
@@ -202,10 +139,11 @@ $$
 \bigoplus_{b\in B}\operatorname{End}_K(V_b)
 $$
 
-with the corresponding block-diagonal subalgebra of
-$\operatorname{End}_K(V)$.
+with the corresponding block-diagonal subalgebra of $\operatorname{End}_K(V)$.
 
-## Routed products and depth spaces
+---
+
+## 3. Routed Products and Depth Spaces
 
 For depth $d\ge 1$, choose transport labels
 
@@ -213,8 +151,7 @@ $$
 (g_1,\ldots,g_d)\in G^d
 $$
 
-and intermediate sectors $(k_1,\ldots,k_{d-1})\in I^{d-1}$. For endpoints
-$j,i\in I$, set
+and intermediate sectors $(k_1,\ldots,k_{d-1})\in I^{d-1}$. For endpoints $j,i\in I$, set
 
 $$
 i_0=j,\qquad i_r=k_r\ (1\le r<d),\qquad i_d=i,
@@ -241,10 +178,6 @@ $$
  =\operatorname{span}_K\{T_{i\leftarrow j}(\mathbf g;\mathbf k)\}.
 $$
 
-The definition records actual operator products. A Boolean support path is
-only a candidate indexing a member of this family; it is not itself a
-nonzero composition witness.
-
 Define the direct support relation by
 
 $$
@@ -253,9 +186,7 @@ j\longrightarrow i
 Q_iR_gQ_j\ne0\text{ for some }g\in G.
 $$
 
-Let $\mathcal P_d$ be the ordered endpoint relation defined by length-$d$
-paths in this support graph. Let $\mathcal R_d$ be the routed-composition
-relation
+Let $\mathcal P_d$ be the ordered endpoint relation defined by length-$d$ paths in this support graph. Let $\mathcal R_d$ be the routed-composition relation
 
 $$
 (j,i)\in\mathcal R_d
@@ -263,22 +194,47 @@ $$
 \mathcal C_d(i,j)\ne\{0\}.
 $$
 
-> **Proposition 1 (Support Overapproximation).** For every $d\ge1$,
->
-> $$
-> \mathcal R_d\subseteq\mathcal P_d.
-> $$
+**Proposition 3.1 (Support Overapproximation).** For every $d\ge1$,
 
-### Proof
+$$
+\mathcal R_d\subseteq\mathcal P_d.
+$$
 
-If one routed product is nonzero, none of its adjacent projected factors
+**Proof.** If one routed product is nonzero, none of its adjacent projected factors
 
 $$
 Q_{k_r}R_{g_r}Q_{k_{r-1}}
 $$
 
-can be zero. Each factor therefore supplies the corresponding edge of a
-length-$d$ support path. $\square$
+can be zero. Each factor therefore supplies the corresponding edge of a length-$d$ support path. $\square$
+
+**Theorem 3.2 (Sector-Return Span Criterion).** Fix a target sector $i$. Suppose there exist coefficients $a_g$, of finite support if $G$ is infinite, and a scalar $c_i\ne0$ such that
+
+$$
+\sum_{g\in G}a_g\,Q_i R_g Q_i
+=c_i Q_i.
+$$
+
+Then every nonzero routed product ending at $i$ extends by one further declared transport. More strongly, the depth spaces are nested:
+
+$$
+\mathcal C_d(i,j)
+\subseteq
+\mathcal C_{d+1}(i,j)
+$$
+
+for every source $j$ and every depth $d\ge0$.
+
+**Proof.** Let $T$ be a depth-$d$ routed product ending at $i$. Then $Q_i T=T$. The return identity rearranges to
+
+$$
+T
+=\frac1{c_i}\sum_{g\in G}a_g\,Q_i R_g Q_i T.
+$$
+
+Each summand $Q_i R_g Q_i T$ is a depth-$(d+1)$ routed product with the same endpoints, obtained by inserting a return step at the target. Hence $T$ lies in $\mathcal C_{d+1}(i,j)$, and the same holds for every linear combination of such products. If some depth-$d$ product is nonzero, at least one extended product is nonzero, because a vanishing extension of every return would force $c_i T=0$. $\square$
+
+The criterion uses the original transport operators $R_g$. It does not apply to a transformed generating set whose return blocks vanish.
 
 For each carrier $b$, define the carrier-restricted direct support relation by
 
@@ -289,73 +245,62 @@ Q_i^{(b)}R_g^{(b)}Q_j^{(b)}\ne0
 \text{ for some }g\in G,
 $$
 
-and let $\mathcal P_d^{(b)}$ be its length-$d$ path relation. The carrier
-factorization below gives the sharper three-level containment
+and let $\mathcal P_d^{(b)}$ be its length-$d$ path relation. The carrier factorization below gives the sharper three-level containment
 
 $$
 \mathcal R_d\subseteq\bigcup_{b\in B}\mathcal P_d^{(b)}
 \subseteq\mathcal P_d.
 $$
 
-The first inclusion is an all-depth operator statement; the second forgets
-the carrier label. A path in $\mathcal P_d$ can therefore be stitched from
-edges on different carriers and fail to represent one block-diagonal routed
-product.
+The first inclusion is an all-depth operator statement; the second forgets the carrier label. A path in $\mathcal P_d$ can therefore be stitched from edges on different carriers and fail to represent one block-diagonal routed product. Theorem 4.1 gives a structural sufficient condition for strictness: a support path whose endpoints have disjoint carrier support belongs to $\mathcal P_d\setminus\mathcal R_d$.
 
-The inclusion need not be equality. Theorem 2 below gives a structural
-sufficient condition for strictness: a support path whose endpoints have
-disjoint carrier support belongs to $\mathcal P_d\setminus\mathcal R_d$.
+---
 
-## All-depth carrier factorization theorem
+## 4. All-Depth Carrier Factorization
 
-> **Theorem 2 (All-Depth Carrier Factorization).**
-> Under the carrier data above, every routed product has the blockwise
-> decomposition
->
-> $$
-> T_{i\leftarrow j}(\mathbf g;\mathbf k)
-> =\bigoplus_{b\in B}
-> T^{(b)}_{i\leftarrow j}(\mathbf g;\mathbf k),
-> $$
->
-> where
->
-> $$
-> T^{(b)}_{i\leftarrow j}(\mathbf g;\mathbf k)
-> =Q_i^{(b)}R_{g_d}^{(b)}Q_{k_{d-1}}^{(b)}\cdots
-> Q_{k_1}^{(b)}R_{g_1}^{(b)}Q_j^{(b)}
-> \in\operatorname{End}_K(V_b).
-> $$
->
-> Consequently,
->
-> $$
-> \mathcal C_d(i,j)
-> \subseteq
-> \bigoplus_{b\in
-> \operatorname{Supp}_B(i)\cap\operatorname{Supp}_B(j)}
-> \operatorname{End}_K(V_b).
-> $$
->
-> In particular, if
->
-> $$
-> \operatorname{Supp}_B(i)\cap\operatorname{Supp}_B(j)=\varnothing,
-> $$
->
-> then
->
-> $$
-> T_{i\leftarrow j}(\mathbf g;\mathbf k)=0
-> \quad\text{for every finite depth }d\ge0,
-> $$
->
-> and hence $\mathcal C_d(i,j)=\{0\}$ for every $d$.
+**Theorem 4.1 (All-Depth Carrier Factorization).** Under the carrier data above, every depth-$d$ routed product for $d\ge1$ has the blockwise decomposition
 
-### Proof
+$$
+T_{i\leftarrow j}(\mathbf g;\mathbf k)
+=\bigoplus_{b\in B}
+T^{(b)}_{i\leftarrow j}(\mathbf g;\mathbf k),
+$$
 
-The commutation hypotheses imply that every transport and every sector
-projector is block diagonal for the direct sum $V=\bigoplus_bV_b$:
+where
+
+$$
+T^{(b)}_{i\leftarrow j}(\mathbf g;\mathbf k)
+=Q_i^{(b)}R_{g_d}^{(b)}Q_{k_{d-1}}^{(b)}\cdots
+Q_{k_1}^{(b)}R_{g_1}^{(b)}Q_j^{(b)}
+\in\operatorname{End}_K(V_b).
+$$
+
+Consequently,
+
+$$
+\mathcal C_d(i,j)
+\subseteq
+\bigoplus_{b\in
+\operatorname{Supp}_B(i)\cap\operatorname{Supp}_B(j)}
+\operatorname{End}_K(V_b).
+$$
+
+In particular, if
+
+$$
+\operatorname{Supp}_B(i)\cap\operatorname{Supp}_B(j)=\varnothing,
+$$
+
+then
+
+$$
+T_{i\leftarrow j}(\mathbf g;\mathbf k)=0
+\quad\text{for every finite depth }d\ge0,
+$$
+
+and hence $\mathcal C_d(i,j)=\{0\}$ for every $d$.
+
+**Proof.** The commutation hypotheses imply that every transport and every sector projector is block diagonal for the direct sum $V=\bigoplus_bV_b$:
 
 $$
 R_g=\bigoplus_{b\in B}R_g^{(b)},
@@ -363,9 +308,7 @@ R_g=\bigoplus_{b\in B}R_g^{(b)},
 Q_\ell=\bigoplus_{b\in B}Q_\ell^{(b)}.
 $$
 
-Products of block-diagonal operators are block diagonal, and multiplication
-of direct sums is componentwise. Substituting these decompositions into the
-definition of $T_{i\leftarrow j}$ gives
+Products of block-diagonal operators are block diagonal, and multiplication of direct sums is componentwise. Substituting these decompositions into the definition of $T_{i\leftarrow j}$ gives
 
 $$
 T_{i\leftarrow j}
@@ -376,56 +319,37 @@ $$
 
 which is the asserted factorization.
 
-The same blockwise calculation proves the sharper inclusion above: if a
-routed product is nonzero, at least one carrier component is nonzero, and
-that component supplies a path in $\mathcal P_d^{(b)}$.
+The same blockwise calculation proves the sharper inclusion above: if a routed product is nonzero, at least one carrier component is nonzero, and that component supplies a path in $\mathcal P_d^{(b)}$.
 
-If $b\notin\operatorname{Supp}_B(i)$, then $Q_i^{(b)}=0$; if
-$b\notin\operatorname{Supp}_B(j)$, then $Q_j^{(b)}=0$. Therefore a component
-can be nonzero only when $b$ lies in the intersection of the endpoint
-supports. This proves the containment and, when the intersection is empty,
-the all-depth zero conclusion. The depth-zero case is the same calculation
-with $T_{i\leftarrow j}=Q_iQ_j$. $\square$
+If $b\notin\operatorname{Supp}_B(i)$, then $Q_i^{(b)}=0$; if $b\notin\operatorname{Supp}_B(j)$, then $Q_j^{(b)}=0$. Therefore a component can be nonzero only when $b$ lies in the intersection of the endpoint supports. This proves the containment and, when the intersection is empty, the all-depth zero conclusion. The depth-zero case is the same calculation with $T_{i\leftarrow j}=Q_iQ_j$. $\square$
 
-> **Corollary 2.1 (Strict Support--Composition Separation).** If a length-$d$
-> support path joins endpoints $j,i$ with
-> $\operatorname{Supp}_B(i)\cap\operatorname{Supp}_B(j)=\varnothing$, then
->
-> $$
-> (j,i)\in\mathcal P_d\setminus\mathcal R_d.
-> $$
+**Corollary 4.2 (Strict Support--Composition Separation).** If a length-$d$ support path joins endpoints $j,i$ with $\operatorname{Supp}_B(i)\cap\operatorname{Supp}_B(j)=\varnothing$, then
 
-### Proof
+$$
+(j,i)\in\mathcal P_d\setminus\mathcal R_d.
+$$
 
-The path gives membership in $\mathcal P_d$. Theorem 2 makes every routed
-product with those endpoints zero, so the pair is absent from
-$\mathcal R_d$. $\square$
+**Proof.** The path gives membership in $\mathcal P_d$. Theorem 4.1 makes every routed product with those endpoints zero, so the pair is absent from $\mathcal R_d$. $\square$
 
-## Rank and image consequences
+### 4.1 Rank and image consequences
 
-The factorization gives more than a zero test.
+**Corollary 4.3 (Carrierwise Image Bound).** For every routed product,
 
-> **Corollary 2.2 (Carrierwise Image Bound).** For every routed product,
->
-> $$
-> \operatorname{im}T_{i\leftarrow j}
-> \subseteq
-> \bigoplus_{b\in\operatorname{Supp}_B(i)\cap\operatorname{Supp}_B(j)}V_b.
-> $$
+$$
+\operatorname{im}T_{i\leftarrow j}
+\subseteq
+\bigoplus_{b\in\operatorname{Supp}_B(i)\cap\operatorname{Supp}_B(j)}V_b.
+$$
 
-> **Corollary 2.3 (Rank Additivity).** Over the declared field $K$,
->
-> $$
-> \operatorname{rank}T_{i\leftarrow j}
-> =\sum_{b\in B}\operatorname{rank}
-> T^{(b)}_{i\leftarrow j}.
-> $$
+**Corollary 4.4 (Rank Additivity).** Over the declared field $K$,
 
-### Proof
+$$
+\operatorname{rank}T_{i\leftarrow j}
+=\sum_{b\in B}\operatorname{rank}
+T^{(b)}_{i\leftarrow j}.
+$$
 
-The image of a block-diagonal map is the direct sum of the images of its
-carrier components. Dimensions of finite direct sums add, giving both claims.
-$\square$
+**Proof.** The image of a block-diagonal map is the direct sum of the images of its carrier components. Dimensions of finite direct sums add, giving both claims. $\square$
 
 For the depth spaces, define the carrier projection
 
@@ -433,7 +357,7 @@ $$
 \operatorname{pr}_b:\mathcal C_d(i,j)\to\operatorname{End}_K(V_b)
 $$
 
-by taking the $b$-th block. Theorem 2 implies
+by taking the $b$-th block. Theorem 4.1 implies
 
 $$
 \mathcal C_d(i,j)\subseteq
@@ -441,12 +365,9 @@ $$
 \operatorname{pr}_b(\mathcal C_d(i,j)).
 $$
 
-This is a carrierwise support envelope for routed composition. The block
-resolution of each operator is exact, but the displayed inclusion does not
-assert that every combination of carrierwise components is realized by one
-common route.
+The block resolution of each operator is exact. The displayed inclusion does not assert that every combination of carrierwise components is realized by one common route.
 
-### Carrier profiles and minimum active depth
+### 4.2 Carrier profiles and minimum active depth
 
 The **carrier profile** of sector $i$ is the finite rank vector
 
@@ -455,51 +376,46 @@ $$
 =\left(\operatorname{rank}Q_i^{(b)}\right)_{b\in B}.
 $$
 
-Its nonzero coordinates recover $\operatorname{Supp}_B(i)$. This vector
-distinguishes pure sectors, supported on one carrier, from hybrid sectors,
-supported on more than one carrier, while retaining the carrierwise sector
-dimensions discarded by a Boolean label.
+Its nonzero coordinates recover $\operatorname{Supp}_B(i)$. This vector distinguishes pure sectors, supported on one carrier, from hybrid sectors, supported on more than one carrier.
 
-Define the minimum active depth
+Define the minimum positive active depth
 
 $$
 D_{\mathrm{act}}(i,j)
 =\inf\{d\ge1:\mathcal C_d(i,j)\ne\{0\}\},
 $$
 
-with value $\infty$ when no finite active depth exists.
-This is the minimum **positive** active depth; the depth-zero identity-sector
-case is intentionally excluded.
+with value $\infty$ when no positive active depth exists. Depth zero is excluded from this quantity. For endpoint classification that includes the identity-sector case, define
 
-> **Corollary 2.4 (Carrier and Graph Lower Gates).** If
-> $D_{\mathrm{act}}(i,j)<\infty$, then
->
-> $$
-> \operatorname{Supp}_B(i)\cap\operatorname{Supp}_B(j)\ne\varnothing
-> $$
->
-> and
->
-> $$
-> \operatorname{dist}_{\mathcal G}(j,i)
-> \le D_{\mathrm{act}}(i,j).
-> $$
+$$
+\widehat D_{\mathrm{act}}(i,j)
+=\inf\{d\ge0:\mathcal C_d(i,j)\ne\{0\}\},
+$$
 
-### Proof
+with the same convention at $\infty$. Since $\mathcal C_0(i,j)=\operatorname{span}\{Q_iQ_j\}$ and the sector projectors are nonzero and pairwise orthogonal, $\widehat D_{\mathrm{act}}(i,j)=0$ exactly when $i=j$; otherwise it equals $D_{\mathrm{act}}(i,j)$.
 
-The first condition is the contrapositive of Theorem 2. The second follows
-from Proposition 1 at the first active depth. $\square$
+**Corollary 4.5 (Carrier and Graph Lower Gates).** If $D_{\mathrm{act}}(i,j)<\infty$, then
 
-Neither gate is sufficient. Shared carrier support can still fail the
-image--kernel criterion, and a shortest graph path can be operator-inactive.
-A finite census through depth $N$ therefore records only
-$D_{\mathrm{act}}(i,j)\le N$ or "not observed through $N$"; it cannot replace
-$\infty$ by a finite-search null value.
+$$
+\operatorname{Supp}_B(i)\cap\operatorname{Supp}_B(j)\ne\varnothing
+$$
 
-## Arbitrary-depth image--kernel obstruction
+and
 
-Every internal cut of a route supplies an exact obstruction criterion. For a
-depth-$d$ route and $1\le r<d$, write
+$$
+\operatorname{dist}_{\mathcal G}(j,i)
+\le D_{\mathrm{act}}(i,j).
+$$
+
+**Proof.** The first condition is the contrapositive of Theorem 4.1. The second follows from Proposition 3.1 at the first active depth. $\square$
+
+Neither gate is sufficient: shared carrier support can still fail the image--kernel criterion, and a shortest graph path can be operator-inactive.
+
+---
+
+## 5. Image--Kernel Criterion and Survivor Recursion
+
+Every internal cut of a route supplies an exact obstruction criterion. For a depth-$d$ route and $1\le r<d$, write
 
 $$
 B_r
@@ -513,9 +429,7 @@ A_r
 =Q_{i_d}R_{g_d}Q_{i_{d-1}}\cdots R_{g_{r+1}}Q_{i_r}
 $$
 
-for the routed suffix. Then the full routed product is $A_rB_r$. Under the
-carrier hypotheses, both factors preserve every $V_b$; define their carrier
-blocks by
+for the routed suffix. Then the full routed product is $A_rB_r$. Under the carrier hypotheses, both factors preserve every $V_b$; define their carrier blocks by
 
 $$
 A_r^{(b)}:=A_r\big|_{V_b}\in\operatorname{End}_K(V_b),
@@ -523,35 +437,26 @@ A_r^{(b)}:=A_r\big|_{V_b}\in\operatorname{End}_K(V_b),
 B_r^{(b)}:=B_r\big|_{V_b}\in\operatorname{End}_K(V_b).
 $$
 
-> **Theorem 3 (Arbitrary-Depth Image--Kernel Criterion).** At every internal
-> cut $r$,
->
-> $$
-> T_{i\leftarrow j}(\mathbf g;\mathbf k)=0
-> \quad\Longleftrightarrow\quad
-> \operatorname{im}B_r\subseteq\ker A_r.
-> $$
->
-> Under the carrier hypotheses of Theorem 2, this is equivalent to
->
-> $$
-> \operatorname{im}B_r^{(b)}\subseteq\ker A_r^{(b)}
-> \quad\text{for every }b\in B.
-> $$
+**Theorem 5.1 (Arbitrary-Depth Image--Kernel Criterion).** At every internal cut $r$,
 
-### Proof
+$$
+T_{i\leftarrow j}(\mathbf g;\mathbf k)=0
+\quad\Longleftrightarrow\quad
+\operatorname{im}B_r\subseteq\ker A_r.
+$$
 
-For arbitrary linear maps $A_r$ and $B_r$, the product $A_rB_r$ is zero
-exactly when $A_r$ annihilates every vector in the image of $B_r$. This proves
-the first equivalence. Theorem 2 makes both prefix and suffix block diagonal,
-so $A_rB_r=\bigoplus_b A_r^{(b)}B_r^{(b)}$. A direct-sum operator is zero
-exactly when every component is zero; applying the first equivalence on each
-$V_b$ gives the carrierwise statement. $\square$
+Under the carrier hypotheses of Theorem 4.1, this is equivalent to
 
-### Carrierwise survivor recursion and promotion
+$$
+\operatorname{im}B_r^{(b)}\subseteq\ker A_r^{(b)}
+\quad\text{for every }b\in B.
+$$
 
-The cut criterion separates the structural obstruction from the
-within-carrier promotion problem. For every carrier $b$, define
+**Proof.** For arbitrary linear maps $A_r$ and $B_r$, the product $A_rB_r$ is zero exactly when $A_r$ annihilates every vector in the image of $B_r$. This proves the first equivalence. Theorem 4.1 makes both prefix and suffix block diagonal, so $A_rB_r=\bigoplus_b A_r^{(b)}B_r^{(b)}$. A direct-sum operator is zero exactly when every component is zero; applying the first equivalence on each $V_b$ gives the carrierwise statement. $\square$
+
+### 5.1 Carrierwise survivor recursion
+
+For every carrier $b$, define
 
 $$
 W_0^{(b)}=\operatorname{im}Q_j^{(b)},
@@ -560,31 +465,22 @@ W_r^{(b)}=Q_{i_r}^{(b)}R_{g_r}^{(b)}W_{r-1}^{(b)}
 \quad(1\le r\le d).
 $$
 
-> **Theorem 4 (Carrierwise Survivor Recursion and Promotion).** For every
-> declared route,
->
-> $$
-> \operatorname{im}T_{i\leftarrow j}(\mathbf g;\mathbf k)
-> =\bigoplus_{b\in B}W_d^{(b)}.
-> $$
->
-> Consequently,
->
-> $$
-> T_{i\leftarrow j}(\mathbf g;\mathbf k)\ne0
-> \quad\Longleftrightarrow\quad
-> W_d^{(b)}\ne\{0\}\text{ for at least one }b\in B.
-> $$
+**Theorem 5.2 (Carrierwise Survivor Recursion and Promotion).** For every declared route,
 
-### Proof
+$$
+\operatorname{im}T_{i\leftarrow j}(\mathbf g;\mathbf k)
+=\bigoplus_{b\in B}W_d^{(b)}.
+$$
 
-The restriction of the routed product to $V_b$ is the carrier-local product
-from Theorem 2. Its image is obtained by starting with
-$\operatorname{im}Q_j^{(b)}$ and applying the carrier-local factors in route
-order, which is precisely the recursion defining $W_d^{(b)}$. The full product
-is the direct sum of these restrictions, so its image is the direct sum of
-their images. A finite direct sum is nonzero exactly when at least one summand
-is nonzero. $\square$
+Consequently,
+
+$$
+T_{i\leftarrow j}(\mathbf g;\mathbf k)\ne0
+\quad\Longleftrightarrow\quad
+W_d^{(b)}\ne\{0\}\text{ for at least one }b\in B.
+$$
+
+**Proof.** The restriction of the routed product to $V_b$ is the carrier-local product from Theorem 4.1. Its image is obtained by starting with $\operatorname{im}Q_j^{(b)}$ and applying the carrier-local factors in route order, which is precisely the recursion defining $W_d^{(b)}$. The full product is the direct sum of these restrictions, so its image is the direct sum of their images. A finite direct sum is nonzero exactly when at least one summand is nonzero. $\square$
 
 At each step this gives the exact local survival gate
 
@@ -595,77 +491,21 @@ W_{r-1}^{(b)}\not\subseteq
 \ker\!\left(Q_{i_r}^{(b)}R_{g_r}^{(b)}\right).
 $$
 
-Equivalently, fix one route, cut, and carrier $b$. Set
+An intermediate sector may have incident edges on different carriers, but the block-diagonal factors never mix them. Aggregate graph paths can therefore exist even when every carrier-local route vanishes.
 
-$$
-A_b=A_r^{(b)},
-\qquad B_b=B_r^{(b)}.
-$$
+![Endpoint carrier support supplies an exact all-depth obstruction only in the disjoint case. Carrier overlap does not establish a nonzero composition.](../../figures/paper20/fig1_carrier_survivor_gate.png)
 
-Then
+---
 
-$$
-T^{(b)}_{i\leftarrow j}=A_bB_b=0
-\quad\Longleftrightarrow\quad
-\operatorname{im}B_b\subseteq\ker A_b.
-$$
+## 6. Sharpness and Finite Examples
 
-Thus the all-depth theory has the precise boundary:
+Shared carrier support permits both activity and vanishing. With one carrier $B=\{b\}$, one sector $Q_i=I$, and $R_g=I$, every depth product is $I$.
 
-$$
-\begin{aligned}
-\operatorname{Supp}_B(i)\cap\operatorname{Supp}_B(j)=\varnothing
-&\quad\Longrightarrow\quad
-T_{i\leftarrow j}=0\text{ at every finite depth},\\
-\operatorname{Supp}_B(i)\cap\operatorname{Supp}_B(j)\ne\varnothing
-&\quad\Longrightarrow\quad
-\text{an exact survivor/image--kernel test is still required}.
-\end{aligned}
-$$
+Shared carrier support is likewise insufficient for nonzero composition. Take $V_b=K^2$, let $Q_j$ project onto the first coordinate, and let the leftmost factor in a route project onto the second coordinate. The endpoint supports both equal $\{b\}$, but the routed product is zero by image--kernel containment.
 
-![Endpoint carrier support supplies an exact all-depth obstruction only in the
-disjoint case. Carrier overlap admits a route to the carrier-local survivor or
-image--kernel test; it does not establish a nonzero composition.](../../figures/paper20/fig1_carrier_survivor_gate.png)
+**Proposition 6.1 (Exact Four-Dimensional $Z_2$ Witness).** There is a four-dimensional representation of $Z_2$ and a three-sector decomposition for which $\mathcal R_2\subsetneq\mathcal P_2$, while the missing endpoint pair is inactive at every finite depth.
 
-An intermediate sector can carry edges incident to different carriers. That
-incidence does not mix carriers, because every inserted operator is block
-diagonal. A graph route may therefore exist while every carrier component of
-the routed product vanishes.
-
-The shared-carrier promotion condition is strict rather than heuristic: the
-full route is active exactly when at least one carrier violates the
-image--kernel containment. In particular, it is sufficient that, for one
-carrier $b$, $B_b\ne0$ and $A_b$ is injective on
-$\operatorname{im}B_b$. It is also sufficient that
-$\operatorname{im}B_b=\operatorname{im}Q_{k_r}^{(b)}$ and $A_b\ne0$.
-
-## Sharpness and examples
-
-At the level of endpoint carrier support alone, disjointness gives the
-strongest unconditional vanishing conclusion available here.
-If the endpoints share a carrier $b$, the theorem only says that the product
-may live on $V_b$; it does not force it to vanish. For example, with one
-carrier $B=\{b\}$ and $Q_i=Q_j=R_g=I$, every depth product is $I$.
-
-Conversely, shared carrier support is not sufficient for nonzero composition.
-Take $V_b=K^2$, let $Q_j$ project onto the first coordinate and let the
-leftmost factor in a route project onto the second coordinate. The endpoint
-supports both equal $\{b\}$, but the routed product is zero by
-image--kernel containment.
-
-The theorem is therefore sharp at the level claimed: endpoint carrier
-disjointness is sufficient for all-depth vanishing, while carrier overlap is
-only a necessary gate for possible activity.
-
-> **Proposition 5 (Exact Four-Dimensional Z2 Witness).** There is a
-> four-dimensional representation of $Z_2$ and a three-sector decomposition
-> for which $\mathcal R_2\subsetneq\mathcal P_2$, while the missing endpoint
-> pair is inactive at every finite depth.
-
-### Construction and proof
-
-Let $V=A\oplus B$ with ordered basis $(a_0,a_1,b_0,b_1)$ and let the
-nonidentity element $s\in Z_2$ act by
+**Proof.** Let $V=A\oplus B$ with ordered basis $(a_0,a_1,b_0,b_1)$ and let the nonidentity element $s\in Z_2$ act by
 
 $$
 R_s(a_0)=a_1,\quad R_s(a_1)=a_0,
@@ -695,16 +535,11 @@ $$
 Q_2R_sQ_1R_sQ_0=0.
 $$
 
-Indeed, the first step lands in $Ka_1\subset A$, and every later factor
-preserves $A\oplus B$, while $Q_2$ is supported only on $B$. More strongly,
-Theorem 2 gives $\mathcal C_d(2,0)=\{0\}$ for every $d$. This is an exact
-finite witness of strict support--composition inclusion; no numerical
-tolerance is involved in the statement or proof.
+The first step lands in $Ka_1\subset A$, and every later factor preserves $A\oplus B$, while $Q_2$ is supported only on $B$. More strongly, Theorem 4.1 gives $\mathcal C_d(2,0)=\{0\}$ for every $d$. $\square$
 
-### Exact shared-carrier obstruction census
+### 6.1 Exact shared-carrier obstruction census
 
-A second four-dimensional control uses one carrier $V_b=K^4$, three coordinate
-sectors of dimensions $(1,2,1)$, and two permutation transports
+A second four-dimensional control uses one carrier $V_b=K^4$, three coordinate sectors of dimensions $(1,2,1)$, and two permutation transports
 
 $$
 g=(0\ 1),\qquad h=(2\ 3).
@@ -720,112 +555,202 @@ Q_2R_hQ_1\ne0,
 Q_2R_hQ_1R_gQ_0=0.
 $$
 
-The incoming image is $Ke_1$, whereas the outgoing factor is supported on the
-$e_2$ direction inside the same intermediate sector. This is strict
-within-carrier image--kernel containment, not a disjoint-endpoint obstruction.
+The incoming image is $Ke_1$, whereas the outgoing factor is supported on the $e_2$ direction inside the same intermediate sector. This is strict within-carrier image--kernel containment.
 
-The exact census enumerates all $3^3\cdot2^2=108$ depth-two labelled routes in
-this model. It finds 24 routes with two nonzero adjacent
-factors, of which 16 have nonzero products and eight are strict
-shared-carrier obstructions. Every matrix entry and rank is evaluated over
-integers; no tolerance is used. This finite result is a **Computational
-Certificate** for the declared model, not a frequency or genericity theorem.
+The exact census enumerates all $3^3\cdot2^2=108$ depth-two labelled routes in this model. It finds 24 routes with two nonzero adjacent factors, of which 16 have nonzero products and eight are strict shared-carrier obstructions. Every matrix entry and rank is evaluated over the integers.
 
-## Finite Evidence Scope and Cross-Paper Boundary
+---
 
-A finite census is interpretable only after separately declaring:
+## 7. Exact Rubik Endpoint Activity
 
-1. the carrier decomposition and exact carrier-support rule;
-2. the finite generator and sector sets;
-3. the routed depth range and route enumeration policy;
-4. the within-carrier product or image--kernel test;
-5. the coefficient domain, numerical tolerance, and exactness status.
+Let $Q_1,\ldots,Q_9$ be the canonical joint-spectral projectors of the 228-dimensional Rubik representation, and let $\rho(g)$ range over its 18 face-turn generators. Paper II v3.0 proves that $Q_1$ is invariant under every $\rho(g)$ and that all off-diagonal projected blocks meeting $S_1$ vanish. Although 12 non-diagonal ordered pairs involving $S_1$ have overlapping physical-block support, these identities force factor-zero obstruction and all-depth vanishing.
 
-The theorem does not validate a numerical sector registration. It only says
-what follows once the carrier-preservation hypotheses and the carrier labels
-are established.
+**Theorem 7.1 (Exact Rubik $S_1$-Isolation).** In the exact 228-dimensional Rubik realization:
 
-**Relation to Paper XXI.** Paper XXI studies a specific marked projective
-finite-field route family by pole/preimage arithmetic. The two papers belong
-to the same carrier/route research line, but no theorem dependency is claimed
-at present. In particular, Paper XXI is not a corollary of the carrier
-factorization proved here: it does not currently register a decomposition
-$V=\bigoplus_b V_b$ and verify that
-its labelled generators and marked-sector projectors preserve every declared
-carrier. No cross-paper implication follows without those data and explicit
-verification of the carrier hypotheses.
+1. *Bidirectional off-diagonal vanishing.* For every $t \ne S_1$ and every face-turn generator $g$,
+   $Q_t\rho(g)Q_{S_1}=0$ and $Q_{S_1}\rho(g)Q_t=0$.
+2. *Depth-two factor-zero obstruction.* For every $t \ne S_1$, every intermediate sector $k$, and every ordered generator pair $(g_1,g_2)$, at least one of
+   $Q_k\rho(g_1)Q_{S_1}$ or $Q_t\rho(g_2)Q_k$
+   vanishes identically, and symmetrically at least one of
+   $Q_k\rho(g_1)Q_t$ or $Q_{S_1}\rho(g_2)Q_k$
+   vanishes identically. Hence
+   $$
+   Q_t\rho(g_2)Q_k\rho(g_1)Q_{S_1}=0,
+   \qquad
+   Q_{S_1}\rho(g_2)Q_k\rho(g_1)Q_t=0.
+   $$
+3. *All-finite-depth vanishing.* At depth zero, $Q_tQ_{S_1}=Q_{S_1}Q_t=0$ for $t\ne S_1$. At every positive depth $d$, for every such $t$ and every route with intermediate sectors $(k_1,\dots,k_{d-1})$ and generators $(g_1,\dots,g_d)$,
+   $$
+   T_{t\leftarrow S_1}(\mathbf g;\mathbf k)=0
+   \qquad\text{and}\qquad
+   T_{S_1\leftarrow t}(\mathbf g;\mathbf k)=0.
+   $$
+   Moreover, for every $d \ge 1$, every such route $(s_0,\dots,s_d)$ with $s_0=S_1$, $s_d\ne S_1$ (or $s_0\ne S_1$, $s_d=S_1$) contains at least one step $r \in \{0,\dots,d-1\}$ whose individual projected factor $Q_{s_{r+1}}\rho(g_{r+1})Q_{s_r}$ is identically zero.
 
-## Claim Status and Boundary
+**Proof.** Paper II v3.0 \cite{paper2} proves $Q_t\rho(g)Q_{S_1}=0$ for all $t\ne S_1$ and all $g$, and $Q_{S_1}\rho(g)=\rho(g)Q_{S_1}$. Combining this commutation with mutual orthogonality $Q_{S_1}Q_t=0$ ($t\ne S_1$) yields $Q_{S_1}\rho(g)Q_t = \rho(g)Q_{S_1}Q_t = 0$, proving (1).
 
-The accompanying evidence consists of an exact shared-carrier census, finite
-control censuses, and a Rubik depth-two image--kernel audit. The shared-carrier
-census uses integer permutation and projector matrices. Statements obtained
-from `complex128` norms remain bounded numerical
-observations, including the observation that the audited Rubik products lie
-below the declared tolerance. They do not establish exact projected zero or
-an all-depth Rubik classification. The exact $Z_2$ all-depth conclusion follows
-from the displayed construction and Theorem 2, not from its floating-point
-replay.
+For (2), fix $t\ne S_1$, $k$, and $(g_1,g_2)$. If $k=S_1$, then $Q_t\rho(g_2)Q_k=Q_t\rho(g_2)Q_{S_1}=0$; if $k\ne S_1$, then $Q_k\rho(g_1)Q_{S_1}=0$. Using idempotence $Q_k^2=Q_k$,
+$Q_t\rho(g_2)Q_k\rho(g_1)Q_{S_1}=(Q_t\rho(g_2)Q_k)(Q_k\rho(g_1)Q_{S_1})=0$.
+The incoming direction into $S_1$ is symmetric.
 
-No claim is made that a carrier decomposition is canonical, that Boolean graph
-support implies an active routed composition, that a bounded null establishes
-all-depth vanishing, or that shared carrier support alone guarantees a nonzero
-product.
+For (3), the depth-zero case is orthogonality. At positive depth, write the product as $Q_t M Q_{S_1}$ or $Q_{S_1}M Q_t$, where the middle product $M$ commutes with $Q_{S_1}$. The first expression equals $Q_tQ_{S_1}M=0$ and the second equals $M Q_{S_1}Q_t=0$. Along any sector sequence crossing between $S_1$ and the other sectors, at least one adjacent pair crosses this boundary. The corresponding one-step projected factor is zero by (1). $\square$
 
-| Statement | Status | Provenance or role |
-|---|---|---|
-| Carrierwise factorization of every finite routed product | Theorem | explicit all-depth routed formulation of the common-block argument |
-| All-depth zero for disjoint endpoint carrier support | Theorem | antecedent in Paper III; recovered here as a factorization corollary |
-| Routed activity lies inside carrier-path and support-path reachability | Proposition | depth-indexed three-level containment |
-| Disjoint-carrier graph path gives strict inclusion | Corollary | consequence of factorization plus a declared support path |
-| Cutwise carrier image--kernel criterion | Theorem | arbitrary-cut formulation of the standard zero-product test |
-| Carrierwise survivor recursion and exact promotion | Theorem | all-depth shared-carrier activity criterion |
-| Exact four-dimensional Z2 separation witness | Proposition | new exact finite witness in this paper |
-| Exact one-carrier obstruction census | Computational Certificate | 8 strict obstructions among 24 supported candidates |
-| Carrierwise image bound | Corollary | direct factorization consequence |
-| Rank additivity across carriers | Corollary | standard direct-sum consequence |
-| Carrier profile and minimum active depth | Definition | paper-local typed summary |
-| Shared carriers imply nonzero routed composition | False in general | excluded converse |
-| Graph path implies nonzero routed composition | False in general | excluded promotion |
-| Rubik 228-dimensional census | Computational Observation | bounded evidence; not theorem proof |
-| Higher-depth Rubik accessibility classification | Research Program | open application problem |
+**Proposition 7.2 (Exact Rubik Pair Partition).** There are exactly 12 non-diagonal ordered pairs with overlapping physical-block support and an $S_1$ endpoint. These are precisely the overlapping pairs in different connected components of the exact direct-support graph, namely $\{S_1\}$ and $\{S_2,\ldots,S_9\}$.
 
-## Conclusion
+The 81 ordered Rubik sector pairs partition into three exact, disjoint classes:
 
-A declared carrier decomposition resolves each routed sector composition into
-within-carrier products. In the Paper III--VII line this recovers the exact
-all-depth zero obstruction for disjoint endpoint carriers, while the present
-depth-indexed formulation also exposes carrier-resolved path containment,
-survivor recursion, and the image--kernel test at every cut. Shared carrier
-support is not a conclusion but an admission gate: exact activity occurs only
-when at least one carrier-local propagated image survives.
-Boolean support paths are therefore candidate routes rather than composition
-witnesses. Exact applications must establish carrier preservation and zero
-tests in their declared coefficient domain; bounded numerical applications
-must retain their tolerance and evidence status.
+- **26** ordered pairs (13 unordered) with disjoint physical-block support, all vanishing at every finite depth by the all-length disjoint-support theorem of Paper III;
+- **12** ordered pairs with overlapping physical-block support and an $S_1$ endpoint, all vanishing at every finite depth by Theorem 7.1; and
+- **43** ordered pairs with overlapping physical-block support, consisting of nine diagonal pairs (including $(S_1,S_1)$), 20 orientations of the ten direct edges, and 14 ordered pairs at graph distance two that share carrier support.
 
-## Appendix A: Computational Artifacts
+Thus the 38 pairs in the first two classes vanish at every finite depth.
 
-The default directory is `experiments/paper20/`. The A7 receipt records exact
-artifact paths and digests; its exact receipt and closure digests and validation
-boundary are indexed in `README.md`. The listed artifacts are available in the
-[RIME repository](https://github.com/dooven-prime/rime-lite). They support the
-finite evidence surfaces and bind the local release closure; they do not
-replace the manuscript proofs.
+**Proof.** The physical-block support table of Paper III gives 26 disjoint-support pairs and 12 non-diagonal overlapping pairs incident to $S_1$. Paper II's direct graph has components $\{S_1\}$ and $\{S_2,\ldots,S_9\}$, so the latter 12 are exactly the overlapping pairs separated by these components. Among the remaining pairs, the support table and graph give nine diagonal pairs, 20 directed edges, and 14 overlapping distance-two pairs. These counts sum to 81. Theorem 4.1 and Theorem 7.1 give all-depth vanishing for the first two classes. $\square$
 
-| Artifact | Role | Short path |
-|---|---|---|
-| A1 | exact shared-carrier producer | `within_carrier_census.py` |
-| A2 | exact shared-carrier result | `results/within_carrier_obstruction_v1.json` |
-| A3 | exact shared-carrier validator | `validate_within_carrier_census.py` |
-| A4 | bounded carrier census producer and validator | `census.py`, `validate_results.py` |
-| A5 | Rubik depth-two image--kernel bundle | `image_kernel_census.py`, `results/image_kernel/` |
-| A6 | Rubik image--kernel validator | `validate_image_kernel.py` |
-| A7 | release manifest and local closure receipt | `release-manifest.json`, `results/carrier_accessibility_v1.release-receipt.json` |
+**Corollary 7.3 (Exact Finite Endpoint-Activity Census).** Exactly 43 of the 81 ordered sector pairs admit a nonzero finite routed product. Their endpoint depths $\widehat D_{\mathrm{act}}$ are 0 for the nine diagonal pairs, 1 for the 20 oriented direct-support edges, and 2 for the 14 ordered pairs in $D_2^{\mathrm{act}}$. The other 38 pairs have zero routed products at every finite depth, so $\widehat D_{\mathrm{act}}=\infty$.
 
-The A7 receipt performs **local closure verification**, not independent
-validation. Its ordered artifact closure excludes the receipt itself. The
-manifest is an upstream closure declaration and therefore does not contain the
-receipt digest; the exact receipt SHA-256 is recorded only in the downstream
-README index. Thus no artifact in the receipt closure depends on the receipt
-as a premise.
+**Proof.** Each sector projector is nonzero, giving the nine depth-zero cases. The exact Paper II direct-support graph identifies the 20 oriented edges with one-step nonzero projected blocks. For each of the 14 ordered pairs in $D_2^{\mathrm{act}}$, an exact two-step product is nonzero; one such witness for each pair is listed in Appendix A. Graph distance two excludes a one-step product, so these minimum depths are exact. Proposition 7.2 gives all-depth vanishing for the remaining 38 pairs. $\square$
+
+Equivalently, let $\Delta_9=\{(i,i):1\le i\le9\}$, let $\vec E$ be the ordered edge relation of the exact direct-support graph, let $D_2$ be its ordered distance-two relation, let
+
+$$
+D_2^{\mathrm{act}}
+=
+\bigl\{
+(i,j):
+d_G(i,j)=2
+\text{ and }
+\operatorname{Supp}_B(i)\cap\operatorname{Supp}_B(j)\ne\varnothing
+\bigr\},
+$$
+
+and let $Z$ be the all-depth zero class. The ordinary distance-two relation has $|D_2|=24$. The complementary 10 ordered pairs are both orientations of Paper III's five canonical obstruction pairs, which have graph distance two and disjoint physical-block support. These classes are disjoint and exhaust all ordered endpoint pairs:
+
+$$
+\{\widehat D_{\mathrm{act}}=0\}=\Delta_9,\qquad
+\{\widehat D_{\mathrm{act}}=1\}=\vec E,\qquad
+\{\widehat D_{\mathrm{act}}=2\}=D_2^{\mathrm{act}},\qquad
+\{\widehat D_{\mathrm{act}}=\infty\}=Z,
+$$
+
+with $|\Delta_9|=9$, $|\vec E|=20$, $|D_2^{\mathrm{act}}|=14$, and $|Z|=38$. The two zero mechanisms are distinct: the 12 overlapping $S_1$ pairs have a zero adjacent factor, whereas Paper III's five distance-two obstruction pairs vanish by carrier separation despite their support paths.
+
+### 7.1 Half-turn returns and complete depth profiles
+
+Let $S_H$ be the six half-turn generators and let
+
+$$
+H=\frac16\sum_{h\in S_H}\rho(h)
+$$
+
+be their average. Paper II v3.0 proves $HQ_i=\eta_i Q_i$, with half-turn eigenvalues
+
+$$
+\eta
+=\Bigl(1,1,\tfrac23,1,1,\tfrac23,\tfrac13,1,\tfrac13\Bigr).
+$$
+
+In particular $\eta_i>0$ for every sector. Therefore
+
+$$
+\sum_{h\in S_H}Q_i\rho(h)Q_i
+=6\eta_i Q_i,
+$$
+
+Every sector therefore satisfies Theorem 3.2. These are the original transports $\rho(g)$; Paper VII's anti-Hermitian half-turn generators are zero.
+
+**Theorem 7.4 (Exact Rubik Depth Profiles).** For the canonical Rubik realization and every ordered pair $(j,i)$,
+
+$$
+\mathcal C_d(i,j)\ne\{0\}
+\quad\Longleftrightarrow\quad
+d\ge\widehat D_{\mathrm{act}}(i,j),
+$$
+
+with the convention that the inequality fails when $\widehat D_{\mathrm{act}}(i,j)=\infty$. Consequently the 81 ordered pairs have the following active depths:
+
+| Endpoint class | Count | Active depths |
+|---|---:|---|
+| Diagonal pairs | 9 | $0,1,2,\ldots$ |
+| Direct-support pairs | 20 | $1,2,3,\ldots$ |
+| Active distance-two pairs | 14 | $2,3,4,\ldots$ |
+| All-depth zero pairs | 38 | none |
+
+and
+
+$$
+|\mathcal R_d|
+=
+\begin{cases}
+9,& d=0,\\
+29,& d=1,\\
+43,& d\ge2.
+\end{cases}
+$$
+
+**Proof.** Corollary 7.3 supplies the minimum depths. Theorem 3.2 and the half-turn return identity extend every nonzero routed product by one further half-turn return at the target, so activity is upward closed. The complementary pairs vanish at every finite depth by Proposition 7.2. The displayed counts follow by adding the classes whose minimum depth is at most $d$. $\square$
+
+Paper XIX v1.0 records a scalar Markov chain on the same exact transport graph, with positive diagonal retention. Write $N_d^{\mathrm{sc}}$ for the number of ordered sector pairs whose $d$-step scalar mass is positive. The exact XIX transition matrix gives
+
+$$
+N_d^{\mathrm{sc}}
+=
+\begin{cases}
+9,& d=0,\\
+29,& d=1,\\
+53,& d=2,\\
+61,& d=3,\\
+65,& d\ge4.
+\end{cases}
+$$
+
+The matrix-valued relation $\mathcal R_d$ has the same counts at depths $0$ and $1$, then saturates at $43$. Scalar retention and mass transport therefore continue to enlarge the reachable relation after matrix-valued activity has stopped. The two saturated counts differ by
+
+$$
+\boxed{65-43=22.}
+$$
+
+These 22 ordered pairs lie in the nontrivial component $\{S_2,\ldots,S_9\}$. They are Boolean-reachable in the scalar chain, but every matrix-valued route between them is strictly zero. They comprise 11 unordered endpoint pairs.
+
+![Scalar Markov activity and matrix-valued routing activity on the canonical Rubik sectors. Both relations have 9 pairs at depth 0 and 29 pairs at depth 1. The scalar chain continues to 53, 61, and 65, while matrix-valued activity saturates at 43. The saturated difference is 22 ordered pairs.](../../figures/paper20/fig2_scalar_matrix_activity.png)
+
+---
+
+## 8. Computational Artifacts
+
+The [RIME Lite repository](https://github.com/dooven-prime/rime-lite) provides the Lean companion, finite controls, and reproduction instructions under `experiments/paper20/`. The statement-to-source map is `FORMALIZATION_MAP.v2.md`. The formalization covers the sector-return criterion and exact Rubik endpoint and depth-profile results, using fixed Paper I--III inputs. The general carrier factorization, image--kernel criterion, and survivor recursion are proved above; the retained floating-point censuses provide bounded numerical checks only.
+
+---
+
+## 9. Conclusion
+
+Carrierwise factorization separates graph reachability from operator activity, while image--kernel containment and survivor propagation decide individual routes. Sector returns turn minimum active depths into complete depth profiles. In the canonical Rubik realization, these ingredients classify all 81 ordered endpoint pairs and explain the 22-pair gap between saturated scalar reachability and matrix-valued activity.
+
+## Appendix A: Exact Two-Step Witnesses
+
+**Table A.1: Exact two-step witnesses for the 14 ordered pairs in $D_2^{\mathrm{act}}$.**
+
+Table A.1 records one exact witness for each ordered pair in $D_2^{\mathrm{act}}$. The Mid column gives the intermediate sector. The 18 generators are indexed from zero in lexicographic order: axis in $\{0,1,2\}$, side in $\{-1,1\}$, and direction in $\{-1,1,2\}$. The listed pair is $(g_1,g_2)$, so the witnessed product is
+
+$$
+Q_{\mathrm{target}}\,\rho(g_2)\,Q_{\mathrm{mid}}\,\rho(g_1)\,Q_{\mathrm{source}}\ne0.
+$$
+
+| Source | Mid | Target | $(g_1,g_2)$ |
+|---|---:|---|---:|
+| $S_3$ | $S_6$ | $S_2$ | $(7,0)$ |
+| $S_7$ | $S_6$ | $S_2$ | $(12,0)$ |
+| $S_2$ | $S_6$ | $S_3$ | $(12,0)$ |
+| $S_4$ | $S_6$ | $S_3$ | $(6,0)$ |
+| $S_5$ | $S_6$ | $S_3$ | $(12,0)$ |
+| $S_3$ | $S_6$ | $S_4$ | $(7,0)$ |
+| $S_7$ | $S_6$ | $S_4$ | $(12,0)$ |
+| $S_3$ | $S_6$ | $S_5$ | $(7,0)$ |
+| $S_7$ | $S_6$ | $S_5$ | $(12,0)$ |
+| $S_2$ | $S_6$ | $S_7$ | $(6,0)$ |
+| $S_4$ | $S_6$ | $S_7$ | $(6,0)$ |
+| $S_5$ | $S_6$ | $S_7$ | $(6,0)$ |
+| $S_8$ | $S_9$ | $S_7$ | $(12,0)$ |
+| $S_7$ | $S_9$ | $S_8$ | $(6,0)$ |
+
+These are existence witnesses, not a classification of which generator pairs are active for each endpoint pair.
