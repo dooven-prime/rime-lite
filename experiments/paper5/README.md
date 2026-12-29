@@ -9,6 +9,31 @@ dependencies.
 This remains a review candidate, not a frozen release or publication
 assignment. The published v2.0 reader bytes remain unchanged.
 
+## Candidate Acceptance
+
+The v3 publication package is PDF-only. Lean sources, exact rank checks, and
+finite controls remain in this versioned repository companion; no separate
+Lean ZIP or software DOI is assigned. The fixed input set is recorded in
+`candidate-manifest.v3.json`.
+
+```sh
+python -O -B experiments/paper5/validation/release_v3.py verify
+python -m pip install -r experiments/paper5/requirements-ci.v3.txt
+python -O -B -m unittest discover -s experiments/paper5/tests -v
+python -O -B experiments/paper5/validation/replay_controls.py
+python -O -B experiments/paper5/validation/replay_lean.py --lake lake
+```
+
+The candidate CI verifies the retained 14-page PDF and source bindings,
+replays the characteristic-zero calculation and seven finite controls,
+then builds Lean with warnings treated as errors and audits 227 declarations.
+The concrete Rubik ranks remain exact-computation results, separate from
+the general Lean theorems. Runner receipts are written only under
+`output/paper5-ci/`; failed runs retain diagnostic logs, not old PASS receipts.
+The numerical controls use the fixed historical `rime` sources with Python
+assertions enabled. Shared reader-build inputs are bound to their historical
+Git objects, so unrelated future template changes do not rebind this reader.
+
 ## Reading Copy
 
 ```sh

@@ -21,7 +21,9 @@ changing its bytes. The published v2.0 DOI remains
 
 This is a local reading candidate. No publication DOI or release tag is
 assigned to this version. The planned Zenodo deposit is the reader PDF only;
-Lean sources remain in the repository companion.
+Lean sources remain in the repository companion. The candidate manifest
+binds this PDF to its source, bibliography, figures, exact rank inputs,
+and formalization map. No separate Lean ZIP is required for this release.
 
 ```sh
 python -B experiments/paper5/validation/build_v3_reader.py
