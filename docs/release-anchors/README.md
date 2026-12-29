@@ -18,6 +18,7 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 | Paper XVIII v1.0 | [paper18-v1.0.json](paper18-v1.0.json) |
 | Paper XIX v1.0, PDF only | [paper19-v1.0.json](paper19-v1.0.json) |
 | Paper XX v2.0, PDF only | [paper20-v2.0.json](paper20-v2.0.json) |
+| Paper XXI v2.0, PDF only | [paper21-v2.0.json](paper21-v2.0.json) |
 | Paper XXIII v1.0 | [paper23-v1.0.json](paper23-v1.0.json) |
 | Paper XXVII v1.0 | [paper27-v1.0.json](paper27-v1.0.json) |
 | Paper XXVIII v1.0 | [paper28-v1.0.json](paper28-v1.0.json) |
@@ -107,6 +108,10 @@ controls remain in GitHub; the DOI does not represent a software deposit.
 The separate hosted acceptance records 86 bound files, the strict
 five-library build, and 51 axiom audits with zero warnings. Use the
 [publication navigation](../../tools/release/paper20_v2/README.md).
+
+Paper XXI v2.0's anchor binds the single reader PDF to `paper21-v2.0`.
+The frozen Lean sources and exact counting replay remain in GitHub, separate
+from the PDF-only Zenodo record.
 
 Paper XLI's anchor binds its tagged candidate manifest and local replay
 receipt to the single reader PDF deposited at Zenodo. The historical HAL
