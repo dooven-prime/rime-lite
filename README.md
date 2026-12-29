@@ -45,7 +45,8 @@ predecessor.
 | Paper XX v1.0 (historical) | carrier factorization, survivor recursion, and bounded image--kernel controls | <https://doi.org/10.5281/zenodo.22076736> |
 | Paper XXI v2.0 | sharp finite-field stability, algebraic generic counting, and two-term asymptotics | <https://doi.org/10.5281/zenodo.25741798> |
 | Paper XXI v1.0 (historical) | finite-field route profiles and prefix-pole semantics | <https://doi.org/10.5281/zenodo.22078884> |
-| Paper XXII | fixed-deficit rational dynamics, anchored Farey classification, and Catalan-Fibonacci envelopes | <https://doi.org/10.5281/zenodo.22109140> |
+| Paper XXII v2.0 | anchored Farey classification, sharp finite-field stabilization, and two-term mean deficit | <https://doi.org/10.5281/zenodo.25751367> |
+| Paper XXII v1.0 (historical) | fixed-deficit rational dynamics and Catalan-Fibonacci envelopes | <https://doi.org/10.5281/zenodo.22109140> |
 | Paper XXIII | pair hitting, marked-kernel corridors, Schreier waiting, and exact binary clean depth | <https://doi.org/10.5281/zenodo.22136087> |
 | Paper XXIV | finite typed-context descent, semantic visibility, relational acyclicity, and comparison reconstruction | <https://doi.org/10.5281/zenodo.22140377> |
 | Paper XXV | aligned diagnostic transport, carrier-local perturbation, and minimax information bounds | <https://doi.org/10.5281/zenodo.22429890> |
@@ -363,7 +364,7 @@ remain separate from the proved bounds and noncommuting retention limits.
 | XIX | [`Paper XIX.md`](papers/paper19/Paper%20XIX.md) | [`experiments/paper19/`](experiments/paper19/) | exact transport coarse-graining, spectral commutator energy, exact Rubik transport weights, and the six-layer intertwining Gram defect |
 | XX | [`Paper XX.md`](papers/paper20/Paper%20XX.md) | [`experiments/paper20/`](experiments/paper20/) | all-depth carrier accessibility, survivor recursion, exact Rubik endpoint activity, and retained shared-carrier controls |
 | XXI | [`Paper XXI.md`](papers/paper21/Paper%20XXI.md) | [`experiments/paper21/`](experiments/paper21/) | prefix-pole route classification, sharp stability, algebraic generic counting, and two-term asymptotics |
-| XXII | [`Paper XXII.md`](papers/paper22/Paper%20XXII.md) | [`experiments/paper22/`](experiments/paper22/) | fixed-deficit rational dynamics, anchored Farey classification, and Catalan-Fibonacci envelopes |
+| XXII | [`Paper XXII.md`](papers/paper22/Paper%20XXII.md) | [`experiments/paper22/`](experiments/paper22/) | anchored Farey classification, Catalan-Fibonacci envelopes, sharp stabilization, and two-term mean deficit |
 | XXIII | [`Paper XXIII.md`](papers/paper23/Paper%20XXIII.md) | [`experiments/paper23/`](experiments/paper23/) | pair hitting, marked-kernel corridors, Schreier waiting, and exact binary clean depth |
 | XXIV | [`Paper XXIV.md`](papers/paper24/Paper%20XXIV.md) | [`experiments/paper24/`](experiments/paper24/) | semantic visibility for typed section descent, imported relational acyclicity, and fixed-alignment comparison reconstruction |
 | XXV | [`Paper XXV.md`](papers/paper25/Paper%20XXV.md) | [`experiments/paper25/`](experiments/paper25/) | aligned unitary transport, carrier-local perturbation, minimax information bounds, and typed semantic-lift boundaries |

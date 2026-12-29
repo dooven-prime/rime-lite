@@ -1,10 +1,12 @@
-# Paper XXII: Version 2.0 Reading Copy
+# Paper XXII: Version 2.0
 
 - [Active v2.0 manuscript](Paper%20XXII.md)
 - [Version 2.0 reader PDF](paper22_v2_arxiv.pdf)
+- [Published v2.0 PDF (Zenodo)](https://doi.org/10.5281/zenodo.25751367)
 - [Paper-owned bibliography](references-v2.bib)
 - [Lean companion, retained computation, and reproduction instructions](../../experiments/paper22/README.md)
 - [Statement correspondence](../../experiments/paper22/FORMALIZATION_MAP.v2.md)
+- [Publication anchor](../../docs/release-anchors/paper22-v2.0.json)
 
 Version 2.0 gives a direct Fibonacci envelope proof from positive Farey
 coordinates and an exact stabilization criterion, with sufficient bound
@@ -17,9 +19,9 @@ reader. Its [Zenodo deposit](https://doi.org/10.5281/zenodo.22109140) and
 [`paper22-v1.0` source](https://github.com/dooven-prime/rime-lite/tree/paper22-v1.0/papers/paper22)
 remain the historical release.
 
-This is a local reading candidate. No publication DOI or release tag is
-assigned to this version. The planned Zenodo deposit is the reader PDF only;
-Lean sources remain in the repository companion.
+Zenodo archives only the reader PDF. The Lean sources, dependency locks,
+and exact controls are fixed at
+[`paper22-v2.0`](https://github.com/dooven-prime/rime-lite/tree/paper22-v2.0/experiments/paper22).
 
 ```sh
 python -B experiments/paper22/validation/build_v2_reader.py

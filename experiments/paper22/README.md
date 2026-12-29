@@ -1,6 +1,8 @@
 # Paper XXII: Rational Defect Dynamics
 
 - [Version 2.0 reader](../../papers/paper22/paper22_v2_arxiv.pdf)
+- [Published v2.0 reader (Zenodo)](https://doi.org/10.5281/zenodo.25751367)
+- [Frozen v2.0 companion sources](https://github.com/dooven-prime/rime-lite/tree/paper22-v2.0/experiments/paper22)
 - [Formalization map](FORMALIZATION_MAP.v2.md)
 - [Lean build and audit](lean/README.md)
 
