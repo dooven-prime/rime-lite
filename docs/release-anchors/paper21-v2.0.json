@@ -1,0 +1,78 @@
+{
+  "schema": "rime.paper-post-release-anchor.v1",
+  "paper_id": "PAPER21",
+  "release_version": "2.0",
+  "publication_status": "PUBLISHED",
+  "release_identity_claimed": true,
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "release_tag": {
+    "name": "paper21-v2.0",
+    "tag_object_sha": "227619e7153868b5b2849687d3eed647cd59daa0",
+    "target_commit_sha": "f2206222a178e3daa45e816e87d57d8a1a36668e"
+  },
+  "pre_release_evidence": [
+    {
+      "role": "reader-profile",
+      "path": "experiments/paper21/reader-profile.v2.json",
+      "sha256_at_tag": "ff397234a8f3f88de80b97f110f77a983d25e31ba267095204bc66acbba0da5c",
+      "size_at_tag": 434,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES"
+    },
+    {
+      "role": "generic-series-certificate",
+      "path": "experiments/paper21/results/generic_series_v2.json",
+      "sha256_at_tag": "8b1a620e92eff52ce54c77426f130c7adf2a973be86469d2e84de2ee7be05607",
+      "size_at_tag": 3104,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES"
+    },
+    {
+      "role": "lean-dependency-lock",
+      "path": "experiments/paper21/lean/lake-manifest.json",
+      "sha256_at_tag": "ac06447ed3051f56abb8f58cb6992f45713ab2b5aa7c284059e22fd56267ce73",
+      "size_at_tag": 3164,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES"
+    },
+    {
+      "role": "formalization-map",
+      "path": "experiments/paper21/FORMALIZATION_MAP.v2.md",
+      "sha256_at_tag": "4c3097e9a059894c64601bfa0f09f86907a33120fceb8d773b6a59b8ef22b878",
+      "size_at_tag": 7440,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES"
+    }
+  ],
+  "post_release_supplements": [],
+  "external_anchor": {
+    "provider": "Zenodo",
+    "doi": "10.5281/zenodo.25741798",
+    "record_id": "25741798",
+    "record_url": "https://zenodo.org/records/25741798",
+    "publication_date": "2026-12-29",
+    "deposited_files": [
+      {
+        "remote_name": "paper21_v2_arxiv.pdf",
+        "source_path_at_tag": "papers/paper21/paper21_v2_arxiv.pdf",
+        "sha256": "b03ac49ede0face762e58f0f97df192cc607a6b63baa16f76e6934af979370b5",
+        "size": 179498
+      }
+    ]
+  },
+  "versioned_repin_policy": {
+    "pre_release_manifest_mutation_allowed": false,
+    "pre_release_receipt_mutation_allowed": false,
+    "current_head_fallback_allowed": false,
+    "owner_change_requires_new_owner_version": true,
+    "consumer_change_requires_new_consumer_version_and_repin": true,
+    "shared_file_in_place_update_allowed": false
+  },
+  "authority_boundary": [
+    "The anchor establishes release-tag, evidence-root, and deposited-file byte identity only.",
+    "A DOI anchors only files actually deposited in that record.",
+    "Local closure verification is not independent mathematical validation.",
+    "Publication anchoring does not establish theorem truth or scientific adequacy.",
+    "The anchor is downstream metadata and is not part of the release tag it records."
+  ],
+  "notes": [
+    "The DOI deposits the reader PDF only. Lean sources, the compiler and dependency locks, and exact controls remain at paper21-v2.0.",
+    "The content passed the read-only exact replay, v2 build, and 38-declaration axiom audit in GitHub Actions run 52463737159."
+  ]
+}

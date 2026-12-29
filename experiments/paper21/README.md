@@ -1,6 +1,8 @@
 # Paper XXI: Uniform Finite-Field Route Profiles
 
 - [Version 2.0 reading copy](../../papers/paper21/paper21_v2_arxiv.pdf)
+- [Published v2.0 reader (Zenodo)](https://doi.org/10.5281/zenodo.25741798)
+- [Frozen v2.0 companion sources](https://github.com/dooven-prime/rime-lite/tree/paper21-v2.0/experiments/paper21)
 - [Statement correspondence](FORMALIZATION_MAP.v2.md)
 - [Lean build and axiom audit](lean/README.md)
 
