@@ -1,0 +1,80 @@
+{
+  "schema": "rime.paper-post-release-anchor.v1",
+  "paper_id": "PAPER5",
+  "release_version": "3.0",
+  "publication_status": "PUBLISHED",
+  "release_identity_claimed": true,
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "release_tag": {
+    "name": "paper5-v3.0",
+    "tag_object_sha": "fd164b32860006a56de856441984a0712f5279e5",
+    "target_commit_sha": "46b0cadbded55c1044594509e1f630f9db5179e9"
+  },
+  "pre_release_evidence": [
+    {
+      "role": "release-manifest",
+      "path": "experiments/paper5/candidate-manifest.v3.json",
+      "sha256_at_tag": "2ab02088c38cbfdebdab07b33c5e13d38ffe6366db8c83538a39b7eeccfaea90",
+      "size_at_tag": 19714,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "schema": "rime.paper5.review-candidate.v3",
+        "status": "REVIEW_CANDIDATE_NOT_PUBLISHED"
+      }
+    },
+    {
+      "role": "local-reader-build",
+      "path": "experiments/paper5/results/reader-build.v3.json",
+      "sha256_at_tag": "aa71808cdd5fbdabf5ffd0f0a590862cc5c7f2d9f0f1088f80af04233ed16df4",
+      "size_at_tag": 1623,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "status": "PASS_LOCAL_PAPER5_V3_READER_BUILD"
+      }
+    }
+  ],
+  "post_release_supplements": [
+    {
+      "role": "github-acceptance",
+      "path": "tools/release/paper5_v3/ci-acceptance.json",
+      "sha256": "1e30856ef827ad78266e52249e8430d59190bd5af56a17fe26ab59f19f27a4b7",
+      "size": 837,
+      "release_role": "POST_RELEASE_SUPPLEMENT_NOT_IN_RELEASE_TAG"
+    }
+  ],
+  "external_anchor": {
+    "provider": "Zenodo",
+    "doi": "10.5281/zenodo.25735015",
+    "record_id": "25735015",
+    "record_url": "https://zenodo.org/records/25735015",
+    "publication_date": "2026-12-29",
+    "deposited_files": [
+      {
+        "remote_name": "paper5_v3_arxiv.pdf",
+        "source_path_at_tag": "papers/paper5/paper5_v3_arxiv.pdf",
+        "sha256": "28d6fa8169d8d9857bbacd1e49c9f99b6c8d6779d4db52d06dab072e282f9d0c",
+        "size": 187293
+      }
+    ]
+  },
+  "versioned_repin_policy": {
+    "pre_release_manifest_mutation_allowed": false,
+    "pre_release_receipt_mutation_allowed": false,
+    "current_head_fallback_allowed": false,
+    "owner_change_requires_new_owner_version": true,
+    "consumer_change_requires_new_consumer_version_and_repin": true,
+    "shared_file_in_place_update_allowed": false
+  },
+  "authority_boundary": [
+    "The anchor establishes release-tag, evidence-root, and deposited-file byte identity only.",
+    "A DOI anchors only files actually deposited in that record.",
+    "Local closure verification is not independent mathematical validation.",
+    "Publication anchoring does not establish theorem truth or scientific adequacy.",
+    "The anchor is downstream metadata and is not part of the release tag it records."
+  ],
+  "notes": [
+    "This DOI deposits the reader PDF only. Lean sources and exact computational controls remain Git evidence fixed at paper5-v3.0; no software DOI or Lean ZIP is assigned.",
+    "Hosted acceptance checks 52 bound files, 14 regression tests, characteristic-zero rank replay, seven finite controls, and a strict 227-target Lean axiom audit with zero warnings. Concrete Rubik ranks are exact-computation results, not new Lean theorems.",
+    "Frozen candidate and preparation status text records the pre-publication snapshot; this downstream anchor does not rewrite accepted manuscript, proof, or evidence bytes."
+  ]
+}

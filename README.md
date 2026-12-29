@@ -25,7 +25,8 @@ predecessor.
 | Paper III v2.0 (historical) | earlier support-graph reachability and matrix-composition obstructions | <https://doi.org/10.5281/zenodo.21583070> |
 | Paper IV v3.0 | exact collision quotient of joint spectra and Rubik spectral realization | <https://doi.org/10.5281/zenodo.25520674> |
 | Paper IV v2.1 (historical) | earlier collision geometry of joint spectra | <https://doi.org/10.5281/zenodo.21972335> |
-| Paper V | Boolean support and commutator accessibility | <https://doi.org/10.5281/zenodo.21634007> |
+| Paper V v3.0 | Boolean support, exact routed saturation, cross-carrier decoupling, and global Lie depth | <https://doi.org/10.5281/zenodo.25735015> |
+| Paper V v2.0 (historical) | earlier Boolean support and commutator accessibility | <https://doi.org/10.5281/zenodo.21634007> |
 | Paper VI | linearized commutativity geometry, normality gates, and typed spectral registrations | <https://doi.org/10.5281/zenodo.21973224> |
 | Paper VII v3.0 | incidence geometry, rank protection, and the exact fixed-frame 2/9 law | <https://doi.org/10.5281/zenodo.25708565> |
 | Paper VIII | sectorized observable framework | <https://doi.org/10.5281/zenodo.21977464> |
