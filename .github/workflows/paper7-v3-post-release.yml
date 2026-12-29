@@ -1,0 +1,46 @@
+name: Paper VII v3 Published Archives
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/paper7-v3-post-release.yml"
+      - "docs/release-anchors/paper7-v3.0-publication.json"
+      - "tools/release/paper7_v3/**"
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/paper7-v3-post-release.yml"
+      - "docs/release-anchors/paper7-v3.0-publication.json"
+      - "tools/release/paper7_v3/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: paper7-v3-publication-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  publication-bytes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.13"
+
+      - name: Test source archive, license materialization, and publication rejection paths
+        run: python -O -B -m unittest discover -s tools/release/paper7_v3 -p "test_*.py" -v
+
+      - name: Verify the deposited PDF, Lean ZIP, and reciprocal metadata against the content tag
+        run: python -O -B tools/release/paper7_v3/publication.py --download-deposits --check-remote

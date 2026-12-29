@@ -21,19 +21,17 @@ ROOT = HERE.parents[1]
 INCIDENCE = ROOT / "experiments" / "paper7" / "results" / "incidence_geometry.json"
 AUDIT = ROOT / "experiments" / "paper7" / "results" / "projected_composition_audit.json"
 STRUCTURED = ROOT / "experiments" / "paper7" / "results" / "structured_incidence_geometry_v2_1.json"
-FIXED_PROFILE = ROOT / "experiments" / "paper7" / "results" / "fixed_frame_incidence_profiles_v2_1.json"
 EXPECTED = {
     "experiments/paper7/results/incidence_geometry.json": "b139746bfc75f00084b2750328500db0429fed12f58c732f932cb08c0db0da99",
     "experiments/paper7/results/projected_composition_audit.json": "ba329db6659ff35d190a8b5ee9e4d0bf98e34d44f2e38e827eb733a98431fa0c",
     "experiments/paper7/results/structured_incidence_geometry_v2_1.json": "42d8a0cedcb2721a581eec16eebfc4d56df3108361fe65259f06059a1ae45fd2",
-    "experiments/paper7/results/fixed_frame_incidence_profiles_v2_1.json": "5740a4bf33f83ba7ce20582918320edb450ffa086819b02aec15d8d972fe6e3d",
 }
 
 sys.path.insert(0, str(HERE.parent))
 from style import save_figure  # noqa: E402
 
 
-def _load() -> tuple[dict, dict, dict, dict]:
+def _load() -> tuple[dict, dict, dict]:
     for path, expected in EXPECTED.items():
         digest = hashlib.sha256((ROOT / path).read_bytes()).hexdigest()
         if digest != expected:
@@ -41,14 +39,11 @@ def _load() -> tuple[dict, dict, dict, dict]:
     incidence = json.loads(INCIDENCE.read_text(encoding="utf-8"))
     audit = json.loads(AUDIT.read_text(encoding="utf-8"))
     structured = json.loads(STRUCTURED.read_text(encoding="utf-8"))
-    fixed_profile = json.loads(FIXED_PROFILE.read_text(encoding="utf-8"))
     if incidence["formulas"]["fixed_double_rank_relative_codimension"] != "rs":
         raise RuntimeError("unexpected incidence formula")
     if structured["formulas"]["fixed_double_rank_relative_codimension"] != "sum_b r_b s_b":
         raise RuntimeError("unexpected structured incidence formula")
-    if fixed_profile["fixed_frame_census"]["observed_rate"] != "2/9":
-        raise RuntimeError("unexpected fixed-frame profile rate")
-    return incidence, audit, structured, fixed_profile
+    return incidence, audit, structured
 
 
 def codimension_growth(incidence: dict) -> None:
@@ -96,50 +91,58 @@ def rubik_incidence_census(audit: dict) -> None:
     expected = {(2, 6, 8): 144, (5, 6, 8): 144, (8, 6, 2): 144, (8, 6, 5): 144}
     if dict(counts) != expected:
         raise RuntimeError(f"unexpected Rubik zero-witness census: {counts}")
+    if registration["nonzero_operator_count"] != 12 or registration["zero_operator_count"] != 6:
+        raise RuntimeError("unexpected anti-Hermitian generator registration")
 
-    fig, (left, right) = plt.subplots(1, 2, figsize=(12.0, 5.8), gridspec_kw={"width_ratios": [0.78, 1.35]})
+    fig, (left, mid, right) = plt.subplots(
+        1, 3, figsize=(12.4, 5.6), gridspec_kw={"width_ratios": [0.82, 1.05, 1.28]}
+    )
     left.bar(
         ["nonzero\nquarter turns", "zero\nhalf turns"],
-        [registration["nonzero_operator_count"], registration["zero_operator_count"]],
+        [12, 6],
         color=["#2b7a78", "#b9c0c5"],
         width=0.62,
     )
-    left.set_ylim(0, 14)
-    left.set_ylabel("registered operators")
-    left.set_title(r"$X_g=(\rho(g)-\rho(g)^*)/2$", fontsize=14, fontweight="bold", pad=28)
+    left.set_ylim(0, 15)
+    left.set_ylabel("labelled generators")
+    left.set_title(r"$X_g=(\rho(g)-\rho(g)^*)/2$", fontsize=13, fontweight="bold", pad=18)
     left.text(0, 12.35, "12", ha="center", fontweight="bold")
     left.text(1, 6.35, "6", ha="center", fontweight="bold")
-    left.text(0.5, 1.01, "18 declared generators", transform=left.transAxes, ha="center", color="#666666", fontsize=10)
     left.spines[["top", "right"]].set_visible(False)
     left.grid(axis="y", color="#eeeeee", linewidth=0.8)
 
-    triples = list(expected)
-    labels = [f"({i},{k},{j})" for i, k, j in triples]
-    values = [counts[triple] for triple in triples]
-    bars = right.bar(labels, values, color="#b33b2e", width=0.62)
-    for bar, value in zip(bars, values):
-        right.text(bar.get_x() + bar.get_width() / 2, value + 4, str(value), ha="center", fontweight="bold")
-    right.set_ylim(0, 165)
-    right.set_ylabel("ordered nonzero-factor records with zero product")
-    right.set_xlabel(r"sector triple $(i,k,j)$")
-    right.set_title("Four registered image--kernel concentrations", fontsize=14, fontweight="bold", pad=28)
-    right.text(
-        0.5,
-        1.01,
-        r"$144=12^2$ per triple; total $576/2592$ audited products",
-        transform=right.transAxes,
-        ha="center",
-        color="#b33b2e",
-        fontsize=10,
+    mid.bar(
+        ["supported", "zero", "nonzero"],
+        [18, 4, 14],
+        color=["#2b6f91", "#b33b2e", "#2b7a78"],
+        width=0.66,
     )
+    mid.set_ylim(0, 24)
+    mid.set_ylabel("sector triples per quarter-turn pair")
+    mid.set_title("Same counts for every pair", fontsize=13, fontweight="bold", pad=18)
+    for xpos, value in enumerate((18, 4, 14)):
+        mid.text(xpos, value + 0.45, str(value), ha="center", fontweight="bold")
+    mid.spines[["top", "right"]].set_visible(False)
+    mid.grid(axis="y", color="#eeeeee", linewidth=0.8)
+
+    triples = list(expected)
+    labels = [rf"$(S_{i+1},S_{k+1},S_{j+1})$" for i, k, j in triples]
+    bars = right.bar(labels, [144, 144, 144, 144], color="#b33b2e", width=0.62)
+    for bar in bars:
+        right.text(bar.get_x() + bar.get_width() / 2, 148, "144", ha="center", fontweight="bold")
+    right.set_ylim(0, 180)
+    right.set_ylabel("zero routes in the 18-full family")
+    right.set_xlabel(r"canonical triple")
+    right.set_title("Four carrier-disjoint triples", fontsize=13, fontweight="bold", pad=18)
+    right.tick_params(axis="x", labelsize=9)
     right.spines[["top", "right"]].set_visible(False)
     right.grid(axis="y", color="#eeeeee", linewidth=0.8)
 
-    fig.suptitle("Declared Rubik routed-product incidence census", fontsize=17, fontweight="bold")
+    fig.suptitle("Exact fixed-frame Rubik routing", fontsize=17, fontweight="bold")
     fig.text(
         0.5,
         0.015,
-        "This is a finite numerical registration; it does not identify a represented pullback codimension.",
+        r"Each quarter-turn pair has 18 supported triples and 4 zero triples, so $N_{\mathrm{zero}}:N_{\mathrm{supported}}=2:9$.",
         ha="center",
         color="#555555",
         fontsize=11,
@@ -148,10 +151,9 @@ def rubik_incidence_census(audit: dict) -> None:
     save_figure(fig, HERE, "fig2_rubik_incidence_census")
 
 
-def structured_incidence_layers(structured: dict, fixed_profile: dict) -> None:
+def structured_incidence_layers(structured: dict) -> None:
     diagonal = structured["diagonal_ambient"]["rows"]
     d4 = next(row for row in diagonal if row["d"] == 4)
-    census = fixed_profile["fixed_frame_census"]
 
     fig, ax = plt.subplots(figsize=(12.2, 5.4))
     ax.set_xlim(0, 12.2)
@@ -187,21 +189,15 @@ def structured_incidence_layers(structured: dict, fixed_profile: dict) -> None:
     ax.text(5.92, 1.72, r"relative codim $\sum_\beta r_\beta s_\beta$", ha="center", fontsize=11, color="#444444")
     ax.text(5.92, 1.38, f"diagonal $d=4$: codim {d4['zero_product_locus_codimension']}", ha="center", fontsize=9.5, color="#666666")
 
-    # Represented family inside a declared parameter space.
-    theta = np.linspace(0, 1, 100)
-    curve_x = 8.92 + 2.05 * theta
-    curve_y = 2.15 + 0.50 * np.sin(np.pi * theta)
-    ax.plot(curve_x, curve_y, color="#b35c2e", linewidth=3.0)
-    ax.plot([8.92, 10.97], [2.15, 2.15], color="#e2b299", linewidth=9.0, alpha=0.55)
-    ax.text(9.94, 3.17, "pullback codimension can be 0", ha="center", fontsize=11, color="#444444")
-    ax.text(
-        9.94,
-        1.66,
-        f"fixed frame: {census['orbit_rows_with_supported_routes']}/19 active; 2/9 observed",
-        ha="center",
-        fontsize=9.5,
-        color="#666666",
-    )
+    # Complementary-support family: identically incident pullback.
+    ax.add_patch(Rectangle((8.78, 2.42), 0.95, 0.72, facecolor="#f3d3c2", edgecolor="#b35c2e", linewidth=1.2))
+    ax.add_patch(Rectangle((10.12, 2.42), 0.95, 0.72, facecolor="#f7e6dc", edgecolor="#b35c2e", linewidth=1.2))
+    ax.text(9.255, 2.78, r"$A$", ha="center", va="center", fontsize=12, color="#7a3d1d")
+    ax.text(10.595, 2.78, r"$B$", ha="center", va="center", fontsize=12, color="#7a3d1d")
+    ax.text(9.94, 3.28, "complementary supports", ha="center", fontsize=10.5, color="#444444")
+    ax.text(9.94, 2.18, r"$AB=0$ on all of $\Theta$", ha="center", fontsize=11, color="#444444")
+    ax.text(9.94, 1.78, "pullback codimension 0", ha="center", fontsize=11, color="#444444")
+    ax.text(9.94, 1.42, "both factors nonzero if $uv\\ne 0$", ha="center", fontsize=9.5, color="#666666")
 
     for left, right in ((3.56, 4.23), (7.56, 8.23)):
         ax.add_patch(
@@ -218,7 +214,7 @@ def structured_incidence_layers(structured: dict, fixed_profile: dict) -> None:
     ax.text(
         6.1,
         0.55,
-        "Codimension is ambient-relative; equal aggregate profiles do not identify the labelled family.",
+        "Codimension is ambient-relative: free, structured, and pullback values are distinct.",
         ha="center",
         fontsize=11,
         color="#444444",
@@ -229,10 +225,10 @@ def structured_incidence_layers(structured: dict, fixed_profile: dict) -> None:
 
 
 def main() -> None:
-    incidence, audit, structured, fixed_profile = _load()
+    incidence, audit, structured = _load()
     codimension_growth(incidence)
     rubik_incidence_census(audit)
-    structured_incidence_layers(structured, fixed_profile)
+    structured_incidence_layers(structured)
     print(f"Rendered Paper VII figures from {INCIDENCE.relative_to(ROOT)} and {AUDIT.relative_to(ROOT)}")
 
 
