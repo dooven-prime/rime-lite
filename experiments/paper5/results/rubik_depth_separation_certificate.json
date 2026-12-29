@@ -1,0 +1,6480 @@
+{
+ "arithmetic": "exact modular arithmetic in F_p[omega], omega^2+omega+1=0",
+ "cross_prime_differing_fields": 0,
+ "cross_prime_diffs_by_prime": {
+  "1000000009": [],
+  "100000039": []
+ },
+ "depth_conventions": {
+  "lie": "1-based: L_1 = span{X_g}; L_{d+1} = L_d + [span{X_g}, L_d]; X_g = (U_g - U_{g^-1})/2",
+  "pair_label": "S{i}<-S{j} means target sector i, source sector j",
+  "routed": "C_0(i,j) = span{Q_i Q_j}; routed depth d counts transport factors"
+ },
+ "embedded_data_sha256": "9f4dfb0039178e8c3361f46796cb1eebade5ea2478d7293b9b72fa639264ac4e",
+ "global": {
+  "checks": {
+   "projectors_idempotent": true,
+   "projectors_orthogonal": true,
+   "projectors_sum_identity": true
+  },
+  "group_algebra_dim": 379,
+  "inverse_generators_verified": true,
+  "lie_dim": 122,
+  "lie_filt_dims": [
+   6,
+   18,
+   53,
+   95,
+   117,
+   122,
+   122
+  ],
+  "lie_stabilization_depth": 7,
+  "routed_nested": true,
+  "routed_stabilization_depth": 4,
+  "word_span_dims": [
+   1,
+   18,
+   211,
+   379,
+   379
+  ],
+  "zero_skew_generators": [
+   2,
+   5,
+   8,
+   11,
+   14,
+   17
+  ]
+ },
+ "pairs": {
+  "S1<-S1": {
+   "U_core": 2,
+   "U_full": 208,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": 0,
+    "eo": null,
+    "ep": 0
+   },
+   "d_act": 0,
+   "d_sat": 0,
+   "group_algebra_corner_dim": 1,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     1,
+     1
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     1,
+     1
+    ]
+   },
+   "r": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "S1<-S2": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     1,
+     0
+    ],
+    "eo": [
+     0,
+     2
+    ],
+    "ep": [
+     1,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S1<-S3": {
+   "U_core": 3,
+   "U_full": 432,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     1,
+     0
+    ],
+    "eo": [
+     0,
+     3
+    ],
+    "ep": [
+     1,
+     3
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S1<-S4": {
+   "U_core": 2,
+   "U_full": 288,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     2
+    ],
+    "cp": [
+     1,
+     0
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     1,
+     2
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S1<-S5": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     1,
+     0
+    ],
+    "eo": [
+     0,
+     1
+    ],
+    "ep": [
+     1,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S1<-S6": {
+   "U_core": 3,
+   "U_full": 432,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     1,
+     0
+    ],
+    "eo": [
+     0,
+     3
+    ],
+    "ep": [
+     1,
+     3
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S1<-S7": {
+   "U_core": 6,
+   "U_full": 624,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     3
+    ],
+    "cp": [
+     1,
+     3
+    ],
+    "eo": [
+     0,
+     3
+    ],
+    "ep": [
+     1,
+     3
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S1<-S8": {
+   "U_core": 1,
+   "U_full": 64,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     1,
+     1
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     1,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S1<-S9": {
+   "U_core": 3,
+   "U_full": 192,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     3
+    ],
+    "cp": [
+     1,
+     3
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     1,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S2<-S1": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     1
+    ],
+    "eo": [
+     2,
+     0
+    ],
+    "ep": [
+     0,
+     1
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S2<-S2": {
+   "U_core": 4,
+   "U_full": 4,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     1,
+     3,
+     4,
+     4,
+     4
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": null
+   },
+   "d_act": 0,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 4,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     2,
+     2
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    1,
+    3,
+    4,
+    4,
+    4
+   ]
+  },
+  "S2<-S3": {
+   "U_core": 6,
+   "U_full": 6,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     6,
+     6,
+     6
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": null
+   },
+   "d_act": 2,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 6,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     2,
+     3
+    ],
+    "ep": [
+     0,
+     3
+    ]
+   },
+   "r": [
+    0,
+    0,
+    6,
+    6,
+    6
+   ]
+  },
+  "S2<-S4": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     2
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     2,
+     0
+    ],
+    "ep": [
+     0,
+     2
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S2<-S5": {
+   "U_core": 2,
+   "U_full": 2,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 1,
+    "ep": null
+   },
+   "d_act": 1,
+   "d_sat": 1,
+   "group_algebra_corner_dim": 2,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     2,
+     1
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    0,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "S2<-S6": {
+   "U_core": 6,
+   "U_full": 6,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     3,
+     6,
+     6,
+     6
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": null
+   },
+   "d_act": 1,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 6,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     2,
+     3
+    ],
+    "ep": [
+     0,
+     3
+    ]
+   },
+   "r": [
+    0,
+    3,
+    6,
+    6,
+    6
+   ]
+  },
+  "S2<-S7": {
+   "U_core": 6,
+   "U_full": 6,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     6,
+     6,
+     6
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": null
+   },
+   "d_act": 2,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 6,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     3
+    ],
+    "cp": [
+     0,
+     3
+    ],
+    "eo": [
+     2,
+     3
+    ],
+    "ep": [
+     0,
+     3
+    ]
+   },
+   "r": [
+    0,
+    0,
+    6,
+    6,
+    6
+   ]
+  },
+  "S2<-S8": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     1
+    ],
+    "eo": [
+     2,
+     0
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S2<-S9": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     3
+    ],
+    "cp": [
+     0,
+     3
+    ],
+    "eo": [
+     2,
+     0
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S3<-S1": {
+   "U_core": 3,
+   "U_full": 432,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     1
+    ],
+    "eo": [
+     3,
+     0
+    ],
+    "ep": [
+     3,
+     1
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S3<-S2": {
+   "U_core": 6,
+   "U_full": 6,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     6,
+     6,
+     6
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": null
+   },
+   "d_act": 2,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 6,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     3,
+     2
+    ],
+    "ep": [
+     3,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    6,
+    6,
+    6
+   ]
+  },
+  "S3<-S3": {
+   "U_core": 18,
+   "U_full": 1305,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     1,
+     6,
+     9,
+     9,
+     9
+    ],
+    "ep": [
+     1,
+     6,
+     9,
+     9,
+     9
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": 2
+   },
+   "d_act": 0,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 18,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 6,
+   "lie_corner_filt": [
+    3,
+    3,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": 3,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     3,
+     3
+    ],
+    "ep": [
+     3,
+     3
+    ]
+   },
+   "r": [
+    1,
+    6,
+    18,
+    18,
+    18
+   ]
+  },
+  "S3<-S4": {
+   "U_core": 6,
+   "U_full": 864,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     6,
+     6,
+     6
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": null,
+    "ep": 2
+   },
+   "d_act": 2,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 6,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     2
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     3,
+     0
+    ],
+    "ep": [
+     3,
+     2
+    ]
+   },
+   "r": [
+    0,
+    0,
+    6,
+    6,
+    6
+   ]
+  },
+  "S3<-S5": {
+   "U_core": 3,
+   "U_full": 3,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     3,
+     3,
+     3
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": null
+   },
+   "d_act": 2,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 3,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     3,
+     1
+    ],
+    "ep": [
+     3,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    3,
+    3,
+    3
+   ]
+  },
+  "S3<-S6": {
+   "U_core": 18,
+   "U_full": 1305,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     5,
+     9,
+     9,
+     9
+    ],
+    "ep": [
+     0,
+     5,
+     9,
+     9,
+     9
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": 2
+   },
+   "d_act": 1,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 18,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 18,
+   "lie_corner_filt": [
+    3,
+    6,
+    9,
+    15,
+    18,
+    18,
+    18
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": 5,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     3,
+     3
+    ],
+    "ep": [
+     3,
+     3
+    ]
+   },
+   "r": [
+    0,
+    5,
+    18,
+    18,
+    18
+   ]
+  },
+  "S3<-S7": {
+   "U_core": 18,
+   "U_full": 1305,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     6,
+     9,
+     9,
+     9
+    ],
+    "ep": [
+     0,
+     5,
+     9,
+     9,
+     9
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": 2
+   },
+   "d_act": 1,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 18,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 18,
+   "lie_corner_filt": [
+    3,
+    9,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": 3,
+   "p_core": {
+    "co": [
+     0,
+     3
+    ],
+    "cp": [
+     0,
+     3
+    ],
+    "eo": [
+     3,
+     3
+    ],
+    "ep": [
+     3,
+     3
+    ]
+   },
+   "r": [
+    0,
+    6,
+    18,
+    18,
+    18
+   ]
+  },
+  "S3<-S8": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     1
+    ],
+    "eo": [
+     3,
+     0
+    ],
+    "ep": [
+     3,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S3<-S9": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     3
+    ],
+    "cp": [
+     0,
+     3
+    ],
+    "eo": [
+     3,
+     0
+    ],
+    "ep": [
+     3,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S4<-S1": {
+   "U_core": 2,
+   "U_full": 288,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     2,
+     0
+    ],
+    "cp": [
+     0,
+     1
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     2,
+     1
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S4<-S2": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     2,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     2
+    ],
+    "ep": [
+     2,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S4<-S3": {
+   "U_core": 6,
+   "U_full": 864,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     6,
+     6,
+     6
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": null,
+    "ep": 2
+   },
+   "d_act": 2,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 6,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     2,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     3
+    ],
+    "ep": [
+     2,
+     3
+    ]
+   },
+   "r": [
+    0,
+    0,
+    6,
+    6,
+    6
+   ]
+  },
+  "S4<-S4": {
+   "U_core": 8,
+   "U_full": 580,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     1,
+     3,
+     4,
+     4,
+     4
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     1,
+     3,
+     4,
+     4,
+     4
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": 2,
+    "cp": null,
+    "eo": null,
+    "ep": 2
+   },
+   "d_act": 0,
+   "d_sat": 3,
+   "group_algebra_corner_dim": 8,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     2,
+     2
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     2,
+     2
+    ]
+   },
+   "r": [
+    1,
+    3,
+    7,
+    8,
+    8
+   ]
+  },
+  "S4<-S5": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     2,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     1
+    ],
+    "ep": [
+     2,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S4<-S6": {
+   "U_core": 6,
+   "U_full": 864,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     3,
+     6,
+     6,
+     6
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": null,
+    "ep": 2
+   },
+   "d_act": 1,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 6,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     2,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     3
+    ],
+    "ep": [
+     2,
+     3
+    ]
+   },
+   "r": [
+    0,
+    3,
+    6,
+    6,
+    6
+   ]
+  },
+  "S4<-S7": {
+   "U_core": 12,
+   "U_full": 870,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     6,
+     6,
+     6
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     6,
+     6,
+     6
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": 2,
+    "cp": null,
+    "eo": null,
+    "ep": 2
+   },
+   "d_act": 2,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 12,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     2,
+     3
+    ],
+    "cp": [
+     0,
+     3
+    ],
+    "eo": [
+     0,
+     3
+    ],
+    "ep": [
+     2,
+     3
+    ]
+   },
+   "r": [
+    0,
+    0,
+    12,
+    12,
+    12
+   ]
+  },
+  "S4<-S8": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     2,
+     0
+    ],
+    "cp": [
+     0,
+     1
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     2,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S4<-S9": {
+   "U_core": 6,
+   "U_full": 6,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     3,
+     6,
+     6,
+     6
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": 2,
+    "cp": null,
+    "eo": null,
+    "ep": null
+   },
+   "d_act": 1,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 6,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     2,
+     3
+    ],
+    "cp": [
+     0,
+     3
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     2,
+     0
+    ]
+   },
+   "r": [
+    0,
+    3,
+    6,
+    6,
+    6
+   ]
+  },
+  "S5<-S1": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     1
+    ],
+    "eo": [
+     1,
+     0
+    ],
+    "ep": [
+     0,
+     1
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S5<-S2": {
+   "U_core": 2,
+   "U_full": 2,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 1,
+    "ep": null
+   },
+   "d_act": 1,
+   "d_sat": 1,
+   "group_algebra_corner_dim": 2,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     1,
+     2
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    0,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "S5<-S3": {
+   "U_core": 3,
+   "U_full": 3,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     3,
+     3,
+     3
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": null
+   },
+   "d_act": 2,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 3,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     1,
+     3
+    ],
+    "ep": [
+     0,
+     3
+    ]
+   },
+   "r": [
+    0,
+    0,
+    3,
+    3,
+    3
+   ]
+  },
+  "S5<-S4": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     2
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     1,
+     0
+    ],
+    "ep": [
+     0,
+     2
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S5<-S5": {
+   "U_core": 1,
+   "U_full": 1,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 0,
+    "ep": null
+   },
+   "d_act": 0,
+   "d_sat": 0,
+   "group_algebra_corner_dim": 1,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     1,
+     1
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "S5<-S6": {
+   "U_core": 3,
+   "U_full": 3,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     3,
+     3,
+     3,
+     3
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 1,
+    "ep": null
+   },
+   "d_act": 1,
+   "d_sat": 1,
+   "group_algebra_corner_dim": 3,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     1,
+     3
+    ],
+    "ep": [
+     0,
+     3
+    ]
+   },
+   "r": [
+    0,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "S5<-S7": {
+   "U_core": 3,
+   "U_full": 3,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     3,
+     3,
+     3
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": null
+   },
+   "d_act": 2,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 3,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     3
+    ],
+    "cp": [
+     0,
+     3
+    ],
+    "eo": [
+     1,
+     3
+    ],
+    "ep": [
+     0,
+     3
+    ]
+   },
+   "r": [
+    0,
+    0,
+    3,
+    3,
+    3
+   ]
+  },
+  "S5<-S8": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     1
+    ],
+    "eo": [
+     1,
+     0
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S5<-S9": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     3
+    ],
+    "cp": [
+     0,
+     3
+    ],
+    "eo": [
+     1,
+     0
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S6<-S1": {
+   "U_core": 3,
+   "U_full": 432,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     1
+    ],
+    "eo": [
+     3,
+     0
+    ],
+    "ep": [
+     3,
+     1
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S6<-S2": {
+   "U_core": 6,
+   "U_full": 6,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     3,
+     6,
+     6,
+     6
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": null
+   },
+   "d_act": 1,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 6,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     3,
+     2
+    ],
+    "ep": [
+     3,
+     0
+    ]
+   },
+   "r": [
+    0,
+    3,
+    6,
+    6,
+    6
+   ]
+  },
+  "S6<-S3": {
+   "U_core": 18,
+   "U_full": 1305,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     5,
+     9,
+     9,
+     9
+    ],
+    "ep": [
+     0,
+     5,
+     9,
+     9,
+     9
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": 2
+   },
+   "d_act": 1,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 18,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 18,
+   "lie_corner_filt": [
+    3,
+    6,
+    9,
+    15,
+    18,
+    18,
+    18
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": 5,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     3,
+     3
+    ],
+    "ep": [
+     3,
+     3
+    ]
+   },
+   "r": [
+    0,
+    5,
+    18,
+    18,
+    18
+   ]
+  },
+  "S6<-S4": {
+   "U_core": 6,
+   "U_full": 864,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     3,
+     6,
+     6,
+     6
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": null,
+    "ep": 2
+   },
+   "d_act": 1,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 6,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     2
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     3,
+     0
+    ],
+    "ep": [
+     3,
+     2
+    ]
+   },
+   "r": [
+    0,
+    3,
+    6,
+    6,
+    6
+   ]
+  },
+  "S6<-S5": {
+   "U_core": 3,
+   "U_full": 3,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     3,
+     3,
+     3,
+     3
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 1,
+    "ep": null
+   },
+   "d_act": 1,
+   "d_sat": 1,
+   "group_algebra_corner_dim": 3,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     3,
+     1
+    ],
+    "ep": [
+     3,
+     0
+    ]
+   },
+   "r": [
+    0,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "S6<-S6": {
+   "U_core": 18,
+   "U_full": 1305,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     1,
+     6,
+     9,
+     9,
+     9
+    ],
+    "ep": [
+     1,
+     6,
+     9,
+     9,
+     9
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": 2
+   },
+   "d_act": 0,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 18,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 6,
+   "lie_corner_filt": [
+    3,
+    3,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": 3,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0
+    ],
+    "eo": [
+     3,
+     3
+    ],
+    "ep": [
+     3,
+     3
+    ]
+   },
+   "r": [
+    1,
+    6,
+    18,
+    18,
+    18
+   ]
+  },
+  "S6<-S7": {
+   "U_core": 18,
+   "U_full": 1305,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     5,
+     9,
+     9,
+     9
+    ],
+    "ep": [
+     0,
+     6,
+     9,
+     9,
+     9
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": 2
+   },
+   "d_act": 1,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 18,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 18,
+   "lie_corner_filt": [
+    3,
+    9,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": 3,
+   "p_core": {
+    "co": [
+     0,
+     3
+    ],
+    "cp": [
+     0,
+     3
+    ],
+    "eo": [
+     3,
+     3
+    ],
+    "ep": [
+     3,
+     3
+    ]
+   },
+   "r": [
+    0,
+    6,
+    18,
+    18,
+    18
+   ]
+  },
+  "S6<-S8": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     1
+    ],
+    "eo": [
+     3,
+     0
+    ],
+    "ep": [
+     3,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S6<-S9": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     3
+    ],
+    "cp": [
+     0,
+     3
+    ],
+    "eo": [
+     3,
+     0
+    ],
+    "ep": [
+     3,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S7<-S1": {
+   "U_core": 6,
+   "U_full": 624,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     3,
+     0
+    ],
+    "cp": [
+     3,
+     1
+    ],
+    "eo": [
+     3,
+     0
+    ],
+    "ep": [
+     3,
+     1
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S7<-S2": {
+   "U_core": 6,
+   "U_full": 6,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     6,
+     6,
+     6
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": null
+   },
+   "d_act": 2,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 6,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     3,
+     0
+    ],
+    "cp": [
+     3,
+     0
+    ],
+    "eo": [
+     3,
+     2
+    ],
+    "ep": [
+     3,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    6,
+    6,
+    6
+   ]
+  },
+  "S7<-S3": {
+   "U_core": 18,
+   "U_full": 1305,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     6,
+     9,
+     9,
+     9
+    ],
+    "ep": [
+     0,
+     5,
+     9,
+     9,
+     9
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": 2
+   },
+   "d_act": 1,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 18,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 18,
+   "lie_corner_filt": [
+    3,
+    9,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": 3,
+   "p_core": {
+    "co": [
+     3,
+     0
+    ],
+    "cp": [
+     3,
+     0
+    ],
+    "eo": [
+     3,
+     3
+    ],
+    "ep": [
+     3,
+     3
+    ]
+   },
+   "r": [
+    0,
+    6,
+    18,
+    18,
+    18
+   ]
+  },
+  "S7<-S4": {
+   "U_core": 12,
+   "U_full": 870,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     6,
+     6,
+     6
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     6,
+     6,
+     6
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": 2,
+    "cp": null,
+    "eo": null,
+    "ep": 2
+   },
+   "d_act": 2,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 12,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     3,
+     2
+    ],
+    "cp": [
+     3,
+     0
+    ],
+    "eo": [
+     3,
+     0
+    ],
+    "ep": [
+     3,
+     2
+    ]
+   },
+   "r": [
+    0,
+    0,
+    12,
+    12,
+    12
+   ]
+  },
+  "S7<-S5": {
+   "U_core": 3,
+   "U_full": 3,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     3,
+     3,
+     3
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": null
+   },
+   "d_act": 2,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 3,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     3,
+     0
+    ],
+    "cp": [
+     3,
+     0
+    ],
+    "eo": [
+     3,
+     1
+    ],
+    "ep": [
+     3,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    3,
+    3,
+    3
+   ]
+  },
+  "S7<-S6": {
+   "U_core": 18,
+   "U_full": 1305,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     5,
+     9,
+     9,
+     9
+    ],
+    "ep": [
+     0,
+     6,
+     9,
+     9,
+     9
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": null,
+    "eo": 2,
+    "ep": 2
+   },
+   "d_act": 1,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 18,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 18,
+   "lie_corner_filt": [
+    3,
+    9,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": 3,
+   "p_core": {
+    "co": [
+     3,
+     0
+    ],
+    "cp": [
+     3,
+     0
+    ],
+    "eo": [
+     3,
+     3
+    ],
+    "ep": [
+     3,
+     3
+    ]
+   },
+   "r": [
+    0,
+    6,
+    18,
+    18,
+    18
+   ]
+  },
+  "S7<-S7": {
+   "U_core": 36,
+   "U_full": 1890,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     1,
+     6,
+     9,
+     9,
+     9
+    ],
+    "cp": [
+     1,
+     6,
+     9,
+     9,
+     9
+    ],
+    "eo": [
+     1,
+     6,
+     9,
+     9,
+     9
+    ],
+    "ep": [
+     1,
+     6,
+     9,
+     9,
+     9
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": 2,
+    "cp": 2,
+    "eo": 2,
+    "ep": 2
+   },
+   "d_act": 0,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 36,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 18,
+   "lie_corner_filt": [
+    6,
+    12,
+    15,
+    18,
+    18,
+    18,
+    18
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": 4,
+   "p_core": {
+    "co": [
+     3,
+     3
+    ],
+    "cp": [
+     3,
+     3
+    ],
+    "eo": [
+     3,
+     3
+    ],
+    "ep": [
+     3,
+     3
+    ]
+   },
+   "r": [
+    1,
+    12,
+    36,
+    36,
+    36
+   ]
+  },
+  "S7<-S8": {
+   "U_core": 3,
+   "U_full": 192,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     3,
+     3,
+     3
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": 2,
+    "eo": null,
+    "ep": null
+   },
+   "d_act": 2,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 3,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     3,
+     0
+    ],
+    "cp": [
+     3,
+     1
+    ],
+    "eo": [
+     3,
+     0
+    ],
+    "ep": [
+     3,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    3,
+    3,
+    3
+   ]
+  },
+  "S7<-S9": {
+   "U_core": 18,
+   "U_full": 585,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     5,
+     9,
+     9,
+     9
+    ],
+    "cp": [
+     0,
+     5,
+     9,
+     9,
+     9
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": 2,
+    "cp": 2,
+    "eo": null,
+    "ep": null
+   },
+   "d_act": 1,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 18,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 18,
+   "lie_corner_filt": [
+    2,
+    8,
+    15,
+    18,
+    18,
+    18,
+    18
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": 4,
+   "p_core": {
+    "co": [
+     3,
+     3
+    ],
+    "cp": [
+     3,
+     3
+    ],
+    "eo": [
+     3,
+     0
+    ],
+    "ep": [
+     3,
+     0
+    ]
+   },
+   "r": [
+    0,
+    5,
+    18,
+    18,
+    18
+   ]
+  },
+  "S8<-S1": {
+   "U_core": 1,
+   "U_full": 64,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     1,
+     1
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     1
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S8<-S2": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     1,
+     0
+    ],
+    "eo": [
+     0,
+     2
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S8<-S3": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     1,
+     0
+    ],
+    "eo": [
+     0,
+     3
+    ],
+    "ep": [
+     0,
+     3
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S8<-S4": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     2
+    ],
+    "cp": [
+     1,
+     0
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     2
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S8<-S5": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     1,
+     0
+    ],
+    "eo": [
+     0,
+     1
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S8<-S6": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     1,
+     0
+    ],
+    "eo": [
+     0,
+     3
+    ],
+    "ep": [
+     0,
+     3
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S8<-S7": {
+   "U_core": 3,
+   "U_full": 192,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     3,
+     3,
+     3
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": 2,
+    "eo": null,
+    "ep": null
+   },
+   "d_act": 2,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 3,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     3
+    ],
+    "cp": [
+     1,
+     3
+    ],
+    "eo": [
+     0,
+     3
+    ],
+    "ep": [
+     0,
+     3
+    ]
+   },
+   "r": [
+    0,
+    0,
+    3,
+    3,
+    3
+   ]
+  },
+  "S8<-S8": {
+   "U_core": 1,
+   "U_full": 64,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": 0,
+    "eo": null,
+    "ep": null
+   },
+   "d_act": 0,
+   "d_sat": 0,
+   "group_algebra_corner_dim": 1,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     0
+    ],
+    "cp": [
+     1,
+     1
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "S8<-S9": {
+   "U_core": 3,
+   "U_full": 192,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     3,
+     3,
+     3,
+     3
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": 1,
+    "eo": null,
+    "ep": null
+   },
+   "d_act": 1,
+   "d_sat": 1,
+   "group_algebra_corner_dim": 3,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     0,
+     3
+    ],
+    "cp": [
+     1,
+     3
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    0,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "S9<-S1": {
+   "U_core": 3,
+   "U_full": 192,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     3,
+     0
+    ],
+    "cp": [
+     3,
+     1
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     1
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S9<-S2": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     3,
+     0
+    ],
+    "cp": [
+     3,
+     0
+    ],
+    "eo": [
+     0,
+     2
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S9<-S3": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     3,
+     0
+    ],
+    "cp": [
+     3,
+     0
+    ],
+    "eo": [
+     0,
+     3
+    ],
+    "ep": [
+     0,
+     3
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S9<-S4": {
+   "U_core": 6,
+   "U_full": 6,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     3,
+     6,
+     6,
+     6
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": 2,
+    "cp": null,
+    "eo": null,
+    "ep": null
+   },
+   "d_act": 1,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 6,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     3,
+     2
+    ],
+    "cp": [
+     3,
+     0
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     2
+    ]
+   },
+   "r": [
+    0,
+    3,
+    6,
+    6,
+    6
+   ]
+  },
+  "S9<-S5": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     3,
+     0
+    ],
+    "cp": [
+     3,
+     0
+    ],
+    "eo": [
+     0,
+     1
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S9<-S6": {
+   "U_core": 0,
+   "U_full": 0,
+   "active": false,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "group_algebra_corner_dim": 0,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "p_core": {
+    "co": [
+     3,
+     0
+    ],
+    "cp": [
+     3,
+     0
+    ],
+    "eo": [
+     0,
+     3
+    ],
+    "ep": [
+     0,
+     3
+    ]
+   },
+   "r": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "S9<-S7": {
+   "U_core": 18,
+   "U_full": 585,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     5,
+     9,
+     9,
+     9
+    ],
+    "cp": [
+     0,
+     5,
+     9,
+     9,
+     9
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": 2,
+    "cp": 2,
+    "eo": null,
+    "ep": null
+   },
+   "d_act": 1,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 18,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 18,
+   "lie_corner_filt": [
+    2,
+    8,
+    15,
+    18,
+    18,
+    18,
+    18
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": 4,
+   "p_core": {
+    "co": [
+     3,
+     3
+    ],
+    "cp": [
+     3,
+     3
+    ],
+    "eo": [
+     0,
+     3
+    ],
+    "ep": [
+     0,
+     3
+    ]
+   },
+   "r": [
+    0,
+    5,
+    18,
+    18,
+    18
+   ]
+  },
+  "S9<-S8": {
+   "U_core": 3,
+   "U_full": 192,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cp": [
+     0,
+     3,
+     3,
+     3,
+     3
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": null,
+    "cp": 1,
+    "eo": null,
+    "ep": null
+   },
+   "d_act": 1,
+   "d_sat": 1,
+   "group_algebra_corner_dim": 3,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 0,
+   "lie_corner_filt": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": null,
+   "p_core": {
+    "co": [
+     3,
+     0
+    ],
+    "cp": [
+     3,
+     1
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    0,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "S9<-S9": {
+   "U_core": 18,
+   "U_full": 585,
+   "active": true,
+   "carrier_block_ranks": {
+    "co": [
+     1,
+     6,
+     9,
+     9,
+     9
+    ],
+    "cp": [
+     1,
+     6,
+     9,
+     9,
+     9
+    ],
+    "eo": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "carrier_block_sat_depth": {
+    "co": 2,
+    "cp": 2,
+    "eo": null,
+    "ep": null
+   },
+   "d_act": 0,
+   "d_sat": 2,
+   "group_algebra_corner_dim": 18,
+   "group_corner_equals_Csat": true,
+   "lie_corner_dim": 12,
+   "lie_corner_filt": [
+    6,
+    9,
+    9,
+    12,
+    12,
+    12,
+    12
+   ],
+   "lie_corner_in_Csat": true,
+   "lie_corner_sat_depth": 4,
+   "p_core": {
+    "co": [
+     3,
+     3
+    ],
+    "cp": [
+     3,
+     3
+    ],
+    "eo": [
+     0,
+     0
+    ],
+    "ep": [
+     0,
+     0
+    ]
+   },
+   "r": [
+    1,
+    12,
+    18,
+    18,
+    18
+   ]
+  }
+ },
+ "per_prime_metadata": [
+  {
+   "checks": {
+    "projectors_idempotent": true,
+    "projectors_orthogonal": true,
+    "projectors_sum_identity": true
+   },
+   "omega_mod_p": 499501,
+   "prime": 1000003
+  },
+  {
+   "checks": {
+    "projectors_idempotent": true,
+    "projectors_orthogonal": true,
+    "projectors_sum_identity": true
+   },
+   "omega_mod_p": 8694902,
+   "prime": 100000039
+  },
+  {
+   "checks": {
+    "projectors_idempotent": true,
+    "projectors_orthogonal": true,
+    "projectors_sum_identity": true
+   },
+   "omega_mod_p": 115381398,
+   "prime": 1000000009
+  }
+ ],
+ "primes": [
+  1000003,
+  100000039,
+  1000000009
+ ],
+ "representation": "exact 228-dimensional Rubik representation on cores cp (8), ep (12), co (8, over Q(omega)), eo (12); full blocks cp(x)I_8, ep(x)I_12, co, eo",
+ "summary": {
+  "active_pairs_attaining_U_core": 42,
+  "active_pairs_matching_group_algebra_corner": 43,
+  "active_pairs_strictly_below_U_core": {
+   "S1<-S1": [
+    1,
+    2
+   ]
+  },
+  "all_lie_active_pairs_lag_d_sat": true,
+  "d_act_distribution": {
+   "0": 9,
+   "1": 20,
+   "2": 14
+  },
+  "d_sat_distribution": {
+   "0": 3,
+   "1": 6,
+   "2": 33,
+   "3": 1
+  },
+  "d_sat_equals_3_pairs": [
+   "S4<-S4"
+  ],
+  "joint_d_act_d_sat": {
+   "(0,0)": 3,
+   "(0,2)": 5,
+   "(0,3)": 1,
+   "(1,1)": 6,
+   "(1,2)": 14,
+   "(2,2)": 14
+  },
+  "lie_active_pairs": [
+   "S3<-S3",
+   "S3<-S6",
+   "S3<-S7",
+   "S6<-S3",
+   "S6<-S6",
+   "S6<-S7",
+   "S7<-S3",
+   "S7<-S6",
+   "S7<-S7",
+   "S7<-S9",
+   "S9<-S7",
+   "S9<-S9"
+  ],
+  "lie_corner_sat_depth_by_pair": {
+   "S3<-S3": 3,
+   "S3<-S6": 5,
+   "S3<-S7": 3,
+   "S6<-S3": 5,
+   "S6<-S6": 3,
+   "S6<-S7": 3,
+   "S7<-S3": 3,
+   "S7<-S6": 3,
+   "S7<-S7": 4,
+   "S7<-S9": 4,
+   "S9<-S7": 4,
+   "S9<-S9": 4
+  },
+  "lie_corners_inside_Csat_all_pairs": true,
+  "max_d_act": 2,
+  "max_d_sat": 3,
+  "n_active_pairs": 43,
+  "n_lie_active_pairs": 12,
+  "n_lie_silent_active_pairs": 31,
+  "n_pairs": 81,
+  "pairs_with_d_sat_gt_d_act": [
+   "S2<-S2",
+   "S2<-S6",
+   "S3<-S3",
+   "S3<-S6",
+   "S3<-S7",
+   "S4<-S4",
+   "S4<-S6",
+   "S4<-S9",
+   "S6<-S2",
+   "S6<-S3",
+   "S6<-S4",
+   "S6<-S6",
+   "S6<-S7",
+   "S7<-S3",
+   "S7<-S6",
+   "S7<-S7",
+   "S7<-S9",
+   "S9<-S4",
+   "S9<-S7",
+   "S9<-S9"
+  ],
+  "sum_saturated_dims_active": 379
+ },
+ "title": "Paper V v3.0 exact Rubik three-layer depth separation certificate"
+}

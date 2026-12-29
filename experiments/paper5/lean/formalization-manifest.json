@@ -1,0 +1,68 @@
+{
+  "schema": "rime.paper5.lean-formalization-manifest.v3",
+  "formalization_id": "PAPER5-V3-SUPPORT-DEPTH-LEAN",
+  "status": "PARTIAL_FORMALIZATION",
+  "entry_point": "lean/Paper5.lean",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_revision": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "source_files": [
+    "lean/Paper5.lean",
+    "lean/Paper5/SupportPartition.lean",
+    "lean/Paper5/CenteredBracket.lean",
+    "lean/Paper5/DepthAndCarrierBounds.lean",
+    "lean/Paper5AxiomAudit.lean"
+  ],
+  "sha256": {
+    "lean/Paper5.lean": "321b7bf325585bb988289081860d4355c4282042aa318ae4819b3eed95721945",
+    "lean/Paper5/SupportPartition.lean": "ce0b123666478a383fffa8bfe0db33618a11845fed6b5efbbd4431055299f429",
+    "lean/Paper5/CenteredBracket.lean": "30d38b35ab4ba9febac7eff346843ee7a32099327fc94334ac3e36e3967afac9",
+    "lean/Paper5/DepthAndCarrierBounds.lean": "575c4522f5a94248fc4062659b456da29ec600b2c84afa2851dcd0bec262377c",
+    "lean/Paper5AxiomAudit.lean": "63c64c41ec627084fbc010588f234ff6cc752fbfe89f4d864ac459b564fcc494"
+  },
+  "modules": {
+    "Paper5.SupportPartition": {
+      "declarations_audited": 32,
+      "coverage": [
+        "Theorem 3.1 four-class (R_1, R_2) partition",
+        "Lemma 6.1 image-kernel criterion (linear-map and matrix forms)",
+        "Lemma 6.2 rank protection",
+        "Theorem 4.1 exact same-support counterexample"
+      ]
+    },
+    "Paper5.CenteredBracket": {
+      "declarations_audited": 4,
+      "coverage": [
+        "Proposition 5.1 centered scalar bracket emergence"
+      ]
+    },
+    "Paper5.DepthAndCarrierBounds": {
+      "declarations_audited": 191,
+      "coverage": [
+        "Proposition 8.3 sector-return nesting and r_d monotonicity",
+        "Proposition 8.4 universal carrier upper bound",
+        "Proposition 8.5 Lie-corner inclusion (cumulative and nested forms)",
+        "Witness A strict three-layer separation",
+        "Witness B cross-carrier lock",
+        "Witness C cross-carrier decoupling lag"
+      ]
+    }
+  },
+  "axiom_audit": {
+    "file": "lean/Paper5AxiomAudit.lean",
+    "declarations_audited": 227,
+    "no_axioms": 6,
+    "propext_only": 2,
+    "propext_quot_sound": 19,
+    "propext_classical_choice_quot_sound": 200,
+    "sorry": 0,
+    "admit": 0,
+    "native_decide": 0,
+    "custom_axioms": 0,
+    "project_warnings": 0
+  },
+  "not_formalized": [
+    "Proposition 6.3 constructible free-model loci",
+    "numerical S4 case study",
+    "Rubik 228-dimensional three-prime certificate (exact computation, scripts/rubik_depth_separation_audit.py)"
+  ]
+}
