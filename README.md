@@ -25,7 +25,8 @@ predecessor.
 | Paper III v2.0 (historical) | earlier support-graph reachability and matrix-composition obstructions | <https://doi.org/10.5281/zenodo.21583070> |
 | Paper IV v3.0 | exact collision quotient of joint spectra and Rubik spectral realization | <https://doi.org/10.5281/zenodo.25520674> |
 | Paper IV v2.1 (historical) | earlier collision geometry of joint spectra | <https://doi.org/10.5281/zenodo.21972335> |
-| Paper V | Boolean support and commutator accessibility | <https://doi.org/10.5281/zenodo.21634007> |
+| Paper V v3.0 | Boolean support, exact routed saturation, cross-carrier decoupling, and global Lie depth | <https://doi.org/10.5281/zenodo.25735015> |
+| Paper V v2.0 (historical) | earlier Boolean support and commutator accessibility | <https://doi.org/10.5281/zenodo.21634007> |
 | Paper VI | linearized commutativity geometry, normality gates, and typed spectral registrations | <https://doi.org/10.5281/zenodo.21973224> |
 | Paper VII v3.0 | incidence geometry, rank protection, and the exact fixed-frame 2/9 law | <https://doi.org/10.5281/zenodo.25708565> |
 | Paper VIII | sectorized observable framework | <https://doi.org/10.5281/zenodo.21977464> |
@@ -195,7 +196,7 @@ and reader-build materials; the manuscript and build sources remain in Git.
 | II | [Versioned reading copies](papers/paper2/README.md) | [`Paper II.md`](papers/paper2/Paper%20II.md) | How does projector non-invariance determine direct transport, and what does the exact Rubik census show? |
 | III | [`paper3_v3_arxiv.pdf`](papers/paper3/paper3_v3_arxiv.pdf) | [`Paper III.md`](papers/paper3/Paper%20III.md) | When does a path in the direct support graph represent a nonzero projected matrix composition? |
 | IV | [`paper4_v3_arxiv.pdf`](papers/paper4/paper4_v3_arxiv.pdf) | [`Paper IV.md`](papers/paper4/Paper%20IV.md) | How do fixed affine-branch collisions form quotient layers, and when may a numerical realization inherit that quotient? |
-| V | [`paper5_arxiv.pdf`](papers/paper5/paper5_arxiv.pdf) | [`Paper V.md`](papers/paper5/Paper%20V.md) | Why does Boolean support fail to determine commutator accessibility? |
+| V | [`paper5_v3_arxiv.pdf`](papers/paper5/paper5_v3_arxiv.pdf) | [`Paper V.md`](papers/paper5/Paper%20V.md) | Why does Boolean support fail to determine commutator accessibility? |
 | VI | [`paper6_arxiv.pdf`](papers/paper6/paper6_arxiv.pdf) | [`Paper VI.md`](papers/paper6/Paper%20VI.md) | Which linearized directions preserve the constraints, and which samples pass the spectral gates? |
 | VII | [Versioned reading copies](papers/paper7/README.md) | [`Paper VII.md`](papers/paper7/Paper%20VII.md) | When do nonzero projected factors compose, and what limits stronger promotions? |
 | VIII | [`paper8_arxiv.pdf`](papers/paper8/paper8_arxiv.pdf) | [`Paper VIII.md`](papers/paper8/Paper%20VIII.md) | What is the marked static sectorized observable object? |
