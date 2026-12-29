@@ -1,860 +1,737 @@
 # Uniform Finite-Field Route Profiles
-### Pole-Preimage Classification and Characteristic-Aware Stability in Marked Modular Carriers
+
+### Pole-Preimage Classification, Sharp Stability, and Generic Counting in Marked Modular Carriers
 
 **WuJun Chen**
 
-Independent Researcher | RIME Program | 2026
+Independent Researcher
 
-*Paper XXI of the RIME program. An independently scoped theorem paper on
-finite marked carriers and routed composition.*
+*RIME Paper XXI, version 2.0. Labelled route survival on the marked
+projective line, with sharp reduction criteria and an exact generic counting series.*
 
----
+***
 
 ## Abstract
 
-**Problem.** Boolean support of each one-step sector block does not determine
-whether the corresponding labelled routed product is nonzero. For the marked
-projective carrier over a finite field, the missing information is encoded by
-the collision pattern of prefix poles.
-
-**Approach.** For the declared projective action on
-$X_F=\mathbf P^1(F)$, with marked sectors $C_0=\{\infty\}$ and $C_1=F$ and
-labelled alphabet $(S,R,R^{-1})$, preimages of $\infty$ under word prefixes
-classify each supported route. The same prefix data define fixed-field
-survivor automata and fixed-depth generic profiles.
-
-**Results.** Depth two has 45 supported labelled candidates and exactly 14
-zero routes for every finite field with at least three elements. Depth three
-has 216 candidates and
-
+For the modular action on a projective line marked by infinity and its
+complement, an itinerary can be supported at every step without any point
+realizing the whole route. The prefix preimages of infinity determine all
+survivors. For the alphabet $(S,R,R^{-1})$, there are 14 zero routes among
+45 depth-two candidates over fields with $q\ge3$ elements, and
 $$
-|Z_3(F)|=115+\mathbf 1_{\operatorname{char}F=2}
- +19\mathbf 1_{|F|=2}+\mathbf 1_{|F|=3}.
+115+\mathbf 1_{\operatorname{char}F=2}
+  +19\mathbf 1_{q=2}+\mathbf 1_{q=3}
 $$
+among 216 depth-three candidates. At fixed depth, the full labelled profile
+agrees with characteristic zero exactly when the characteristic divides no
+nonzero prefix-pole determinant and the projective line is larger than the
+maximal pole-class count. Over a nontrivial extension of the prime field,
+only the characteristic test is needed; all such extensions of a given
+characteristic have the same profile.
+Each fixed finite field has a rational counting series. Over $\mathbb Q$,
+the generic series is algebraic but not rational, and the number of
+nonzero routes satisfies $N_d^{\rm gen}\sim(5/54)d\,3^d$.
 
-At every positive depth, survivor sets admit an exact prefix-pole
-classification. It yields the candidate count $3^dF_{d+3}$, fixed-field
-rational transfer series, and stabilization of the complete labelled
-depth-$d$ zero-route set whenever $|F|>d$ and
-$\operatorname{char}F\notin E_d$.
+**Keywords:** modular group; finite fields; projective line; marked itineraries; routed products; algebraic generating functions.
 
-**Boundary.** Every result is relative to the declared action, labelled
-alphabet, marked partition, order convention, and route semantics. The
-fixed-field automaton and reduced rational function may depend on the field.
-No field-independent automaton, all-depth scalar zero-count formula,
-presentation invariance, Hecke or modular-form interpretation, RG
-universality, or spectral zero-mode claim is made.
-
-**Keywords:** finite fields; projective line; routed products; prefix poles;
-finite automata; rational generating functions; characteristic stability.
-
-## Notation Table {.unnumbered}
+## Notation {.unnumbered}
 
 | Symbol | Meaning |
 |---|---|
-| $F$, $q$ | finite field and its cardinality |
-| $X_F=\mathbf P^1(F)$ | marked projective carrier $F\cup\{\infty\}$ |
-| $C_0,C_1$ | singleton and finite marked sectors |
-| $A=(S,R,R^{-1})$ | ordered labelled projective alphabet |
-| $Q_s$ | projector onto sector $C_s$ |
-| $G_k$ | composition of the first $k$ word letters |
-| $\widetilde G_k$ | declared integral lift of the $k$th prefix |
-| $v_k(w)=(d_k,-c_k)$ | primitive homogeneous vector for the $k$th prefix pole |
-| $z_k(w)=G_k^{-1}(\infty)$ | prefix pole of word $w$ at position $k$ |
-| $\operatorname{Surv}_F(w,s)$ | initial states surviving the complete route |
-| $B_d(F),N_d(F),Z_d(F)$ | supported, nonzero, and zero-route sets or counts at depth $d$ |
-| $Z_d^{\mathrm{gen}}$ | fixed-depth generic zero-route profile |
-| $D_d,E_d$ | prefix determinant spectrum and exceptional characteristics |
+| $F$, $q$, $p$ | finite field, its cardinality, and its characteristic |
+| $X_F=\mathbf P^1(F)$ | projective line $F\cup\{\infty\}$ |
+| $C_0$, $C_1$ | marked sectors $\{\infty\}$ and $F$ |
+| $\mathcal A=\{S,R,U\}$ | labelled alphabet |
+| $G_k$, $z_k(w)$ | $k$th prefix and its pole $G_k^{-1}(\infty)$ |
+| $\operatorname{Surv}_F(w,s)$ | initial survivors of the complete route |
+| $\mathcal B_d$, $\mathcal N_d(F)$, $\mathcal Z_d(F)$ | supported, nonzero, and zero-route sets |
+| $B_d$, $N_d(F)$, $Z_d(F)$ | corresponding counts |
+| $\mathcal Z_d^{\rm gen}$, $c(w)$, $c_{\max}(d)$ | generic zero-route set, pole-class count, and maximal class count |
+| $D_d$, $E_d$ | prefix-determinant spectrum and exceptional characteristics |
 
-## Introduction
+## 1. Introduction
 
-This paper studies when a Boolean-supported sector route on a finite
-projective carrier survives ordered composition. The complete object is
-
-$$
-(X_F,\rho,A,(C_0,C_1),\prec,\mathsf{Route}),
-$$
-
-where $\rho$ is the declared permutation action, $A$ retains its labels,
-$\prec$ fixes composition order, and $\mathsf{Route}$ fixes the sector-path
-semantics. None of these components is inferred from the others.
-
-The central theorem classifies a route by the equality and exclusion pattern
-of its prefix poles. Two consequences follow in different directions:
-
-$$
-\text{prefix-pole semantics}
-\Longrightarrow
-\begin{cases}
-\text{fixed-field survivor automata and rational series},\\
-\text{fixed-depth generic profiles and exceptional characteristics}.
-\end{cases}
-$$
-
-The finite-state translation is field-relative and does not imply a uniform
-automaton. The generic profile is depth-relative and does not imply one
-all-depth scalar law. Depth-two and depth-three formulas are exact instances
-of the same semantic construction rather than the source of the arbitrary-
-depth theorem.
-
-![A supported labelled route is reduced to prefix-pole equality and exclusion
-constraints. Fixing the field yields a finite survivor automaton, while fixing
-the depth yields a generic profile with exceptional characteristics. Neither
-branch implies a field-independent automaton or an all-depth scalar
-law.](../../figures/paper21/fig1_prefix_pole_semantics.png)
-
-The governing distinctions are
-
-$$
-\begin{aligned}
-\text{abstract presentation}&\ne\text{permutation action},\\
-\text{permutation action}&\ne\text{marked partition},\\
-\text{Boolean support}&\ne\text{ordered routed product},\\
-\text{zero route}&\ne\text{spectral zero mode},\\
-\text{fixed-depth profile equality}&\ne\text{full semigroup equality}.
-\end{aligned}
-$$
-
-## Related Work and Novelty Boundary {.unnumbered}
-
-Finite-field and projective-line arithmetic are standard background
-\cite{lidlNiederreiter1997}. Finite automata, recognizable series, and their
-rational representations are likewise classical \cite{berstelReutenauer2011}.
-This paper does not claim those theories. Its contribution is the exact
-translation from the declared marked modular route semantics to prefix-pole
-constraints, together with characteristic-aware finite-depth classifications,
-the induced survivor automata, and source-addressed exact evidence.
-
-Paper XX \cite{paper20} and this paper belong to the same carrier/route
-research line, but the results below do not invoke Paper XX's all-depth
-carrier-accessibility theorem. No nontrivial direct-sum carrier decomposition
-or Paper XX carrier-preservation certificate is registered for the marked
-modular family. The classifications instead follow from the explicit
-projective maps, their poles, and finite-field preimage arithmetic. Thematic
-succession therefore does not establish theorem dependence.
-
-The same exploratory Schreier source family previously supplied selected
-finite actions for the exact static realization package of Paper VIII
-\cite{paper8}. That promotion certifies a marked finite-permutation SOF
-realization; it does not classify routed products by prefix poles. The present
-route-profile evidence is promoted under a separate claim map and receipt
-closure. Shared source provenance therefore does not transfer theorem
-ownership or validation scope between the two papers.
-
-A bridge to Paper XX would require a declared $(B,\{V_b\},\{\Pi_b\})$ and a
-proof that every labelled generator and marked sector projector preserves
-every carrier. Without that bridge, this paper is not a corollary,
-specialization, or application of Paper XX.
-
----
-
-## Marked Modular Carrier
-
-Let $F$ be a finite field and let
-
+An itinerary specifies a word and the sector visited at each step. Its
+individual transitions may all be possible even when no starting point
+realizes them in sequence. We study this distinction for the marking
 $$
 X_F=\mathbf P^1(F)=F\cup\{\infty\},
-\qquad C_0=\{\infty\},\quad C_1=F.
+\qquad C_0=\{\infty\},\quad C_1=F,
 $$
-
-Use the labelled projective maps
-
+with the three labelled fractional-linear maps
 $$
-S(x)=-x^{-1},
-\qquad R(x)=-(x+1)^{-1},
-\qquad R^{-1}(x)=-1-x^{-1},
+S(x)=-1/x,\qquad R(x)=-1/(x+1),\qquad
+U(x)=R^{-1}(x)=-1-1/x.
 $$
+Every letter forbids precisely the transition $0\to0$, so the supported
+language is the same over all finite fields. To decide realizability, the
+$k$th prefix $G_k=a_k\cdots a_1$ supplies the unique starting point
+$z_k=G_k^{-1}(\infty)$ that visits infinity at step $k$. Theorem 3.1 uses
+these poles to classify the full labelled profile, not just its cardinality.
+Theorem 4.1 separates pole collisions under reduction from exhaustion of the
+finite carrier; Section 5 exhibits both effects explicitly at low depth.
 
-with the fixed integral lifts
+Fixing the field gives a finite survivor automaton and a rational counting
+series (Section 6). Evaluating over $\mathbb Q$ instead leads to a walk on
+a tree of triangles. Section 7 extracts the generic counting series and
+the constant $5/54$ from returns to infinity.
 
+### 1.1. Related work
+
+Coset diagrams encode the modular generators as edges and triangles
+\cite{higmanMushtaq1983}. Mushtaq studies circuit words over finite and
+real-quadratic fields \cite{mushtaq1998}; conditions for a connected
+fragment are expressed through words fixing a common vertex
+\cite{mushtaq1988,mushtaqRazaq2014}. Here the action and the marked point
+are fixed. A prefix-pole collision is a fixed-point condition for the
+intervening subword, but a full itinerary also prescribes which visits
+to the mark are forbidden.
+
+Section 6 uses standard subset determinization and rational-series methods
+\cite{rabinScott1959,berstelReutenauer2011}. The determinant test in Section 4
+is related to the study of integral arrangements under reduction
+\cite{athanasiadis1996,kamiyaTakemuraTerao2008}. Here the determinants
+control coincidences of points in a projective line, and a separate size
+condition controls whether their complement is empty.
+
+Paper VII v3.0 \cite{paper7} obtains the exact two-step zero-route ratio
+$2/9$ for a fixed Rubik sectorization, and Paper XX v2.0 \cite{paper20}
+factors routed products by carriers. The present projective model instead
+determines which starting points survive each whole labelled route.
+
+### 1.2. Correction to the zero-route definition
+
+The [v1.0 deposit](https://doi.org/10.5281/zenodo.22078884) displayed only
+endpoint projectors. Definition 2.1 inserts every intermediate projector;
+Example 2.3 distinguishes the two zero tests. The depth-two labels $011$
+and $110$ are corrected in the proof; each still contributes five zeros.
+
+## 2. Marked itineraries and routed products
+
+Throughout, $F$ is a finite field of cardinality $q\ge2$. Fractional-linear maps are extended to $\mathbf P^1(F)$ in the usual way \cite{lidlNiederreiter1997}. We use the integral lifts
 $$
-\widetilde S=
-\begin{pmatrix}0&-1\\1&0\end{pmatrix},
+\widetilde S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},
 \qquad
-\widetilde R=
-\begin{pmatrix}0&-1\\1&1\end{pmatrix},
+\widetilde R=\begin{pmatrix}0&-1\\1&1\end{pmatrix},
 \qquad
-\widetilde {R^{-1}}=
-\begin{pmatrix}-1&-1\\1&0\end{pmatrix}
-\in \operatorname{SL}_2(\mathbf Z).
+\widetilde U=\begin{pmatrix}-1&-1\\1&0\end{pmatrix}.
 $$
+All three lie in $\operatorname{SL}_2(\mathbb Z)$ and induce the maps in
+the introduction after reduction to the prime subfield. The projective
+map $U$ is the inverse of $R$. We retain the labels in
+$\mathcal A=\{S,R,U\}$ and use their permutation action on $X_F$.
 
-For the induced prefix lift
+A word $w=(a_1,\ldots,a_d)$ acts chronologically in the displayed order: the point after $k$ steps is $G_k(x)=a_k\cdots a_1(x)$. Put $G_0=\mathrm{id}$. On $V_F=\mathbb C^{X_F}$, define $P_a e_x=e_{a(x)}$ and let $Q_s$ be the coordinate projector onto $C_s$.
 
-$$
-\widetilde G_k(w)=
-\begin{pmatrix}\alpha_k&\beta_k\\c_k&d_k\end{pmatrix},
-$$
-
-fix the primitive pole vector
-
-$$
-v_k(w)=(d_k,-c_k),
-$$
-
-under the usual projective identification up to sign. Then
-
-$$
-z_i(w)=z_j(w)
-\iff
-\det\bigl(v_i(w),v_j(w)\bigr)=0.
-$$
-
-Unimodularity makes every $v_k(w)$ primitive, so reduction modulo a prime
-never sends it to the zero vector.
-
-Their values at infinity are
-
-$$
-S(\infty)=0,
-\qquad R(\infty)=0,
-\qquad R^{-1}(\infty)=-1.
-$$
-
-Their poles are
-
-$$
-\pi_S=0,
-\qquad \pi_R=-1,
-\qquad \pi_{R^{-1}}=0.
-$$
-
-Labels remain distinct data even when represented maps coincide. A word
-$[a_1,\ldots,a_d]$ acts left to right on states, so its operator product is
-$P_{a_d}\cdots P_{a_1}$.
-
-### Definition 2.1: Boolean-Supported Route
-
-For a word $[a_1,\ldots,a_d]$ and source-to-target sector path
-$(s_0,\ldots,s_d)$, the route is Boolean-supported when
-
+**Definition 2.1 (Supported and zero routes).**
+A labelled route is a word $w=(a_1,\ldots,a_d)$ together with a sector path $s=(s_0,\ldots,s_d)\in\{0,1\}^{d+1}$. It is supported if
 $$
 a_k(C_{s_{k-1}})\cap C_{s_k}\ne\varnothing
+\qquad(1\le k\le d).
 $$
-
-for every $k$. It is a zero route when it is supported but
-
+Its routed product is
 $$
-Q_{s_d}P_{a_d}\cdots P_{a_1}Q_{s_0}=0.
+T_{w,s}
+=Q_{s_d}P_{a_d}Q_{s_{d-1}}\cdots Q_{s_1}P_{a_1}Q_{s_0}.
 $$
+For the empty word the product is $Q_{s_0}$. A zero route is a supported
+route with $T_{w,s}=0$. The initial survivor set is
+$$
+\operatorname{Surv}_F(w,s)
+=\{x\in X_F:G_k(x)\in C_{s_k}\text{ for }0\le k\le d\}.
+$$
+Applying the product to a basis vector shows that it sends $e_x$ to $e_{G_d(x)}$ if $x$ survives, and to zero otherwise. Hence $T_{w,s}=0$ exactly when the survivor set is empty.
 
-Equivalently, no carrier state follows the entire declared sector path.
+Write $\mathcal B_d$ for the supported routes at depth $d$, partitioned
+into $\mathcal N_d(F)$ and $\mathcal Z_d(F)$, the nonzero and zero routes.
+Their cardinalities are $B_d$, $N_d(F)$ and $Z_d(F)$, respectively.
 
----
-
-## Depth-Two Classification
-
-### Proposition 3.1: Support Shape Exhaustion
-
-Every label has the common direct-support matrix, with target rows and source
-columns,
-
+**Lemma 2.2 (Support and candidate count).**
+Each letter has the support matrix
 $$
 \begin{array}{c|cc}
- & C_0&C_1\\\hline
+ & C_0&C_1\\ \hline
 C_0&0&1\\
 C_1&1&1
 \end{array}
 $$
-
-Thus each ordered pair $[a,b]$ has exactly five supported shapes:
-
+with target rows and source columns. Thus $\mathcal B_d$ consists of the words and sector strings with no consecutive zeros, and
 $$
-(1,0,1),\ (0,1,0),\ (1,1,0),\ (0,1,1),\ (1,1,1).
+B_d=3^dF_{d+3}\qquad(d\ge0),
 $$
+where $F_0=0,F_1=1,F_{m+2}=F_{m+1}+F_m$.
 
-With nine ordered labelled pairs, the candidate count is $9\cdot5=45$.
-
-*Proof.*
-
-The displayed matrix is common to all three maps. The supported binary paths
-of length two are exactly the five listed shapes.
-
-### Theorem 3.2: Uniform Modular Zero-Route Classification
-
-For every finite field $F$ with $|F|\ge3$, the declared carrier has exactly 14
-zero routes among 45 supported labelled candidates. Hence
-
+**Proof.** The values and poles are
 $$
-\frac{|Z_2(F)|}{|B_2(F)|}=\frac{14}{45}.
+\begin{array}{c|ccc}
+a&S&R&U\\ \hline
+a(\infty)&0&0&-1\\
+a^{-1}(\infty)&0&-1&0
+\end{array}.
 $$
+No letter fixes infinity. Each has one finite pole and maps the remaining $q-1\ge1$ finite points to finite points. This proves the matrix. The number of binary strings of length $d+1$ without consecutive zeros is $F_{d+3}$, and there are $3^d$ labelled words. At depth zero the two sector choices are both nonzero. $\square$
 
-The shape decomposition is
-
+**Example 2.3 (Endpoint projection does not impose an itinerary).**
+Over $\mathbb F_5$, take $w=(S,R,S)$ and $s=0101$. The only possible source point follows
 $$
-(0,1,0):4,
-\qquad (1,1,0):5,
-\qquad (0,1,1):5.
+\infty\longmapsto0\longmapsto-1\longmapsto1.
 $$
+The path requires infinity at the second step, so its routed product is zero. Its endpoint-projected word $Q_1P_SP_RP_SQ_0$ is nonzero. Every edge of the sector path is supported.
 
-*Proof.*
+## 3. Prefix poles and the complete profile
 
-At infinity the first label gives $0$, $0$, or $-1$ for $S$, $R$,
-or $R^{-1}$. From the intermediate value $0$, the second labels
-$(S,R,R^{-1})$ give $(\infty,-1,\infty)$; from $-1$, they give
-$(1,\infty,0)$.
-
-The table supplies four zero routes of shape $(0,1,0)$ and five of shape
-$(1,1,0)$, because the actual two-step value lands in the wrong target
-sector. For shape $(0,1,1)$, the five remaining label pairs require, after
-pole exclusions,
-
+For a fixed word, set
 $$
-S(x)=0,\quad S(x)=0,\quad R(x)=0,\quad R(x)=0,
-\quad R^{-1}(x)=-1.
+z_k(w)=G_k^{-1}(\infty),\qquad
+I_\nu(s)=\{k:s_k=\nu\}\quad(\nu=0,1).
 $$
 
-These reduce to the impossible finite-field equation $x^{-1}=0$. The other
-four source-finite cases have witnesses $1$, $0$, $-1$, and $-1$.
-
-For $(1,0,1)$, the first-letter pole supplies a witness. For $(1,1,1)$, at
-most two finite inputs are excluded by the two prefix poles. Since $|F|\ge3$,
-one finite witness remains. The five shapes exhaust all candidates, giving
-$4+5+5=14$.
-
-### Corollary 3.3: Odd-Prime Form
-
-For every odd prime $p$, the modular action on $\mathbf P^1(\mathbf F_p)$ has exactly 14 zero
-routes among 45 candidates under this alphabet, partition, and route contract.
-The prime assumption is stronger than needed: the theorem is finite-field
-relative and includes extension fields of cardinality at least three.
-
----
-
-## Depth-Three Classification
-
-For $[a,b,c]$, write
-
-$$
-v_a=a(\infty),
-\qquad \pi_a=a^{-1}(\infty),
-\qquad e_{ab}=b(v_a).
-$$
-
-The eight supported sector shapes are
-
-$$
-0101,\ 0110,\ 0111,\ 1010,\ 1011,\ 1101,\ 1110,\ 1111.
-$$
-
-### Theorem 4.1: Depth-Three Shape Criteria
-
-The route is nonzero exactly under the following shape-relative criteria:
-
-$$
-\begin{array}{c|l}
-0101 & v_a=\pi_b\\
-0110 & v_a\ne\pi_b\ \text{ and }\ e_{ab}=\pi_c\\
-0111 & v_a\ne\pi_b\ \text{ and }\ e_{ab}\ne\pi_c\\
-1010 & v_b=\pi_c\\
-1011 & v_b\ne\pi_c\\
-1101 & v_a\ne\pi_b\\
-1110 & v_b\ne\pi_c\ \text{ and }\ e_{ab}\ne\pi_c\\
-1111 & \text{some finite }x\text{ avoids all three prefix poles}
-\end{array}
-$$
-
-*Proof.*
-
-The first seven rows trace the unique singleton-sector state. A
-finite-to-infinity step forces the preceding state to the corresponding pole;
-a finite-to-finite step excludes that pole. The all-finite row requires
-$x\ne\pi_a$, $a(x)\ne\pi_b$, and $b(a(x))\ne\pi_c$.
-
-Its forbidden set is the union of at most three finite prefix preimages.
-
-### Theorem 4.2: Characteristic-Aware Count
-
-For every finite field $F$, with $q=|F|$,
-
-$$
-|Z_3(F)|=115+\mathbf 1_{\operatorname{char}F=2}
-+19\mathbf 1_{q=2}+\mathbf 1_{q=3}.
-$$
-
-There are always 216 supported candidates.
-
-*Proof.*
-
-The first seven criteria reduce to equalities among $0$, $1$, $-1$,
-and infinity. The relevant collapse is $1=-1$ in characteristic two. For
-$1111$, at most three finite inputs are forbidden. Thus no zero occurs for
-cardinality at least four in characteristic two or at least five in odd
-characteristic. In $\mathbf F_3$, $[R^{-1},S,R]$ has three forbidden inputs
-and gives the unique all-finite zero. In $\mathbf F_2$, exactly eight of the
-27 words retain a finite witness, yielding 19 all-finite zeros. Summing the
-shape contributions gives the formula.
-
-**Exact shape decomposition.** The corresponding zero-route histograms are:
-
-| regime | 0101 | 0110 | 0111 | 1010 | 1011 | 1101 | 1110 | 1111 | total |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| $\mathbf F_2$ | 12 | 22 | 20 | 12 | 15 | 15 | 20 | 19 | 135 |
-| $\mathbf F_3$ | 12 | 23 | 19 | 12 | 15 | 15 | 19 | 1 | 116 |
-| characteristic 2, $q\ge4$ | 12 | 22 | 20 | 12 | 15 | 15 | 20 | 0 | 116 |
-| odd characteristic, $q\ge5$ | 12 | 23 | 19 | 12 | 15 | 15 | 19 | 0 | 115 |
-
-The scalar total is not the complete invariant: $\mathbf F_3$ and characteristic-two
-fields of cardinality at least four both have total 116 but different shape
-histograms.
-
----
-
-## Arbitrary-Depth Semantic Theory
-
-For a word $w=[a_1,\ldots,a_d]$, put
-
-$$
-G_0=\operatorname{id},
-\qquad G_k=a_k\cdots a_1,
-\qquad z_k(w)=G_k^{-1}(\infty).
-$$
-
-Thus $z_k(w)$ is the initial point whose $k$th prefix image is infinity. For a
-sector path $s=(s_0,\ldots,s_d)$, define
-
-$$
-I_0(s)=\{k:s_k=0\},
-\qquad I_1(s)=\{k:s_k=1\},
-$$
-
-and
-
-$$
-\operatorname{Surv}_F(w,s)
-=\{x:G_k(x)\in C_{s_k}\text{ for every }k\}.
-$$
-
-### Theorem 5.1: Arbitrary-Depth Prefix-Pole Classification
-
-For every finite field, every positive depth, every labelled word, and every
-sector path,
-
+**Theorem 3.1 (Prefix-pole criterion).**
+For every word and sector path,
 $$
 \operatorname{Surv}_F(w,s)
 =\bigcap_{k\in I_0(s)}\{z_k(w)\}
-\cap
+\ \cap\
 \bigcap_{k\in I_1(s)}\bigl(X_F\setminus\{z_k(w)\}\bigr).
 $$
+If $I_0(s)$ is nonempty, this set is a singleton precisely when all forced poles agree and none of the forbidden poles equals that point; otherwise it is empty. If $I_0(s)$ is empty, it is the complement of the entire prefix-pole set.
 
-Consequently:
+**Proof.** Since $G_k$ is bijective, $G_k(x)=\infty$ if and only if $x=z_k(w)$. Membership in $C_1$ is the complementary condition. Intersecting over all prefix positions proves the formula and both alternatives. $\square$
 
-1. If $I_0(s)$ is empty, then
+![Prefix poles determine survival. Fixing the field gives a finite automaton; fixing the depth gives an exact test for equality with the generic profile.](../../figures/paper21/fig1_prefix_pole_semantics.png)
 
-   $$
-   \operatorname{Surv}_F(w,s)
-   =X_F\setminus\{z_0(w),\ldots,z_d(w)\}.
-   $$
+### 3.1. Integral pole vectors
 
-2. If $I_0(s)$ is nonempty, the survivor set is a singleton exactly when all
-   forced poles $z_k$, $k\in I_0(s)$, are equal to one point $z$ and no
-   forbidden pole $z_j$, $j\in I_1(s)$, equals $z$. Otherwise it is empty.
-
-Hence a supported route is zero exactly when the corresponding condition
-above has empty survivor set.
-
-*Proof.*
-
-For every initial point $x$, one has $G_k(x)\in C_0$ exactly when
-$x=z_k(w)$, and $G_k(x)\in C_1$ exactly when $x\ne z_k(w)$.
-
-Intersecting these conditions over all prefix positions gives the displayed
-identity. The two cases exhaust the possible sector paths.
-
-**Scope.** This is an all-depth semantic classification, not an all-depth scalar count.
-The number and collision pattern of the prefix poles can still vary with the
-word, depth, and field.
-
-### Generic Depth-$d$ Profile
-
-Evaluate the fixed integral lifts over $\mathbf Q$. For a word $w$, declare prefix
-indices equivalent when their rational projective poles agree:
-
+Write
 $$
-i\sim_w j
+\widetilde G_k
+=\widetilde a_k\cdots\widetilde a_1
+=\begin{pmatrix}\alpha_k&\beta_k\\c_k&d_k\end{pmatrix},
+\qquad v_k=(d_k,-c_k).
+$$
+The pole is the projective point represented by $v_k$. Unimodularity
+makes $v_k$ primitive, so it remains nonzero after reduction. Over any
+field, with the determinant evaluated in that field,
+$$
+z_i=z_j\iff\det(v_i,v_j)=0.
+$$
+For $i<j$ the same collision can be written
+$$
+z_i=z_j
+\iff G_jG_i^{-1}(\infty)=\infty,
+$$
+with
+$$
+(\widetilde G_j\widetilde G_i^{-1})_{21}
+=c_jd_i-d_jc_i=-\det(v_i,v_j).
+$$
+Thus a pole collision means the intervening subword $a_j\cdots a_{i+1}$
+fixes the mark.
+
+### 3.2. The characteristic-zero profile
+
+Evaluate the integral maps over $\mathbb Q$. Let $\mathcal Z_d^{\rm gen}$ be the supported routes with empty rational survivor set. Its indices are the same pairs $(w,s)$ as those of $\mathcal Z_d(F)$; comparing the sets does not identify points of different fields.
+
+For a word $w$, let $c(w)$ be the number of distinct rational poles $z_0,\ldots,z_d$.
+
+**Proposition 3.2 (Pole classes determine the generic profile).**
+The rational pole-equality relation determines the complete generic profile, and
+$$
+|\mathcal Z_d^{\rm gen}|
+=3^dF_{d+3}
+ -\sum_{w\in\mathcal A^d}\bigl(c(w)+1\bigr).
+$$
+
+**Proof.** Starting at a pole produces the itinerary whose zero positions are exactly that pole's equivalence class. Distinct classes give distinct itineraries. Consecutive poles cannot agree: if they did, the intervening letter would fix infinity. Each of these itineraries is therefore supported. Every rational point outside the finite pole set gives the all-finite itinerary. Theorem 3.1 shows that these $c(w)+1$ itineraries are all the nonzero ones for $w$. Subtracting from the candidate count proves the formula. $\square$
+
+## 4. Sharp fixed-depth stability under reduction
+
+For $d\ge1$, define the finite sets
+$$
+\begin{split}
+D_d=\{\,|\det(v_i(w),v_j(w))|:\;&w\in\mathcal A^d,\quad
+0\le i<j\le d,\\
+&\det(v_i(w),v_j(w))\ne0\,\},\\
+E_d=\{\,p\text{ prime}:&\ p\mid m\text{ for some }m\in D_d\,\}.
+\end{split}
+$$
+Let
+$$
+c_{\max}(d)=\max_{w\in\mathcal A^d}c(w).
+$$
+Since there are $d+1$ prefix positions, $c_{\max}(d)\le d+1$.
+
+**Theorem 4.1 (Sharp stability of the labelled zero-route set).**
+Let $F$ be a finite field of characteristic $p$ and cardinality $q$. Then
+$$
+\mathcal Z_d(F)=\mathcal Z_d^{\rm gen}
 \iff
-\det\bigl(v_i(w),v_j(w)\bigr)=0.
+p\notin E_d
+\ \text{and}\
+q+1>c_{\max}(d).
+$$
+In particular, if $q>d$, then $\mathcal Z_d(F)=\mathcal Z_d^{\rm gen}$ whenever $p\notin E_d$.
+
+**Proof.** If $p\notin E_d$, reduction preserves the pole-equality relation:
+the zero determinants stay zero and the nonzero determinants stay nonzero.
+By Theorem 3.1, this gives the rational survival test for every itinerary
+that visits infinity. For the all-finite itinerary it leaves exactly $c(w)$
+excluded points. If $q+1>c_{\max}(d)$, their complement is nonempty for
+each word, as over $\mathbb Q$.
+
+Conversely, suppose first that $p\in E_d$. Then some word $w$ and indices $i,j$ satisfy $z_i^{\mathbb Q}\ne z_j^{\mathbb Q}$ but $z_i^F=z_j^F$. Define a sector path by
+$$
+s_k=
+\begin{cases}
+0,&z_k^{\mathbb Q}=z_i^{\mathbb Q},\\
+1,&\text{otherwise}.
+\end{cases}
+$$
+Consecutive rational poles are distinct, so this path has no consecutive zeros and is supported. Starting at $z_i^{\mathbb Q}$ realizes it over $\mathbb Q$. After reduction the same path forces one of the coincident poles $z_i^F,z_j^F$ to be visited and the other to be avoided, so Theorem 3.1 gives an empty survivor set over $F$. The corresponding route therefore lies in $\mathcal Z_d(F)$ and not in $\mathcal Z_d^{\rm gen}$. This comparison uses only the characteristic and remains valid on every finite extension of $\mathbb F_p$.
+
+Finally suppose $p\notin E_d$ but $q+1\le c_{\max}(d)$. Choose a word with $c(w)=c_{\max}(d)$. Pole distinctions are preserved, so the reduced word still has $c(w)$ distinct poles. The all-finite itinerary then excludes every point of $X_F$ and is a zero route over $F$, while it remains nonzero over $\mathbb Q$.
+
+The last sentence of the theorem follows from $c_{\max}(d)\le d+1$: the inequality $q>d$ forces $q+1>d+1\ge c_{\max}(d)$. $\square$
+
+At depth three, $E_3=\{2\}$ and $c_{\max}(3)=4$. Thus $\mathbb F_3$ passes
+the characteristic test but fails the size test, giving one extra zero
+route (Section 5).
+
+**Corollary 4.2 (Nested exclusion sets).**
+For every $d\ge1$,
+$$
+D_d\subseteq D_{d+1},\qquad E_d\subseteq E_{d+1}.
 $$
 
-Let $Z_d^{\mathrm{gen}}$ be the supported labelled routes that are zero under this
-integral prefix-pole equality pattern. This definition is combinatorial: it
-uses the finite word/sector-path indexing and the rational pole-collision
-relation, not a selected finite field.
+**Proof.** Extend a word by any letter. Its earlier prefixes and their determinants are unchanged. Taking prime divisors gives the second inclusion. $\square$
 
-No declared letter fixes infinity. Hence consecutive prefix poles are
-distinct, so no pole-equivalence class contains consecutive indices. Each
-class therefore defines a Boolean-supported itinerary whose zero sectors are
-exactly the indices in that class.
-
-If $c(w)$ is the number of equivalence classes among the $d+1$ prefix poles,
-then the generic nonzero itineraries for $w$ are exactly:
-
-1. one itinerary for each prefix-pole class, with zeros at that class; and
-2. the all-finite itinerary, represented by every rational point outside the
-   finite prefix-pole set.
-
-Therefore
-
+**Corollary 4.3 (Nontrivial extensions).**
+If $r>1$, then
 $$
-|Z_d^{\mathrm{gen}}|
-=3^dF_{d+3}-\sum_{w\in A^d}\bigl(c(w)+1\bigr).
+\mathcal Z_d(\mathbb F_{p^r})=\mathcal Z_d^{\rm gen}
+\iff p\notin E_d.
 $$
 
-This is the distinguished scalar sequence for future growth questions. It is
-not yet supplied with a closed form or asymptotic law.
+**Proof.** All reduced poles lie in $\mathbf P^1(\mathbb F_p)$. If
+$p\notin E_d$, their number for each word equals $c(w)$, so
+$c_{\max}(d)\le p+1<p^r+1$. Theorem 4.1 then applies. If $p\in E_d$,
+the collision witness in that theorem separates the profiles over every
+extension. $\square$
 
-### Corollary 5.2: Fixed-Field Survivor Automaton
-
-Fix a finite field $F$. A survivor state is a pair $(s,A)$ with
-$A\subseteq C_s$. Begin in either $(0,C_0)$ or $(1,C_1)$. For a label $a$ and
-an admitted target sector $t$, define
-
+**Corollary 4.4 (Common profiles of nontrivial extensions).**
+Let $p$ be prime. If $F$ and $K$ are finite fields of characteristic $p$ with $|F|>p$ and $|K|>p$, then for every depth $d$
 $$
-\tau_{a,t}(s,A)=\bigl(t,a(A)\cap C_t\bigr),
+\mathcal Z_d(F)=\mathcal Z_d(K).
+$$
+This common profile equals $\mathcal Z_d^{\rm gen}$ if and only if $p\notin E_d$.
+
+**Proof.** Divisibility by $p$ determines every pole equality by the
+determinant criterion, hence determines survival for all itineraries that
+visit infinity. The all-finite itinerary survives on any nontrivial
+extension because it has a point outside $\mathbf P^1(\mathbb F_p)$.
+The profiles are therefore equal, and Corollary 4.3 gives the criterion
+for agreement with the generic profile. $\square$
+
+## 5. Exact low-depth classifications
+
+Use
+$$
+v_a=a(\infty),\qquad \pi_a=a^{-1}(\infty),\qquad
+e_{ab}=b(v_a).
+$$
+The entire two-step endpoint table is
+$$
+\begin{array}{c|ccc}
+e_{ab}&b=S&b=R&b=U\\ \hline
+a=S&\infty&-1&\infty\\
+a=R&\infty&-1&\infty\\
+a=U&1&\infty&0
+\end{array}.
+$$
+This table remains valid in characteristic two, where $1=-1$.
+
+### 5.1. Depth two
+
+**Theorem 5.1 (Depth-two profile).**
+If $q\ge3$, there are exactly 14 zero routes among 45 supported candidates. The zero counts by shape are
+$$
+\begin{array}{c|ccccc}
+s&010&011&101&110&111\\ \hline
+\text{zero count}&4&5&0&5&0.
+\end{array}
 $$
 
-where the common support template admits every sector transition except
-$0\to0$. Let $S_F$ be the states reachable from the two initial states. Then
-$S_F$ is finite, with the elementary bound
+**Proof.** The five paths listed are precisely the supported length-two paths. For $010$, the source infinity returns to infinity exactly at the five infinite entries of the table. The other four pairs give zero routes. For $011$, these five infinite entries instead give the zero routes.
 
+For $101$, the source $\pi_a$ always realizes the route. For $110$, the intermediate point must be $\pi_b$. Its unique preimage under $a$ is finite if and only if $\pi_b\ne v_a$. The equality $\pi_b=v_a$ holds for five of the nine pairs, giving five zeros.
+
+For $111$, at most two finite starting points are excluded by the noninitial prefix poles. Since $q\ge3$, a survivor remains for each of the nine words. Summation gives 14. $\square$
+
+Over $\mathbb F_2$, four additional all-finite routes vanish, giving 18 zeros. This follows from the two-state calculation in Section 5.3.
+
+### 5.2. Depth-three shape criteria
+
+**Theorem 5.2 (Shape-relative survival).**
+For $w=(a,b,c)$ the eight supported sector paths have the following necessary and sufficient nonzero conditions:
 $$
-|S_F|\le 2+2^{|F|}.
+\begin{array}{c|l}
+0101&v_a=\pi_b\\
+0110&v_a\ne\pi_b\ \text{and }e_{ab}=\pi_c\\
+0111&v_a\ne\pi_b\ \text{and }e_{ab}\ne\pi_c\\
+1010&v_b=\pi_c\\
+1011&v_b\ne\pi_c\\
+1101&v_a\ne\pi_b\\
+1110&v_b\ne\pi_c\ \text{and }e_{ab}\ne\pi_c\\
+1111&\text{a finite starting point avoids all three noninitial prefix poles}.
+\end{array}
 $$
 
-Empty-survivor states are retained rather than pruned. A Boolean-supported
-route may become semantically dead before its terminal step and must still
-contribute to $B_d(F)$ and $Z_d(F)$.
+**Proof.** For paths beginning at infinity, trace the unique source through the table above. For $1010$ and $1011$, the first finite-to-infinity transition forces the source to $\pi_a$; the last two transitions are then decided by $v_b=\pi_c$ or its negation.
 
-Moreover the second component after reading a route prefix is exactly its
-current-image survivor set. Therefore the route is nonzero exactly when its
-terminal survivor component is nonempty.
+For $1101$, the first intermediate point must be $\pi_b$, with finite source precisely when $v_a\ne\pi_b$. The final letter sends infinity to a finite point.
 
-*Proof.*
+For $1110$, the point after two steps must be $\pi_c$. Its preceding point is finite exactly when $\pi_c\ne v_b$. Its source point is finite exactly when $\pi_c\ne b(a(\infty))=e_{ab}$. These are the only additional restrictions.
 
-The transition identity follows directly by applying the next
-permutation and then imposing the next sector projector. Induction on prefix
-length proves the survivor assertion. There are two subsets of the singleton
-sector and $2^{|F|}$ subsets of the finite sector, so the reachable state set is
-finite with the stated bound.
+Finally, the all-finite condition is $x\ne\pi_a$, $a(x)\ne\pi_b$, and $b(a(x))\ne\pi_c$. It excludes at most three finite initial points. $\square$
 
-**Transfer setup.** Let $M_F$ be the nonnegative integer transition matrix of this automaton,
-counting labelled $(a,t)$ transitions. Let $u_F$ select the two initial states,
-$\mathbf 1$ be the all-state column, and $n_F$ indicate states with nonempty
-survivor component.
+### 5.3. Characteristic and exhaustion
 
-### Corollary 5.3: Transfer Counts and Rational Generating Functions
+**Theorem 5.3 (Depth-three count).**
+For every finite field $F$,
+$$
+B_3=216,\qquad
+Z_3(F)=115+\mathbf 1_{\operatorname{char}F=2}
+ +19\mathbf 1_{q=2}+\mathbf 1_{q=3}.
+$$
+The full shape decomposition is:
 
+| Field regime | 0101 | 0110 | 0111 | 1010 | 1011 | 1101 | 1110 | 1111 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| $\mathbb F_2$ | 12 | 22 | 20 | 12 | 15 | 15 | 20 | 19 |
+| $\mathbb F_3$ | 12 | 23 | 19 | 12 | 15 | 15 | 19 | 1 |
+| characteristic two, $q\ge4$ | 12 | 22 | 20 | 12 | 15 | 15 | 20 | 0 |
+| odd characteristic, $q\ge5$ | 12 | 23 | 19 | 12 | 15 | 15 | 19 | 0 |
+
+**Proof.** There are $3^3$ words and eight supported shapes. We count nonzero routes in the first seven shapes using Theorem 5.2.
+
+For $0101$ there are five choices of $(a,b)$ with $v_a=\pi_b$, and three choices of $c$, giving 15 nonzero routes. The same count applies to $1010$. The complementary conditions for $1011$ and $1101$ each give $4\cdot3=12$ nonzero routes.
+
+For $0110$, only four finite entries of $e_{ab}$ are eligible. The two entries equal to $-1$ each match the single pole $\pi_R$; the entry equal to zero matches the two poles $\pi_S,\pi_U$. The entry equal to $1$ matches no pole in odd characteristic, and matches $\pi_R$ in characteristic two. There are therefore four nonzero routes in odd characteristic and five in characteristic two. Among the $4\cdot3=12$ eligible triples, the others give the nonzero $0111$ routes.
+
+For $1110$, the pairs $(b,c)$ with $v_b\ne\pi_c$ are
+$$
+(S,R),\quad(R,R),\quad(U,S),\quad(U,U).
+$$
+The numbers of allowed first letters $a$ are respectively $3,1,2,2$ in odd characteristic and $2,1,2,2$ in characteristic two. This gives eight or seven nonzero routes. Subtracting each nonzero count from 27 proves the first seven columns.
+
+For $1111$ and $q\ge4$, at most three finite points are forbidden, so every word survives. It remains to handle the two smaller fields.
+
+Over $\mathbb F_2$, the finite-to-finite labelled edges are
+$$
+0\xrightarrow{R}1,\qquad
+1\xrightarrow{S}1,\qquad
+1\xrightarrow{U}0.
+$$
+Their transition matrix, in the order $(0,1)$ with source rows, is
+$$
+M=\begin{pmatrix}0&1\\1&1\end{pmatrix},
+\quad
+M^2=\begin{pmatrix}1&1\\1&2\end{pmatrix},
+\quad
+M^3=\begin{pmatrix}1&2\\2&3\end{pmatrix}.
+$$
+Every first letter has exactly one finite-to-finite source, so distinct paths counted here have distinct words. The sums of the entries are five at length two and eight at length three. This gives $9-5=4$ all-finite zeros at depth two and $27-8=19$ at depth three.
+
+Over $\mathbb F_3$, exhaustion at depth three requires the first two noninitial prefix poles to be distinct and finite. The four possible pairs are
+$$
+(S,R),\quad(R,R),\quad(U,S),\quad(U,U).
+$$
+For each, the unique finite survivor after two exclusions has current image, respectively,
+$$
+1,\qquad1,\qquad-1,\qquad1.
+$$
+Among the letters, only $R$ has pole $-1$, and none has pole $1$. Hence the unique all-finite zero is $(U,S,R)$. All other first pairs leave at least two finite initial survivors, which one additional permutation and pole exclusion cannot exhaust.
+
+The first seven zero columns sum to 115 in odd characteristic and 116 in characteristic two. Adding the all-finite column proves the formula. $\square$
+
+The total 116 occurs both over $\mathbb F_3$ and over characteristic-two fields of size at least four, but the shape histograms differ. A scalar count does not determine the complete labelled profile.
+
+## 6. Fixed-field automata and rational series
+
+Fix $F$ for this section. A survivor state is $(s,A)$ with $A\subseteq C_s$, representing the current-image survivor set after a prefix. The two initial states are $(0,C_0)$ and $(1,C_1)$. For a label $a$ and a supported target sector $t$, put
+$$
+\tau_{a,t}(s,A)=(t,a(A)\cap C_t).
+$$
+The support condition is imposed on $(s,t)$, not on whether $A$ is empty.
+
+**Proposition 6.1 (Survivor-subset construction).**
+The reachable state set is finite, with at most $2+2^q$ states. After a labelled route prefix, its second component is exactly the set of current images of initial survivors. The route is nonzero if and only if this component is nonempty.
+
+**Proof.** The current-image assertion follows by induction: apply the
+next permutation and intersect with the next sector. There are two subsets
+of $C_0$ and $2^q$ subsets of $C_1$. The two empty states retain their sector
+labels, since their supported continuations still contribute candidates.
+$\square$
+
+Let $M_F$ be the transition matrix on the reachable states, with source rows and target columns. An entry counts the labels $(a,t)$ giving that transition. Let $u_F$ be the row selecting the two initial states, $\mathbf1$ the all-ones column, and $n_F$ the column indicating nonempty survivor states.
+
+**Corollary 6.2 (Rational counting).**
 For every $d\ge0$,
-
 $$
-B_d(F)=u_FM_F^d\mathbf 1,
+B_d=u_FM_F^d\mathbf1,\qquad
+N_d(F)=u_FM_F^dn_F,\qquad Z_d(F)=B_d-N_d(F).
+$$
+Their generating functions are rational. In particular,
+$$
+\sum_{d\ge0}N_d(F)z^d=u_F(I-zM_F)^{-1}n_F,
 \qquad
-N_d(F)=u_FM_F^dn_F,
+\sum_{d\ge0}B_dz^d=\frac{2+3z}{1-3z-9z^2}.
+$$
+
+**Proof.** Matrix multiplication counts labelled walks with their initial sector choices. Proposition 6.1 identifies the accepted walks. The formal matrix geometric series gives the rational expression, whose denominator can be taken to be $\det(I-zM_F)$. The second expression follows from Lemma 2.2 and the Fibonacci recurrence. $\square$
+
+Both the state space and the rational series are relative to the fixed field.
+
+## 7. Generic counting series and asymptotics
+
+Throughout this section the action is evaluated on $\mathbf P^1(\mathbb Q)$. Write $N_d^{\rm gen}=|\mathcal N_d(\mathbb Q)|$ and $Z_d^{\rm gen}=|\mathcal Z_d^{\rm gen}|$. Proposition 3.2 gives $N_d^{\rm gen}=\sum_w\bigl(c(w)+1\bigr)$.
+
+### 7.1. Return walks
+
+Let $a_k$ be the number of labelled words of length $k$ whose walk starting at $\infty$ does not return to $\infty$ in the first $k$ steps, and set $a_0=1$. Let $r_k$ be the number of labelled words of length $k$ that send $\infty$ to $\infty$, and set $r_0=1$. Write
+$$
+A(z)=\sum_{k\ge0}a_kz^k,\qquad
+R(z)=\sum_{k\ge0}r_kz^k,\qquad
+N^{\rm gen}(z)=\sum_{d\ge0}N_d^{\rm gen}z^d.
+$$
+
+**Theorem 7.1 (Pole counts from non-returning walks).**
+For every $d\ge0$,
+$$
+\sum_{w\in\mathcal A^d}c(w)
+=\sum_{k=0}^d 3^{d-k}a_k,
 \qquad
-Z_d(F)=B_d(F)-N_d(F).
+N_d^{\rm gen}
+=3^d+\sum_{k=0}^d 3^{d-k}a_k.
+$$
+The generating functions satisfy $R(z)A(z)=1/(1-3z)$ and
+$$
+N^{\rm gen}(z)
+=\frac1{1-3z}
++\frac1{(1-3z)^2 R(z)}.
 $$
 
-In particular,
+**Proof.** The pole $z_0=\infty$ is always new. For $k\ge1$, the pole
+$z_k$ differs from all earlier poles exactly when no nonempty suffix of
+$(a_1,\dots,a_k)$ fixes infinity: $z_k=z_i$ if and only if
+$a_k\cdots a_{i+1}$ fixes it. In the reversed inverse word
+$(a_k^{-1},\dots,a_1^{-1})$, the prefix of length $k-i$ acts as
+$(a_k\cdots a_{i+1})^{-1}$. It fixes infinity exactly when the original
+suffix does. Reversal with inversion is a bijection of length-$k$ labelled
+words, so $a_k$ counts the prefixes at which a new pole occurs. Each has
+$3^{d-k}$ extensions to length $d$. Summing over $k$ gives the first identity;
+the all-finite itinerary adds one per word.
 
+Splitting each walk from infinity at its last visit there gives a return
+word followed by a non-returning word. This proves $R(z)A(z)=1/(1-3z)$.
+The second finite identity gives
+$N^{\rm gen}(z)=(1+A(z))/(1-3z)$, yielding the stated series. $\square$
+
+### 7.2. The rational triangle tree
+
+The generators organize $\mathbf P^1(\mathbb Q)$ into triangles. The core triangle is $\{\infty,0,-1\}$. For each positive rational $x$ write
 $$
-B_F(z)=u_F(I-zM_F)^{-1}\mathbf 1,
+T(x)=\Bigl\{x,-\frac1{x+1},-\frac{x+1}x\Bigr\}
+=\{x,R(x),U(x)\}.
+$$
+The letter $S$ sends $x$ to the parent point $-1/x$, and
+$$
+S\bigl(R(x)\bigr)=x+1,\qquad
+S\bigl(U(x)\bigr)=\frac x{x+1}.
+$$
+These are the two children of $x$ in the Calkin--Wilf tree rooted at $1$
+\cite{calkinWilf2000}. The images of the positive rationals under $R$ and
+$U$ are respectively the rationals in $(-1,0)$ and $(-\infty,-1)$, each
+bijectively. Thus the triangles $T(x)$ partition the complement of the
+core triangle. Their $S$ edges form the tree, attached at the edge
+$-1\leftrightarrow1$.
+
+Let $H(z)$ be the generating function for labelled walks that start at the root of one such subtree, return to that root, and never use the parent edge. The empty walk contributes $1$.
+
+**Theorem 7.2 (Subtree returns).**
+The series $H$ is the unique formal solution of
+$$
+z^2 H^2-(1-z-z^2)H+(1-z)=0
+$$
+with $H(0)=1$. Equivalently,
+$$
+H(z)
+=\frac{1-z-z^2-\sqrt{1-2z-5z^2+6z^3+z^4}}{2z^2},
+$$
+where the square root is the branch with value $1$ at the origin.
+
+**Proof.** At a positive rational $x$ the parent edge is the only exit
+from its subtree. Let $X(z)$ count walks from a side vertex of $T(x)$ to
+their first visit to $x$. The two side vertices have the same first-hit
+series by symmetry of the two descendant trees and the two inverse
+triangle labels. The first step either hits $x$, moves to the other side
+vertex, or enters the child subtree. In the last case the walk must return
+to the child root, counted by $H$, and traverse the child's parent edge
+back to the side vertex. Hence
+$$
+X=z+zX+z^2 H X.
+$$
+Thus $X=z/(1-z-z^2 H)$. A first return at $x$ begins with one of the two
+side steps and then follows a first-hit walk counted by $X$. Concatenating
+first returns gives
+$$
+H=\frac1{1-2z^2/(1-z-z^2 H)}.
+$$
+Clearing the denominator produces the quadratic. The constant term forces $H(0)=1$, and the displayed radical is the corresponding branch. $\square$
+
+![The rational triangle tree. The core connects to the subtree at $1$ along the $S$ edge from $-1$. The series $H(z)$ counts returns to $1$ without that edge.](../../figures/paper21/fig2_rational_triangle_tree.png)
+
+### 7.3. The core return series
+
+On the core triangle the effective adjacency, with the two labelled edges between $\infty$ and $0$ retained, is encoded by
+$$
+M(z)
+=\begin{pmatrix}
+1&-2z&-z\\
+-2z&1&-z\\
+-z&-z&1-z^2 H(z)
+\end{pmatrix}.
+$$
+The last diagonal entry records the excursion from $-1$ into the subtree rooted at $1$.
+
+**Theorem 7.3 (Generic generating functions).**
+The return series is
+$$
+R(z)
+=\frac{1-z^2 H(z)-z^2}
+{(1-4z^2)\bigl(1-z^2 H(z)\bigr)-2z^2(1+2z)}.
+$$
+Consequently
+$$
+Z^{\rm gen}(z)
+=\sum_{d\ge0}Z_d^{\rm gen}z^d
+=\frac{2+3z}{1-3z-9z^2}
+-\frac1{1-3z}
+-\frac1{(1-3z)^2 R(z)}.
+$$
+
+**Proof.** A returning walk from infinity can enter the subtree only from
+$-1$. Every such excursion consists of the entry edge, a return counted
+by $H$, and the exit edge, with total series $z^2H$. Replacing each
+excursion by that weighted step gives the core resolvent $M(z)^{-1}$.
+Its $(\infty,\infty)$ entry is $R(z)$; the cofactor and determinant yield
+the displayed ratio. Subtract the series in Theorem 7.1 from the
+candidate series of Corollary 6.2 to obtain $Z^{\rm gen}(z)$. $\square$
+
+**Theorem 7.4 (Non-rationality).**
+The series $H(z)$, $R(z)$, $N^{\rm gen}(z)$, and $Z^{\rm gen}(z)$ are
+algebraic and not rational. In particular, neither characteristic-zero
+count satisfies a finite constant-coefficient linear recurrence.
+
+**Proof.** The discriminant $\Delta(z)=1-2z-5z^2+6z^3+z^4$ is not a
+square in $\mathbb Q[z]$: a monic square root would be $z^2+az\pm1$,
+and neither sign matches its coefficients. By unique factorization,
+$\Delta$ is not a square in $\mathbb Q(z)$ either, so $H$ is not rational.
+Theorem 7.3 gives $R$ as a fractional linear function of $H$ with
+determinant $z^4(1+2z)^2\ne0$. Inverting this function excludes rationality
+of $R$. Theorem 7.1 then excludes rationality of $N^{\rm gen}$, and
+$Z^{\rm gen}=B-N^{\rm gen}$ is non-rational because $B$ is rational.
+All four series are algebraic: $H$ is quadratic and the others are rational
+functions of $H$ over $\mathbb Q(z)$. A finite constant-coefficient
+recurrence would give a rational generating function. $\square$
+
+### 7.4. Escape probability and asymptotics
+
+**Theorem 7.5 (Generic asymptotic count).**
+One has $H(1/3)=2$ and $R(1/3)=54/5$. With $\varphi=(1+\sqrt5)/2$,
+$$
+N_d^{\rm gen}\sim\frac5{54}\,d\,3^d,
 \qquad
-N_F(z)=u_F(I-zM_F)^{-1}n_F,
+\frac{N_d^{\rm gen}}{B_d}
+\sim
+\frac{5\sqrt5}{54\varphi^3}\,d\,\varphi^{-d}.
 $$
 
-and $Z_F(z)=B_F(z)-N_F(z)$
+**Proof.** Set $\rho=67/200$. The signs of $\Delta$ at
+$-7,-1,-1/2,\rho,1/2,1$ are $+,-,+,+,-,+$, respectively. Hence its
+four roots lie in $(-7,-1)$, $(-1,-1/2)$, $(\rho,1/2)$ and $(1/2,1)$.
+In particular $H$ is analytic on a neighbourhood of $|z|\le\rho$. A zero of the numerator
+$1-z^2-z^2H(z)$ of $R$ would, by substitution into the quadratic for $H$,
+give $z(1-z)(1+2z)=0$. At $z=0$ the numerator is $1$, so $1/R$ is also
+analytic on a neighbourhood of $|z|\le\rho$.
 
-are rational functions in $\mathbf Q(z)$ admitting numerator and denominator
-polynomials in $\mathbf Z[z]$. This is fixed-field rationality:
-$S_F$, $M_F$, and the reduced rational functions may change with $F$.
-
-### Proposition 5.4: Boolean Candidate Count
-
-For every positive depth $d$, the supported labelled route count is
-
+The radical branch gives $H(1/3)=2$, and Theorem 7.3 gives $R(1/3)=54/5$.
+Subtracting $(5/54)/(1-3z)$ from $A(z)=1/((1-3z)R(z))$ removes its only
+pole on that disk. Cauchy's coefficient bound on $|z|=\rho$ gives
+$a_k/3^k\to5/54$. Now
 $$
-B_d=3^dF_{d+3},
+\frac{N_d^{\rm gen}}{3^d}
+=1+\sum_{k=0}^d\frac{a_k}{3^k}
 $$
+and Cesàro averaging give the first asymptotic. The second follows from $B_d=3^d F_{d+3}$ and $F_{d+3}\sim\varphi^{d+3}/\sqrt5$. $\square$
 
-where $F_1=F_2=1$.
+Thus $5/54$ is the probability that a uniform random labelled walk from
+$\infty$ never returns there, and $Z_d^{\rm gen}/B_d\to1$.
 
-*Proof.*
-
-There are $3^d$ ordered words. A sector path is supported exactly
-when it has no consecutive zero sectors. The number of binary strings of
-length $d+1$ without consecutive zeros is $F_{d+3}$.
-
-**Generating function.** For $d\ge0$, the corresponding candidate generating function is
-
+**Corollary 7.6 (Two-term generic asymptotic).**
+With $\rho=67/200$,
 $$
-B(z)=\frac{2+3z}{1-3z-9z^2}.
+N_d^{\rm gen}
+=\left(\frac5{54}d+\frac{529}{108}\right)3^d+O(\rho^{-d}).
 $$
+After division by $3^d$, the error is $O((200/201)^d)$.
 
-### Theorem 5.5: Fixed-Depth Large-Field Stabilization
-
-Use the fixed integral lifts above. For every word of length $d$, the induced
-prefix matrix $\widetilde G_k(w)$ lies in $\operatorname{SL}_2(\mathbf Z)$,
-and its primitive pole vector is $v_k(w)=(d_k,-c_k)$. Define the prefix
-determinant spectrum
-
+**Proof.** Set $g=1/R$ and $z_0=1/3$. Differentiating the quadratic in
+Theorem 7.2 gives $H'(z_0)=45$. Substitution in Theorem 7.3 gives
+$g(z_0)=5/54$ and $g'(z_0)=-137/12$. Taylor expansion in Theorem 7.1 yields
 $$
-D_d=
-\left\{
-\left|\det\bigl(v_i(w),v_j(w)\bigr)\right|:
-w\in A^d,\ 0\le i<j\le d,\
-\det\bigl(v_i(w),v_j(w)\bigr)\ne0
-\right\}.
+N^{\rm gen}(z)
+=\frac{g(z_0)}{(1-3z)^2}+\frac{1-g'(z_0)/3}{1-3z}+J(z).
 $$
+By the analyticity proved in Theorem 7.5, $J$ is analytic on a
+neighbourhood of $|z|\le\rho$. The double pole contributes
+$g(z_0)(d+1)3^d$, while Cauchy's bound gives $[z^d]J=O(\rho^{-d})$.
+Combining with the simple pole gives the constant term $529/108$. $\square$
 
-Define $E_d$ as its prime support:
+## 8. Relation to bounded-deficit dynamics
 
+Restrict to the all-finite itinerary. If its current survivor set is $A\subseteq F$, the next survivor set is $A'=a(A)\cap F$. Define its complement $D=F\setminus A$. Because $a$ permutes $F\cup\{\infty\}$,
 $$
-E_d=\{\ell\text{ prime}:\ell\mid\Delta
-\text{ for some }\Delta\in D_d\}.
+F\setminus A'
+=a(D\cup\{\infty\})\setminus\{\infty\}.
 $$
+This is exactly the defect update $\Phi_{a,F}$ used in Paper XXII v1.0 \cite{paper22}. The same identity holds over $\mathbb Q$, initially with $A=\mathbb Q$ and $D=\varnothing$.
 
-Both sets are finite. If a finite field $F$ satisfies
+The two problems share this branch of their dynamics. Here a fixed word depth bounds every examined prefix, and the classification includes all supported sector paths. The anchored Farey problem fixes a deficit bound and allows arbitrarily long execution.
 
-$$
-|F|>d,
-\qquad
-\operatorname{char}F\notin E_d,
-$$
+## 9. Computational Artifacts
 
-then its complete labelled depth-$d$ zero-route set is the generic profile:
+The [RIME Lite repository](https://github.com/dooven-prime/rime-lite)
+provides Lean sources, a statement map and replay instructions under
+`experiments/paper21/`. Finite-field checks compare direct itineraries with
+prefix-pole survival and automaton counts. For Section 7, the algebraic
+series agrees with rational walk enumeration through depth 16 and direct
+pole enumeration through depth 10. The latter also gives the following
+finite spectra:
 
-$$
-Z_d(F)=Z_d^{\mathrm{gen}}.
-$$
-
-In particular, any two fields satisfying these conditions have identical
-labelled depth-$d$ zero-route sets.
-
-*Proof.*
-
-Every prefix matrix is unimodular, so its integral pole vector is
-primitive and remains a nonzero projective vector after reduction in every
-characteristic. Outside $E_d$, reduction therefore preserves every equality
-and inequality among the finitely many prefix-pole vectors: a projective
-equality holds after reduction exactly when its integral determinant is zero.
-By Theorem 5.1 this settles every path containing a zero sector. For the
-all-finite path, at most $d+1$ prefix poles are forbidden, while
-$|\mathbf P^1(F)|=|F|+1>d+1$; hence a survivor exists. The same argument
-applies to every field satisfying the displayed conditions.
-
-### Corollary 5.6: Monotonicity of Exceptional Characteristics
-
-For every positive depth,
-
-$$
-D_d\subseteq D_{d+1},
-\qquad
-E_d\subseteq E_{d+1}.
-$$
-
-*Proof.*
-
-Append any declared letter to a length-$d$ word. Its first $d+1$
-prefix matrices and pole vectors are unchanged, so every determinant in
-$D_d$ also occurs at depth $d+1$. Taking prime support gives the second
-inclusion.
-
-**Exact finite diagnostics.** The exact computational artifact gives the following arithmetic diagnostics:
-
-| depth $d$ | $D_d$ | $E_d$ |
+| Depth $d$ | $D_d$ | $E_d$ |
 |---:|---|---|
-| 1--2 | $\{1\}$ | empty |
+| 1--2 | $\{1\}$ | $\varnothing$ |
 | 3--4 | $\{1,2\}$ | $\{2\}$ |
 | 5--6 | $\{1,2,3\}$ | $\{2,3\}$ |
 | 7--8 | $\{1,2,3,4,5\}$ | $\{2,3,5\}$ |
 | 9--10 | $\{1,2,3,4,5,7,8\}$ | $\{2,3,5,7\}$ |
 
-This explains, rather than merely records, why characteristic five first
-separates from the generic profile at depth seven: a nonzero prefix
-determinant of absolute value five first enters $D_7$. The table is an exact
-finite certificate for the displayed depths; Theorem 5.5 is the general
-mathematical statement. No closed form for $D_d$ or $E_d$ is inferred from the
-displayed pattern.
+## 10. Conclusion
 
-### Definition 5.7: Fixed-Depth Route Profile
-
-The depth-$d$ profile records supported, nonzero, and zero counts; zero
-histograms by sector path; per-word local counts; an exact zero-route-set
-digest; and the exact positive-word image layer at depth $d$. The word-image
-layer is separate: profile equality does not imply equality of word images or
-full semigroup closures.
-
-### Computational Certificate 5.8: Sampled Profiles
-
-The exact certificate samples $p=2,3,5,7,11,13$ through depth five:
-
-| depth | candidates | $p=2$ | $p=3$ | $p\ge5$ in sample |
-|---:|---:|---:|---:|---:|
-| 1 | 9 | 0 | 0 | 0 |
-| 2 | 45 | 18 | 14 | 14 |
-| 3 | 216 | 135 | 116 | 115 |
-| 4 | 1053 | 810 | 742 | 732 |
-| 5 | 5103 | 4374 | 4152 | 4094 |
-
-An extended exact probe separates $p=5$ from $p\ge7$ at depths seven and
-eight, consistently with $5\in E_7$. These tables remain fixed-depth
-certificates; they do not supply an all-depth scalar formula or a limiting
-growth law.
-
----
-
-## Computational Evidence
-
-The retained evidence uses exact finite permutations, finite-field arithmetic,
-integral matrix lifts, and Python integers. No floating-point eigensolver or
-thresholded zero test enters the recorded classifications.
-
-The depth-three controls cover $\mathbf F_2,\mathbf F_3,\mathbf F_4,
-\mathbf F_5,\mathbf F_7,\mathbf F_8$, and $\mathbf F_9$. The arbitrary-depth
-replay checks the prefix-pole classification through depth five over
-$\mathbf F_2,\mathbf F_3,\mathbf F_5$, and $\mathbf F_7$, constructs the
-complete reachable automata for the declared sample fields, verifies transfer
-counts through depth ten, and computes $E_d$ through depth ten. These finite
-checks are Computational Certificates for the registered inputs; they do not
-replace the manuscript proofs of Theorem 5.1, Corollaries 5.2--5.3 and 5.6,
-or Theorem 5.5.
-
-The compiled Lean surface covers Theorem 3.2, the complete depth-three shape
-and count package, and Proposition 5.4. It does not cover the arbitrary-depth
-prefix-pole theorem, fixed-field automata and rationality, the generic profile,
-or fixed-depth stabilization and determinant-spectrum monotonicity. Lean type
-checking and exact Python replay are distinct evidence paths; neither is
-claimed to derive the other.
-
-The source experiments retain their exploratory artifact identities.
-Promotion forms new source-addressed evidence objects without rewriting those
-sources in place.
-
----
-
-## Interpretation Boundaries
-
-These are finite marked-carrier theorems, not invariants of the abstract
-presentation alone:
-
-$$
-\text{same presentation}\ne\text{same permutation action},
-$$
-
-and the same action with a different marked partition need not have the same
-route profile.
-
-A route zero is a projector-resolved labelled block vanishing. It is not a
-Hecke eigenvalue, operator-kernel dimension, or modular-form zero. A future
-Hecke connection would require an explicit double-coset correspondence,
-averaging semantics, and an equivariance theorem. Cross-field stability is
-likewise not an RG fixed point; RG language would require a coarse-graining
-map, a contract state space, and a declared flow.
-
----
-
-## Claim Status and Boundary
-
-The reader-facing evidence levels are:
-
-| Surface | Evidence level | Formalization status |
-|---|---|---|
-| Proposition 3.1, Theorem 3.2, and Corollary 3.3 | Theorem | compiled Lean source closure |
-| Theorems 4.1--4.2 | Theorem | compiled Lean source closure |
-| Theorem 5.1 | Theorem | manuscript proof with exact replay; Lean extension open |
-| Corollaries 5.2--5.3 | Theorem | manuscript proof with exact construction; Lean extension open |
-| Proposition 5.4 | Theorem | compiled Lean source closure |
-| Theorem 5.5 and Corollary 5.6 | Theorem | manuscript proof with exact replay; Lean extension open |
-| $D_d$, $E_d$, and sampled route-profile tables | Computational Certificate | source-addressed exact replay |
-| unresolved uniform and asymptotic questions | Research Program | open |
-
-No Computational Observation is promoted by this paper: every retained table
-uses exact finite arithmetic. Formalization status is separate from the
-reader-facing evidence level; a manuscript theorem does not become a
-Computational Certificate merely because its proof is not yet in Lean.
-
-No claim is made of arbitrary generator or partition invariance,
-presentation-only universality, a field-independent finite automaton or state
-bound, one rational function valid for every field, an all-depth closed scalar
-formula, profile convergence, Hecke or modular-form content, Selberg or
-Teichmuller content, RG content, or a spectral interpretation of *zero route*.
-
-The remaining questions concern uniformity and minimization, not existence of
-fixed-field automata, fixed-field rational series, or fixed-depth
-stabilization.
-
-## Conclusion
-
-For the declared marked modular carrier, route survival at every positive
-depth is controlled exactly by prefix-pole equality and exclusion. This gives
-uniform depth-two and characteristic-aware depth-three classifications, an
-all-depth semantic criterion, fixed-field survivor automata and rational
-series, and fixed-depth large-field stabilization whenever $|F|>d$ and
-$\operatorname{char}F\notin E_d$. The exact finite computations and the
-compiled Lean subset support distinct parts of that theorem surface without
-enlarging it.
-
-The result is representation- and marking-relative. It does not promote
-Boolean support to composition, a fixed-depth profile to a semigroup
-invariant, or field-relative rationality to one uniform automaton. The next
-mathematical problem is the arbitrary-depth structure of the generic route
-language, not another fixed-depth classification.
-
-## Outlook
-
-The research order is:
-
-1. **Generic route language.** Study the graded family
-   $\mathcal Z^{\mathrm{gen}}=\bigsqcup_{d\ge0}Z_d^{\mathrm{gen}}$ and its
-   scalar sequence $z_d^{\mathrm{gen}}=|Z_d^{\mathrm{gen}}|$.
-2. **Prefix determinant algebra.** Determine recurrences, closure properties,
-   or growth laws for $D_d$, $E_d$, and the pole-class sum
-   $\sum_w c(w)$.
-3. **Automaton quotient and minimization.** Replace raw survivor subsets by
-   the coarsest state equivalence that preserves every future route decision.
-   Fixed-field rationality alone does not imply a uniform automaton.
-4. **Generic generating function.** Determine whether
-   $G_{\mathrm{gen}}(t)=\sum_{d\ge0}z_d^{\mathrm{gen}}t^d$ is rational,
-   algebraic, D-finite, or lies outside those classes.
-5. **Asymptotic growth.** Only after the preceding structure is available,
-   study the asymptotic quantity
-
-   $$
-   \limsup_{d\to\infty}(z_d^{\mathrm{gen}})^{1/d}
-   $$
-
-   and finer asymptotics.
-
-Alphabet/partition comparison and any separate coarse-graining theory remain
-independently scoped questions.
-
----
-
-## Appendix A: Computational Artifacts {.unnumbered}
-
-The computational package is available under `experiments/paper21/` in the
-[RIME repository](https://github.com/dooven-prime/rime-lite). Paths in this
-table are relative to that directory.
-
-| Role | Public entry points |
-|---|---|
-| arbitrary-depth exact replay | `arbitrary_depth_semantic.py`; `validation/validate_arbitrary_depth_semantic.py` |
-| source-addressed promotion | `validation/promote_route_profiles.py`; `validation/validate_route_profiles.py` |
-| compiled Lean subset | `lean/`; `validation/validate_lean_formalization.py` |
-| claim/evidence alignment | `claim-surface-map.json` |
-| release closure | `release-manifest.json`; `validation/validate_release.py` |
-| release receipt | `results/route_profiles_v1.release-receipt.json` |
-
-The promotion, arbitrary-depth, and Lean receipts have distinct scopes. The
-release receipt binds those records, the manuscript, PDF, producers,
-validators, imported Lean sources, pinned dependency manifest, and hostile
-tests. A receipt is excluded from its own ordered closure. Verification by the
-same paper-owned validator is local closure verification, not independent
-validation and not a proof of validator trust. The experiment README records
-the exact receipt and closure digests together with the verification entry
-points.
-
-The Lean receipt binds only the formalized surface listed in Section 8. It
-does not certify Theorem 5.1, Corollaries 5.2--5.3 and 5.6, or Theorem 5.5.
-This paper publishes mathematical results and exact evidence; it is not a
-protocol contract or a claim of independent validation.
+Prefix poles separate the effects of arithmetic collision and carrier
+exhaustion on a fixed labelled action. At each fixed depth the entire
+profile stabilizes under the stated reduction conditions, yet the
+characteristic-zero count over all depths has no finite rational transfer
+model. The probability of never returning to the marked point determines
+the leading coefficient of its nonzero count.
