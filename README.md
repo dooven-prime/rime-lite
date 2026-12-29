@@ -25,7 +25,8 @@ predecessor.
 | Paper III v2.0 (historical) | earlier support-graph reachability and matrix-composition obstructions | <https://doi.org/10.5281/zenodo.21583070> |
 | Paper IV v3.0 | exact collision quotient of joint spectra and Rubik spectral realization | <https://doi.org/10.5281/zenodo.25520674> |
 | Paper IV v2.1 (historical) | earlier collision geometry of joint spectra | <https://doi.org/10.5281/zenodo.21972335> |
-| Paper V | Boolean support and commutator accessibility | <https://doi.org/10.5281/zenodo.21634007> |
+| Paper V v3.0 | Boolean support, exact routed saturation, cross-carrier decoupling, and global Lie depth | <https://doi.org/10.5281/zenodo.25735015> |
+| Paper V v2.0 (historical) | earlier Boolean support and commutator accessibility | <https://doi.org/10.5281/zenodo.21634007> |
 | Paper VI | linearized commutativity geometry, normality gates, and typed spectral registrations | <https://doi.org/10.5281/zenodo.21973224> |
 | Paper VII v3.0 | incidence geometry, rank protection, and the exact fixed-frame 2/9 law | <https://doi.org/10.5281/zenodo.25708565> |
 | Paper VIII | sectorized observable framework | <https://doi.org/10.5281/zenodo.21977464> |
@@ -40,7 +41,8 @@ predecessor.
 | Paper XVII | post-transient coarse factorization, drive-off fibers, and transition-layer contrast | <https://doi.org/10.5281/zenodo.23275058> |
 | Paper XVIII | exact one-step predictive refinement of fixed MaleCNS partitions | <https://doi.org/10.5281/zenodo.23653831> |
 | Paper XIX v1.0 | exact transport coarse-graining, spectral commutator energy, and the six-layer Rubik intertwining Gram defect | <https://doi.org/10.5281/zenodo.25551533> |
-| Paper XX | all-depth carrier accessibility, survivor recursion, and image--kernel obstructions | <https://doi.org/10.5281/zenodo.22076736> |
+| Paper XX v2.0 | all-depth carrier accessibility, exact Rubik endpoint activity, and complete depth profiles | <https://doi.org/10.5281/zenodo.25716506> |
+| Paper XX v1.0 (historical) | carrier factorization, survivor recursion, and bounded image--kernel controls | <https://doi.org/10.5281/zenodo.22076736> |
 | Paper XXI | finite-field route profiles, prefix-pole semantics, and characteristic-aware stability | <https://doi.org/10.5281/zenodo.22078884> |
 | Paper XXII | fixed-deficit rational dynamics, anchored Farey classification, and Catalan-Fibonacci envelopes | <https://doi.org/10.5281/zenodo.22109140> |
 | Paper XXIII | pair hitting, marked-kernel corridors, Schreier waiting, and exact binary clean depth | <https://doi.org/10.5281/zenodo.22136087> |
@@ -76,6 +78,7 @@ predecessor.
 | Paper I Lean companion v3.0 | exact block certificates, generator-table bridge and one-sided full-walk bound | [Zenodo DOI](https://doi.org/10.5281/zenodo.25369364) / [published archive navigation](tools/release/paper1_v3/README.md) |
 | Paper II Lean companion v3.0 | exact QH projectors, direct transport support and the two support censuses | [Zenodo DOI](https://doi.org/10.5281/zenodo.25548781) / [published archive navigation](tools/release/paper2_v3/README.md) |
 | Paper III Lean companion v3.0 | image--kernel and all-length composition obstructions, exact direct support and disjoint-support distance census | [Zenodo DOI](https://doi.org/10.5281/zenodo.25703249) / [published archive navigation](tools/release/paper3_v3/README.md) |
+| Paper VII Lean companion v3.0 | rank protection, carrier decomposition, and the exact fixed-frame 2/9 route classification | [Zenodo DOI](https://doi.org/10.5281/zenodo.25709529) / [published archive navigation](tools/release/paper7_v3/README.md) |
 | Paper XLIX Lean companion v1.0 | separate PDF-free code archive, fixed proof inputs and standalone reproduction | [Zenodo DOI](https://doi.org/10.5281/zenodo.25045661) / [publication byte binding](docs/release-anchors/paper49-v1.0-publication.json) |
 | Paper XLV Lean companion v2.0 | unified M4/M5, all-right and exact-radius proof closure, finite controls, and standalone reproduction | [Zenodo DOI](https://doi.org/10.5281/zenodo.25092527) / [published archive navigation](tools/release/paper45_v2/README.md) |
 | Paper XLVII Lean companion v1.1 | versioned Lean proof closure and standalone reproduction package | [Zenodo DOI](https://doi.org/10.5281/zenodo.24667452) / [post-release byte binding](docs/release-anchors/paper47-lean-companion-v1.1.json) |
@@ -152,11 +155,25 @@ in GitHub, without a separate software DOI or source ZIP. The
 paper, immutable source, and successful runner acceptance. Candidate-state
 wording at the content tag remains historical.
 
+Paper VII v3.0 has separate published paper and Lean/software records,
+fixed by the annotated content tag `paper7-v3.0`. The
+[archive navigation](tools/release/paper7_v3/README.md) identifies both
+deposits and the accepted source. Pre-publication wording in the tagged
+READMEs remains historical; the publication anchor records the later archive
+identity without changing the frozen reader, proof or certificate bytes.
+
 Paper XIX v1.0 is a PDF-only Zenodo publication, fixed by the annotated
 content tag `paper19-v1.0`. Its Lean sources and exact rational control
 remain in GitHub, without a separate software DOI or source ZIP. The
 [publication navigation](tools/release/paper19_v1/README.md) identifies the
 paper, immutable source, and successful runner acceptance. Candidate-state
+wording at the content tag remains historical.
+
+Paper XX v2.0 is a PDF-only Zenodo publication, fixed by the annotated
+content tag `paper20-v2.0`. Its Lean sources and computational controls
+remain in GitHub, without a separate software DOI or source ZIP. The
+[publication navigation](tools/release/paper20_v2/README.md) identifies the
+paper, accepted source, and successful runner evidence. Candidate-state
 wording at the content tag remains historical.
 
 Paper XLV v2.0 has separate published paper and Lean/software records. The
@@ -179,7 +196,7 @@ and reader-build materials; the manuscript and build sources remain in Git.
 | II | [Versioned reading copies](papers/paper2/README.md) | [`Paper II.md`](papers/paper2/Paper%20II.md) | How does projector non-invariance determine direct transport, and what does the exact Rubik census show? |
 | III | [`paper3_v3_arxiv.pdf`](papers/paper3/paper3_v3_arxiv.pdf) | [`Paper III.md`](papers/paper3/Paper%20III.md) | When does a path in the direct support graph represent a nonzero projected matrix composition? |
 | IV | [`paper4_v3_arxiv.pdf`](papers/paper4/paper4_v3_arxiv.pdf) | [`Paper IV.md`](papers/paper4/Paper%20IV.md) | How do fixed affine-branch collisions form quotient layers, and when may a numerical realization inherit that quotient? |
-| V | [`paper5_arxiv.pdf`](papers/paper5/paper5_arxiv.pdf) | [`Paper V.md`](papers/paper5/Paper%20V.md) | Why does Boolean support fail to determine commutator accessibility? |
+| V | [`paper5_v3_arxiv.pdf`](papers/paper5/paper5_v3_arxiv.pdf) | [`Paper V.md`](papers/paper5/Paper%20V.md) | Why does Boolean support fail to determine commutator accessibility? |
 | VI | [`paper6_arxiv.pdf`](papers/paper6/paper6_arxiv.pdf) | [`Paper VI.md`](papers/paper6/Paper%20VI.md) | Which linearized directions preserve the constraints, and which samples pass the spectral gates? |
 | VII | [Versioned reading copies](papers/paper7/README.md) | [`Paper VII.md`](papers/paper7/Paper%20VII.md) | When do nonzero projected factors compose, and what limits stronger promotions? |
 | VIII | [`paper8_arxiv.pdf`](papers/paper8/paper8_arxiv.pdf) | [`Paper VIII.md`](papers/paper8/Paper%20VIII.md) | What is the marked static sectorized observable object? |
@@ -343,7 +360,7 @@ remain separate from the proved bounds and noncommuting retention limits.
 | XVII | [`Paper XVII.md`](papers/paper17/Paper%20XVII.md) | [`experiments/paper17/00_START_HERE.md`](experiments/paper17/00_START_HERE.md) | finite post-transient coarse factorization and its effective-drive boundary; no SOF protocol succession |
 | XVIII | [`Paper XVIII.md`](papers/paper18/Paper%20XVIII.md) | [`experiments/paper18/`](experiments/paper18/) | exact unit-source predictive refinement, full-domain profile census, and separately owned structural and reached-set comparisons |
 | XIX | [`Paper XIX.md`](papers/paper19/Paper%20XIX.md) | [`experiments/paper19/`](experiments/paper19/) | exact transport coarse-graining, spectral commutator energy, exact Rubik transport weights, and the six-layer intertwining Gram defect |
-| XX | [`Paper XX.md`](papers/paper20/Paper%20XX.md) | [`experiments/paper20/`](experiments/paper20/) | all-depth carrier accessibility, survivor recursion, and exact shared-carrier controls |
+| XX | [`Paper XX.md`](papers/paper20/Paper%20XX.md) | [`experiments/paper20/`](experiments/paper20/) | all-depth carrier accessibility, survivor recursion, exact Rubik endpoint activity, and retained shared-carrier controls |
 | XXI | [`Paper XXI.md`](papers/paper21/Paper%20XXI.md) | [`experiments/paper21/`](experiments/paper21/) | prefix-pole route classification, finite-field automata, and characteristic-aware stability |
 | XXII | [`Paper XXII.md`](papers/paper22/Paper%20XXII.md) | [`experiments/paper22/`](experiments/paper22/) | fixed-deficit rational dynamics, anchored Farey classification, and Catalan-Fibonacci envelopes |
 | XXIII | [`Paper XXIII.md`](papers/paper23/Paper%20XXIII.md) | [`experiments/paper23/`](experiments/paper23/) | pair hitting, marked-kernel corridors, Schreier waiting, and exact binary clean depth |

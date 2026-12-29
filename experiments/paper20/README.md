@@ -1,48 +1,105 @@
-# Paper XX Computational Artifacts
+# Paper XX: Version 2.0 Companion Preparation
 
-This directory owns the computational companion and release closure for
-Paper XX, *All-Depth Carrier Accessibility for Routed Composition*. The routed
-factorization, survivor recursion, and cutwise statements are proved in the
-manuscript. The exact shared-carrier census is a finite Computational
-Certificate; the numerical censuses remain bounded companions.
+This directory provides the proof sources, retained computation, and controls
+for the [v2 manuscript](../../papers/paper20/Paper%20XX.md) and
+[reading copy](../../papers/paper20/paper20_v2_arxiv.pdf). All reproduction
+commands below use files in this repository and the locked external Lean
+dependencies.
 
-This is the paper-owned package for the post-protocol carrier/route line. Its
-mathematical antecedents are Paper III's all-length disjoint-block obstruction
-and Paper VII's carrier-resolved incidence geometry. Its retained results do
-not depend on earlier experiment archives or numerical logarithm diagnostics.
-The package also does not certify Paper XXI or make that paper a corollary; a
-cross-paper bridge would require an explicit Paper XX carrier-hypothesis
-registration for the marked finite-field family.
+This remains a review candidate, not a frozen release or publication
+assignment. The published v1.0 receipt, computational artifacts, and reader
+bytes remain unchanged.
 
-The engine records:
+## Candidate and Publication
 
-- direct support norms and support-edge count;
-- explicit routed products at each enumerated depth;
-- carrier support of every sector;
-- active-route counts and first active depth within the declared search bound.
-- carrier-restricted path pairs, exposing the sandwich
-  `composition <= carrier-path <= support-path`.
+The [candidate manifest](candidate-manifest.v2.json) binds the reader PDF,
+manuscript, bibliography, proof sources, retained computation, historical
+v1.0 receipt, and candidate workflow.
+
+```sh
+python -O -B experiments/paper20/validation/release_v2.py verify
+```
+
+Zenodo publication for this version is **PDF only**. Lean sources and
+reproduction instructions stay in this repository; no separate Lean ZIP is
+created. The candidate is not itself a DOI or publication assignment.
+
+The workflow replays the retained computational validators and runs the
+strict five-library Lean build and 51-target audit. It writes fresh receipts
+under `output/paper20-ci/`, distinct from retained local results in
+`results/`, and uploads them only after success. CI validates the retained
+PDF and build bindings; it does not claim a new Linux PDF build.
+Assertion-based maintenance controls run in non-optimized child processes,
+even when the candidate gate itself is invoked with `python -O`.
+
+## Reading Copy
+
+```sh
+python -B experiments/paper20/validation/build_v2_reader.py
+```
+
+The build uses the shared numbered-paper pipeline in `papers/tex/`, with
+the paper-local [reader profile](reader-profile.v2.json): 22 mm margins,
+numbered `plainurl` references, the retained carrier-survivor figure, and
+the scalar/matrix activity comparison. A local page guard keeps the
+Appendix A heading and exact witness table together. The reader embeds the vector PDF
+when that file is present, and otherwise falls back to the PNG.
+It checks the 14 named statements, 13 proof blocks, two figures, reference
+resolution, glyphs and box overflow before writing `paper20_v2_arxiv.pdf`.
+Generated TeX and logs stay under `output/paper20-v2/reader/`;
+`reader-build.run.json` records the exact inputs and output digest
+separately from proof evidence.
+
+A successful reader build does not constitute Lean acceptance.
+
+## Mathematical Scope
+
+The paper assumes a declared carrier decomposition preserved by every
+transport and sector projector. Its exact Rubik classification concerns
+endpoint activity and minimum depths, not an enumeration of all active
+generator words. The return argument uses the original representation
+operators, not the anti-Hermitian generators of Paper VII.
+Paper XXI is not a corollary of the carrier factorization proved here.
+
+## Lean Sources
+
+`lean/` is pinned to Lean 4.33.0 and Mathlib commit
+`db584cd6d46c92f209a44c0f1c829460d327499d`. It vendors the published Paper I
+v3.0, Paper II v3.0, and Paper III v3.0 Lean inputs. The v2 modules prove the
+exact Rubik $S_1$-isolation consequences, the 12-pair characterization, the
+$81=26+12+43$ partition, all-depth vanishing of the 38 null pairs, one
+exact nonzero two-step witness for each of the 14 pairs in $D_2^{\mathrm{act}}$,
+and the half-turn return identities that determine every depth profile.
+
+[FORMALIZATION_MAP.v2.md](FORMALIZATION_MAP.v2.md) gives the
+statement-to-source correspondence.
+
+Reuse a compatible dependency cache before building:
+
+```sh
+python -O -B experiments/paper20/validation/replay_lean.py --lake lake
+```
+
+The audit covers 51 declarations and reports only `propext`,
+`Classical.choice`, and `Quot.sound`. Matching external caches may be
+reused; this is not a network-cold Mathlib rebuild.
+
+## Retained Computation
 
 The computational engine requires a complete orthogonal sectorization. It
 stores orthonormal sector bases and multiplies the corresponding rectangular
-transport blocks; these are basis representations of the same routed
-operators, not Boolean substitutes.
-
-Endpoint pairs and `source->target` keys use source-first order. The stored
-direct-support matrix follows the operator convention
+transport blocks. Endpoint pairs and `source->target` keys use source-first
+order. The stored direct-support matrix follows the operator convention
 `matrix[target][source] = max_g ||Q_target R_g Q_source||_F`.
 
 The current adapters are:
 
 - `z2_double_regular_engine()`: a 4-dimensional regular-plus-regular Z2 model
-  with exactly representable 0/1 input matrices, a pure--hybrid--pure graph
-  path, and a mathematically exact all-depth carrier obstruction;
+  with a pure--hybrid--pure graph path and an exact all-depth carrier
+  obstruction;
 - `s3_natural_regular_engine()`: a 9-dimensional natural-plus-regular S3
-  control model with an A-only endpoint, an A+B hybrid intermediate, and
-  B-only endpoints;
+  control model;
 - `rubik_engine()`: the canonical 228-dimensional Rubik realization.
-
-## Retained Bounded Results
 
 | Model | Carrier dimensions | Sectors | Final depth | Support / carrier-path / composition pairs |
 |---|---:|---:|---:|---:|
@@ -51,130 +108,61 @@ The current adapters are:
 | Rubik canonical | 64 + 144 + 8 + 12 | 9 | 2 | 53 / 43 / 43 |
 
 Counts are for ordered endpoint pairs and include diagonal pairs when present.
-In these bounded runs every strict support/composition difference is explained
-by cross-carrier stitching. This is not a general claim that shared-carrier
-image--kernel obstructions cannot occur; the exact strict control below gives
-eight such obstructions in one carrier.
+The retained census is computed in `complex128`. For Z2, exactness of the
+all-depth conclusion comes from the theorem and its 0/1 construction, not
+from treating a floating-point validator PASS as an exact-arithmetic
+certificate.
 
-The strict shared-carrier control is separate from the thresholded adapters.
-It uses one carrier, integer permutation/projector matrices, and a complete
-depth-two route enumeration:
-
-```text
-python experiments/paper20/within_carrier_census.py
-python experiments/paper20/validate_within_carrier_census.py
-```
-
-The retained result contains 24 supported labelled candidates, 16 active
-products, and eight exact within-carrier image--kernel obstructions. No
-disjoint endpoint carrier support occurs in this model.
-
-The manuscript's carrier-support decision diagram is presentation-only and is
-rebuilt from its renderer without consuming a scientific result record:
-
-```text
-python figures/paper20/render.py
-```
-
-Run the small control census:
-
-```text
+```sh
 python experiments/paper20/census.py --model z2 --max-depth 3
 python experiments/paper20/census.py --model s3 --max-depth 2
-```
-
-Validate the retained census artifacts and their declared source digests:
-
-```text
 python experiments/paper20/validate_results.py
-```
-
-With no explicit paths, the validator checks only the registered Z2, S3, and
-Rubik census artifacts. The exact within-carrier obstruction and image--kernel
-artifacts retain their dedicated validators below.
-
-Run the active post-release hostile controls with:
-
-```text
+python experiments/paper20/within_carrier_census.py
+python experiments/paper20/validate_within_carrier_census.py
+python experiments/paper20/image_kernel_census.py
+python experiments/paper20/validate_image_kernel.py
 python experiments/paper20/validation/validate_hostile_controls.py
 ```
 
-The historical `tests/test_paper20_carrier_accessibility.py` bytes remain
-available at their published path in the `paper20-v1.0` release tree. The
-active maintenance gate above replaces that top-level test in current HEAD; it
-is not retroactively inserted into the published closure.
+The exact within-carrier control uses one carrier, integer
+permutation/projector matrices, and a complete depth-two route enumeration.
+It retains 24 supported labelled candidates, 16 active products, and eight
+exact within-carrier image--kernel obstructions.
 
-Add `--recompute` to replay every retained artifact from its registered
-producer closure. The Rubik depth-2 replay is intentionally slower.
+The retained v1.0 image--kernel audit remains a bounded numerical record of
+the 12 Rubik pairs with overlapping carrier support. The v2 Lean theorems
+supply the exact $S_1$ isolation and all-depth vanishing that the v1.0
+computational receipt did not claim.
 
-The Rubik adapter is intentionally bounded:
+The manuscript figures are presentation-only. The carrier-support diagram
+does not consume a scientific result record. The scalar/matrix comparison
+recomputes the Paper XIX transition support from the exact transport weights
+and plots it against the Paper XX depth profile $|\mathcal R_d|=9,29,43$:
 
-```text
-python experiments/paper20/census.py --model rubik --max-depth 1
+```sh
+python figures/paper20/render.py
 ```
 
-Increasing the depth enumerates actual routes and can grow exponentially.
-Every output declares its depth bound, tolerances, and `computational_observation`
-status. It does not claim an all-depth classification from finite enumeration.
-`minimum_active_depth_within_bound: null` means only that no active route was
-observed through `max_depth_enumerated`; the theorem supplies an all-depth
-conclusion only when its carrier-disjointness hypotheses apply. In particular,
-the 12 Rubik pairs with overlapping carrier support that are null through
-depth 2 are not decided by endpoint carrier support alone. Their separate
-image--kernel audit closes the bounded depth-two mechanism as factor-zero
-obstruction while leaving exact all-depth status unestablished:
+## Historical v1.0 Receipt
 
-```text
-python experiments/paper20/image_kernel_census.py
-python experiments/paper20/validate_image_kernel.py --recompute
-```
+The published v1.0 receipt remains the historical computational closure for
+that edition. It binds the tagged v1.0 manuscript, declared environment,
+implementation, retained results, Rubik source closure, the exhaustive
+depth-two image--kernel audit, and hostile regression tests. It does not
+represent the v2 Lean theorems.
 
-The audit exhausts `12 * 9 * 18^2 = 34,992` depth-two route indices. It
-classifies 19,008 routes with both projected factors below tolerance, 7,992
-with only the prefix below tolerance, and 7,992 with only the suffix below
-tolerance; it observes no route with two active factors and a zero product and
-no active product. A carrier-restricted replay covers 40,824 route/carrier
-indices with the same qualitative result. Index-space coverage is exact, but
-factor and product norm classifications are bounded numerical observations.
-Exact projected-factor zero, exact absence of nontrivial image--kernel
-cancellation, and exact all-depth vanishing are not established. Exact pair
-and route records remain in the registered result JSON files.
-
-The retained census is computed in `complex128`, including the Z2 control.
-For Z2, exactness of the all-depth conclusion comes from the theorem and its
-0/1 construction, not from treating a floating-point validator PASS as an
-exact-arithmetic certificate.
-
-## Paper-Owned Release Closure
-
-Lean formalization is optional and is not a release prerequisite for this
-elementary block-factorization paper. The release receipt binds the manuscript,
-declared environment, implementation, retained results, Rubik source closure,
-the exhaustive depth-two image--kernel audit, and hostile regression tests.
-
-The v1.0 receipt was generated after replaying all registered producers and is
-now immutable. Validate its published artifact closure with:
-
-```text
+```sh
 python experiments/paper20/validation/validate_release.py
 ```
 
-To run the current producer implementations as a separate maintenance replay,
-use:
+Receipt `PASS` establishes the declared historical closure only. It is not a
+machine proof of the manuscript, an independent validator of its own
+implementation, or an exact-arithmetic certificate for the `complex128`
+census.
 
-```text
-python experiments/paper20/validation/validate_release.py --recompute-results
-```
-
-Receipt `PASS` establishes the declared local release closure and conformance
-only. It is not a machine proof of the manuscript, an independent validator of
-its own implementation, or an exact-arithmetic certificate for the
-`complex128` census.
-
-The README is a downstream navigation and digest index, not an artifact in the
-receipt's ordered closure. This permits it to bind the exact receipt bytes
-without creating a receipt-to-README-to-receipt cycle. The release manifest is
-upstream of validation and likewise does not contain the receipt digest.
+The README is a downstream navigation and digest index, not an artifact in
+the receipt's ordered closure. This permits it to bind the exact receipt
+bytes without creating a receipt-to-README-to-receipt cycle.
 
 <!-- paper20-release-receipt-index:start -->
 ## Exact Release Receipt Index

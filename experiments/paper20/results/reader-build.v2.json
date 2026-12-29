@@ -1,0 +1,26 @@
+{
+  "status": "PASS_LOCAL_PAPER20_V2_READER_BUILD",
+  "publication_identity": null,
+  "version": "2.0",
+  "inputs": {
+    "papers/paper20/Paper XX.md": "002edcff6a21e01e17cec7f487a949e123894a07ab0e2d22933a0590cd389229",
+    "papers/paper20/references-v2.bib": "c21bed77d7194c94b9f9de10dc94ef90296d923f1ce8edf5cc1539237e5daec2",
+    "experiments/paper20/reader-profile.v2.json": "30f2f3213b92cec2796bf8b1432ce482305d54bd19b6dc65c1e2044063c3ddcf",
+    "figures/paper20/fig1_carrier_survivor_gate.pdf": "1c9c1114bb1f0838e4b8663fe71b13477b9b209882df342077eabcac8a430aa3",
+    "figures/paper20/fig2_scalar_matrix_activity.pdf": "02a698391ca2f85280b0f0233181b3ba44660ff4acc08b35e2f979b91d6c3fee",
+    "experiments/paper20/validation/build_v2_reader.py": "f2f4c8f171bca9a80cb208ee8e5972c9acb879c6884a09d92957e36b188a24dd",
+    "papers/tex/_build.py": "cf93be2143b2d1af079acad12b4ca41fce7e44e5557026e6a6e9bc90b0b8a835",
+    "papers/tex/_postprocess.py": "cda092d2109511e2d9570c0a45ae93b2548a6a79154523d226d61c060ba4c0cc",
+    "papers/tex/_clean_hrule.py": "dab41021d86aed7003259972e52e48712aa5d1c9b7a1e501e3607d17c9a72444"
+  },
+  "reader_pdf": "papers/paper20/paper20_v2_arxiv.pdf",
+  "reader_pdf_sha256": "0bccdf4cfe229ea4b6a4474836cb05296a0cca746ce282c64aad7642650cbc7b",
+  "named_statements": 14,
+  "proof_blocks": 13,
+  "figure_count": 2,
+  "max_overfull_pt": 0,
+  "bibliography_entries": 10,
+  "bibliography_style": "plainurl",
+  "margin_mm": 22,
+  "lean_acceptance": "NOT_ASSESSED_BY_READER_BUILD"
+}

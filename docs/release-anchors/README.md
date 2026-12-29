@@ -11,11 +11,13 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 | Paper II v3.0 and separate Lean companion | [paper2-v3.0-publication.json](paper2-v3.0-publication.json) |
 | Paper III v3.0 and separate Lean companion | [paper3-v3.0-publication.json](paper3-v3.0-publication.json) |
 | Paper IV v3.0, PDF only | [paper4-v3.0.json](paper4-v3.0.json) |
-| Paper VII v3.0, published PDF; source tag pending | [paper7-v3.0-publication.json](paper7-v3.0-publication.json) |
+| Paper V v3.0, PDF only | [paper5-v3.0.json](paper5-v3.0.json) |
+| Paper VII v3.0 and separate Lean companion | [paper7-v3.0-publication.json](paper7-v3.0-publication.json) |
 | Paper XVI v1.0 | [paper16-v1.0.json](paper16-v1.0.json) |
 | Paper XVII v1.0 | [paper17-v1.0.json](paper17-v1.0.json) |
 | Paper XVIII v1.0 | [paper18-v1.0.json](paper18-v1.0.json) |
 | Paper XIX v1.0, PDF only | [paper19-v1.0.json](paper19-v1.0.json) |
+| Paper XX v2.0, PDF only | [paper20-v2.0.json](paper20-v2.0.json) |
 | Paper XXIII v1.0 | [paper23-v1.0.json](paper23-v1.0.json) |
 | Paper XXVII v1.0 | [paper27-v1.0.json](paper27-v1.0.json) |
 | Paper XXVIII v1.0 | [paper28-v1.0.json](paper28-v1.0.json) |
@@ -84,12 +86,27 @@ is represented by the paper DOI. The separate hosted acceptance receipt is a
 downstream supplement, not a PDF member or part of the frozen candidate.
 Use the [publication navigation](../../tools/release/paper4_v3/README.md).
 
+Paper V v3.0's anchor binds its single 14-page reader PDF to `paper5-v3.0`
+and the accepted candidate and reader evidence. Lean sources and exact
+computational controls remain at the fixed Git tag; the DOI does not
+represent a software deposit. The separate hosted acceptance records 52
+bound files, the characteristic-zero replay, seven finite controls, and
+227 axiom audits with zero Lean warnings. Frozen candidate status remains
+historical. Use the [publication navigation](../../tools/release/paper5_v3/README.md).
+
 Paper XIX v1.0's anchor binds the single reader PDF to `paper19-v1.0`, along
 with the candidate manifest and local reader receipt. Lean sources and the
 exact rational control remain in GitHub; no software deposit or Lean ZIP is
 represented by the paper DOI. The separate hosted acceptance receipt is a
 downstream supplement, not a PDF member or part of the frozen candidate.
 Use the [publication navigation](../../tools/release/paper19_v1/README.md).
+
+Paper XX v2.0's anchor binds its single reader PDF to `paper20-v2.0` and
+the accepted candidate and reader evidence. Lean sources and computational
+controls remain in GitHub; the DOI does not represent a software deposit.
+The separate hosted acceptance records 86 bound files, the strict
+five-library build, and 51 axiom audits with zero warnings. Use the
+[publication navigation](../../tools/release/paper20_v2/README.md).
 
 Paper XLI's anchor binds its tagged candidate manifest and local replay
 receipt to the single reader PDF deposited at Zenodo. The historical HAL

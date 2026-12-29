@@ -1,0 +1,22 @@
+{
+  "version": "3.0",
+  "source_date_epoch": 1797984000,
+  "margin_mm": 22,
+  "figure_widths": {
+    "fig1_same_support_counterexample": 0.84,
+    "fig2_low_order_channel_separation": 0.94,
+    "fig3_rubik_three_layer_depth": 0.96
+  },
+  "keep_blocks": [
+    {"marker": "The direction convention is fixed throughout:", "lines": 5},
+    {"marker": "\\subsection{Direct support}", "lines": 12},
+    {"marker": "Direct multiplication gives", "lines": 12},
+    {"marker": "\\section{Three-Layer Depth Hierarchy}", "lines": 10},
+    {"marker": "\\begin{definition}[Lie accessibility depth]", "lines": 12},
+    {"marker": "\\subsection{Activation and span saturation}", "lines": 14},
+    {"marker": "\\bibliography{", "lines": 10}
+  ],
+  "bibliography_entries": 13,
+  "bibliography": "references-v3.bib",
+  "pdf_name": "paper5_v3_arxiv.pdf"
+}
