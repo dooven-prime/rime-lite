@@ -1,68 +1,54 @@
-# Paper XXII Evidence Package
+# Paper XXII: Rational Defect Dynamics
 
-This directory owns the finite computational evidence for Paper XXII,
-"Anchored Farey Classification and Catalan-Fibonacci Envelopes for Rational
-Defect Dynamics." Paper XXI supplies motivation only; its v1.0 release closure
-is not modified or revalidated here.
+- [Version 2.0 reader](../../papers/paper22/paper22_v2_arxiv.pdf)
+- [Published v2.0 reader (Zenodo)](https://doi.org/10.5281/zenodo.25751367)
+- [Frozen v2.0 companion sources](https://github.com/dooven-prime/rime-lite/tree/paper22-v2.0/experiments/paper22)
+- [Formalization map](FORMALIZATION_MAP.v2.md)
+- [Lean build and audit](lean/README.md)
 
-## Accepted Release Evidence
+Version 2.0 gives the internal-determinant criterion for finite-field
+stabilization. Its mean-deficit calculation uses the generic count of
+[Paper XXI v2.0](https://doi.org/10.5281/zenodo.25741798).
 
-| role | path | status |
-|---|---|---|
-| exact rational producer | `exact_rational_low_deficit.py` | release evidence |
-| Farey/Catalan producer | `farey_catalan_structure.py` | release evidence |
-| rational certificate | `results/exact_rational_low_deficit_k8_v1.json` | Computational Certificate |
-| reduction hostile control | `results/p23_global_registry_hostile_v1.json` | Computational Certificate |
-| Farey/Catalan certificate | `results/farey_catalan_fibonacci_k10_v1.json` | Computational Certificate |
-| exact rational validator | `validation/validate_exact_rational_low_deficit.py` | local exact replay |
-| Farey/Catalan validator | `validation/validate_farey_catalan_structure.py` | local exact replay and release-closure verification |
-| exact rational receipt | `results/exact_rational_low_deficit_k8_v1.validation-receipt.json` | recorded local verification |
-| integrated release receipt | `results/farey_catalan_fibonacci_k10_v1.validation-receipt.json` | recorded local verification |
-| evidence manifest | `evidence-manifest.json` | release artifact index |
-
-The integrated release closure also binds the canonical manuscript, accepted
-reader PDF, paper-local bibliography slice, and declared build environment
-under `papers/paper22/`.
-
-## Generation Boundary
-
-The two accepted producers use distinct membership-generation paths:
-
-- `exact_rational_low_deficit.py::enumerate_states` constructs transition
-  closure;
-- `farey_catalan_structure.py::anchored_farey_candidates` constructs anchored
-  Farey boundaries independently of the reachable-state list.
-
-They share canonical cusp encoding, integral Mobius action, and determinant
-arithmetic, but not the membership predicate. Equality of their complete
-registries is checked through deficit ten. The exact rational certificate
-separately records 2,682 cumulative states through deficit eight and the
-hostile reduction collision at characteristic 23.
-
-The finite records support the manuscript theorems but do not replace their
-all-deficit proofs. The determinant threshold is sufficient, not claimed
-sharp. Each receipt excludes itself from its closure, and local closure
-verification is not independent mathematical validation.
-
-## Read-Only Verification
+## Exact finite replay
 
 Run from the repository root:
 
-```text
-python experiments/paper22/validation/validate_exact_rational_low_deficit.py
-python experiments/paper22/validation/validate_farey_catalan_structure.py
+```sh
+python -O -B experiments/paper22/validation/validate_sharp_stability.py
 ```
 
-Both commands replay the accepted results and compare the reconstructed
-receipt with the recorded receipt without modifying the repository.
-Regeneration and receipt writing require the explicit producer commands and
-`--write-receipt`; they are promotion operations, not verification.
+The replay compares the positive-coordinate spectra and bad primes through
+cutoff 12 against the retained result. It also checks the complete
+transition closures through cutoff 10, their immediate outgoing
+frontiers, and labelled finite-field graphs through cutoff 8. The
+characteristic-23 fold and the stable reductions at 37 and 53 are checked
+separately. The archived geometric enumerator also reproduces the full
+transition registry through deficit 10. The replay does not write to the
+retained results.
 
-## Exploratory Records
+The [candidate workflow](../../.github/workflows/paper22-v2-candidate.yml)
+checks the reader and inherited inputs, runs the finite replay, and builds
+and audits the v2 Lean sources. Its runtime logs are separate from the
+retained [local reader build](results/reader-build.v2.json). That receipt
+records the shared TeX inputs at build time; later shared edits do not
+alter the released reader.
 
-`analyze_open_structure.py`, `low_deficit_census.py`, `stable_deficit.py`, and
-their corresponding result files retain bounded exploratory provenance. They
-are outside `evidence-manifest.json` and do not define the Paper XXII theorem
-or release identity. The auxiliary derivation ledger under `validation/` is
-also non-authoritative; theorem statements and numbering belong to the
-manuscript.
+For a new scratch result, run:
+
+```sh
+python -B experiments/paper22/sharp_stability.py --out output/paper22-v2/sharp_stability.run.json
+```
+
+## Historical evidence
+
+The [v1.0 release package](https://github.com/dooven-prime/rime-lite/tree/paper22-v1.0/experiments/paper22)
+and [published v1.0 reader](https://doi.org/10.5281/zenodo.22109140) retain the
+original evidence identity. The v1 validators bind the original manuscript,
+PDF path, bibliography and build environment; run them at that tag.
+Their anchored-boundary and transition enumerators use separate membership
+constructions and agree through deficit 10.
+
+The inherited Lean arithmetic sources were added after the paper release,
+in [the arithmetic follow-up commit](https://github.com/dooven-prime/rime-lite/tree/e765776b96917ff1387ec232c46ba2ff51a75021/experiments/paper22/lean).
+They are separate from the v1 archive and unchanged in this package.

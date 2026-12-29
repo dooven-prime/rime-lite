@@ -1,40 +1,22 @@
 # Anchored Farey Classification and Catalan-Fibonacci Envelopes for Rational Defect Dynamics
 
-## Rational Defect Dynamics at Fixed Deficit
+### Sharp Stabilization and Mean Deficit Growth
 
 **WuJun Chen**
 
-Independent Researcher | RIME Program | 2026
+Independent Researcher
 
-*This paper is Paper XXII of the RIME program. It develops rational defect
-dynamics at fixed deficit as an independently scoped mathematical line.*
+*RIME Paper XXII, version 2.0. Anchored Farey states and Catalan–Fibonacci envelopes, with an exact reduction criterion and mean deficit growth.*
 
----
+***
 
 ## Abstract
 
-**Problem.** Fixed-depth finite-field route profiles do not by themselves
-classify the characteristic-zero state space obtained by holding defect fixed.
+Starting from the empty set of rational cusps, we adjoin infinity, apply a modular generator, and delete infinity. Restoring the marked point identifies the reachable sets of size $k\geq1$ with anchored Farey boundaries, counted by $\operatorname{Cat}_k+\operatorname{Cat}_{k-1}$. Positive Farey paths give four exact Fibonacci extrema: height $F_{k+1}$ and internal, global, and guarded determinants $F_k$, $F_{2k}$, and $F_{2k+1}$. Reduction preserves the labelled graph through deficit $k$ exactly when the characteristic avoids the prime divisors of the internal determinants through deficit $k+1$. These are detected by positive Farey coordinates, giving the sufficient bound $p>F_{k+1}$. For a uniform random word of length $d$, prefix-pole counting gives mean deficit $\frac5{54}d+\frac{313}{108}+O((200/201)^d)$.
 
-**Approach.** Rational defect dynamics is defined on primitive cusps of
-$\mathbb P^1(\mathbb Q)$, with states represented by oriented anchored patches
-of the Farey tessellation.
+**Keywords:** Farey tessellation; Catalan numbers; Fibonacci numbers; positive Farey paths; modular transformations; finite-field reduction
 
-**Results.** Every fixed-deficit orbit slice is finite. The reachable layer
-$\mathcal C_k$ is exactly the set of anchored Farey boundaries of cardinality
-$k$, with
-$|\mathcal C_k|=\operatorname{Cat}_k+\operatorname{Cat}_{k-1}$ for
-$k\geq1$. Relative continuant bounds give exact coordinate, internal, global,
-and guarded Fibonacci envelopes. Reduction is a labelled graph isomorphism
-through deficit $k$ over every finite field of characteristic
-$p>F_{2k+1}$.
-
-**Boundary.** Exact integer certificates through deficit ten, including an
-independent boundary generator and a hostile $p=23$ registry collision,
-support but do not replace the all-deficit proofs. The sufficient stabilization
-threshold is not claimed to be sharp.
-
-## Notation Table
+## Notation {.unnumbered}
 
 | symbol | meaning |
 |---|---|
@@ -46,93 +28,33 @@ threshold is not claimed to be sharp.
 | $M_k^{\mathrm{internal}}$ | largest determinant within one retained state |
 | $M_k^{\mathrm{global}}$ | largest determinant in the cumulative cusp registry |
 | $M_k^{\mathrm{guard}}$ | largest determinant after adding the one-step frontier |
+| $\mathscr I_j$ | internal determinant spectrum through deficit $j$ |
+| $\mathscr B_k$ | primes dividing some element of $\mathscr I_{k+1}$ |
 | $F_k$, $\operatorname{Cat}_k$ | Fibonacci and Catalan numbers |
 
-## Introduction
+## 1. Introduction
 
-### Problem and scope
+Starting with the empty set of rational cusps, adjoin infinity, apply one of $S(x)=-1/x$, $R(x)=-1/(x+1)$, and $R^{-1}(x)=-(x+1)/x$, and delete infinity. We call the state's cardinality its deficit. Since a step can preserve deficit, bounding it does not bound word length. Theorem 1 proves that the resulting fixed-deficit search is nevertheless finite.
 
-Paper XXI studies finite-field route semantics at fixed routing depth
-\cite{chen2026paper21}. Its low-deficit survivor layers motivate a distinct
-limit: this paper fixes deficit $k$ while characteristic tends to infinity,
-rather than fixing depth $d$ while field size grows. The resulting questions
-are whether the characteristic-zero state space is finite, whether it has an
-intrinsic combinatorial classification, and whether arithmetic data control
-finite-field stabilization. The basic objects are finite sets of primitive
-cusps, and the governing geometry is the Farey tessellation.
+Restoring infinity turns a reachable state into the boundary of an anchored Farey patch. A step either re-roots the patch or attaches a triangle. Theorem 2 classifies all reachable boundaries; Corollary 3 counts their three anchored types. The same geometry gives exact Fibonacci bounds on heights and determinants (Theorem 4).
 
-### Main results
+For reduction modulo a prime, the union of all cusps is finer data than the transition graph needs. Theorem 5 tests for collisions inside individual states, including states on the first step beyond the deficit cutoff. Section 7 exhibits reductions that preserve the graph even when distinct cusps in the union coincide. Section 8 uses the prefix-pole count of Paper XXI \cite{paper21} to compute the mean deficit at a fixed word length.
 
-The main results are:
+### 1.1. Related work
 
-| result | statement |
-|---|---|
-| Theorem 1 | every cumulative rational low-deficit state space is finite and effectively enumerable |
-| Theorem 2 | reachable states are exactly anchored Farey boundaries |
-| Corollary 3 | $|\mathcal C_k|=\operatorname{Cat}_k+\operatorname{Cat}_{k-1}$ for $k\geq1$ |
-| Theorem 4 | the height, internal, global, and guard determinant extrema are $F_{k+1},F_k,F_{2k},F_{2k+1}$ |
-| Theorem 5 | characteristic $p>F_{2k+1}$ gives a labelled graph isomorphism through deficit $k$ |
+The Farey tessellation, its $PSL_2(\mathbb Z)$ action, and the coding of modular orbits by continued fractions are classical; Series identifies the rational cusps with the ideal vertices of the Farey tessellation \cite{series1985}. Binary trees of positive rationals, mediant insertion, and their matrix encodings are standard Stern-Brocot/Calkin-Wilf material \cite{graham1994,calkinWilf2000}. Continuants and their extremal arrangements are likewise established \cite{graham1994,ramharter1983}, and the Catalan convolution used in Section 4 is standard \cite{stanley2015}.
 
-The classification uses finite oriented dual patches of the Farey tessellation,
-explicit re-rooting, leaf attachment, and predecessor induction. Catalan
-counting comes from the forced cusp $1$ on every nontrivial positive path. The
-Fibonacci result is unified by cancellation of common root words and a finite
-typed bridge calculation in the rooted Farey flag graph.
+The route problem in \cite{paper21} fixes word depth while varying the field. The present cutoff instead bounds deficit and permits arbitrarily long re-rooting paths.
 
-## Related Work and Novelty Boundary
+### 1.2. Corrections
 
-The Farey tessellation, its $PSL_2(\mathbb Z)$ action, and the coding of modular orbits
-by continued fractions are classical; Series gives a geometric formulation in
-which the rational cusps are precisely the ideal vertices of the Farey
-tessellation \cite{series1985}. Binary trees of positive rationals, mediant insertion, and
-their matrix encodings are also standard Stern-Brocot/Calkin-Wilf material
-\cite{graham1994,calkinWilf2000}. Continuants and their extremal arrangements
-form an established subject \cite{graham1994,ramharter1983}, and the general
-Catalan convolution used in Section 4 is standard \cite{stanley2015}.
+The [version 1.0 deposit](https://doi.org/10.5281/zenodo.22109140) used a flag-budget argument for the Fibonacci envelopes and a guarded sufficient threshold for stabilization. The present text replaces the first by a direct coordinate and bilinear proof, corrects the base-edge transition label and the root-flag admissibility condition, and replaces the guarded threshold by the exact internal-determinant criterion.
 
-The present claims do not concern a new construction of the Farey tessellation,
-a new enumeration of all rationals, or a new general extremal theorem for
-continuants. The new surface is the typed defect system generated by the three
-declared maps $\Phi_S$, $\Phi_R$, and $\Phi_{R^{-1}}$: the exact classification of its
-reachable fixed-deficit states by three anchored boundary types, the separation
-of configuration-internal, global, and one-step guard determinant universes,
-and the resulting labelled finite-field graph stabilization theorem. The
-finite bridge calculation in Section 5 specializes standard continuant
-machinery to those typed registries; it is included in full because the bridge
-corrections are part of the theorem, not a convention inherited from the
-general literature.
+## 2. Rational Defect Dynamics
 
-## Rational Defect Dynamics
+### 2.1. Notation and exact candidate class
 
-### Notation and exact candidate class
-
-Write
-
-$$
-\mathcal{C}_k=\{\text{reachable rational defect states of cardinality }k\},
-\qquad
-\operatorname{Cat}_k=\frac{1}{k+1}\binom{2k}{k}.
-$$
-
-The deficit-zero state is exceptional and is fixed separately:
-
-$$
-\mathcal{C}_0=\{\varnothing\}.
-$$
-
-Write
-
-$$
-\mathcal{C}_{\leq k}=\bigcup_{j=0}^{k}\mathcal{C}_j
-$$
-
-for the cumulative rational state space. The finite-field analogue is
-
-$$
-\mathcal{C}_{\leq k}^{(F)}=\bigcup_{j=0}^k\mathcal{C}_j^{(F)}.
-$$
-
-For all rational cusp calculations, fix the canonical primitive vectors
+Write $\operatorname{Cat}_k=\frac{1}{k+1}\binom{2k}{k}$. The deficit-zero state is $\mathcal{C}_0=\{\varnothing\}$. The finite-field cumulative space is $\mathcal{C}_{\leq k}^{(F)}=\bigcup_{j=0}^k\mathcal{C}_j^{(F)}$. For all rational cusp calculations, fix the canonical primitive vectors
 
 $$
 v_\infty=(1,0),\qquad
@@ -140,29 +62,24 @@ v_{n/d}=(n,d),\qquad
 d>0,\quad \gcd(|n|,d)=1.
 $$
 
-This single convention governs Farey adjacency, reduction, and every
-determinant universe below.
+This convention is used for Farey adjacency, reduction, and every determinant below.
 
 ### Definition 2.1 (Farey boundary)
 
-Let $B$ be a finite subset of $\mathbb P^1(\mathbb Q)$. If its
-projective-line cyclic order is
+Let $B$ be a finite subset of $\mathbb P^1(\mathbb Q)$. If its projective-line cyclic order is
 
 $$
 (x_0,\ldots,x_m),
 $$
 
-call $B$ a **Farey boundary** when, for the canonical primitive vectors
-$v_i=v_{x_i}$,
+call $B$ a **Farey boundary** when, for the canonical primitive vectors $v_i=v_{x_i}$,
 
 $$
 |\det(v_i,v_{i+1})|=1
 \qquad(i\bmod m+1).
 $$
 
-For two vertices, the same Farey edge is traversed in both cyclic directions;
-this is the declared degenerate boundary convention. A singleton is not a
-Farey boundary.
+For two vertices, the same Farey edge is traversed in both cyclic directions. A singleton is not a Farey boundary.
 
 For a nonempty defect state $D$, put
 
@@ -176,55 +93,35 @@ $$
 D\cap\{0,-1\}\ne\varnothing.
 $$
 
-The hatted cyclic condition is essential. The weak conditions "contains an
-anchor" and "successive finite cusps have determinant one" admit the infinite
-false family $\{0,1/n\}$. Its closing edge from $1/n$ to infinity has
-determinant $n$ and fails Definition 2.1 unless $n=1$.
+A positive Farey path is an increasing sequence
+$0=x_0<\cdots<x_r=\infty$ with consecutive vertices Farey adjacent.
+The closing edge matters: for $n>1$, $\{0,1/n\}$ is not anchored
+because the edge from $1/n$ to infinity has determinant $n$.
 
 There are three disjoint marked types.
 
-1. **zero-only:** the boundary consists of the base edge $\{0,\infty\}$ and a
-   positive Farey path on its other side.
-2. **negative-one-only:** the analogous boundary based at
-   $\{\infty,-1\}$.
-3. **both-anchors:** the boundary encloses the base ideal triangle
-   $\{\infty,-1,0\}$ and may extend across each of its three sides.
+1. **zero-only:** the boundary consists of the base edge $\{0,\infty\}$ and a positive Farey path on its other side.
+2. **negative-one-only:** the analogous boundary based at $\{\infty,-1\}$.
+3. **both-anchors:** the boundary encloses the base ideal triangle $\{\infty,-1,0\}$ and may extend across each of its three sides.
 
 ### Lemma 2.2 (anchor-type decomposition)
 
-Every anchored Farey state belongs to exactly one of the three marked types
-above.  In particular, the anchor condition is not merely a requirement that
-one of $0,-1$ occurs: it forces the corresponding base edge or base triangle.
+Every anchored Farey state belongs to exactly one of the three marked types above. The anchor condition forces the corresponding base edge or base triangle.
 
 **Proof.** Consider first the case
 $$
 D\cap\{0,-1\}=\{0\}.
 $$
 
-The boundary has two arcs from $\infty$ to $0$. Under $x\mapsto-x$, every
-nontrivial arc on the negative side becomes a nontrivial positive Farey path.
-Every such positive path contains $1$: if Farey neighbors $a/b<1<c/d$ skipped
-$1$, then $bc-ad=b(c-d)+d(b-a)\geq b+d\geq2$, contrary to determinant one.
-Hence every nontrivial negative-side arc contains $-1$. Since $-1$ is absent,
-that arc is the base edge $\{\infty,0\}$, and the complementary arc is the
-positive path in the definition of zero-only.
+The boundary has two arcs from $\infty$ to $0$. Under $x\mapsto-x$, every nontrivial arc on the negative side becomes a nontrivial positive Farey path. Every such positive path contains $1$: if Farey neighbors $a/b<1<c/d$ skipped $1$, then $bc-ad=b(c-d)+d(b-a)\geq b+d\geq2$, contrary to determinant one. Hence every nontrivial negative-side arc contains $-1$. Since $-1$ is absent, that arc is the base edge $\{\infty,0\}$, and the complementary arc is the positive path in the definition of zero-only.
 
-The integral symmetry $x\mapsto-1-x$ fixes $\infty$ and exchanges $0$ with
-$-1$. It gives the negative-one-only case and forces the base edge
-$\{\infty,-1\}$ whenever $0$ is absent.
+The integral symmetry $x\mapsto-1-x$ fixes $\infty$ and exchanges $0$ with $-1$. It gives the negative-one-only case and forces the base edge $\{\infty,-1\}$ whenever $0$ is absent.
 
-If both anchors occur, their cyclic order is $(\infty,-1,0)$ up to reversal.
-The simple boundary splits into three anchor-to-anchor Farey arcs. Each arc
-lies on the exterior side of the corresponding edge of the base triangle;
-otherwise two boundary arcs would cross. Thus the base ideal triangle
-$\{\infty,-1,0\}$ lies inside the patch, and each exterior arc normalizes to a
-positive Farey path. The three cases are disjoint by their anchor intersections
-and exhaustive. `QED`
+If both anchors occur, their cyclic order is $(\infty,-1,0)$ up to reversal. The simple boundary splits into three anchor-to-anchor Farey arcs. Each arc lies on the exterior side of the corresponding edge of the base triangle; otherwise two boundary arcs would cross. Thus the base ideal triangle $\{\infty,-1,0\}$ lies inside the patch, and each exterior arc normalizes to a positive Farey path. The three cases are disjoint by their anchor intersections and exhaustive. $\square$
 
-### Deficit transition and finite-field model
+### 2.2. Deficit transition and finite-field model
 
-Fix the alphabet $\mathcal A=\{S,R,R^{-1}\}$ and the declared integral
-representatives
+Fix the alphabet $\mathcal A=\{S,R,R^{-1}\}$ and the integral representatives
 
 $$
 S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
@@ -241,11 +138,7 @@ R_{\mathrm{alg}}^{-1}
 =\begin{pmatrix}1&1\\-1&0\end{pmatrix}.
 $$
 
-For $a\in\mathcal A$, let $\widetilde a$ denote its declared representative;
-write $a(x)$ for the induced projective action. Thus the alphabet label
-$R^{-1}$ acts through $\widetilde{R^{-1}}$. Replacing a representative by its
-negative does not change the cusp map, but the displayed lifts are fixed for
-all determinant and bridge calculations.
+For $a\in\mathcal A$, let $\widetilde a$ denote its integral representative, and write $a(x)$ for the induced projective action. The label $R^{-1}$ acts through $\widetilde{R^{-1}}$.
 
 For $a\in\mathcal A$, define
 
@@ -253,21 +146,15 @@ $$
 \Phi_a(D)=a(D\cup\{\infty\})\setminus\{\infty\}.
 $$
 
-If $\pi_a=a^{-1}(\infty)$ is the pole of $a$, then the modular action is
-injective on cusps and therefore
+If $\pi_a=a^{-1}(\infty)$ is the pole of $a$, then the modular action is injective on cusps and therefore
 
 $$
 |\Phi_a(D)|=|D|+1-\mathbf 1_{\{\pi_a\in D\}}.
 $$
 
-This is the basic deficit monotonicity law: a transition either attaches one
-new cusp or re-roots at the same deficit. The primitive cusp model makes every
-fixed rational layer exact and discrete.
+A transition either attaches one new cusp or re-roots at the same deficit.
 
-For a finite field $F=F_q$ of characteristic $p$, write
-$\mathbb P^1(F)=F\cup\{\infty\}$ and let $\bar a$ be the reduction of the
-declared representative $\widetilde a$ over $F$. Define the finite-field
-transition intrinsically by
+For a finite field $F=F_q$ of characteristic $p$, write $\mathbb P^1(F)=F\cup\{\infty\}$ and let $\bar a$ be the reduction of the representative $\widetilde a$ over $F$. Define the finite-field transition intrinsically by
 
 $$
 \Phi_{a,F}(D)=\bar a(D\cup\{\infty\})\setminus\{\infty\},
@@ -276,38 +163,23 @@ $$
  =\{D:\ |D|=k,\ D\text{ is reachable from }\varnothing\text{ by the }\Phi_{a,F}\}.
 $$
 
-For $F=F_p$, set $\Phi_{a,p}=\Phi_{a,F_p}$ and
-$\mathcal{C}_k^{(p)}=\mathcal{C}_k^{(F_p)}$. Because the declared matrices have
-entries in the prime field and the initial cusp is $\infty$, every reachable
-finite-field cusp lies in
-$\mathbb P^1(F_p)\subseteq\mathbb P^1(F_q)$. Thus the finite-field graph is
-defined uniformly for every finite field.
+For $F=F_p$, set $\Phi_{a,p}=\Phi_{a,F_p}$ and $\mathcal{C}_k^{(p)}=\mathcal{C}_k^{(F_p)}$. Because the matrices have entries in the prime field and the initial cusp is $\infty$, every reachable finite-field cusp lies in $\mathbb P^1(F_p)\subseteq\mathbb P^1(F_q)$.
 
 ### Lemma 2.3 (anchor and same-level transport)
 
-Every nonempty successor contains $0$ or $-1$. If a transition preserves the
-deficit, then
+Every nonempty successor contains $0$ or $-1$. If a transition preserves the deficit, then
 
 $$
 \widehat{\Phi_a(D)}=a\widehat D.
 $$
 
-**Proof.** The image of infinity is $0$ for $S,R$ and $-1$ for $R^{-1}$, so it
-is finite in every successor. If the deficit is preserved, the pole belongs
-to $D$; hence infinity is in $a(D)$ and the hatted identity follows after
-removing and restoring it. `QED`
+**Proof.** The image of infinity is $0$ for $S,R$ and $-1$ for $R^{-1}$, so it is finite in every successor. If the deficit is preserved, the pole belongs to $D$; hence infinity is in $a(D)$ and the hatted identity follows after removing and restoring it. $\square$
 
 ### Lemma 2.4 (two-cusp rigidity)
 
-An element of $PSL_2(\mathbb Z)$ fixing two distinct rational cusps pointwise
-is the identity. Consequently, for fixed distinct rational cusps $x,y$ and
-targets $x',y'$, at most one modular element sends $(x,y)$ to $(x',y')$.
+An element of $PSL_2(\mathbb Z)$ fixing two distinct rational cusps pointwise is the identity. Consequently, for fixed distinct rational cusps $x,y$ and targets $x',y'$, at most one modular element sends $(x,y)$ to $(x',y')$.
 
-**Proof.** Two fixed rational eigenlines force the two eigenvalues of a
-determinant-one integral matrix to be rational algebraic integers with product
-one. They are therefore both $1$ or both $-1$, giving $I$ or $-I$, the same
-element in $PSL_2(\mathbb Z)$. Compose two proposed transports for the uniqueness
-claim. `QED`
+**Proof.** Two fixed rational eigenlines force the two eigenvalues of a determinant-one integral matrix to be rational algebraic integers with product one. They are therefore both $1$ or both $-1$, giving $I$ or $-I$, the same element in $PSL_2(\mathbb Z)$. Compose two proposed transports for the uniqueness claim. $\square$
 
 ### Lemma 2.5 (finite anchored orbit slice)
 
@@ -324,28 +196,13 @@ $$
 |\mathcal N(X)|\leq 2|X|(|X|-1).
 $$
 
-**Proof.** For a normalized image choose a preimage of infinity, a distinct
-preimage of one declared anchor, and the anchor itself. There are at most
-$2|X|(|X|-1)$ choices. Lemma 2.4 gives at most one group element per choice and
-hence at most one image. `QED`
+**Proof.** For a normalized image choose a preimage of infinity, a distinct preimage of one anchor, and the anchor itself. There are at most $2|X|(|X|-1)$ choices. Lemma 2.4 gives at most one group element per choice and hence at most one image. $\square$
 
-**Theorem 1 (fixed-deficit finiteness).** For every $k$, the cumulative
-reachable set $\mathcal{C}_{\leq k}$ is finite and effectively enumerable.
+**Theorem 1 (fixed-deficit finiteness).** For every $k$, the cumulative reachable set $\mathcal{C}_{\leq k}$ is finite and effectively enumerable.
 
-**Proof.** Induct on $k$. From finitely many states below level $k$, there are
-finitely many first transitions that grow to level $k$. After the first such
-transition, every remaining transition preserves size. Lemma 2.3 identifies the
-hatted endpoint with a modular image of the finite seed, and the anchor is
-present, so all such endpoints lie in the finite orbit slice of Lemma 2.5. A
-finite union over the seeds proves finiteness, and exact breadth-first closure
-terminates. `QED`
+**Proof.** Induct on $k$. From finitely many states below level $k$, there are finitely many first transitions that grow to level $k$. After the first such transition, every remaining transition preserves size. Lemma 2.3 identifies the hatted endpoint with a modular image of the finite seed, and the anchor is present, so all such endpoints lie in the finite orbit slice of Lemma 2.5. A finite union over the seeds proves finiteness, and exact breadth-first closure terminates. $\square$
 
-The finite-field comparison is postponed until the guarded registry has been
-bounded arithmetically in Section 5. Theorem 5 is stated and proved there as
-an explicit reduction-map graph isomorphism, rather than as an appeal to the
-finite-field precursor.
-
-## Anchored Farey Classification
+## 3. Anchored Farey Classification
 
 ### Theorem 2 (anchored Farey classification)
 
@@ -357,45 +214,25 @@ D\in\mathcal{C}_k
 D\text{ is an anchored Farey state of cardinality }k.
 $$
 
-The proof is organized on the Farey tessellation rather than directly on
-rational-coordinate formulas.
-
 ### Lemma 3.1 (boundary/patch correspondence)
 
-Every nondegenerate Farey boundary uniquely bounds a finite connected union of
-Farey ideal triangles. Its dual is a finite connected subtree of the trivalent
-dual Farey tree. A two-vertex boundary is treated as the empty patch rooted at
-its declared Farey edge.
+Every nondegenerate Farey boundary uniquely bounds a finite connected union of Farey ideal triangles. Its dual is a finite connected subtree of the trivalent dual Farey tree. A two-vertex boundary is treated as the empty patch rooted at its Farey edge.
 
-**Proof.** Suppose the boundary has $n\geq3$ ideal vertices. Its cyclically
-ordered Farey edges form a simple ideal $n$-gon. The fixed Farey tessellation,
-rather than an abstract choice of polygon triangulation, determines the set of
-Farey triangles contained in this polygon. The polygon has hyperbolic area
-$(n-2)\pi$, while every Farey ideal triangle has area $\pi$; their interiors are
-disjoint. Hence the patch contains exactly $n-2$ triangles and is finite.
+**Proof.** Suppose the boundary has $n\geq3$ ideal vertices. Its cyclically ordered Farey edges form a simple ideal $n$-gon. The fixed Farey tessellation determines the set of Farey triangles contained in this polygon. The polygon has hyperbolic area $(n-2)\pi$, while every Farey ideal triangle has area $\pi$; their interiors are disjoint. Hence the patch contains exactly $n-2$ triangles and is finite.
 
-The polygon interior is connected, so the adjacency dual of these triangles
-is connected. It has $n-2$ vertices and $n-3$ edges, one for each internal
-diagonal of the induced triangulation. Therefore its edge count is one less
-than its vertex count, and the connected dual is a tree. The contained set of
-Farey triangles is uniquely determined by the fixed tessellation. The
-two-vertex convention is the separately declared empty-patch case. `QED`
+The dual is connected, with $n-2$ vertices and $n-3$ edges, so it is a tree. The tessellation uniquely determines the patch. Each of its ideal vertices belongs to the polygon's boundary vertex set, since those are the only points in its closure at infinity. The two-vertex convention gives the empty patch. $\square$
 
 Under this correspondence:
 
-- a zero-only state is a finite rooted patch attached on the non-base side
-  of $\{0,\infty\}$;
-- a negative-one-only state is attached on the non-base side of
-  $\{\infty,-1\}$;
-- a both-anchors state contains the base triangle and consists of three
-  rooted side patches attached to it.
+- a zero-only state is a finite rooted patch attached on the non-base side of $\{0,\infty\}$;
+- a negative-one-only state is attached on the non-base side of $\{\infty,-1\}$;
+- a both-anchors state contains the base triangle and consists of three rooted side patches attached to it.
 
-This is the patch object. Its orientation and root flag are retained data;
-unoriented abstract-tree isomorphism alone is too coarse.
+Orientation and root flag are retained with the patch.
 
 ### Lemma 3.2 (transition conjugacy)
 
-For $a\in\{S,R,R^{-1}\}$, let $\pi_a=a^{-1}(\infty)$. Exact set algebra gives
+Let $D$ be an anchored Farey state, and let $\pi_a=a^{-1}(\infty)$ for $a\in\mathcal A$. Adjoining infinity to the successor gives
 
 $$
 \widehat{\Phi_a(D)}=
@@ -405,12 +242,9 @@ a\widehat D\cup\{\infty\},&\pi_a\notin D.
 \end{cases}
 $$
 
-In the first case the modular isometry preserves the oriented dual patch and
-changes the flag identified with the standard rooted flag. This is a
-same-deficit **re-root** move.
+In the first case the modular isometry preserves the oriented dual patch and changes the flag identified with the standard rooted flag. This is a same-deficit **re-root** move.
 
-In the second case the state has exactly one anchor. Its declared base boundary
-edge is carried to an edge of the new standard Farey triangle:
+In the second case the state has exactly one anchor. Its base boundary edge is carried to an edge of the new standard Farey triangle:
 
 | label | missing pole | carried boundary edge | attached triangle |
 |---|---|---|---|
@@ -418,27 +252,18 @@ edge is carried to an edge of the new standard Farey triangle:
 | $S$ | $0$ | $\{\infty,-1\}\to\{0,1\}$ | $\{\infty,0,1\}$ |
 | $R^{-1}$ | $0$ | $\{\infty,-1\}\to\{-1,0\}$ | $\{\infty,-1,0\}$ |
 
-Adding infinity therefore attaches one exterior Farey triangle along the
-carried root edge. In the dual tree this is an **attach-leaf** move. This table
-also shows why the poles and labels are typed data; an arbitrary modular map
-cannot be substituted without re-proving the root-edge statement.
+The carried non-base path lies on the finite arc between the endpoints of the displayed edge. Adding infinity attaches the triangle on the other side, an **attach-leaf** move in the dual.
+
+![Same-level re-rooting under $S$ and attach-leaf growth under $R$. Orange rings mark the root at infinity.](../../figures/paper22/fig1_reroot_attach_leaf.png)
 
 ### Lemma 3.3 (oriented root-flag connectivity)
 
-Fix one finite oriented dual patch $P$. An oriented triangle flag consists of a
-Farey triangle and one of its cyclically marked ideal vertices. Declare the
-following flags admissible:
+Fix one finite oriented dual patch $P$. An oriented triangle flag consists of a Farey triangle and one of its cyclically marked ideal vertices. Declare the following flags admissible:
 
 1. all three marked flags on every triangle of $P$;
-2. for every boundary edge of $P$, the two flags on the exterior adjacent
-   triangle whose marked vertex is an endpoint of that boundary edge.
+2. for every boundary edge of $P$, the two flags on the exterior adjacent triangle whose marked vertex is an endpoint of that boundary edge.
 
-Let $f_*$ be the standard positively oriented flag on
-$(\infty,0,-1)$ with marked vertex $\infty$. The stabilizer of a positively
-oriented Farey triangle is its cyclic order-three rotation group. Marking one
-ideal vertex removes this residual stabilizer, so $PSL_2(\mathbb Z)$ acts simply
-transitively on oriented triangle flags. For every flag $f$, let $g_f$ be the
-unique element satisfying
+Let $f_*$ be the standard positively oriented flag on $(\infty,0,-1)$ with marked vertex $\infty$. The stabilizer of a positively oriented Farey triangle is its cyclic order-three rotation group. Marking one ideal vertex removes this residual stabilizer, so $PSL_2(\mathbb Z)$ acts simply transitively on oriented triangle flags. For every flag $f$, let $g_f$ be the unique element satisfying
 
 $$
 g_f(f)=f_*.
@@ -453,14 +278,8 @@ $$
 By simple transitivity this is the unique flag with
 
 $$
-g_{\sigma_a(f)}=a g_f,
-\qquad
-\widehat D_{\sigma_a(f)}=a\widehat D_f.
+g_{\sigma_a(f)}=a g_f.
 $$
-
-Under this convention the intuitive clockwise/counterclockwise names of
-$R$ and $R^{-1}$ may be interchanged; both labels are present, and only their
-connectivity is used below.
 
 For an admissible flag define the normalized defect state
 
@@ -468,129 +287,56 @@ $$
 D_f=g_f(\partial P)\setminus\{\infty\},
 $$
 
-where $\partial P$ denotes the cusp set of the patch boundary. If $f$ lies on
-an internal triangle, its other two triangle vertices show that $D_f$
-contains both $0$ and $-1$. If $f$ is one of the declared exterior flags, the
-shared boundary edge shows that $D_f$ contains exactly the anchor represented
-by its other endpoint. Conversely, a flag normalization whose boundary
-contains infinity and one of the two anchors is of one of these two forms.
-Thus
+where $\partial P$ denotes the cusp set of the patch boundary. An internal flag makes both anchors boundary vertices; an exterior flag supplies exactly the anchor at the other endpoint of the shared edge. Conversely, Lemma 2.2 puts the normalized base triangle inside the patch when both anchors occur. When only one occurs, its edge to infinity is a boundary edge and the base triangle is exterior. Thus
 
 $$
 f\text{ is admissible}
 \quad\Longleftrightarrow\quad
-D_f\cap\{0,-1\}\ne\varnothing,
+\infty\in g_f(\partial P)
+\quad\text{and}\quad
+\bigl(g_f(\partial P)\setminus\{\infty\}\bigr)\cap\{0,-1\}\ne\varnothing,
 $$
 
-and $D_f\cup\{\infty\}$ is the Farey boundary of the normalized patch.
-The graph of admissible flags under same-deficit $S$, $R$, and $R^{-1}$ moves is
-connected.
+and $D_f\cup\{\infty\}$ is the Farey boundary of the normalized patch. The graph of admissible flags under same-deficit $S$, $R$, and $R^{-1}$ moves is connected.
 
-**Proof.** With the convention above, $f'=\sigma_a(f)$ is the unique flag
-with $g_{f'}=a g_f$. The labels $R$ and $R^{-1}$ induce the two cyclic corner
-rotations of one triangle, while $S$ crosses the edge incident to the
-corresponding oriented corner. If
-$\pi_a=a^{-1}(\infty)$ belongs to $D_f$, Lemma 3.2 gives
+**Proof.** The labels $R$ and $R^{-1}$ rotate the marked corner of a triangle. The label $S$ crosses the edge that the current normalization sends to $\{\infty,0\}$. For $f'=\sigma_a(f)$, $a g_f(\partial P)$ contains infinity exactly when $\pi_a\in D_f$. It then also contains the anchor $a(\infty)$, so $f'$ is admissible and Lemma 3.2 gives
 
 $$
 \widehat{\Phi_a(D_f)}=a g_f(\partial P)
 =g_{f'}(\partial P)=\widehat D_{f'}.
 $$
 
-Thus the labelled transition is same-deficit exactly when $f'$ remains in the
-admissible flag set; equivalently, exactly when the pole-membership condition
-holds. If $f'$ leaves that set, Lemma 3.2 identifies the move as attach-leaf
-rather than a re-rooting of $P$.
-
-All flags on one internal triangle are connected by the two rotations. Flags
-on triangles sharing an internal edge are connected by a suitable rotation,
-one $S$ crossing, and another rotation. Since the internal dual subtree is
-connected, all internal flags are connected. Each declared exterior flag is
-connected across its shared boundary edge to a flag on the incident internal
-triangle. Hence the full admissible flag graph is connected. For the
-two-vertex base-edge patch, the two edge orientations are connected directly
-by $S$. `QED`
-
-The exact transition census warns against a coarser statement. At $k=5$ the
-whole same-level graph has four components of sizes $8,12,12,24$; at $k=6$ it
-has six components of size $29$. Connectivity is asserted only inside a fixed
-oriented patch class, not across all states of one deficit and not after
-forgetting the orientation/flag data.
+All flags on one internal triangle are connected by the corner rotations. To cross an internal edge, rotate to the flag sending that edge to $\{\infty,0\}$, then apply $S$. The connected dual subtree therefore connects all internal flags. On an exterior triangle, the two admissible marks are the endpoints of the shared edge. One rotation connects those marks, and from the flag sending the shared edge to $\{\infty,0\}$, an $S$ step enters the incident internal triangle. For the two-vertex patch, $\Phi_{R^{-1}}(\{0\})=\{-1\}$ and $\Phi_R(\{-1\})=\{0\}$. $\square$
 
 ### Lemma 3.4 (admissible predecessor existence)
 
-Let $P$ be a nonempty anchored patch. There exist an anchored patch $P^-$ with
-one fewer triangle, an admissible state $D^-$ representing $P^-$, a label
-$a\in\{S,R,R^{-1}\}$, and an admissible rooting $D'$ of $P$ such that
+Let $P$ be a nonempty anchored patch. There exist an anchored patch $P^-$ with one fewer triangle, an admissible state $D^-$ representing $P^-$, a label $a\in\{S,R,R^{-1}\}$, and an admissible rooting $D'$ of $P$ such that
 
 $$
 \Phi_a(D^-)=D'.
 $$
 
-**Proof.** If the dual tree of $P$ has one vertex, then an admissible
-normalization sends $P$ to the base ideal triangle. Choose either declared base
-edge, say $\{\infty,0\}$, as the empty predecessor patch $P^-$. The
-corresponding one-anchor state $D^-$ is
-reachable at deficit one, and the appropriate attach-leaf row of Lemma 3.2
-adds the third vertex and produces an admissible internal rooting $D'$ of
-$P$. This is the $k=2$ base case.
+**Proof.** If $P$ is a single triangle, normalize it to the base triangle. Its predecessor can be the edge $\{\infty,0\}$: $\Phi_R(\{0\})=\{-1,0\}$.
 
-Suppose now that the dual tree has at least two vertices. Choose a leaf
-triangle $\tau$ and delete it, retaining its shared parent edge $e$ as a
-boundary edge of the remaining oriented patch $P^-$. The result is connected
-and is either a smaller finite patch or the declared edge-rooted empty patch;
-the admissible normalization below supplies its anchor marking.
+Otherwise delete a leaf triangle $\tau$ from the dual tree. Its parent edge $e$ becomes a boundary edge of the smaller connected patch $P^-$. The two other sides of $\tau$ are boundary edges of $P$, so its third cusp is the unique vertex removed from $\partial P$.
 
-View $\tau$ as the exterior triangle adjacent to $e$ in $P^-$. Choose one of
-the two exterior flags on $\tau$ whose marked cusp is an endpoint of $e$.
-This is an admissible flag of $P^-$, so its standard normalization gives an
-anchored one-anchor state $D^-$. The three cyclic placements of the oriented
-edge $e$ are exactly the three attach-leaf rows of Lemma 3.2. Hence one of the
-labels $a$ sends $D^-$ forward to an admissible internal rooting $D'$ of the
-larger patch $P$, proving the displayed equality. This is a predecessor
-construction: geometric deletion is not a deficit-decreasing transition.
-`QED`
+View $\tau$ as the exterior triangle adjacent to $e$ in $P^-$. Choose one of the two exterior flags on $\tau$ whose marked cusp is an endpoint of $e$. This is an admissible flag of $P^-$, so its standard normalization gives an anchored one-anchor state $D^-$. Write $g$ for this normalization, so that $g(\tau)=\{\infty,0,-1\}$. If $g(e)=\{\infty,0\}$, choose $a=R$; if $g(e)=\{\infty,-1\}$, choose $a=R^{-1}$. In either case $a$ sends the missing third vertex of $g(\tau)$ to infinity. Lemma 3.2 therefore gives $\widehat{\Phi_a(D^-)}=ag(\partial P^-)\cup\{\infty\}=ag(\partial P)$. Thus the forward transition produces an admissible internal rooting $D'$ of the larger patch $P$, proving the displayed equality. $\square$
 
-**Proof of Theorem 2.** The forward implication follows by induction from the
-two edge-rooted deficit-one states. Lemma 3.2 shows that a same-level move only
-re-roots the current patch and a growth move attaches one leaf, so every
-reachable positive-deficit state is anchored Farey.
+**Proof.** (Theorem 2.) The forward implication follows by induction from the two edge-rooted deficit-one states. Lemma 3.2 shows that a same-level move only re-roots the current patch and a growth move attaches one leaf, so every reachable positive-deficit state is anchored Farey.
 
-For the reverse implication, take an anchored Farey state $D$. Lemma 3.1 gives
-its finite oriented dual patch $P$. If the patch is empty, $D$ is one of the
-two deficit-one base states. Otherwise Lemma 3.4 supplies a smaller anchored
-predecessor $D^-$, a label $a$, and a rooting $D'$ of $P$ with
-$\Phi_a(D^-)=D'$. By induction $D^-$ is reachable, hence the forward growth
-transition makes $D'$ reachable. Lemma 3.3 connects $D'$ to $D$ by same-level
-moves. These moves are reversible: $S$ is an involution, $R$ and $R^{-1}$ are
-mutual inverses, and the hatted same-level identity in Lemma 3.2 preserves the
-inverse pole condition. Therefore the required directed same-level path may
-be followed from $D'$ to $D$. This proves that $D$ is reachable without using
-any deficit-decreasing transition. `QED`
+For the reverse implication, take an anchored Farey state $D$. Lemma 3.1 gives its finite oriented dual patch $P$. If the patch is empty, $D$ is one of the two deficit-one base states. Otherwise Lemma 3.4 supplies a smaller anchored predecessor $D^-$, a label $a$, and a rooting $D'$ of $P$ with $\Phi_a(D^-)=D'$. By induction $D^-$ is reachable, hence the forward growth transition makes $D'$ reachable. Lemma 3.3 connects $D'$ to $D$ by same-level moves. These moves are reversible: $S$ is an involution, $R$ and $R^{-1}$ are mutual inverses, and the hatted same-level identity in Lemma 3.2 preserves the inverse pole condition. Therefore the required directed same-level path may be followed from $D'$ to $D$. $\square$
 
-## Catalan Enumeration
+## 4. Catalan Enumeration
 
-Let $P_k$ be the number of positive Farey paths from $0$ to infinity with $k$
-edges. The base edge gives $P_1=1$.
+Let $P_k$ be the number of positive Farey paths from $0$ to infinity with $k$ edges. The base edge gives $P_1=1$.
 
-Every nontrivial positive path contains cusp $1$. Indeed, if Farey neighbors
-$a/b<1<c/d$ skipped $1$, then
+As in the proof of Lemma 2.2, every nontrivial positive path passes through $1$. Splitting there, normalize the left and right segments by the determinant-one maps
 
 $$
-bc-ad=b(c-d)+d(b-a)\ge b+d\ge2,
-$$
-
-contradicting determinant one. Splitting at $1$, normalize the left and right
-segments by the integral determinant-one maps
-
-$$
-[0,1]\longrightarrow[0,\infty],\qquad x\longmapsto\frac{x}{1-x},
-$$
-
-and
-
-$$
-[1,\infty]\longrightarrow[0,\infty],\qquad x\longmapsto x-1.
+\begin{aligned}
+[0,1]&\longrightarrow[0,\infty],\qquad x\longmapsto\frac{x}{1-x},\\
+[1,\infty]&\longrightarrow[0,\infty],\qquad x\longmapsto x-1.
+\end{aligned}
 $$
 
 Therefore
@@ -606,19 +352,16 @@ $$
 P_k=\operatorname{Cat}_{k-1}.
 $$
 
-The case $k=1$ consists of the two one-anchor base edges and has no both-anchor
-state. For $k\geq2$, the two one-anchor classes each contribute
-$\operatorname{Cat}_{k-1}$. A both-anchor hatted boundary has $k+1$ edges. Its
-three positive side-path edge counts are positive and sum to $k+1$, so its
-count is
+The case $k=1$ consists of the two one-anchor base edges and has no both-anchor state. For $k\geq2$, the two one-anchor classes each contribute $\operatorname{Cat}_{k-1}$. A both-anchor hatted boundary has $k+1$ edges. Its three positive side-path edge counts are positive and sum to $k+1$, so its count is
 
 $$
 [x^{k-2}]\operatorname{Cat}(x)^3
 =\operatorname{Cat}_k-\operatorname{Cat}_{k-1}.
 $$
 
-**Corollary 3 (Catalan enumeration).** Consequently Theorem 2 gives, for
-$k\geq1$,
+The equality follows from $x^2\operatorname{Cat}(x)^3=\operatorname{Cat}(x)-1-x\operatorname{Cat}(x)$, using the Catalan recurrence.
+
+**Corollary 3 (Catalan enumeration).** Consequently Theorem 2 gives, for $k\geq1$,
 
 $$
 |\mathcal{C}_k|
@@ -635,35 +378,28 @@ $$
 =\frac{(1+x)(1-\sqrt{1-4x})}{2x}.
 $$
 
-The coefficient sequence is OEIS A167422 \cite{oeisA167422}. That cross-reference
-identifies the integer sequence and its algebraic generating function; it is
-not evidence for Theorem 2.
+The coefficient sequence is OEIS A167422 \cite{oeisA167422}.
 
-## Fibonacci Envelope
+## 5. Fibonacci Envelope
 
 ### Determinant universes
 
-For a cusp $x$, let $v_x$ be its declared primitive integral vector. Define
+For a cusp $x$, let $v_x$ be its primitive integral vector. Define
 
 $$
-\mathcal{C}_{\leq k}=\bigcup_{j=0}^k\mathcal{C}_j,
-\qquad
 U_{\leq k}=\bigcup_{D\in\mathcal{C}_{\leq k}}\widehat D.
 $$
 
 The cumulative internal and global extrema are
 
 $$
+\begin{aligned}
 M_k^{\mathrm{internal}}
-=\max_{D\in\mathcal{C}_{\leq k}}
-\max_{x,y\in\widehat D}|\det(v_x,v_y)|,
-$$
-
-and
-
-$$
+&=\max_{D\in\mathcal{C}_{\leq k}}
+\max_{x,y\in\widehat D}|\det(v_x,v_y)|,\\
 M_k^{\mathrm{global}}
-=\max_{x,y\in U_{\leq k}}|\det(v_x,v_y)|.
+&=\max_{x,y\in U_{\leq k}}|\det(v_x,v_y)|.
+\end{aligned}
 $$
 
 For the one-step outgoing frontier, put
@@ -688,16 +424,9 @@ H_k=\max_{D\in\mathcal{C}_k}\max_{(n,d)=v_x,\ x\in D}
 \max\{|n|,d\}.
 $$
 
-These universes are deliberately different. The $p=23$, $k=8$ hostile fixture
-shows that configuration-internal injectivity does not imply global registry
-injectivity, while the stabilization proof additionally needs the guard
-frontier to prevent a modular collision from returning an outgoing state to
-deficit at most $k$.
+### Positive root words and typed determinant bounds
 
-### Root words and typed continuant bounds
-
-Let $V_r$ be the union of the vertex sets of all positive Farey paths from
-$0$ to infinity having $r$ edges. Put
+Let $V_r$ be the union of the vertex sets of all $r$-edge positive Farey paths. Identify each vertex with its nonnegative primitive vector. Put
 
 $$
 P=I,\qquad N=\widetilde{R^{-1}},\qquad M=R,
@@ -705,275 +434,123 @@ P=I,\qquad N=\widetilde{R^{-1}},\qquad M=R,
 \qquad Q=\begin{pmatrix}1&1\\0&1\end{pmatrix},
 $$
 
-so that $L(x)=x/(x+1)$ and $Q(x)=x+1$. The symbol $N$ is exactly the fixed
-representative from Section 2.2; no second sign convention is introduced here.
+so that $L(x)=x/(x+1)$ and $Q(x)=x+1$. Here $N$ is the representative $\widetilde{R^{-1}}$ from Section 2.2.
 
-### Lemma 5.1 (positive root coding and flag continuants)
+### Lemma 5.1 (positive root coding)
 
-**(i) Positive root coding.** Let $e_0=(0,1)$ and
-$e_\infty=(1,0)$. Then $V_1=\{0,\infty\}$, the registries are nested, and
+Let $e_0=(0,1)$ and $e_\infty=(1,0)$. Then $V_1=\{0,\infty\}$, the registries are nested, and
 
 $$
 V_{r+1}=L(V_r)\cup Q(V_r).
 $$
 
-Consequently every $u\in V_r$ has a **budget-$r$ rooted flag**
-$u=w e_\varepsilon$, where $w$ is a word of length exactly $r-1$ in the
-alphabet $\{L,Q\}$ and $\varepsilon$ records the chosen endpoint ray. Letters
-in the terminal fan may fix the endpoint cusp while changing its flag; they
-are retained when an exact budget is required. Deleting such terminal
-stabilizer letters gives a minimal rooted representation of length at most
-$r-1$. The cusp $1$ also has two endpoint flags. Thus the flag, rather than
-the unlabelled cusp alone, retains the endpoint and padding data used by a
-bridge comparison.
+Consequently every $u\in V_r$ is $w e_\varepsilon$ for an $L/Q$ word $w$ of length $r-1$ and an endpoint $\varepsilon\in\{0,\infty\}$.
 
-**(ii) Flag continuants.** Let a reduced oriented Farey flag path join two
-distinct endpoint rays. Partition it into maximal fans of consecutive turns
-in the same direction, with positive lengths $(q_1,\ldots,q_t)$. Set
+**Proof.** For the recursion, split any positive path at its forced vertex $1$. A vertex on the left or right subpath pulls back under $L$ or $Q$ to a vertex of a positive path with at most $r$ edges; nesting is obtained by inserting a mediant into any edge. This proves the first inclusion. Conversely, apply $L$ or $Q$ to an $r$-edge path and use the base edge on the complementary side of $1$; the resulting path has $r+1$ edges and contains the required image. The root-word statement follows by induction from the recursion. $\square$
+
+### Lemma 5.2 (Fibonacci coordinate and bilinear bounds)
+
+Let $F_0=0$ and $F_1=1$. For $r\geq1$, each nonnegative primitive vector $u=(a,b)$ representing a cusp in $V_r$ is componentwise dominated by at least one of
 
 $$
-K(\varnothing)=1,\qquad K(q_1)=q_1,
+e_r^+=(F_r,F_{r-1}),\qquad e_r^-=(F_{r-1},F_r).
 $$
 
-and
+Both extremal vectors themselves occur in $V_r$. In particular, $a,b\leq F_r$ and $a+b\leq F_{r+1}$. For $r,s\geq1$ and $v=(c,d)\in V_s$, the following four nonnegative forms satisfy
 
 $$
-K(q_1,\ldots,q_t)
-=q_tK(q_1,\ldots,q_{t-1})+K(q_1,\ldots,q_{t-2}).
+\begin{aligned}
+ac+ad+bd&\leq F_{r+s}, & ac+bc+bd&\leq F_{r+s},\\
+2ac+ad+bc+bd&\leq F_{r+s+1}, & ac+2bc+bd&\leq F_{r+s+1}.
+\end{aligned}
 $$
 
-Then the absolute determinant of the primitive endpoint rays is
-$K(q_1,\ldots,q_t)$. If $m=\sum_iq_i$, then
+**Proof.** For $r=1$ the two endpoint vectors are exactly $e_1^+$ and $e_1^-$. Suppose the claim holds at $r$. Applying $L$ or $Q$ to a vector dominated by either corner produces one coordinate bounded by $F_r$ and the other by $F_r+F_{r-1}=F_{r+1}$. Lemma 5.1 then proves domination at $r+1$. The corners are attained inductively: $Qe_r^-=e_{r+1}^+$ and $Le_r^+=e_{r+1}^-$. The coordinate and sum bounds follow.
+
+All four forms have nonnegative coefficients, so their maxima are bounded by evaluations at the four pairs of Fibonacci corners. Write $A=F_r$, $B=F_{r-1}$, $C=F_s$, and $D=F_{s-1}$; thus $A\geq B$ and $C\geq D$. For $ac+ad+bd$, the largest corner value is
 
 $$
-K(q_1,\ldots,q_t)\leq F_{m+1}.
+AC+AD+BC=F_{r+s},
 $$
 
-**Proof.** For the recursion, split any positive path at its forced vertex $1$.
-A vertex on the left or right subpath pulls back under $L$ or $Q$ to a vertex
-of a positive path with at most $r$ edges; nesting is obtained by inserting a
-mediant into any edge. This proves the first inclusion. Conversely, apply $L$
-or $Q$ to an $r$-edge path and use the base edge on the complementary side of
-$1$; the resulting path has $r+1$ edges and contains the required image. The
-root-word statement follows by induction from the recursion.
+at $(u,v)=((A,B),(D,C))$. Its differences from the other three corner values are $B(C-D)$, $AC-BD$, and $D(A-B)$, all nonnegative. Exchanging $u$ and $v$ gives the bound for $ac+bc+bd$.
 
-For the determinant identity, normalize the first oriented Farey edge to the
-ordered primitive basis $(e_\infty,e_0)$. Traversing a fan of $q$ triangles
-replaces the new boundary ray by $q$ times the current ray plus the preceding
-ray. Thus, if $D_j$ is the determinant from the initial ray to the ray after
-the $j$-th maximal fan, then
+For $2ac+ad+bc+bd$, the largest corner is $((A,B),(C,D))$, with value
 
 $$
-D_j=q_jD_{j-1}+D_{j-2},\qquad D_{-1}=0,\quad D_0=1.
+2AC+AD+BC+BD=F_{r+s+1}.
 $$
 
-This is exactly the continuant recurrence. An integral determinant-one change
-of the initial oriented edge preserves the absolute endpoint determinant, so
-the identity holds for every reduced flag path. Finally, induction on the last
-run gives
+Its differences from the other three corner values are $A(C-D)$, $C(A-B)$, and $AC-BD$. Finally, $ac+2bc+bd$ is no larger than the preceding form evaluated at $((b,a),(c,d))$; the latter adds $ad\geq0$. The swapped vector obeys the same corner-domination rule. These bounds hold at every depth, including $r=1$ or $s=1$. $\square$
 
-$$
-qF_{n+1}+F_n\leq F_{n+q+1};
-$$
+### Lemma 5.3 (typed positive-Farey determinant envelope)
 
-applying this inequality in the continuant recurrence proves
-$K(q_1,\ldots,q_t)\leq F_{m+1}$. Alternating unit runs give equality. `QED`
-
-### Lemma 5.2 (all-depth relative continuant budget)
-
-Let $r,s\geq2$. For $u\in V_r$, $v\in V_s$, and
-$T,U\in\{N,M,P,L\}$, choose budget-$r$ and budget-$s$ rooted flags as in
-Lemma 5.1. If $\det(Tu,Uv)$ is nonzero, cancel the maximal common root segment
-and then cancel every immediate backtrack in the resulting oriented flag path.
-Its fan lengths $(q_1,\ldots,q_t)$ satisfy
-
-$$
-|\det(Tu,Uv)|=K(q_1,\ldots,q_t),
-\qquad
-\sum_iq_i\leq b_{T,U}(r,s),
-$$
-
-where
-
-$$
-b_{T,U}(r,s)=
-\begin{cases}
-r+s-3,&T=U,\\
-r+s-1,&T\ne U,\quad T,U\in\{N,M,P\},\\
-r+s-2,&\{T,U\}=\{P,L\},\\
-r+s,&\{T,U\}=\{N,L\}\text{ or }\{M,L\}.
-\end{cases}
-$$
-
-If the determinant vanishes, only the resulting determinant bound is asserted;
-no nonzero continuant is assigned.
-
-**Proof.** Let $\alpha$ and $\beta$ be the two budgeted positive root-flag
-paths, of lengths $r-1$ and $s-1$. Terminal fan padding is chosen with the endpoint
-orientation used in the bridge table. After applying the typed endpoint
-transforms, the relative flag path is the concatenation
-
-$$
-\overline\alpha\; B_{T,U}\;\beta,
-\qquad B_{T,U}=T^{-1}U,
-$$
-
-where the bar reverses an oriented root path. Cancelling a common root prefix
-or an immediate backtrack cannot increase its length. It therefore remains to
-compute only the finite path contribution of $B_{T,U}$ between the declared
-endpoint flags.
-
-With
-
-$$
-S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
-Q=\begin{pmatrix}1&1\\0&1\end{pmatrix},
-$$
-
-the identities $R=SQ$ and $L=SQ^{-1}S^{-1}$ hold. Direct multiplication gives, up to
-inversion and cyclic rotation of the base-triangle flag, four bridge classes:
-
-| typed class | representative relative matrix | endpoint-flag reduction | net correction |
-|---|---|---|---:|
-| $T=U$ | $I$ | the two root paths meet on the same transported base edge; one terminal edge cancels | $-1$ |
-| distinct $N,M,P$ | $B_{N,M}$ | one branch edge remains after the corner rotation | $+1$ |
-| $P,L$ | $B_{P,L}$ | the bridge endpoint is identified with the terminal root edge | $0$ |
-| $N,L$ or $M,L$ | $B_{N,L}$ or $B_{M,L}$ | two branch edges ($LQ$ or $QL$) remain | $+2$ |
-
-Here $-1$ is a forced cancellation from the two nonzero endpoint rays, not a
-path of negative length. The complete ordered matrix table is given in
-Appendix A. In particular, it verifies that no fifth typed bridge class is
-hidden by the flag shorthand.
-
-Adding the two root depths to the four net corrections gives respectively
-
-$$
-r+s-3,\qquad r+s-1,\qquad r+s-2,\qquad r+s.
-$$
-
-Free reduction can only lower these values. Lemma 5.1 applied to the resulting
-reduced flag path now gives both the continuant identity and the stated budget.
-This argument is independent of $r$ and $s$; the finite computation is only the
-four-row bridge classification. `QED`
-
-### Lemma 5.3 (typed positive-Farey continuant envelope)
-
-Let $F_0=0$ and $F_1=1$. For $r\geq1$, every primitive vector $(a,b)$ in
-$V_r$ satisfies
+For $r\geq1$, every primitive vector $(a,b)$ in $V_r$ satisfies
 
 $$
 \max\{a,b\}\leq F_r,\qquad a+b\leq F_{r+1}.
 $$
 
-If $\gamma$ is one positive Farey path with $r$ edges, then any two vertices
-$x,y$ of $\gamma$ satisfy
+If $\gamma$ is one positive Farey path with $r$ edges, then any two vertices $x,y$ of $\gamma$ satisfy
 
 $$
 |\det(v_x,v_y)|\leq F_r.
 $$
 
-For $r,s\geq2$, the determinant envelopes between the four typed arc registries
-are bounded as follows:
+For $r,s\geq2$, the determinant envelopes between the four typed arc registries are bounded as follows:
 
-| typed pair | continuant budget | determinant bound |
-|---|---:|---:|
-| same type among $N,M,P,L$ | $r+s-3$ | $F_{r+s-2}$ |
-| distinct types among $N,M,P$ | $r+s-1$ | $F_{r+s}$ |
-| $P,L$ | $r+s-2$ | $F_{r+s-1}$ |
-| $N,L$ or $M,L$ | at most $r+s$ | $F_{r+s+1}$ |
+| typed pair | determinant bound |
+|---|---:|
+| same type among $N,M,P,L$ | $F_{r+s-2}$ |
+| distinct types among $N,M,P$ | $F_{r+s}$ |
+| $P,L$ | $F_{r+s-1}$ |
+| $N,L$ or $M,L$ | $F_{r+s+1}$ |
 
-The base cases involving $V_1$ are read directly from the two endpoints. The
-bounds $F_{r+s}$ for $N(V_r),P(V_s)$ and $F_{r+s+1}$ for
-$N(V_r),L(V_s)$ are attained by alternating Fibonacci rays.
+The base cases involving $V_1$ are read directly from the two endpoints. The bounds $F_{r+s}$ for $N(V_r),P(V_s)$ and $F_{r+s+1}$ for $N(V_r),L(V_s)$ are attained by alternating Fibonacci rays.
 
-**Proof.** The coordinate $a$, the coordinate $b$, and the sum $a+b$ are the
-absolute determinants of $v=(a,b)$ with the three primitive rays of the
-standard Farey triangle. A root path for $v\in V_r$ has length at most $r-1$;
-the first two comparisons use that budget, while the third uses one additional
-base-triangle edge. Lemma 5.1 therefore gives $a,b\leq F_r$ and
-$a+b\leq F_{r+1}$.
+**Proof.** The coordinate bounds are Lemma 5.2. For a single positive $r$-edge path with $r\geq2$, split it at the forced vertex $1$ into $L\gamma_a$ and $Q\gamma_b$, where $a,b\geq1$ and $a+b=r$. Two vertices on the same side satisfy the asserted bound by induction on $r$, since $L$ and $Q$ preserve determinants. For vertices on opposite sides, write $x=L(u)$ with $u=(a_0,b_0)\in V_a$ and $y=Q(v)$ with $v=(c_0,d_0)\in V_b$. Then
 
-Two vertices on one $r$-edge positive path share the part of the rooted flag
-path preceding their separation. Cancelling that common part leaves at most
-$r-1$ fan steps, so Lemma 5.1 gives the single-path determinant bound $F_r$.
-This is not inferred merely from the two coordinate bounds.
+$$
+|\det(x,y)|=a_0c_0+b_0c_0+b_0d_0\leq F_{a+b}=F_r
+$$
 
-For different typed registries, Lemma 5.2 gives the four budgets in the table;
-the inequality $K\leq F_{m+1}$ gives the displayed determinant bounds. For the
-sharp $N,P$ and $N,L$ rows choose the alternating rays
+by Lemma 5.2. The one-edge base path has determinant one.
+
+For the typed bounds, Appendix A lists the signed form of every pair. Because each typed matrix has determinant one, the same-type problem is $|\det(u,v)|$. If $r=2$, then $V_2$ consists of $(1,0)$, $(0,1)$, and $(1,1)$; comparison with $v=(c,d)\in V_s$ gives $|\det(u,v)|\leq\max\{c,d,|c-d|\}\leq F_s=F_{r+s-2}$. The case $s=2$ is symmetric. For $r,s\geq3$, induct on $r+s$ and use Lemma 5.1 to write $u=A_0x$, $v=B_0y$, where $A_0,B_0\in\{L,Q\}$ and $x\in V_{r-1}$, $y\in V_{s-1}$. If $A_0=B_0$, determinant invariance and induction give $F_{r+s-4}\leq F_{r+s-2}$. If they differ,
+
+$$
+\det(Lx,Qy)=-(ac+bc+bd),\qquad
+\det(Qx,Ly)=ac+ad+bd,
+$$
+
+for $x=(a,b)$ and $y=(c,d)$. Lemma 5.2 with budgets $r-1,s-1$ then gives $F_{r+s-2}$. This completes the induction for the same-type row.
+
+For distinct $N,M,P$ types, the signed forms in Appendix A are the negatives of $ac+ad+bd$ or $ac+bc+bd$, so Lemma 5.2 gives $F_{r+s}$. The $N,L$ form is the negative of $2ac+ad+bc+bd$, and the $M,L$ form is the negative of $ac+2bc+bd$; both are bounded by $F_{r+s+1}$. Finally, $Lv\in V_{s+1}$ by Lemma 5.1. The already proved same-type bound applied to $u$ and $Lv$ gives $|\det(Pu,Lv)|\leq F_{r+s-1}$; reversing the pair changes only the sign. These are all unordered typed pairs.
+
+For the sharp $N,P$ and $N,L$ rows choose the alternating rays
 
 $$
 (F_r,F_{r-1})\in V_r,\qquad
 (F_{s-1},F_s),(F_s,F_{s-1})\in V_s.
 $$
 
-Their determinants are $F_{r+s}$ and $F_{r+s+1}$ by the Fibonacci addition
-identities. `QED`
+Their determinants are $F_{r+s}$ and $F_{r+s+1}$ by the Fibonacci addition identities. $\square$
 
 ### Lemma 5.4 (typed registry decompositions)
 
-For every $k\geq2$,
-
+The cumulative and one-step guard registries are
 $$
-U_{\leq k}=N(V_k)\cup M(V_{k-1})\cup P(V_k).
-$$
-
-For every $k\geq1$, the one-step guard registry is
-
-$$
-U_k^{\mathrm{guard}}
-=N(V_k)\cup M(V_k)\cup P(V_k)\cup L(V_k).
+\begin{aligned}
+U_{\leq k}&=N(V_k)\cup M(V_{k-1})\cup P(V_k)
+& &(k\geq2),\\
+U_k^{\mathrm{guard}}&=N(V_k)\cup M(V_k)\cup P(V_k)\cup L(V_k)
+& &(k\geq1).
+\end{aligned}
 $$
 
-**Proof.** The positive registries are nested:
-$$
-V_1\subseteq V_2\subseteq\cdots.
-$$
+**Proof.** The arcs $(-\infty,-1)$, $(-1,0)$, and $(0,\infty)$ are the interiors of the $N$, $M$, and $P$ images of the positive base arc. A one-anchor path has at most $k$ edges. In a both-anchor patch the three side budgets are positive and sum to at most $k+1$, so each is at most $k-1$. Nesting from Lemma 5.1 gives the first containment. The exterior registries $N(V_k)$ and $P(V_k)$ occur in one-anchor patches. For $M(V_{k-1})$, place a $(k-1)$-edge path on the middle side of the base triangle and leave the exterior sides as base edges. Theorem 2 makes these configurations reachable.
 
-Indeed, inserting the mediant into any Farey edge refines an $r$-edge positive
-path to an $(r+1)$-edge path without losing
-an old vertex.
-
-The three arcs of the base triangle are the images under $N$, $M$, and $P$ of
-the positive base arc. In a one-anchor patch the non-base path has
-at most $k$ edges. In a both-anchor patch the three positive side-path budgets
-are positive and sum to at most $k+1$; hence the middle arc has budget at most
-$k-1$, while the two exterior arcs have budget at most $k$. Conversely, every
-vertex in these three registries occurs in a one-anchor path or in a
-three-path patch after assigning the unused side budgets to base edges. This
-proves the first equality.
-
-Before same-level re-rooting, the three attach-leaf rows are:
-
-| source rooted type | missing pole | label | budget change | new contribution |
-|---|---|---|---|---|
-| zero-only | $-1$ | $R$ | middle $k-1\to k$ | $M(V_k)$ |
-| negative-one-only | $0$ | $S$ | split at the new positive pole | $L(V_k)$ |
-| negative-one-only | $0$ | $R^{-1}$ | exterior budgets stay at most $k$ | already in $N(V_k)\cup P(V_k)$ |
-
-The first row is the carried edge $\{\infty,0\}\to\{0,-1\}$; the second and
-third are the two carried-edge choices from $\{\infty,-1\}$ in Lemma 3.2.
-Thus the frontier adds exactly $M(V_k)$ and $L(V_k)$ to the cumulative
-registry, while $N(V_k)$ and $P(V_k)$ are already present. Taking the union
-gives the guard decomposition.
-
-The converse inclusions are constructive:
-
-| target registry | source patch | side budgets | operation |
-|---|---|---|---|
-| $N(V_k)$ | one-anchor normalized patch | one non-base side $\leq k$ | same-level rooting |
-| $P(V_k)$ | reflected one-anchor patch | one non-base side $\leq k$ | same-level rooting |
-| $M(V_{k-1})$ | both-anchor patch | middle $k-1$, exterior $1,1$ | same-level rooting |
-| guard $M(V_k)$ | zero-only source | middle $k-1\to k$ | $R$ growth row |
-| guard $L(V_k)$ | negative-one-only source | positive split at pole $0$ | $S$ growth row |
-
-For $N(V_k)$ and $P(V_k)$, choose the corresponding one-anchor positive path.
-For $M(V_{k-1})$, place the path on the middle side of the base triangle and
-take the two exterior side budgets to be one; the total deficit is at most $k$.
-Unused budget is inserted by mediants, using the nesting of the $V_r$. The two
-guard rows provide an explicit source state and label for every new $M(V_k)$ or
-$L(V_k)$ cusp, while $N(V_k)$ and $P(V_k)$ are already cumulative. Thus both
-displayed unions are equalities rather than only upper bounds. `QED`
+A frontier step starts from exact deficit $k$ with one anchor. Its non-base path has $k$ edges. In the three rows of Lemma 3.2 the label acts on that path by $R\circ P=M$, $S\circ N=L$, or $R^{-1}\circ N=M$ projectively. As the source paths range over all positive $k$-edge paths of their types, these images give exactly $M(V_k)\cup L(V_k)$. Adjoining infinity adds no cusp outside the cumulative registry. This proves the guard equality, including $k=1$, where the cumulative registry is $\{\infty,-1,0\}$. $\square$
 
 ### Theorem 4 (unified Fibonacci envelope)
 
@@ -986,31 +563,17 @@ M_k^{\mathrm{global}}=F_{2k},\qquad
 M_k^{\mathrm{guard}}=F_{2k+1}.
 $$
 
-The proof uses the single relative budget lemma above, rather than three
-separate extremal arguments.
-
-**Proof.** For $k=1$, the four equalities follow directly from the two base
-states and their first guard frontier. Assume henceforth that $k\geq2$.
-Lemma 5.3 and the first registry decomposition of Lemma 5.4 give
-$H_k\leq F_{k+1}$. Equality is attained by
+**Proof.** For $k=1$, the two base states have cumulative cusp registry $\{\infty,-1,0\}$, and their guard registry adds $1$. The four extrema are respectively $1,1,1,2$, as asserted. Assume henceforth that $k\geq2$. Lemma 5.3 and the first registry decomposition of Lemma 5.4 give $H_k\leq F_{k+1}$. Equality is attained by
 
 $$
 x_k=N(F_k/F_{k-1})=-F_{k+1}/F_k.
 $$
 
-This cusp occurs in an exact deficit-$k$ one-anchor Fibonacci-comb state, so it
-is a witness for the exact-layer height rather than only for the cumulative
-registry.
+The attaining corner of Lemma 5.2 lies on a $k$-edge path, so $x_k$ occurs in an exact deficit-$k$ one-anchor state.
 
-For one-anchor states, two cusps lie on one $k$-edge positive path, so Lemma 5.3
-gives the internal bound $F_k$. For a both-anchor state, two cusps on different
-side paths of budgets $r,s$ satisfy $r+s\leq k$, because the third side has
-positive budget. The distinct-arc clause again gives $F_k$. Equality is
-attained in the positive Fibonacci comb by the pair $0,F_k/F_{k-1}$.
+Consider a state at deficit $1\leq j\leq k$. In a one-anchor state, Lemma 5.3 gives the internal bound $F_j$ on the single path. In a both-anchor state this bound also applies to pairs on the same side. For different sides of budgets $r,s$, the third side uses at least one edge, so $r+s\leq j$. The distinct-arc forms of Lemma 5.2 give the bound $F_{r+s}\leq F_j$, also for a one-edge side. The pair $0,F_k/F_{k-1}$ on the positive attaining path gives $F_k$.
 
-For the global registry, Lemma 5.4 gives exterior budgets $k,k$ and middle
-budget $k-1$. The largest typed bound in Lemma 5.3 is therefore $F_{2k}$, for
-the $N,P$ pair. It is attained by
+For the global registry, Lemma 5.4 gives exterior budgets $k,k$ and middle budget $k-1$. The largest typed bound in Lemma 5.3 is therefore $F_{2k}$, for the $N,P$ pair. When $k=2$, the middle registry $M(V_1)=\{-1,0\}$ already lies in the exterior registries, so no same-type bound at budget one is needed. The global bound is attained by
 
 $$
 x_k=(-F_{k+1},F_k),\qquad y_k=(F_{k-1},F_k),
@@ -1023,9 +586,7 @@ $$
 =F_k(F_{k+1}+F_{k-1})=F_{2k}.
 $$
 
-Finally, the guard decomposition has four budget-$k$ typed registries. Lemma
-5.3 bounds every pair by $F_{2k+1}$; the only extra bridge budget is the
-$N,L$ or $M,L$ case. The $N,L$ pair
+Finally, the guard decomposition has four budget-$k$ typed registries. Lemma 5.3 bounds every pair by $F_{2k+1}$; the largest determinant bound occurs in the $N,L$ or $M,L$ row. The $N,L$ pair
 
 $$
 x_k=(-F_{k+1},F_k),\qquad z_k=(F_k,F_{k+1})
@@ -1037,15 +598,11 @@ $$
 |\det(x_k,z_k)|=F_{k+1}^2+F_k^2=F_{2k+1}.
 $$
 
-This completes the $k\geq2$ case. `QED`
+This completes the $k\geq2$ case. $\square$
 
-## Finite-Field Stabilization
+## 6. Finite-Field Stabilization
 
-### Theorem 5 (explicit finite-field stabilization)
-
-Set $\Phi_{a,\mathbb Q}=\Phi_a$ and
-$\mathcal C_{\leq k}^{(\mathbb Q)}=\mathcal C_{\leq k}$. For
-$K\in\{\mathbb Q,F_q\}$, define the labelled graph through deficit $k$ by
+Set $\Phi_{a,\mathbb Q}=\Phi_a$ and $\mathcal C_{\leq k}^{(\mathbb Q)}=\mathcal C_{\leq k}$. For $K\in\{\mathbb Q,F_q\}$, the graph $\mathcal G_{\leq k}^{(K)}$ has vertices $\mathcal C_{\leq k}^{(K)}$, graded by deficit, and retains the edges
 
 $$
 \mathcal G_{\leq k}^{(K)}
@@ -1055,140 +612,214 @@ D,\Phi_{a,K}(D)\in\mathcal C_{\leq k}^{(K)},\ a\in\mathcal A
 \right\}.
 $$
 
-The one-step guard frontier is not part of this target graph; it is retained
-only to rule out an out-of-range rational successor folding back into the
-in-range finite-field graph.
-
-Let
+Write $\operatorname{red}_p(x)$ for reduction of a primitive cusp and $\operatorname{red}_p^{\rm proj}(X)$ for its pointwise image on a projective cusp set. The reduction on defect states deletes infinity:
 
 $$
-\Delta_k=\max\{k,M_k^{\mathrm{guard}}\}=\max\{k,F_{2k+1}\}=F_{2k+1}
-\qquad(k\ge1).
+\operatorname{red}_p(D)=\operatorname{red}_p^{\rm proj}(D)\setminus\{\infty\}.
 $$
 
-For every finite field $F_q$ of characteristic $p>\Delta_k$, reduction of
-primitive rational cusps induces a labelled graph isomorphism
+![Cross-state and internal collisions. The guarded bound excludes both; the sharp graph criterion tests internal collisions through the first outgoing layer.](../../figures/paper22/fig2_old_new_stabilization.png)
+
+### Lemma 6.1 (reduction commutes with every transition)
+
+For every prime $p$, every finite rational state $D$, and every label $a\in\mathcal A$,
+
+$$
+\operatorname{red}_p\bigl(\Phi_a(D)\bigr)
+=\Phi_{a,F_p}\bigl(\operatorname{red}_p(D)\bigr).
+$$
+
+**Proof.** Reduction of a primitive vector commutes with the projective action of a determinant-one integral matrix. Apply this before deleting infinity:
+
+$$
+\operatorname{red}_p^{\rm proj}(a\widehat D)
+=\bar a\bigl(\operatorname{red}_p^{\rm proj}(\widehat D)\bigr).
+$$
+
+Here $\operatorname{red}_p^{\rm proj}(\widehat D)=\operatorname{red}_p(D)\cup\{\infty\}$. Deleting infinity on both sides now gives the claim. $\square$
+
+### Lemma 6.2 (same-level transport to infinity)
+
+Let $D$ be a reachable rational state, and let $x\in\widehat D$. Then there is a finite labelled path, starting at $D$ and preserving deficit at every step, whose composite modular action sends $x$ to $\infty$.
+
+**Proof.** The claim is immediate if $D=\varnothing$ or $x=\infty$. Otherwise let $w=a_d\cdots a_1$ be a generating word for $D$. Expanding the hatted update $\widehat{\Phi_a(E)}=a\widehat E\cup\{\infty\}$ gives
+
+$$
+\widehat D
+=\{\infty,\,a_d\infty,\,a_da_{d-1}\infty,\,\ldots,\,a_d\cdots a_1\infty\}.
+$$
+
+Apply the inverse letters $a_d^{-1},\ldots,a_1^{-1}$, which are still in $\mathcal A$. The pole $a_d\infty$ of the first inverse letter lies in $D$, so Lemma 2.3 gives the new hatted state $a_d^{-1}\widehat D$. This contains the suffix orbit of $a_{d-1}\cdots a_1$, including the pole of the next inverse letter. Repeating this argument keeps every step at the same deficit. If $x=a_d\cdots a_i\infty$, the first $d-i+1$ inverse letters send it to infinity. $\square$
+
+### Lemma 6.3 (internal injectivity implies state injectivity)
+
+Fix $k\geq1$ and a prime $p$. Suppose that reduction modulo $p$ is injective on $\widehat D$ for every reachable rational state $D$ of deficit at most $k+1$. Then reduction is injective on $\mathcal C_{\leq k}$.
+
+**Proof.** Let $B,C\in\mathcal C_{\leq k}$ satisfy $\operatorname{red}_p(B)=\operatorname{red}_p(C)$. Internal injectivity gives $|B|=|C|$. If $B=\varnothing$, then $C=\varnothing$. Otherwise choose $x\in B$. Lemma 6.2 supplies a same-level path from $B$ whose composite action $g$ sends $x$ to $\infty$. Apply the same labelled path to $C$.
+
+Lemma 6.1 keeps the two reduced states equal after every letter. Suppose the path on $C$ first increased the deficit. The successor would then have deficit at most $k+1$. Internal injectivity would preserve that increase after reduction. The corresponding step on $B$ does not increase the deficit, and the reduced states agree, a contradiction. The path on $C$ is therefore same-level throughout. Lemma 2.3 then identifies the final hatted state with $g\widehat C$. Since $gx=\infty$ and $g$ is injective, $x\in\widehat C$. As $x$ is finite, $x\in C$. Hence $B\subseteq C$, and equal cardinalities give $B=C$. $\square$
+
+### Lemma 6.4 (internal determinants are positive Farey coordinates)
+
+For every $j\geq1$,
+
+$$
+\mathscr I_j
+:=\bigcup_{D\in\mathcal C_{\leq j}}
+\bigl\{|\det(v_x,v_y)|:x,y\in\widehat D,\ x\neq y\bigr\}
+$$
+
+equals the set of denominators of finite cusps occurring in states of deficit at most $j$. It also equals
+
+$$
+\mathscr I_j
+=\{a>0:(a,b)\in V_j\}
+\cup
+\{b>0:(a,b)\in V_j\}.
+$$
+
+In particular $\max\mathscr I_j=F_j$.
+
+**Proof.** The pair $(\infty,z)$ contributes the denominator of any finite cusp $z$. Conversely, let $x,y\in\widehat D$ be distinct, with $D$ reachable of deficit at most $j$. Lemma 6.2 supplies a same-level path sending $x$ to $\infty$. The composite matrix lies in $\operatorname{SL}_2(\mathbb Z)$ and preserves absolute determinants, so $|\det(v_x,v_y)|$ equals the denominator of the image of $y$. That image is a finite cusp of a reachable state of the same deficit.
+
+For $j=1$, both descriptions give $\{1\}$. For $j\geq2$, use the cumulative decomposition of Lemma 5.4. The $P$ and $N$ images of $V_j$ realize the positive coordinates $b$ and $a$ as denominators. The remaining $M$ image of $V_{j-1}$ contributes $a+b$, which already occurs in $L(a,b)=(a,a+b)\in V_j$. This proves both inclusions. The bound and attainment in Lemma 5.2 give $\max\mathscr I_j=F_j$. $\square$
+
+Define the bad primes through deficit $k$ by
+
+$$
+\mathscr B_k
+=\{p\text{ prime}:p\text{ divides some element of }\mathscr I_{k+1}\}.
+$$
+
+### Theorem 5 (exact finite-field stabilization)
+
+For every $k\geq1$ and every finite field $F_q$ of characteristic $p$, reduction induces a deficit-preserving labelled graph isomorphism
 
 $$
 \operatorname{red}_p:
 \mathcal G_{\leq k}^{(\mathbb Q)}
 \xrightarrow{\ \cong\ }
-\mathcal G_{\leq k}^{(F_q)},
+\mathcal G_{\leq k}^{(F_q)}
 $$
 
-where the right-hand graph uses the intrinsically defined transitions from
-Section 2.2. In particular,
+if and only if $p\notin\mathscr B_k$. In particular,
 
 $$
-|\mathcal{C}_j^{(F_q)}|=|\mathcal{C}_j(\mathbb Q)|
+|\mathcal C_j^{(F_q)}|=|\mathcal C_j|
 \qquad(0\leq j\leq k).
 $$
 
-**Proof.** By Theorem 4, every pair of distinct cusps in the guarded registry
-has nonzero determinant of absolute value at most $F_{2k+1}$. Hence reduction
-modulo $p$ is injective on the entire registry, including infinity. Integral
-matrix multiplication commutes with reduction, so each rational labelled edge
-reduces to the corresponding finite-field edge with the same cardinality.
+Equivalently, $p\in\mathscr B_k$ if and only if $p$ divides a positive coordinate of some vector in $V_{k+1}$.
 
-For surjectivity, induct along a finite-field path that stays through deficit
-$k$. Lift its current state by induction. Its next rational successor either
-has size at most $k$, or is an element of the one-step guard frontier and has
-size $k+1$. The latter remains injective after reduction and therefore cannot
-appear as an in-range finite-field state. Thus every in-range finite-field
-successor has a unique rational lift. Finally, the prime-field observation in
-Section 2.2 identifies the same graph inside every $F_q$ of characteristic
-$p$. `QED`
+**Proof.** First suppose $p\notin\mathscr B_k$. Then no state of deficit at most $k+1$ has an internal collision, so Lemma 6.3 makes reduction injective on $\mathcal C_{\leq k}$. If $D$ has deficit $k$ and $\Phi_a(D)$ has deficit $k+1$, the same internal injectivity keeps the reduced successor at deficit $k+1$. Lemma 6.1 therefore matches every rational labelled edge with the corresponding finite-field edge, and no frontier edge folds back into range.
 
-## Exact Finite Certificates
+The cardinality formula of Section 2.2 remains valid over $F_p$, so finite-field deficit is nondecreasing. Every finite-field path that ends at deficit at most $k$ stays in range. Induct along such a path. The empty state lifts. If the current finite-field state is the reduction of a unique rational state $D$ of deficit at most $k$, the next in-range successor is the reduction of $\Phi_a(D)$, and that rational successor still has deficit at most $k$. Hence every in-range finite-field state has a unique rational lift, and the labelled edges correspond. Section 2.2 places every reachable cusp of $F_q$ in $\mathbb P^1(F_p)$, so the same graph is obtained over $F_q$.
 
-### Low-deficit stability certificate
+Conversely, let $D$ of deficit at most $k+1$ have an internal collision, so $|\operatorname{red}_p(D)|<|D|$. If $|D|\leq k$, this contradicts deficit preservation. Otherwise, take any word reaching $D$. By Lemma 6.1 its reduced path ends at $\operatorname{red}_p(D)$, whose deficit is at most $k$. Nondecreasing finite-field deficit keeps the whole reduced path in range. The first rational step from deficit $k$ to $k+1$ is then an in-range labelled edge after reduction but not before. Thus reduction cannot be a deficit-preserving graph isomorphism.
 
-The exact integer producer closes the rational transition system through
-deficit eight with layer counts
+The equivalent coordinate criterion is Lemma 6.4 applied to $j=k+1$. $\square$
+
+### Corollary 6 (Fibonacci sufficient bound)
+
+If $p>F_{k+1}$, then
+
+$$
+\operatorname{red}_p:
+\mathcal G_{\leq k}^{(\mathbb Q)}
+\xrightarrow{\ \cong\ }
+\mathcal G_{\leq k}^{(F_q)}.
+$$
+
+**Proof.** Lemma 6.4 gives $\max\mathscr I_{k+1}=F_{k+1}$. A prime larger than $F_{k+1}$ divides no element of $\mathscr I_{k+1}$, so $p\notin\mathscr B_k$. Theorem 5 applies. $\square$
+
+The older guard bound $p>F_{2k+1}$ ensures injectivity on the entire guarded registry. Theorem 5 needs only the internal spectrum, computed by the positive-ray recursion of Lemma 5.1.
+
+## 7. Exact low-deficit records
+
+### Low-deficit stability
+
+Exact transition closure through deficit eight gives the layer counts
 
 $$
 (|\mathcal C_0|,\ldots,|\mathcal C_8|)
 =(1,2,3,7,19,56,174,561,1859).
 $$
 
-The cumulative registry contains 320 primitive cusps and has maximum global
-determinant $987$; the one-step guarded registry contains 448 cusps and has
-maximum determinant $1597$. The $p=23$ hostile fixture exhibits a genuine
-global collision ($2/5$ and $5$, determinant $-23$) despite configuration-local
-injectivity. This is why Theorem 5 uses the guarded registry.
+The cumulative registry contains 320 primitive cusps and has maximum global determinant $987$; the one-step guarded registry contains 448 cusps and has maximum determinant $1597$. At $p=23$ the cusps $2/5$ and $5$ collide, with determinant $-23$. They occur in different retained states, and every state of deficit at most $8$ remains internally injective. The prime $23$ nevertheless belongs to $\mathscr B_8$: sixteen deficit-$9$ frontier states have internal collisions and fold back into range.
 
-### Deficit-ten Farey-Catalan certificate
+### Sharp stabilization
 
-An independent anchored-boundary generator and the transition closure agree
-exactly through $k=10$:
+The positive-coordinate recursion computes $\mathscr I_{k+1}$ and $\mathscr B_k$ through $k=12$. Transition closure checks the internal spectra through deficit $10$ and checks the labelled graph criterion for every prime up to the guard bound at cutoffs $k\leq8$.
 
+| $k$ | $F_{k+1}$ | $F_{2k+1}$ | largest prime in $\mathscr B_k$ | $\lvert\mathscr B_k\rvert$ |
+|---:|---:|---:|---:|---:|
+| $1$ | $1$ | $2$ | none | $0$ |
+| $2$ | $2$ | $5$ | $2$ | $1$ |
+| $3$ | $3$ | $13$ | $3$ | $2$ |
+| $4$ | $5$ | $34$ | $5$ | $3$ |
+| $5$ | $8$ | $89$ | $7$ | $4$ |
+| $6$ | $13$ | $233$ | $13$ | $6$ |
+| $7$ | $21$ | $610$ | $19$ | $8$ |
+| $8$ | $34$ | $1597$ | $31$ | $11$ |
+| $9$ | $55$ | $4181$ | $47$ | $15$ |
+| $10$ | $89$ | $10946$ | $89$ | $23$ |
+| $11$ | $144$ | $28657$ | $131$ | $30$ |
+| $12$ | $233$ | $75025$ | $233$ | $46$ |
+
+At $k=8$, the prime $37>F_9=34$ preserves the labelled graph and its $2{,}682$ retained states. The cumulative registry has $320$ cusps but $\mathbb P^1(\mathbb F_{37})$ has only $38$ points. Thus even this stable reduction identifies distinct cusps in the union.
+
+At $k=9$, one has $F_{10}=55$, but $53$ divides no positive coordinate of $V_{10}$. Thus $53\notin\mathscr B_9$, and characteristic $53$ is already stable. The exact boundary is the bad-prime set, not the largest internal determinant alone.
+
+### Deficit-ten Farey-Catalan comparison
+
+The anchored-boundary enumeration and transition closure give the same vertex sets through $k=10$. The layer counts extend the deficit-eight list by $6{,}292$ and $21{,}658$, in agreement with Corollary 3. The finite comparison also checks the four Fibonacci extrema and same-level component profiles at $k=5,6$.
+
+## 8. Random deficit growth
+
+For a uniform word of length $d$, let $D_w$ be the rational defect state reached from the empty set. With the generic nonzero-route count of Paper XXI \cite{paper21},
 $$
-(|\mathcal C_0|,\ldots,|\mathcal C_5|)=(1,2,3,7,19,56),
+\mathbb E\lvert D_w\rvert
+=\frac{N_d^{\mathrm{gen}}}{3^d}-2.
 $$
 
+**Proof.** Write $g_j=a_j\cdots a_1$ with $g_0=\mathrm{id}$. Rewriting the suffix orbit of Lemma 6.2 through these prefix maps gives
 $$
-(|\mathcal C_6|,\ldots,|\mathcal C_{10}|)
-=(174,561,1859,6292,21658).
+\widehat D_w
+=g_d\bigl\{g_j^{-1}(\infty):0\leq j\leq d\bigr\}.
 $$
+Therefore $|\widehat D_w|=c(w)$, the number of distinct prefix poles, and $|D_w|=c(w)-1$. Proposition 3.2 of \cite{paper21} gives $N_d^{\mathrm{gen}}=\sum_{|w|=d}(c(w)+1)$. Averaging over the $3^d$ words proves the identity. $\square$
 
-The category counts agree with
-$|\mathcal{C}_k|=\operatorname{Cat}_k+\operatorname{Cat}_{k-1}$. The same
-certificate checks the four Fibonacci extrema and the hostile same-level
-component profiles at $k=5$ and $k=6$.
+Substituting the two-term expansion of Corollary 7.6 in \cite{paper21} gives
+$$
+\mathbb E\lvert D_w\rvert
+=\frac5{54}d+\frac{313}{108}+O\left(\left(\frac{200}{201}\right)^d\right).
+$$
+The escape probability $5/54$ of \cite{paper21} is therefore the asymptotic mean rate at which a word creates new prefix poles.
 
-## Claim Status and Boundary
+## 9. Computational Artifacts
 
-| surface | reader-facing status | evidence basis |
+The [RIME Lite repository](https://github.com/dooven-prime/rime-lite) provides Lean sources, a statement map, and replay instructions under `experiments/paper22/`. The replay checks the finite computations of Section 7. The Lean companion covers the arithmetic bounds, Catalan identities, and local reduction criterion; the geometric classification and the identification of the internal spectrum are proved here.
+
+## 10. Conclusion
+
+At fixed deficit, the Farey patch records which states and transitions can occur. For reduction, only coincidences inside those states and their outgoing frontier matter. At fixed word length, the same evolution is measured instead by the pole set, whose mean growth is governed by escape from infinity.
+
+## Appendix A: Complete finite typed determinant table
+
+For $u=(a,b)$ and $v=(c,d)$, the following table lists every unordered typed pair used in Lemma 5.3. The matrix column is $T^{-1}U$; the last column is the signed determinant before taking its absolute value.
+
+| pair | bridge | signed determinant |
 |---|---|---|
-| fixed-deficit finiteness | Theorem | Theorem 1 |
-| anchored Farey classification | Theorem | Theorem 2 |
-| Catalan enumeration | Theorem | Corollary 3 |
-| four Fibonacci envelopes | Theorem | Theorem 4 |
-| guarded finite-field stabilization | Theorem | Theorem 5 |
-| exact layers through deficit ten | Computational Certificate | integer replay and local closure receipt |
-| hostile $p=23$ registry collision | Computational Certificate | exact determinant and finite-field replay |
-| sharp thresholds, minimal quotient, and joint $(d,k)$ asymptotics | Research Program | open |
-
-The theorem statements are conditional on the declared modular generators,
-primitive cusp convention, anchored state definition, and guarded registry.
-The finite certificates use integer-exact arithmetic and establish their
-recorded finite scopes only. Their transition-closure and anchored-boundary
-generators share arithmetic primitives but not membership logic. A local
-receipt binds and replays the declared bytes; it does not independently
-validate its own validator or promote a sufficient threshold to a sharp one.
-
-## Conclusion and Open Problems
-
-The rational defect dynamics has a finite fixed-deficit model with an exact
-geometric classification. Anchored Farey patches give Catalan state counts,
-and typed continuant budgets give Fibonacci arithmetic envelopes. The guarded
-determinant registry supplies a concrete, if generally non-sharp, stabilization
-threshold for reduction to large finite fields.
-
-Open problems include sharp thresholds, a canonical minimal quotient of the
-oriented patch transition system, uniform asymptotics in $k$, and extensions
-to other arithmetic Fuchsian carriers. Route-depth and fixed-deficit limits
-remain complementary rather than mutually determining.
-
-## Appendix A: Complete finite typed bridge table
-
-The finite typed part of Lemma 5.2 can be checked without geometric shorthand.
-For $u=(a,b)$ and $v=(c,d)$, the following table lists every unordered typed
-pair. The matrix column is $T^{-1}U$; the normal form is the signed determinant
-before taking its absolute value.
-
-| pair | bridge | reduced flag class | correction | signed determinant |
-|---|---|---|---:|---|
-| $N,N$ | $I$ | terminal cancellation | $-1$ | $ad-bc$ |
-| $M,M$ | $I$ | terminal cancellation | $-1$ | $ad-bc$ |
-| $P,P$ | $I$ | terminal cancellation | $-1$ | $ad-bc$ |
-| $L,L$ | $I$ | terminal cancellation | $-1$ | $ad-bc$ |
-| $N,M$ | $B_{N,M}$ | one branch edge | $+1$ | $-ac-bc-bd$ |
-| $N,P$ | $B_{N,P}$ | one branch edge | $+1$ | $-ac-ad-bd$ |
-| $M,P$ | $B_{M,P}$ | one branch edge | $+1$ | $-ac-bc-bd$ |
-| $N,L$ | $B_{N,L}$ | two branch edges | $+2$ | $-2ac-ad-bc-bd$ |
-| $M,L$ | $B_{M,L}$ | two branch edges | $+2$ | $-ac-2bc-bd$ |
-| $P,L$ | $B_{P,L}$ | endpoint identified | $0$ | $ac+ad-bc$ |
+| $N,N$ | $I$ | $ad-bc$ |
+| $M,M$ | $I$ | $ad-bc$ |
+| $P,P$ | $I$ | $ad-bc$ |
+| $L,L$ | $I$ | $ad-bc$ |
+| $N,M$ | $B_{N,M}$ | $-ac-bc-bd$ |
+| $N,P$ | $B_{N,P}$ | $-ac-ad-bd$ |
+| $M,P$ | $B_{M,P}$ | $-ac-bc-bd$ |
+| $N,L$ | $B_{N,L}$ | $-2ac-ad-bc-bd$ |
+| $M,L$ | $B_{M,L}$ | $-ac-2bc-bd$ |
+| $P,L$ | $B_{P,L}$ | $ac+ad-bc$ |
 
 The nonidentity bridge matrices are
 
@@ -1202,26 +833,4 @@ B_{P,L}&=\begin{pmatrix}1&0\\1&1\end{pmatrix}.&&
 \end{aligned}
 $$
 
-The reversed ordered pair has the same absolute determinant. The $N,M,P$ rows
-are related by cyclic corner rotations; the $L$ rows are the two exterior-edge
-cases. Hence this table exhausts $\{N,M,P,L\}^2$ modulo symmetry, and the only
-unbounded part of the bridge calculation is the common $L/Q$ root word handled
-by the continuant recurrence.
-
-## Appendix B: Computational Artifacts
-
-The paper-owned sources and source-addressed evidence are available in the
-[RIME repository](https://github.com/dooven-prime/rime-lite). The paper-owned
-directory is `experiments/paper22/`; paths below are relative to it.
-
-| role | repository path |
-|---|---|
-| rational transition producer | `exact_rational_low_deficit.py` |
-| Farey/Catalan producer | `farey_catalan_structure.py` |
-| exact result records | `results/` |
-| validators | `validation/` |
-| evidence manifest | `evidence-manifest.json` |
-
-The validation receipts exclude themselves from their closures. Their status
-is local exact replay and source-closure verification, not independent
-mathematical validation.
+The reversed ordered pair has the same absolute determinant, so the table exhausts the ordered pairs in $\{N,M,P,L\}^2$ up to symmetry. Lemma 5.2 bounds its nonnegative forms at every depth; the same-type and $P,L$ cases are handled by the $L/Q$ recursion in Lemma 5.3.

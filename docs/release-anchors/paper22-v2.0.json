@@ -1,0 +1,85 @@
+{
+  "schema": "rime.paper-post-release-anchor.v1",
+  "paper_id": "PAPER22",
+  "release_version": "2.0",
+  "publication_status": "PUBLISHED",
+  "release_identity_claimed": true,
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "release_tag": {
+    "name": "paper22-v2.0",
+    "tag_object_sha": "6b5c6f932ddc9d0d063682baa7eef4ee661b5212",
+    "target_commit_sha": "32e8020f7961cd36fa6ffab3db2694c747fd2b8c"
+  },
+  "pre_release_evidence": [
+    {
+      "role": "local-reader-build",
+      "path": "experiments/paper22/results/reader-build.v2.json",
+      "sha256_at_tag": "9a3766cfe7e3dede19c65953ff846cbbeb155782ab4a695977a826e3a965af16",
+      "size_at_tag": 1495,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "status": "PASS_LOCAL_PAPER22_V2_READER_BUILD"
+      }
+    },
+    {
+      "role": "sharp-stability-certificate",
+      "path": "experiments/paper22/results/sharp_stability_v2.json",
+      "sha256_at_tag": "4db9497ae5db065bc90aab8b105621db43a588ad0effec7a74b7c514d7f0400d",
+      "size_at_tag": 12793,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "schema": "paper22.local-stability.finite-controls.v1"
+      }
+    },
+    {
+      "role": "lean-dependency-lock",
+      "path": "experiments/paper22/lean/lake-manifest.json",
+      "sha256_at_tag": "f84e13f628f319f129e6c3add77553ad5f9e3344c4369e389f14dc1c3a1f9073",
+      "size_at_tag": 3169,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES"
+    },
+    {
+      "role": "formalization-map",
+      "path": "experiments/paper22/FORMALIZATION_MAP.v2.md",
+      "sha256_at_tag": "5d8a125d77cce8d49eafe335c0a63c84b3c276ad74acd6108c5ce937b2d499cd",
+      "size_at_tag": 6700,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES"
+    }
+  ],
+  "post_release_supplements": [],
+  "external_anchor": {
+    "provider": "Zenodo",
+    "doi": "10.5281/zenodo.25751367",
+    "record_id": "25751367",
+    "record_url": "https://zenodo.org/records/25751367",
+    "publication_date": "2026-12-29",
+    "deposited_files": [
+      {
+        "remote_name": "paper22_v2_arxiv.pdf",
+        "source_path_at_tag": "papers/paper22/paper22_v2_arxiv.pdf",
+        "sha256": "20065e89ddd3faaedc460dc647e6465ff70af5380bed761aabd7b92bd7120a1f",
+        "size": 193141
+      }
+    ]
+  },
+  "versioned_repin_policy": {
+    "pre_release_manifest_mutation_allowed": false,
+    "pre_release_receipt_mutation_allowed": false,
+    "current_head_fallback_allowed": false,
+    "owner_change_requires_new_owner_version": true,
+    "consumer_change_requires_new_consumer_version_and_repin": true,
+    "shared_file_in_place_update_allowed": false
+  },
+  "authority_boundary": [
+    "The anchor establishes release-tag, evidence-root, and deposited-file byte identity only.",
+    "A DOI anchors only files actually deposited in that record.",
+    "Local closure verification is not independent mathematical validation.",
+    "Publication anchoring does not establish theorem truth or scientific adequacy.",
+    "The anchor is downstream metadata and is not part of the release tag it records."
+  ],
+  "notes": [
+    "This version DOI archives only the reader PDF. The Lean sources, locks, and finite controls remain at the content tag.",
+    "GitHub Actions run 52507681347 accepted the exact replay, warning-free v2 Lean build, and 50 standard-axiom targets on the tagged content.",
+    "The inherited arithmetic modules came from the post-v1 Git companion, not the paper22-v1.0 archive."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "status": "PASS_LOCAL_PAPER22_V2_READER_BUILD",
+  "publication_identity": null,
+  "version": "2.0",
+  "inputs": {
+    "papers/paper22/Paper XXII.md": "a6a4df8022964548fcfbbbe7703647b5c7d6f0c6af1d18eb669da9e2b48aa794",
+    "papers/paper22/references-v2.bib": "c0099e07875169003dc586758767e373cb7759e1302bfcc0f2b6778413124fc7",
+    "experiments/paper22/reader-profile.v2.json": "91c39e633cee04d73f53baa909674d9914e8e7d5b45837eccf4091fdb7bfa20b",
+    "figures/paper22/fig1_reroot_attach_leaf.pdf": "fa840f65afac0dd2942b5ee85aa2e552a9c48065766e965f80d31abf97c16017",
+    "figures/paper22/fig2_old_new_stabilization.pdf": "1cb3412087e7b8ae5d6faec3d6981b405364449080f96515a33592657b92e066",
+    "experiments/paper22/validation/build_v2_reader.py": "4b5c03351b86c8e664c1336a7fda61a8c572cde28fa6b0765b423b33bc04287a",
+    "papers/tex/_build.py": "cf93be2143b2d1af079acad12b4ca41fce7e44e5557026e6a6e9bc90b0b8a835",
+    "papers/tex/_postprocess.py": "cda092d2109511e2d9570c0a45ae93b2548a6a79154523d226d61c060ba4c0cc",
+    "papers/tex/_clean_hrule.py": "dab41021d86aed7003259972e52e48712aa5d1c9b7a1e501e3607d17c9a72444"
+  },
+  "reader_pdf": "papers/paper22/paper22_v2_arxiv.pdf",
+  "reader_pdf_sha256": "20065e89ddd3faaedc460dc647e6465ff70af5380bed761aabd7b92bd7120a1f",
+  "named_statements": 23,
+  "proof_blocks": 21,
+  "figure_count": 2,
+  "max_overfull_pt": 0,
+  "bibliography_entries": 7,
+  "bibliography_style": "plainurl",
+  "margin_mm": 22,
+  "lean_acceptance": "NOT_ASSESSED_BY_READER_BUILD"
+}
