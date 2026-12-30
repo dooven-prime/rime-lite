@@ -1,185 +1,70 @@
 # Entry Sections and Relation-Valued Descent
-## In Single-Defect Circular Automata
+
+### In Single-Defect Circular Automata
 
 **WuJun Chen**
 
-Independent Researcher | RIME Program | 2026
+Independent Researcher
 
-**Paper XXVII**
+*RIME Paper XXVII, version 2.0. Intrinsic entry selection, exact shortest-exit fibers, and source-addressed completion relations for circular automata.*
 
-*This paper (Paper XXVII of the RIME program) develops fixed-scope entry-section
-and relation-valued descent interfaces for single-defect circular automata.*
-
----
+***
 
 ## Abstract
 
-**Problem.** In the fixed `n=6` and `n=7` single-defect circular settings
-considered here, local rank descent is not determined by the mass state alone.
-Already at rank four, reachable states in these fixed scopes need not admit the
-desired local escape, and selecting one shortest word per mass endpoint can
-erase source-addressed packet information needed by the proof.
+Among the 1,800 collision-rooted defects at $n=6$, exactly 1,704 are synchronizing. An intrinsic entry section gives Type-I descent for 1,700 and Type-II-only descent for four. For every $n\ge7$, we construct a mass endpoint whose shortest-exit fiber has two words, except at $n=8$, where it has three. The words fuse distinct source-addressed packet pairs, so the fused pair cannot be recovered from the mass endpoint alone. On a separate 35-context carrier at $n=7$, a finite completion relation yields Low Transport and closure within 27 units of maturity credit. An atom-addressed handoff realizes the return on those contexts in the typed setting of Paper XXVIII.
 
-**Approach.** We replace a universal checkpoint predicate by an intrinsic entry
-section and replace a deterministic continuation witness by a future-free,
-relation-valued completion interface. The resulting proof objects retain typed
-ancestry only to the level at which the required source-addressed relation is
-proved to descend.
+**Keywords:** synchronizing automata; circular automata; entry section; shortest exits; source-addressed packets; relation-valued descent.
 
-**Results.** In the fixed `n=6` single-defect cycle family, an intrinsic section
-selects one legitimate rank-four checkpoint for each of the 1,704
-synchronizing rooted rank-five defects. A computer-assisted classification,
-validated against the bound source closure, gives 1,700 Type-I-admitting
-instances and four genuinely Type-II-only instances, the latter forming two
-explicit repayment mechanisms. For the inherited extremal `n=7` carrier, we
-prove a Low-Transport theorem by finite symbolic exhaustion. Its canonical
-finite elimination consists of one empty shallow cell, 17 typed
-post-tag states, 40 kinematic returns reduced to eight admitted returns, and
-five rank-three exit relations containing 17 admissible heavy-pair exits.
+## Notation Table
 
-**Boundary.** These are fixed-scope structural theorems. We do not prove the
-Černý conjecture, a general First-Fusion Selector theorem, or an all-`n`
-uniform bound on relation-menu size.
-
-**Keywords.** synchronizing automata; Černý conjecture; mass quotient; entry
-section; typed ancestry; relation-valued descent; finite proof; provenance
-
----
-
-## Notation Table {.unnumbered}
-
-| symbol | meaning |
-| --- | --- |
+| Symbol | Meaning |
+|---|---|
 | $Q=\mathbb Z/n\mathbb Z$ | finite state set in the declared circular scope |
-| $p$ | fixed cyclic permutation letter |
+| $p$ | fixed cyclic permutation letter $p(i)=i+1\pmod n$ |
 | $d$ | collision-rooted rank-$(n-1)$ defect letter |
-| $A=(Q,\{p,d\})$ | rooted single-defect circular action |
+| $d_n$ | canonical all-$n\ge 7$ defect $(0,1,\dots,n-4,n-2,n-3,0)$ |
 | $\mu_t=t_*\mathbf 1$ | image-fiber mass of a transformation $t$ |
+| $\mu_0^{(n)},\mu_t^{(n)}$ | two-$p^2d$ rank-$(n-3)$ carrier state and rank-$(n-4)$ exit endpoint |
+| $\Pi_n(w,c)$ | source-addressed packet fiber $\{s\in Q:(w_{\mathrm{carr}}w)(s)=c\}$ |
+| $L_n,\Phi_n$ | lifted token step and exact $d$-invariant potential on $\mathbb N$ |
 | $M(\mu)$, $\tau(\mu)$ | collision mass and maturity potential |
 | $S(\mu\to\mu')$ | endpoint-normalized corridor surplus |
 | $P_{\le3}$ | exact nonrecursive terminal base $P_1\cup P_2\cup P_3$ |
 | $C_r=(A,d,\mu_r,\chi_r)$ | typed source-rank-$r$ context |
 | $\Sigma_r^{(n)}$ | future-free selector from source rank $r$ in ambient size $n$ |
 | $\mathcal E_6^{\rm entry},\pi_6,\widetilde\sigma_6$ | admissible-entry relation, its action projection, and the chosen right inverse |
-| $\kappa(B)$ | intrinsic ordering key for an admissible macro block $B$ |
 | $\operatorname{Im}^{\rm idx}(\Sigma)$ | selector image retaining its source index |
 | $\mathcal R_4^{(7)}(X)$ | complete source-addressed completion relation at checkpoint $X$ |
-| $s_4^{(7)}(X)$ | deterministic serialization of that relation |
 | $\mathcal E(Y)$ | admitted endpoint-shortest heavy-pair exit words from $Y$ |
 | $\Gamma(Y,t)$ | passive image of $\mathcal E(Y)$ under $t$ |
-| $\mathsf N,\mathsf A$ | endpoint-normalization and accounting admission predicates |
-
----
 
 ## 1. Introduction
 
-Let $p$ be a fixed cycle and $d$ a rank-$(n-1)$ defect letter with one binary
-kernel. The mass quotient records how transformation fibers merge, while
-corridor compression records the rank-preserving transport required before a
-strict fusion. This framework converts a reset route into a sequence of local
-fusion corridors with exact length accounting.
+Let $p$ be a cycle and $d$ a rank-$(n-1)$ defect letter with one binary
+kernel. A reset word can be split into corridors, each ending at a strict
+fusion. Recording only the mass at each site is sufficient for the rank and
+length accounting of a corridor, but it does not identify the packets that
+were transported and fused.
 
-The first obstruction is semantic. Already in the fixed single-defect cycle
-scopes studied here, a rank-four mass state may be reachable in the semigroup
-without being a legitimate checkpoint for the recursive proof. Even activated
-ancestry does not make every rank-four checkpoint locally escapable. The fixed
-`n=6` solution is therefore not another state predicate: it is a section that
-chooses one legitimate activated checkpoint from each synchronizing rooted
-action.
+This distinction leads to two separate questions: which reachable states
+can serve as descent checkpoints, and what information must a completion
+receipt retain? At $n=6$, even a reachable rank-four state with legitimate
+ancestry need not admit local descent. Section 3 instead chooses an entry
+from each synchronizing rooted action using only its defect. For every
+$n\ge7$, Section 4 exhibits tied shortest exits to the same mass endpoint
+with different fused packets, and counts all exits in that fiber.
 
-The second obstruction is representational. At `n=7`, two tied shortest words
-can reach the same mass endpoint while transporting different labelled packet
-identities. A quotient that retains only the endpoint is therefore too coarse
-for a moved-slot relation. At the opposite extreme, retaining the complete
-action-resolved digest audited here merely re-encodes the finite context. The
-useful interface lies between these extremes: a finite, future-free relation
-menu with an existentially certified descending member.
+Sections 5--8 use a relation of source-addressed completions to prove
+descent on a particular 35-context carrier at $n=7$. Each context needs
+one legal descending completion. Figure 1 compares the two fixed-size
+constructions.
+Section 9.3 compares this finite construction with the typed return
+interface of Paper XXVIII [@paper28].
 
-The two fixed-rank results support one organizing sentence:
-
-> **$n=6$ chooses a legitimate checkpoint; $n=7$ determines the relation
-> structure it must retain.**
-
-### 1.1 From Mechanism Classification to Proof-State Architecture
-
-A mechanism-first organization would classify balanced and exceptional
-repayment patterns, prove descent into $P_{\le3}$, and then seek a higher-rank
-return. The finite obstructions below show that this classification is
-downstream of a prior semantic question: which proof state makes local descent
-well-defined?
-
-The mass state is too coarse to certify a legitimate recursive checkpoint.
-Typed activation restores ancestry but still does not choose a descending
-representative, which forces the intrinsic entry section of Section 3. After
-that choice has been made, a second quotient failure occurs: tied
-endpoint-shortest words can carry different source-addressed packet
-transports. Retaining the particular complete action-resolved digest audited
-here, however, merely re-encodes the finite context. The resulting progression
-of proof objects is therefore
-
-$$
- \boxed{
- \begin{gathered}
- \text{legitimate checkpoint choice}
- \longrightarrow \text{endpoint-quotient failure}\\[-2pt]
- \longrightarrow \text{source-addressed relation}
- \longrightarrow \text{sufficient finite descent interface}
- \end{gathered}.}
- \tag{1.1}
-$$
-
-This is a conceptual progression, not a logical dependency between the
-fixed-`n=6` and fixed-`n=7` theorems. Local descent mechanisms remain necessary
-realizations inside the interface, but their taxonomy and recursive
-composition remain outside the present theorem spine.
-
-> **Terminology boundary.** *Relation-valued descent* here means a finite,
-> source-addressed completion relation attached to one typed proof context.
-> Paper XXIV instead studies patch-indexed relation families, natural-join
-> reconstruction, and the $\alpha$-acyclicity obstruction [@paper24]. The two
-> papers share a descent philosophy, not a mathematical object or theorem.
-
-![The fixed-`n=6` section chooses a legitimate checkpoint; the fixed-`n=7`
-relation interface preserves the source-addressed transport needed for
-descent. Each arrow denotes a within-scope construction dependency; the
-diagram asserts neither an implication from the `n=6` theorem to the `n=7`
-theorem nor an all-`n` recursion.](../../figures/paper27/fig1_entry_relation_interface.png)
-
-### 1.2 Contributions
-
-This paper makes four fixed-scope contributions.
-
-1. **Legitimate checkpoint selection.** It defines an intrinsic `n=6` entry
-   section and proves that state gates, typed activation, and section choice
-   have different logical roles.
-2. **Quotient failure and source addressing.** It shows that tied
-   endpoint-shortest representatives may carry different packet-addressed
-   transports, so the required relation does not descend through the mass
-   endpoint quotient.
-3. **A sufficient proof interface.** It isolates the fixed-scope contract
-   used here: bounded, future-free, relation-valued, and descent-certified,
-   with provenance closure imposed separately as a publication requirement.
-4. **Fixed-scope realizations.** The `n=6` indexed section graph has 1,700
-   Type-I-admitting and four Type-II-only instances, while the inherited
-   extremal `n=7` carrier satisfies Low Transport through a complete finite
-   symbolic elimination.
-
-### 1.3 Nonclaims
-
-No statement below asserts any of the following:
-
-- that every rank-four mass state admits local descent;
-- that activation alone guarantees descent;
-- that every member of a relation menu succeeds;
-- that a successful member is unique;
-- that the observed fixed-scope menu bounds are uniform in `n` or rank;
-- that the fixed `n=6,7` results prove Forced FFS, General FFS, or the Černý
-  conjecture.
-
-The design objective is to reduce the retained proof state without
-re-encoding the full context; no mathematical minimality claim is made.
-
----
+![Entry selection from a rooted defect and completion from a typed
+checkpoint. The two panels describe separate fixed-size
+constructions.](../../figures/paper27/fig1_entry_relation_interface_v2.pdf)
 
 ## 2. Mass, Corridors, and Two-Corridor Accounting
 
@@ -211,43 +96,46 @@ $$
 
 with the separate convention $\tau(\mathbf1)=0$ at the uniform initial mass.
 
-A corridor from rank $r$ to rank $r-q$ has endpoint-normalized length $\ell$.
-Writing $\Delta M=M(\mu')-M(\mu)$, its surplus is
+A strict-exit word preserves rank until its final fusion. Its surplus is
+$S(\mu\to\mu')=\tau(\mu')-\tau(\mu)-\ell$, where $\ell$ is its length.
+For a nonuniform source of rank $r$ and a target of rank $r-q$, this becomes
 
 $$
- S(\mu\to\mu')
- =\tau(\mu')-\tau(\mu)-\ell
- =2\Delta M+q(2r-q-n-1)-\ell.
+ S(\mu\to\mu')=2\Delta M+q(2r-q-n-1)-\ell,
+ \qquad \Delta M=M(\mu')-M(\mu).
  \tag{2.1}
 $$
 
-Along a reset route the surpluses telescope:
+At the uniform start use $\tau(\mathbf1)=0$ in the defining difference.
+In particular, the one-letter entry $d$ has surplus zero. Along a reset
+route the surpluses telescope:
 
 $$
  \sum S=(n-1)^2-\text{total word length}.
  \tag{2.2}
 $$
 
-The two-corridor rule permits exactly two macro types.
+The two-corridor rule allows two types.
 
-- **Type-I:** one corridor with `S>=0`.
-- **Type-II:** two corridors with $S_1<0$ and $S_1+S_2\ge0$.
+- **Type I:** one strict exit with $S\ge0$.
+- **Type II:** an endpoint-shortest strict exit with $S_1<0$, followed by a
+  strict exit with $S_1+S_2\ge0$.
 
-The exact low-rank sets $P_1,P_2,P_3$ form the terminal base used here; this
-base is not defined recursively. We write
+Endpoint-shortest means shortest among strict exits from the given source
+to the specified mass endpoint. All tied words are retained when their
+packet transports are used. When only Type-I existence is at issue,
+minimizing length at its endpoint cannot decrease the surplus.
+
+For the given action, $P_1$ consists of rank-one masses. A rank-two mass
+belongs to $P_2$ if it admits a Type-I exit to $P_1$. A rank-three mass
+belongs to $P_3$ if it admits a Type-I exit to $P_1\cup P_2$ or a Type-II
+block of ranks $3\to2\to1$. The terminal base is
 
 $$
  P_{\le3}=P_1\cup P_2\cup P_3.
 $$
 
-The distinction between a mass endpoint and a source-addressed corridor is
-essential. Endpoint normalization is imposed on complete words for a fixed
-endpoint; it does not authorize quotienting tied shortest representatives
-when their packet-addressed transports differ.
-
----
-
-## 3. Fixed `n=6`: An Intrinsic Entry Section
+## 3. Fixed n=6: An Intrinsic Entry Section
 
 Let
 
@@ -273,7 +161,8 @@ points.
 
 ### Lemma 3.1 (short-entry normal form)
 
-Every endpoint-shortest strict block from $\mu_d$ has the form
+Among all strict exits from $\mu_d$ to rank four, irrespective of their
+mass endpoints, the shortest word is
 
 $$
  p^{a(d)}d,
@@ -288,19 +177,20 @@ $$
  \tag{3.2}
 $$
 
-Thus every non-strict `d` resets the support to the same canonical support.
-In a strict word
+Thus every non-strict $d$ resets the support to $Q\setminus\{m\}$. In a
+strict exit
 
 $$
  p^{a_0}d\,p^{a_1}d\cdots p^{a_k}d,
 $$
 
-all non-strict initial segments can be deleted while preserving strictness of
-the final segment. A shortest strict word therefore contains one copy of `d`,
-and (3.1) gives `a<=2`. QED.
+removing the initial non-strict segments leaves the final segment strict.
+This deletion preserves the rank drop but need not preserve the mass
+endpoint. A shortest strict exit with no endpoint prescribed therefore has
+one copy of $d$, and (3.1) gives its least rotation exponent. $\square$
 
-Every such short entry is activated and Type-I: at rank five its length is at
-most three and its first fusion has nonnegative surplus.
+The short entry is activated and Type I: at rank five its length is at
+most three, and (2.1) gives a maturity increment of at least four.
 
 ### Definition 3.2 (predecessor idempotent)
 
@@ -403,8 +293,8 @@ $$
  \xrightarrow{p^5d}(6,0,0,0,0,0),
 $$
 
-with zero surplus in every block. The endpoint-shortest $p^2d$ entry is an
-activated hostile control, but
+with zero surplus in every block. The shortest strict entry $p^2d$ is
+activated but is not selected:
 
 $$
  (d,\operatorname{end}(p^2d))
@@ -433,8 +323,10 @@ $$
  \tag{3.5}
 $$
 
-The four Type-II-only indexed instances form two mechanisms, each occurring
-twice:
+The four Type-II-only indexed defects are
+`014320`, `032140`, `102503`, and `403205` (listed in one-line image
+notation on $\mathbb Z/6\mathbb Z$). They realize two mechanisms, each
+occurring twice:
 
 $$
 \begin{array}{c|c|c}
@@ -446,8 +338,8 @@ $$
  \tag{3.6}
 $$
 
-Both terminate at partition $(5,1)$ in the exact set $P_2$. Their total
-surpluses are respectively
+Both displayed mechanisms terminate at partition $(5,1)$ in the exact set
+$P_2$, with total surpluses respectively
 
 $$
  14-(\ell_1+\ell_2)
@@ -455,16 +347,16 @@ $$
  12-(\ell_1+\ell_2).
 $$
 
-The theorem quantifier is existential over legal receipts. It does not require
-the canonically serialized receipt to have the displayed common form.
+The finite certificates enumerate the 1,800 rooted defects and check
+either preservation of $\mathcal A$ or $\mathcal E$, or an activated
+entry and a legal descent into $P_{\le3}$ with a reset tail. For the four
+Type-II-only defects, the negative certificates exhaust the possible
+Type-I exits within their surplus budget. The counts apply to the
+indexed section graph, and the descent claim is existential. For example,
+`102503` has a receipt ending at $(4,2)$ as well as the $(5,1)$ receipt
+used in (3.6).
 
-The executable enumeration establishes the finite classification and the
-`1700+4` indexed-graph decomposition. The bound certificate records its
-theorem-facing output, while the release validator checks source binding and
-closure. The symbolic equalities supplied in the proof remain mathematical
-premises rather than conclusions inferred from the certificate files.
-
-### Remark 3.6 (what the section repairs)
+### Remark 3.6 (why the entry is selected)
 
 The fixed-scope hierarchy is strict:
 
@@ -475,16 +367,11 @@ $$
  \tag{3.7}
 $$
 
-State-local rank-four escape has genuine counterexamples. Activation removes
-counterfactual placements but still leaves activated endpoints without local
-descent. The intrinsic section succeeds on all 1,704 synchronizing rooted
-actions. Thus activation is necessary for semantic legitimacy; in this
-complete fixed scope it is not sufficient for descent, whereas the section
-choice is.
+Reachability and activation each admit rank-four endpoints without local
+descent. The intrinsic section selects an entry admitting descent for
+each of the 1,704 synchronizing rooted actions.
 
----
-
-## 4. From Deterministic Witnesses to Relation-Valued Proof Objects
+## 4. Indexed Sections and Completion Relations
 
 ### Definition 4.1 (source-rank convention and inherited section chain)
 
@@ -524,9 +411,9 @@ $$
    \rho(B),\mu_{\operatorname{end}B})
 $$
 
-in lexicographic order, where Type I precedes Type II and `rho(B)` is the
-ordered boundary-parent coordinate tuple of the first fusion. This is an
-intrinsic serialization of the local relation, not a downstream success key.
+in lexicographic order, where Type I precedes Type II, $w_2(B)$ is empty
+for Type I, and $\rho(B)$ is the ordered tuple of parent coordinates at
+the first fusion.
 
 For a rooted synchronizing defect at $n=7$, start with
 
@@ -564,18 +451,9 @@ $$
  C_4(d).
 $$
 
-Both choices read only the rooted action, current mass, typed ancestry, and
-the current local admissible relation. Neither selector reads
-
-$$
- \begin{gathered}
- L_4^{(7)},\quad P_{\le3}\text{ membership},\quad
- \text{target winning},\quad W^{2C},\\
- \text{reset coaccessibility},\quad\text{or a Bellman policy}.
- \end{gathered}
-$$
-
-The predecessor correction occurs only in $\Sigma_6^{(7)}$.
+Both choices use the current rooted action, mass, ancestry, and local
+admissible relation, without testing later descent. The predecessor
+correction occurs only in $\Sigma_6^{(7)}$.
 
 Let $\mathcal C_5^{(7)}$ be the complete finite set of inherited contexts
 $C_5(d)$ generated by this first selector in the declared $n=7$ scope. The second
@@ -587,10 +465,9 @@ $$
        C\in\mathcal C_5^{(7)}\}.
 $$
 
-The selector is defined on all 15,120 context-indexed instances;
-projected rank-four endpoints are not asserted to be distinct. This graph is
-the image of the checkpoint selector only; all of its selected blocks have one
-strict drop and are Type I in the source-rank sense above.
+The [version 1.0 census](https://doi.org/10.5281/zenodo.22853891)
+enumerates 15,120 indexed contexts. Contexts with equal mass endpoints
+retain their source indices.
 
 For an indexed checkpoint
 
@@ -599,21 +476,9 @@ $$
 $$
 
 let $\mathcal R_4^{(7)}(X)$ be the complete source-addressed relation of legal
-Type-I and Type-II completion receipts from $C_4$ into $P_{\le3}$. The source
-index $C$ is retained, so equal projected rank-four mass endpoints are not
-silently identified. The declared deterministic serialization is
-
-$$
- s_4^{(7)}(X)=\operatorname{Serialize}
- \bigl(\mathcal R_4^{(7)}(X)\bigr).
-$$
-
-It is a shortest-witness view of the relation, not a selector in the inherited
-section chain or the theorem quantifier. Across the 15,120 indexed checkpoints,
-this serialization chooses 14,936 Type-I receipts and 184 Type-II receipts.
-
-The quantifier-correct existential split is instead induced by the complete
-completion relation. Define
+Type-I and Type-II completion receipts from $C_4$ into $P_{\le3}$.
+Choosing one receipt per context, the census gives 14,936 Type-I and 184
+Type-II receipts. To count which types are available, define instead
 
 $$
  \begin{aligned}
@@ -636,57 +501,25 @@ $$
  \tag{4.1}
 $$
 
-This discrepancy is not cosmetic. A selected witness is a serialization
-choice; the theorem object is the complete legal receipt relation.
-
-We use *completion relation* for the complete legal receipt relation and
-*relation menu* for the finite, theorem-facing family of future-free role
-channels exposed to a descent argument. A role channel may contain more than
-one concrete receipt; the existential descent statement ranges over the
-receipts represented by the menu.
-
-Common-witness audits support an intermediate representation. Coarse
-signatures do not determine one completion template, while the particular
-complete local-relation digest used in the audit is injective on all 15,120
-contexts and therefore supplies no compression on this scope. Intermediate
-labelled classes nevertheless admit finite observed covers. Those broader
-counts are pre-release discovery records, not theorem claims, definitions, or
-members of the public release identity.
-
-The extremal carrier of Sections 5--8 is not an independently sampled
-rank-four census. It is the 35-instance cell of the indexed checkpoint graph
+The extremal carrier of Sections 5--8 is the 35-context cell of this graph
 in which both selected section blocks are $p^2d$, the inherited rank-five
 partition is $(2,2,1,1,1)$, $\Sigma_5^{(7)}$ fuses $1+1$ with length three and
 surplus zero, and the resulting rank-four partition is $(2,2,2,1)$ with the
-declared $F_4/K_d$ carrier incidence. Sections 5--8 study
-$\mathcal R_4^{(7)}$ on this cell; Section 5 first reconstructs the carrier
-intrinsically.
+$F_4/K_d$ incidence of Section 5.
 
-### Definition 4.2 (proof-interface contract)
+### Definition 4.2 (completion interface)
 
-The relation $\mathcal R_r(C)$ below is context-local: it is attached to one
-typed proof context $C$ and ranges over source-addressed completion receipts.
-It is neither a patch family nor a natural-join object, and no
-$\alpha$-acyclicity theorem is invoked. Those objects belong to the distinct
-typed-context descent problem of Paper XXIV [@paper24].
+Here the relation is attached to one typed context and ranges over
+source-addressed receipts. Paper XXIV [@paper24] instead uses relations on
+patches and studies reconstruction by natural joins.
 
-A fixed-scope completion interface assigns each typed rank-$r$ context $C$ a
-finite relation menu. Write $\mathcal R_r(C)$ for its realized completion
-relation: the set of all concrete receipts represented by the menu. The
-interface is required to be:
-
-| property | mathematical contract |
-| --- | --- |
-| **Bounded** | each declared context has a finite menu; no all-`n` uniform constant is asserted |
-| **Future-free** | construction reads no downstream success, winning, Bellman, or reset-coaccessibility label |
-| **Relation-valued** | tied representatives and packet identities are retained whenever the observable does not descend to a quotient |
-| **Descent-certified** | at least one admissible menu member descends |
-
-Provenance closure is a separate publication contract: implementation, bound
-artifacts, and source closure must agree. Any performed producer replay must
-also agree, and replay status is recorded explicitly.
-
-The descent condition is deliberately existential:
+A completion interface assigns each typed rank-$r$ context $C$ a finite
+menu of role conditions. Its realized relation $\mathcal R_r(C)$ consists
+of the concrete receipts represented by the menu, retaining tied words
+when receipt data do not factor through the endpoint. The menu is
+*future-free*: its definition
+uses the context and the local corridor data without testing later descent
+or reset reachability. It certifies descent at $C$ if
 
 $$
  \exists B\in\mathcal R_r(C):
@@ -694,42 +527,348 @@ $$
  \tag{4.2}
 $$
 
-It neither requires every menu member to succeed nor chooses a unique winning
-channel.
+### Theorem 4.3 (lossy mass-endpoint quotient)
 
-### Remark 4.3 (lossy endpoint quotient)
-
-Let $W_{\min}$ be the complete fixed-endpoint shortest-word relation and let
+Let $W_{\min}$ be the complete fixed-endpoint shortest-word relation on
+unit strict exits from the carrier specified below, and let
 
 $$
  q:W_{\min}\to\mathcal E
 $$
 
-forget the word while retaining its mass endpoint. For a source-addressed
-observable `R`, the implication
+forget the word while retaining only its mass endpoint. For the observable
+$R$ of the fused parent packets, the factorization criterion
 
 $$
  q(w_1)=q(w_2)\Longrightarrow R(w_1)=R(w_2)
  \tag{4.3}
 $$
 
-is false in the `n=7` carrier. Tied shortest words can reach the same mass
-endpoint while fusing different packet identities. The correct theorem object
-is therefore the fixed-endpoint shortest-word relation, not one BFS
-representative per endpoint.
+fails in the following family for every $n \ge 7$.
 
-This correction simplifies the canonical relation profile to
+**Setup.** For an ambient size $n \ge 7$, let $Q = \mathbb Z/n\mathbb Z$, let
+$p(i) = i + 1 \pmod n$, and let $d_n : Q \to Q$ be the collision-rooted
+rank-$(n-1)$ defect obtained from the identity by collapsing $n - 1 \mapsto 0$
+and transposing $n - 3 \leftrightarrow n - 2$:
+
+$$
+ d_n(x) = \begin{cases}
+   0 & x = n - 1, \\
+   n - 2 & x = n - 3, \\
+   n - 3 & x = n - 2, \\
+   x & \text{otherwise.}
+ \end{cases}
+ \tag{4.3a}
+$$
+
+Equivalently, $d_n = (0, 1, \dots, n-4, n-2, n-3, 0)$ with binary kernel
+$K_{d_n} = \{0, n-1\}$ and collision image $0$. From the uniform initial mass
+$\mathbf 1$, define the rank-$(n-3)$ carrier state by the two-$p^2d$ recursion
+$w_{\mathrm{carr}} = d\,p^2\,d\,p^2\,d$:
+
+$$
+ \mu_0^{(n)} = (d_n \circ p^2 \circ d_n \circ p^2 \circ d_n)_* \mathbf 1.
+$$
+
+For any word $w \in \{p, d\}^*$, its source-addressed packet at coordinate
+$c \in Q$ is the preimage fiber
+
+$$
+ \Pi_n(w, c) = \{ s \in Q : (w_{\mathrm{carr}} w)(s) = c \}.
+$$
+
+A word $w = w_{\mathrm{pre}} \ell$ ($\ell \in \{p, d\}$) is a *unit strict
+exit* from $\mu_0^{(n)}$ to a mass endpoint $\mu_t$ if every prefix of
+$w_{\mathrm{pre}}$ preserves rank $n - 3$, $w_* \mu_0^{(n)} = \mu_t$, and
+$r(\mu_t) = n - 4$; it is *endpoint-shortest* if its length is minimal among
+all unit strict exits from $\mu_0^{(n)}$ to $\mu_t$.
+
+**Statement.** *For every $n \ge 7$, in the single-defect circular automaton
+$(Q, \{p, d_n\})$, there exist a rank-$(n-4)$ mass endpoint $\mu_t^{(n)}$ and
+two tied endpoint-shortest strict exits $w_1^{(n)}, w_2^{(n)}$ from
+$\mu_0^{(n)}$ to $\mu_t^{(n)}$ such that
+$\Pi_n(w_1^{(n)}, 0) \ne \Pi_n(w_2^{(n)}, 0)$. Consequently, neither the
+final source-addressed packet partition nor the unordered pair of parent
+packets fused at the final step factors through the mass endpoint quotient
+$q : W_{\min} \to \mathcal E$ on endpoint-shortest strict exits. For the
+designated endpoint constructed below, Corollary 4.4 classifies the complete
+fiber $W_{\min}(\mu_t^{(n)})$.*
+
+**Proof.**
+
+**Part 1: Explicit witnesses for all $n \ge 9$.** For all $n \ge 8$, direct
+evaluation of $w_{\mathrm{carr}} = d\,p^2\,d\,p^2\,d$ gives
+
+$$
+ \mu_0^{(n)}(y) = \begin{cases}
+   2 & y \in \{0, 2, 4\}, \\
+   0 & y \in \{1, 3, n-1\}, \\
+   1 & \text{otherwise.}
+ \end{cases}
+$$
+
+For all $n \ge 9$, define the pre-exit mass state
+
+$$
+ \mu_{\mathrm{pre}}^{(n)}(y) = \begin{cases}
+   2 & y \in \{3, 4, 6\}, \\
+   0 & y \in \{1, 2, 5\}, \\
+   1 & \text{otherwise,}
+ \end{cases}
+$$
+
+and target mass endpoint $\mu_t^{(n)} = (d_n)_* \mu_{\mathrm{pre}}^{(n)}$
+(which has rank $n - 4$, since $\mu_{\mathrm{pre}}^{(n)}(0) =
+\mu_{\mathrm{pre}}^{(n)}(n-1) = 1 > 0$). Set
+
+$$
+ w_1^{(n)} = p^{n-1}\,d\,d\,p^3\,d,
+ \qquad
+ w_2^{(n)} = p\,d\,p^{n-2}\,d\,p^3\,d,
+ \tag{4.3b}
+$$
+
+each of length $n + 5$. Along $w_1^{(n)}$, $p^{n-1}$ places mass $0$ at
+coordinate $0$ (from $1$), so the first $d$ preserves rank (moving mass $2$
+from $n-1$ to $0$ and swapping $(1, 0) \to (0, 1)$ at $(n-3, n-2)$, leaving
+$n-1$ empty), the second $d$ preserves rank and swaps $(0, 1)$ back to $(1, 0)$,
+$p^3$ shifts to $\mu_{\mathrm{pre}}^{(n)}$, and the final $d$ merges the two
+mass-$1$ packets at $0$ and $n-1$ into $\mu_t^{(n)}$. Along $w_2^{(n)}$, $p$
+places mass $0$ at $0$ (from $n-1$), the first $d$ moves mass $1$ from $n-1$ to
+$0$ while preserving rank, $p^{n-2}$ places mass $0$ at $0$ (from $2$) and
+$(0, 1)$ at $(n-3, n-2)$, the second $d$ moves mass $2$ from $n-1$ to $0$ and
+swaps $(0, 1) \to (1, 0)$, $p^3$ reaches $\mu_{\mathrm{pre}}^{(n)}$, and the
+final $d$ yields $\mu_t^{(n)}$.
+
+To verify packet separation for all $n \ge 9$, track the atom $s = n - 8 \in Q$.
+Under $w_{\mathrm{carr}}$, since $n-8, n-6, n-4 \notin \{n-3, n-2, n-1\}$,
+every $d$ fixes the atom, giving $w_{\mathrm{carr}}(n-8) = n - 4$. Then:
+
+- Under $w_1^{(n)}$: $n-4 \xrightarrow{p^{n-1}} n-5 \xrightarrow{d} n-5
+  \xrightarrow{d} n-5 \xrightarrow{p^3} n-2 \xrightarrow{d} n-3 \ne 0$, so
+  $n - 8 \notin \Pi_n(w_1^{(n)}, 0)$ ($w_1^{(n)}$ fuses $\{n-7\}$ with
+  $\{n-6\}$).
+- Under $w_2^{(n)}$: $n-4 \xrightarrow{p} n-3 \xrightarrow{d} n-2
+  \xrightarrow{p^{n-2}} n-4 \xrightarrow{d} n-4 \xrightarrow{p^3} n-1
+  \xrightarrow{d} 0$, so $n - 8 \in \Pi_n(w_2^{(n)}, 0)$ ($w_2^{(n)}$ fuses
+  $\{n-8\}$ with $\{n-7\}$).
+
+Hence $\Pi_n(w_1^{(n)}, 0) \ne \Pi_n(w_2^{(n)}, 0)$, and since $\Pi_n(w, 0)$
+is the union of the two parent packets fused by the final $d$, the unordered
+fused parent packet pairs also differ.
+
+**Part 2: Concrete witnesses for $n = 7$ and $n = 8$.**
+- For $n = 7$ ($d_7 = (0,1,2,3,5,4,0)$, $\mu_0^{(7)} = (2,0,2,0,1,2,0)$,
+  $\mu_t^{(7)} = (4,0,0,2,1,0,0)$): $w_1^{(7)} = p^5 d p^3 d$ and
+  $w_2^{(7)} = d p d p^2 d p^3 d$ both have length $10$, are unit strict exits
+  to $\mu_t^{(7)}$, and $0 \in \Pi_7(w_1^{(7)}, 0) \setminus
+  \Pi_7(w_2^{(7)}, 0)$ (fusing $\{0,6\} + \{2,3\}$ vs. $\{2,3\} + \{4,5\}$).
+- For $n = 8$ ($d_8 = (0,1,2,3,4,6,5,0)$, $\mu_0^{(8)} = (2,0,2,0,2,1,1,0)$,
+  $\mu_t^{(8)} = (3,1,0,0,2,2,0,0)$): $w_1^{(8)} = p^6 d p d p^3 d$ and
+  $w_2^{(8)} = p^5 d p^6 d$ both have length $13$, are unit strict exits to
+  $\mu_t^{(8)}$, and $0 \in \Pi_8(w_2^{(8)}, 0) \setminus \Pi_8(w_1^{(8)}, 0)$
+  (fusing $\{3,4\} + \{2\}$ vs. $\{2\} + \{0,7\}$). A third shortest exit
+  $w_3^{(8)} = (pd)^4 p^4 d$ has the same length and endpoint, and
+  $\Pi_8(w_3^{(8)}, 0) = \{1,3,4\}$. The three coordinate-$0$ packets are
+  $\{2,3,4\}$, $\{0,2,7\}$, and $\{1,3,4\}$.
+
+**Part 3: Symbolic shortest-length lower bound for all $n \ge 10$.** Let
+$w = w_{\mathrm{pre}} \ell$ be any unit strict exit from $\mu_0^{(n)}$ to
+$\mu_t^{(n)}$. Since $p$ preserves rank, $\ell = d$, and the pre-exit state
+$\mu' = (w_{\mathrm{pre}})_* \mu_0^{(n)}$ satisfies $\mu'(0) > 0$,
+$\mu'(n-1) > 0$, and $(d_n)_* \mu' = \mu_t^{(n)}$. Because
+$\mu'(0) + \mu'(n-1) = \mu_t^{(n)}(0) = 2$ with both summands positive, we
+have $\mu'(0) = \mu'(n-1) = 1$; since $d_n$ is bijective on
+$\{1, \dots, n-2\}$, this forces $\mu' = \mu_{\mathrm{pre}}^{(n)}$ uniquely.
+
+Define the lifted token step $L_n : \{p, d\} \times \mathbb N \to \mathbb N$
+by
+
+$$
+ L_n(p, x) = x + 1, \qquad
+ L_n(d, x) = \begin{cases}
+   x + 1 & x \bmod n \in \{n-3, n-1\}, \\
+   x - 1 & x \bmod n = n - 2, \\
+   x & \text{otherwise,}
+ \end{cases}
+$$
+
+and write $L_n(u, x)$ for its fold over $u \in \{p, d\}^*$. Along any
+rank-preserving step $\ell$, a mass-$2$ packet at $x \bmod n$ moves cleanly to
+$L_n(\ell, x) \bmod n$ (for $\ell = d$, rank preservation implies
+$\mu(0) = 0$ or $\mu(n-1) = 0$). Since $\mu_0^{(n)}$ has mass $2$ at
+$\{0, 2, 4\}$ and $\mu_{\mathrm{pre}}^{(n)}$ has mass $2$ only at
+$\{3, 4, 6\}$, the three lifted endpoints
+$a = L_n(w_{\mathrm{pre}}, 0)$, $b = L_n(w_{\mathrm{pre}}, 2)$, and
+$c = L_n(w_{\mathrm{pre}}, 4)$ all have residues modulo $n$ in $\{3, 4, 6\}$.
+
+Define the potential $\Phi_n : \mathbb N \to \mathbb N$ for $x = qn + r$
+($0 \le r < n$) by
+
+$$
+ \Phi_n(qn + r) = q(n - 2) + \min(r, n - 3) + \mathbf 1_{r = n - 1}.
+ \tag{4.3c}
+$$
+
+Direct case analysis on $r = x \bmod n$ establishes four exact properties:
+(1) *exact $d$-invariance*, $\Phi_n(L_n(d, x)) = \Phi_n(x)$;
+(2) *$p$-step bound*, $\Phi_n(L_n(p, x)) \le \Phi_n(x) + 1$, whence
+$\Phi_n(L_n(u, x)) \le \Phi_n(x) + |u|_p$;
+(3) *barrier*, $x \ge n - 3 \implies L_n(\ell, x) \ge n - 3$ for both
+$\ell \in \{p, d\}$, so $L_n(u, x) < n - 3$ implies the trajectory stays
+below $n - 3$ throughout $u$ and $L_n(u, x) = x + |u|_p$; and
+(4) *speed limit*, $L_n(u, x) \le x + |u|$.
+
+Suppose for contradiction that $|w_{\mathrm{pre}}| \le n + 3$. Since
+$n \ge 10$, we have $6 < n - 3$.
+
+- *Case A: $\min(a, b, c) < n - 3$.* Choose $x_0 \in \{0, 2, 4\}$ with
+  $L_n(w_{\mathrm{pre}}, x_0) < n - 3$. By the barrier property,
+  $x_0 + |w_{\mathrm{pre}}|_p \in \{3, 4, 6\}$, so $|w_{\mathrm{pre}}|_p \le 6$.
+  Hence for every $y_0 \in \{0, 2, 4\}$,
+  $\Phi_n(L_n(w_{\mathrm{pre}}, y_0)) \le 4 + 6 = 10$. If any
+  $L_n(w_{\mathrm{pre}}, y_0) \ge n$, then its residue in $\{3, 4, 6\}$ would
+  force $\Phi_n(L_n(w_{\mathrm{pre}}, y_0)) \ge (n - 2) + 3 = n + 1 \ge 11$,
+  contradiction. Thus $a, b, c < n$, and since $6 < n - 3$, all three lie below
+  $n - 3$. By the barrier property,
+  $\{|w_{\mathrm{pre}}|_p,\; |w_{\mathrm{pre}}|_p + 2,\;
+  |w_{\mathrm{pre}}|_p + 4\} \subseteq \{3, 4, 6\}$, which is impossible
+  because a span-$4$ arithmetic progression cannot fit inside $\{3, 4, 6\}$.
+- *Case B: $a, b, c \ge n - 3$.* Since $a \bmod n \in \{3, 4, 6\}$ and
+  $6 < n - 3$, we have $a \ge n + 3$. By the speed limit,
+  $n + 3 \le a \le |w_{\mathrm{pre}}| \le n + 3$, forcing
+  $|w_{\mathrm{pre}}| = n + 3$ and $a = n + 3$. Every letter $\ell_i$
+  ($0 \le i \le n + 2$) must therefore satisfy $L_n(\ell_i, i) = i + 1$, which
+  forces $\ell_i = p$ for all $i \notin \{n - 3, n - 1\}$. Thus
+  $w_{\mathrm{pre}} = p^{n-3}\,\alpha\,p\,\beta\,p^3$ with
+  $\alpha, \beta \in \{p, d\}$. Single-coordinate evaluation eliminates all
+  four words for every $n \ge 10$:
+  - $(\alpha, \beta) = (p, p)$: mass at $5$ is $\mu_0^{(n)}(2) = 2 \ne 0$;
+  - $(\alpha, \beta) = (p, d)$: mass at $0$ is $\mu_0^{(n)}(n-1) = 0 \ne 1$;
+  - $(\alpha, \beta) = (d, p)$: mass at $5$ is
+    $\mu_0^{(n)}(3) + \mu_0^{(n)}(2) = 2 \ne 0$;
+  - $(\alpha, \beta) = (d, d)$: mass at $5$ is $\mu_0^{(n)}(4) = 2 \ne 0$.
+
+Therefore $|w_{\mathrm{pre}}| \ge n + 4$ and $|w| \ge n + 5$.
+
+**Part 4: Distance certificates for $n \in \{7, 8, 9\}$.**
+For $n \in \{7, 8, 9\}$ with target shortest strict-exit lengths
+$L \in \{10, 13, 14\}$, the reachable rank-$(n-3)$ plateau within distance
+$\le L - 2$ from $\mu_0^{(n)}$ has $80$, $216$, and $212$ states,
+respectively. Assign BFS distance to each of these states and $L-1$
+elsewhere. The resulting potential satisfies
+$h(\mu_0^{(n)}) = 0$, $h(\ell_* \mu) \le h(\mu) + 1$ for every
+rank-preserving step $\ell \in \{p, d\}$, and $(d_n)_* \mu \ne \mu_t^{(n)}$
+whenever $h(\mu) \le L - 2$ and $(d_n)_* \mu$ drops rank. Induction on
+$|w_{\mathrm{pre}}|$ yields $|w| \ge L$.
+
+**Part 5: Complete shortest-exit fibers.** Parts 1--4 produce tied witnesses
+and the matching length lower bound. The same designated endpoints in fact
+admit a complete classification of $W_{\min}(\mu_t^{(n)})$.
+
+For $n \in \{7, 8, 9\}$, retain every shortest parent in the rank-$(n-3)$
+plateau BFS, rather than one representative, and collect every strict exit
+of length $L$. The resulting fibers are exactly the manuscript witnesses:
+two words for $n=7$ and $n=9$, and the three words of Part 2 for $n=8$.
+
+For $n \ge 10$, let $u$ be the pre-exit part of any shortest exit to
+$\mu_t^{(n)}$. Part 3 gives $|u| = n+4$. Write $a = L_n(u, 0)$. The Case A
+argument of Part 3 uses only $|u|_p \le 6$ and the potential bound, so it
+still excludes $\min(a,b,c) < n-3$ at length $n+4$. Hence $a \ge n+3$. The
+speed limit gives $a \le n+4$, so $a \in \{n+3, n+4\}$.
+
+If $a = n+4$, every step advances the lifted token by $1$. If $a = n+3$,
+exactly one step has displacement $0$ and every other step advances by $1$.
+On an advancing step, both letters advance only at residues $n-3$ and
+$n-1$; every other residue forces the letter $p$. Write the two free
+letters as $\alpha, \beta \in \{p, d\}$. The no-stall case is therefore
+$u = p^{n-3}\,\alpha\,p\,\beta\,p^4$.
+
+A stall can occur only at a residue where some letter has displacement $0$,
+hence not at residues $n-3$, $n-2$, or $n-1$. After a stall the lifted
+token remains at the same position, so the next letter is read at that
+same residue. If the stall occurs before the first visit to $n-3$, the
+prefix is $p^s$ and the stall letter is $d$.
+The initial empty slots are $\{1, 3, n-1\}$. After $p^s$, those slots
+occupy $\{1+s, 3+s, n-1+s\}$. Rank preservation of the stall requires that
+$0$ or $n-1$ be empty, which holds for $s \in \{0, 1, \dots, n-4\}$ only
+when $s \in \{0, 1, n-4\}$. After the token has passed $n-1$, the remaining
+stall positions are $s \in \{n, n+1, n+2, n+3\}$. The candidate set
+therefore consists of
+$$
+4\bigl(1+3+4\bigr) = 32
+$$
+symbolic templates, independently of $n$.
+
+The two surviving pre-exit words are the prefixes of (4.3b): stall $1$ with
+$\alpha\beta = pd$ recovers $w_2^{(n)}$, and stall $n$ with
+$\alpha\beta = pd$ recovers $w_1^{(n)}$. The other thirty templates fail
+by an intermediate rank drop or by a single mismatched pre-exit coordinate:
+
+| stall | $pp$ | $pd$ | $dp$ | $dd$ |
+| --- | --- | --- | --- | --- |
+| none | $1:1\ne 0$ | $2:1\ne 0$ | $1:1\ne 0$ | $3:0\ne 2$ |
+| $0$ | $1:1\ne 0$ | $0:0\ne 1$ | $4:0\ne 2$ | $0:0\ne 1$ |
+| $1$ | $2:1\ne 0$ | $w_2^{(n)}$ | $0:0\ne 1$ | $0:0\ne 1$ |
+| $n-4$ | $1:1\ne 0$ | rank drop | $2:2\ne 0$ | $0:2\ne 1$ |
+| $n$ | $1:1\ne 0$ | $w_1^{(n)}$ | $0:0\ne 1$ | $0:0\ne 1$ |
+| $n+1$ | $2:1\ne 0$ | $2:1\ne 0$ | $4:0\ne 2$ | $5:2\ne 0$ |
+| $n+2$ | rank drop | $0:0\ne 1$ | $0:0\ne 1$ | $0:0\ne 1$ |
+| $n+3$ | rank drop | $1:1\ne 0$ | rank drop | $5:2\ne 0$ |
+
+A cell $y:m\ne m'$ records a mismatch at coordinate $y$ against
+$\mu_{\mathrm{pre}}^{(n)}$. For $10\le n\le99$ the table is checked by
+integer evaluation. For $n\ge100$, represent each state by its exceptions
+to mass one, using signed coordinates modulo $n$. The source exceptions
+lie in $[-1,4]$. A long run $p^{n-3}$ or $p^{n-4}$ shifts those
+coordinates by $-3$ or $-4$, respectively. The sum of the absolute
+rotation shifts in any template is at most 11. A defect changes only
+coordinates $0,-1,-2,-3$: it adds the mass at $-1$ to that at $0$,
+empties $-1$, and exchanges $-2$ and $-3$. A rank drop occurs exactly when
+both $0$ and $-1$ were occupied.
+
+All exception coordinates consequently stay in $[-15,15]$. Their
+residues are distinct throughout the range $n\ge100$, and the target
+exceptions are fixed in the same signed coordinates. Each template thus
+has a single exact evaluation for the entire range, giving the same
+table as for the finitely many smaller $n$. The two surviving
+prefixes, with the final $d$ restored, give
+$$
+W_{\min}(\mu_t^{(n)}) = \{w_1^{(n)}, w_2^{(n)}\}
+\qquad (n \ge 9).
+$$
+$\square$
+
+### Corollary 4.4 (Exact shortest-exit fiber)
+
+*For the designated endpoint $\mu_t^{(n)}$ of Theorem 4.3,*
+$$
+\bigl|W_{\min}(\mu_t^{(n)})\bigr|
+= 2 + \mathbf 1_{\{n=8\}}
+\qquad (n \ge 7).
+$$
+*On this fiber the map $w \mapsto \Pi_n(w, 0)$ is injective. For $n \ge 9$
+this is the packet separation of Part 1. For $n=7$ and $n=8$ the displayed
+packets are distinct. Any deterministic summary that retains the fused
+packet identity on this designated fiber must therefore distinguish two
+states, and three states when $n=8$. A fixed-length binary encoding of that
+distinction needs at least one extra bit, and two extra bits when $n=8$.*
+
+### Remark 4.5 (n=7 canonical relation profile)
+
+In the $n=7$ extremal carrier analyzed in Sections 5--8, replacing one BFS
+representative per endpoint by the complete fixed-endpoint shortest-word
+relation simplifies the canonical relation profile to
 
 $$
  72=61_{\rm direct}+5_{\rm one\text{-}return}+1_{\rm OC}+5_{\rm bad}.
- \tag{4.4}
+ \tag{4.5}
 $$
 
-The numbers in (4.4) are verification data, not the Low-Transport theorem.
+Equation (4.5) is the finite census of version 1.0. Sections 6 and 7 prove
+the descent statement by giving the relevant exclusions and constructors.
 
----
-
-## 5. The Extremal `n=7` Carrier
+## 5. The Extremal n=7 Carrier
 
 Let
 
@@ -815,20 +954,25 @@ let $D_1,D_2$ be the other mass-two packets, and let $s$ be the singleton.
 Their rooted coordinates are
 
 $$
- \boxed{
  F_4=0,
  \qquad D_1=\alpha(2),
  \qquad D_2=\pi(\alpha(2)+2),
  \qquad s=\pi(\alpha(3)+2).
- }
  \tag{K}
 $$
 
-All coordinates are taken modulo seven.
+All coordinates are taken modulo seven, and $D_1,D_2$ are ordered by
+ancestry. Under $w_{\mathrm{carr}}=d\,p^2\,d\,p^2\,d$, the initial
+packet $\{0,6\}$ first lies at $0$, then at $\alpha(2)$ after the first
+return, and finally at $D_2=\pi(\alpha(2)+2)$. The first return fuses
+the atoms in $d^{-1}(\{4,5\})$ at $0$; the next return carries this
+packet to $D_1=\alpha(2)$. The second return fuses the packets entering
+$0$ and $6$ at $F_4=0$, and sends the remaining singleton from
+$\alpha(3)$ to $s=\pi(\alpha(3)+2)$.
 
 ### Definition 5.3 (moved-slot relation)
 
-For $j\in\operatorname{Mov}(\alpha)$, let $W_j(C)$ be the complete relation of
+For $j\in\operatorname{Mov}(\alpha)=\{i:\alpha(i)\ne i\}$, let $W_j(C)$ be the complete relation of
 role-compatible, endpoint-normalized heavy-comb associations in which the
 incoming mass-two packet traverses the tagged edge
 
@@ -836,18 +980,17 @@ $$
  \lambda(j)\xrightarrow{d}\alpha(j)
 $$
 
-during its own fusion corridor. Define `Land_1(W_j)` to be the subrelation
-whose final singleton offset is one. The definition is future-free and retains
-all tied endpoint-shortest representatives.
-
----
+during its own fusion corridor. Each corridor is shortest among strict
+exits to its mass endpoint, and all ties are retained. Let
+$\operatorname{Land}_1(W_j)$ be the subrelation with final singleton
+offset one.
 
 ## 6. Canonical Five-Cell Elimination
 
-The Low-Transport proof uses positive constructor soundness everywhere and
-complete relation exhaustion only at the five parameter cells where a
-universal negative statement is required. This section packages that finite
-elimination as five theorem-facing equalities.
+The offset-one exclusions are determined by exhausting the canonical menu
+at five parameter cells. The
+[Five-Cell Elimination Supplement](https://github.com/dooven-prime/rime-lite/blob/paper27-v2.0/papers/paper27/paper27_v2_five_cell_supplement.pdf)
+gives the finite calculations for Lemmas 6.1--6.4 and Corollary 6.5.
 
 ### 6.1 Typed shallow states
 
@@ -880,7 +1023,7 @@ Here $\alpha$ is written in one-line notation on the three low slots.
 For direct and one-return germs, equivalently post-tag depth $r\in\{0,1\}$,
 
 $$
- \boxed{\mathcal X^{\rm sh}_3(321;h=3,\beta=I)=\varnothing.}
+ \mathcal X^{\rm sh}_3(321;h=3,\beta=I)=\varnothing.
  \tag{6.3}
 $$
 
@@ -899,10 +1042,8 @@ For the four nonempty cells in (6.2), solving the typed reverse constraints
 gives
 
 $$
- \boxed{
  \bigsqcup_b\operatorname{Sol}_{BT}(b)
  =\{\widehat X_1,\ldots,\widehat X_{17}\}.
- }
  \tag{6.4}
 $$
 
@@ -918,11 +1059,9 @@ $$
  \end{aligned}
 $$
 
-Exactly one displayed state, $\widehat X_5$, has two tied provenances; they
-may be identified because they induce identical typed placement and gate
-semantics. This is a valid quotient, in contrast to (4.3). The marked-prefix
-count is retained in Appendix B as an exhaustion checksum rather than a
-theorem object.
+The 18 prefixes give 17 states because two prefixes induce the same
+$\widehat X_5$ with the same normalization and accounting conditions
+(Supplement, Section S.2).
 
 ### Lemma 6.3 (return admission)
 
@@ -933,19 +1072,14 @@ accounting admission.
 Then, row by row,
 
 $$
- \boxed{
  Q(\widehat X_i)
  =\{q\in Q^{\rm kin}(\widehat X_i):
        N(\widehat X_i,q)=A(\widehat X_i,q)=1\}.
- }
  \tag{6.5}
 $$
 
-On this five-cell surface, normalization and accounting are the complete
-admission interface. The displayed rows contain both accounting-only and
-normalization-only rejections, so neither gate is implied by the other. The
-aggregate rejection counts are recorded in Appendix B as transcription
-checks. Equality (6.5), not those counts, is the theorem.
+The rows in Supplement Section S.3 give both accounting-only and
+normalization-only rejections, so neither condition implies the other.
 
 ### Lemma 6.4 (heavy-pair exit exhaustion)
 
@@ -959,18 +1093,14 @@ $$
  \tag{6.6}
 $$
 
-Then $\mathcal E(Y_k)$ equals the complete displayed word set in the finite exit table.
-The shortest-parent DAG first exhausts fixed-endpoint shortest words, after
-which the heavy-pair role and debt filters are applied. Appendix B records the
-complete admitted/over-debt/wrong-pair partition as a completeness checksum; the
-word-set equality (6.6) is the theorem-facing statement.
+Supplement Section S.4 lists each full set $\mathcal E(Y_k)$ by enumerating
+tied shortest strict exits to each endpoint and then applying the
+heavy-pair and debt conditions.
 
 For a passive singleton at coordinate `t`, define the image relation
 
 $$
- \boxed{
  \Gamma(Y_k,t)=\{w(t):w\in\mathcal E(Y_k)\}.
- }
  \tag{6.7}
 $$
 
@@ -987,8 +1117,8 @@ $$
  \tag{6.8}
 $$
 
-No singleton image is used to choose an exit word; (6.8) is the passive
-image of the already exhausted relation (6.6).
+These are passive images of the exit sets, taken after the sets have been
+determined.
 
 ### Corollary 6.5 (five negative spectra)
 
@@ -1003,16 +1133,8 @@ $\mathfrak B$ are
 | `213/2,(4,I)` | `{2,3,4,5}` | `{3,5}` |
 | `321/3,(3,I)` | empty | empty |
 
-Offset one is absent in every row, and the independent Orbit-Closure germ is
-inapplicable at all five parameter cells. The corollary is a set-image
-consequence of Lemmas 6.1-6.4; it bears no independent search or completeness
-burden.
-
-Appendix B displays the complete 17-row back-solving table, the rowwise
-40-to-8 admission table, and the five complete heavy-pair word sets. Their
-equality proofs, not the counts alone, are the mathematical premises.
-
----
+Offset one is absent in every row, and the Orbit-Closure constructor is
+inapplicable at these five cells.
 
 ## 7. Low Transport
 
@@ -1027,7 +1149,17 @@ $$
  \tag{7.1}
 $$
 
-No converse or normal-form theorem for all deep successful germs is used.
+Write $B_j(\alpha)$ for failure in this menu, with $h,\beta$ understood.
+It does not assert that the full relation $W_j(C)$ has no offset-one
+member.
+
+For a source mass $\mu$, compute the shortest rank-preserving distance
+$h_\mu(\eta)$ to each plateau state $\eta$. The minimum strict-exit length
+to a specified target $\nu$ is the least $h_\mu(\eta)+1$ over reachable
+$\eta$ with $d_*\eta=\nu$ and a strict rank drop. For each of the 67
+positive witnesses in the companion table, both displayed corridor
+lengths attain this minimum for their own endpoints. Word replay supplies
+the marked packet, the landing offset, and the budget check.
 
 ### Lemma 7.1 (transposition landing)
 
@@ -1055,8 +1187,7 @@ $$
  \tag{7.3}
 $$
 
-The existential quantifier is sharp: five transposition contexts have only
-one good direction.
+Five transposition contexts have only one menu-good direction.
 
 ### Lemma 7.2 (three-cycle landing)
 
@@ -1073,8 +1204,7 @@ $$
 $$
 
 The Orbit-Closure word closes the tagged packet's four-cycle before the final
-strict fusion. A separate Root-Shift Exchange identity remains valid but is
-not a dependency of the canonical proof after tied-shortest correction.
+strict fusion.
 
 ### Theorem 7.3 (Low-Transport Lemma)
 
@@ -1082,21 +1212,15 @@ Let $C$ be a non-predecessor extremal carrier context. If $\alpha$ is
 nonidentity, then
 
 $$
- \boxed{
  \exists j\in\operatorname{Mov}(\alpha),
  \quad
  \exists B\in W_j(C):
  \operatorname{Land}(B)=1.
- }
  \tag{7.5}
 $$
 
-Equivalently, $\alpha\ne e$ implies $1\in R_4(C)$.
-
 **Proof.** Every nonidentity element of $S_3$ is a transposition or a
-three-cycle. Apply Lemma 7.1 or Lemma 7.2. QED.
-
----
+three-cycle. Apply Lemma 7.1 or Lemma 7.2. $\square$
 
 ## 8. The Identity Boundary and Credit Reallocation
 
@@ -1130,11 +1254,9 @@ Thus the total maturity credit is 27. The heavy-comb and fallback channels
 allocate it as
 
 $$
- \boxed{
  20+B_2(6,1)=20+7=27,
  \qquad
  12+B_2(5,2)=12+15=27.
- }
  \tag{8.1}
 $$
 
@@ -1150,947 +1272,143 @@ non-predecessor cells with $\alpha=e$ are covered by three direct heavy-comb
 channels, one bridge, and one $(5,2)$ fallback. Equation (8.1) closes the two
 possible terminal credit allocations.
 
-The predecessor cell $\mathcal C_{\rm pred}^{(7)}$ is outside the theorem
-domain. It is recorded in the ambient boundary table and handled independently
-by the $p^6d$ section.
-
-This theorem is a human-auditable finite proof with source-bound computational
-verification. It is not an all-`n` return theorem.
-
----
-
-## 9. Sufficient Proof Interfaces
-
-The fixed-rank results supply a sufficient proof-interface contract and
-suggest the following proof-design principle:
-
-> **Proof-interface principle.** A quotient is admissible only after the
-> theorem-relevant observable is shown to descend through it.
-
-Equivalently, compress proof-relevant information only through quotients on
-which the required relation is proved to descend. The design objective is to
-reduce the retained proof state without re-encoding the full context; no
-mathematical minimality claim is made.
-
-At `n=6`, the mass state is too coarse to choose a legitimate checkpoint;
-typed activation and an intrinsic section are needed. At `n=7`, one shortest
-word per mass endpoint is too coarse for packet-addressed transport, while the
-particular full action-resolved digest audited here is injective and therefore
-too fine to compress this scope. The theorem uses typed states and set-valued
-relations at the intermediate level.
-
-Schematically, on the audited fixed scopes,
-
-$$
- \boxed{
- \text{too-coarse endpoint quotient}
- \quad\big|\quad
- \text{sufficient interface}
- \quad\big|\quad
- \text{injective full digest}.}
- \tag{9.1}
-$$
-
-This display juxtaposes two proved counterexamples to overcompression with one
-observed noncompressing full digest. It defines no order on representations
-and makes no minimality claim for the middle interface.
-
-The contrast between two quotients is instructive.
-
-- The endpoint quotient is forbidden because the moved-slot relation does not
-  descend through it.
-- The two-prefix quotient at $\widehat X_5$ is allowed because both provenances
-  induce the same typed state and all later gate semantics agree.
-
-Thus *lossless* is always relative to the theorem observable. The goal is not
-to retain every available field, nor to force a deterministic outcome, but to
-retain exactly enough structure to prove an existential descent channel.
-
-### 9.1 Audited proof-state refinements
-
-The interface was not selected for notational convenience. Each refinement
-below is forced by a declared hostile audit.
-
-| hostile audit | failed proof object | information retained | canonical replacement |
-| --- | --- | --- | --- |
-| reachable rank-four failures | mass state | typed ancestry | activated checkpoint |
-| activated rank-four failures | activated checkpoint | legitimate source choice | intrinsic entry section |
-| tied-shortest failure | mass-endpoint quotient | source-addressed packet transport | fixed-endpoint shortest-word relation |
-| full-digest over-resolution | the particular complete action-resolved digest audited here | theorem-relevant channels only | finite future-free relation menu |
-
-Thus every enlargement of the proof state is paid for by a counterexample to
-the preceding quotient. The last row has a deliberately narrower status: the
-full digest is injective on the declared finite context population and hence
-offers no useful compression there. It does not prove that every lossless
-local encoding must be injective or uninformative.
-
-### 9.2 Mechanisms are realizations, not interfaces
-
-Balanced repayments, two-corridor fallbacks, bridges, heavy combs, and orbit
-closures remain necessary ingredients of the finite proofs. They describe how
-a selected local channel succeeds, and may vary with the local realization.
-Checkpoint legitimacy and descent of the source-addressed relation instead
-control whether such mechanisms can be composed without changing the proof's
-meaning. The present paper therefore treats local mechanisms as realizations
-inside a sufficient proof interface, not as the interface itself.
-
-The all-rank candidate is a finite-valued section correspondence
-
-$$
- \Sigma_r(C_r)
- =\{\mathcal C_1(C_r),\ldots,\mathcal C_m(C_r)\},
-$$
-
-constructed without future success information and satisfying
-
-$$
- \exists j:
- \operatorname{end}(\mathcal C_j(C_r))
- \in\operatorname{Sec}_{r-1}.
- \tag{9.2}
-$$
-
-Neither a uniform bound on `m` nor an all-rank definition of
-`Sec_{r-1}` is proved here.
-
----
-
-## 10. Related Work and Novelty Boundary
-
-This section separates inherited class results, adjacent proof methods, and
-the fixed-scope interface claimed here. The comparison is by hypotheses,
-mathematical object, and proof mechanism; shared generator format alone does
-not identify the present theorem surface.
-
-### 10.1 Circular and one-cluster automata
-
-The automata studied here contain a letter acting as a full cycle. They
-therefore lie inside the classical circular-automaton setting, for which the
-Černý bound is already known by Dubuc [@dubuc1998]. The numerical reset bound is not a
-novelty claim of this paper. Prime-cycle one-cluster automata were treated by
-Steinberg [@steinberg2011onecluster], and Zhu's recent annular-spectral preprint
-proves the Černý bound for one-cluster automata in its stated positive-level
-setting [@zhu2026onecluster]. Those
-works establish reset-length results by extension or linear-algebraic methods;
-they do not supply the fixed-rank entry-section and source-addressed relation
-interfaces proved here.
-
-### 10.2 Defect-one actions, groups, and reachable subsets
-
-Automata generated by permutation letters together with a rank-`n-1` merging
-letter are a recognized structural and computational class. Catalano and
-Jungers study randomized generation and slowly synchronizing families in this
-format [@catalanoJungers2018]. Casas Torres studies complete reachability for almost group
-automata with exactly one defect-one letter and a set of permutation letters
-[@casasTorres2024]. Rystsov proves the Černý and rank conjectures for the narrower
-Černý-type setting generated by a simple idempotent and a regular permutation
-group [@rystsov2025]. Synchronizing-group and transformation-monoid methods provide a
-broader algebraic setting for permutation actions combined with singular maps
-[@araujoCameronSteinberg2017; @steinberg2008representation]. The present work
-overlaps those sources at the alphabet and semigroup
-level, but its fixed cyclic action, rooted packet ancestry, endpoint-normalized
-corridors, and two-corridor accounting are additional hypotheses and proof
-objects.
-
-Complete reachability asks whether every nonempty subset is the image of the
-whole state set [@bondarVolkov2016; @ferensSzykula2026]. The Ferens--Szykuła journal version gives a
-quadratic decision algorithm and a quadratic reaching bound, while Zhu gives
-binary counterexamples to Don's proposed reaching bound and a near-bound for
-standardized automata [@ferensSzykula2026; @zhu2024don]. That theory is adjacent because it organizes
-defect words and subset-image transport. We neither assume nor prove complete
-reachability. Our sections choose one proof-relevant checkpoint, and the
-relation menus retain only the source-addressed local channels needed for the
-declared descent.
-
-### 10.3 Extension methods and relation-valued witnesses
-
-Subset extension and preimage growth are central tools in synchronization.
-Kisielewicz and Szykuła exhibit subsets whose shortest extending words are
-quadratic and explain why a naive uniformly short extension principle cannot
-generally improve the cubic method [@kisielewiczSzykula2016]. This paper makes no universal
-short-extension claim. Its relation-valued interface instead preserves all
-tied shortest representatives when the moved-slot observable fails to descend
-through the mass-endpoint quotient.
-
-Rodaro and Venturi study a different quotient question: lifting the Černý
-property from quotient automata via congruence and transition-monoid ideal
-structure [@rodaroVenturi2026]. Their automaton-quotient problem is distinct from the present
-proof-data question of whether a source-addressed observable descends through
-a proposed information quotient.
-
-Recent surveys record the surrounding class results and open questions about
-compression, subset synchronization, and linear algebra
-[@volkov2026results; @szykula2026open]. Within the
-cited comparison set, we did not locate an
-equivalent formulation of the combined interface
-
-$$
- \text{intrinsic entry section}
- \quad+\quad
- \text{future-free source-addressed completion relation}.
-$$
-
-This is a bounded attribution statement, not an exhaustive novelty
-certificate.
-
-### 10.4 Overlap, disjoint scope, and claimed contribution
-
-| comparison surface | overlap | disjoint scope | claim retained here |
-| --- | --- | --- | --- |
-| circular automata [@dubuc1998] | a full-cycle letter | prior reset-bound theorem is global; our results are fixed-rank interface theorems | no numerical Černý-bound novelty |
-| one-cluster and linear extension [@steinberg2011onecluster; @zhu2026onecluster] | cyclic transport and subset growth | different hypotheses, carrier, and proof mechanism | entry and relation interfaces only |
-| permutation plus one rank-`n-1` letter [@catalanoJungers2018; @casasTorres2024; @rystsov2025] | raw generator format | randomized, complete-reachability, or reset/rank-conjecture objectives | rooted indexed section-graph classification |
-| completely reachable automata [@bondarVolkov2016; @ferensSzykula2026; @casasTorres2024; @zhu2024don] | defect words and subset images | complete reachability is neither assumed nor concluded | selected proof checkpoint and local menu |
-| synchronizing groups [@araujoCameronSteinberg2017; @steinberg2008representation] | permutation action with a singular map | group-wide synchronization properties | fixed cyclic, source-addressed transport |
-| extension and quotient methods [@kisielewiczSzykula2016; @rodaroVenturi2026] | short words, preimage transport, and quotient structure | no universal extension bound or automaton-quotient lifting theorem is asserted | theorem-relative preservation of tied witnesses |
-| finite typed-context descent [@paper24] | descent language and relation-valued data | patch families, natural joins, and $\alpha$-acyclicity | one-context completion relation with an existential witness |
-
-The contribution is therefore an interface architecture, not a new numerical
-reset-threshold theorem:
-
-$$
- \boxed{
- \text{state predicate}
- \longrightarrow
- \text{entry section}
- \longrightarrow
- \text{relation-valued descent interface}.}
-$$
-
----
-
-## 11. Evidence Status and Provenance
-
-For the finite-symbolic equalities in Appendix B, the paper and artifacts have
-different jobs:
-
-$$
- \boxed{
- \begin{aligned}
- &\text{the paper proves the Appendix B equalities;}\\
- &\text{bound artifacts check transcription and provenance closure;}\\
- &\text{replay status is recorded separately.}
- \end{aligned}
- }
- \tag{11.1}
-$$
-
-Theorem 3.5 has a different status: executable enumeration establishes its
-complete fixed-`n=6` classification, and the bound certificate records the
-theorem-facing output. The release validator checks source binding and closure.
-The manuscript supplies the definitions, local identities, and claim boundary
-for that computer-assisted theorem.
-
-We use three epistemic labels throughout:
-
-| label | meaning in this paper |
-| --- | --- |
-| **symbolic** | a general formula or local identity is derived in the text without finite-scope machine exhaustion |
-| **finite symbolic exhaustion** | a declared finite parameter set is exhausted by explicit equations and complete paper tables |
-| **computer-assisted classification** | a complete fixed scope is classified by executable enumeration whose recorded output is checked against a bound source closure |
-
-Accordingly, Theorem 3.5 is a computer-assisted fixed-scope classification;
-carrier reconstruction and Theorem 7.3 use finite symbolic exhaustion; the
-credit identity and the explicit closed-germ identities are symbolic. The
-15,120-context statistics are computational evidence and are not theorem
-premises.
-
-The theorem-facing equalities are:
-
-$$
-\begin{aligned}
- &\mathcal X^{\rm sh}_3(321;3,I)=\varnothing,\\
- &\bigsqcup_b\operatorname{Sol}_{BT}(b)
-   =\{\widehat X_1,\ldots,\widehat X_{17}\},\\
- &Q(\widehat X_i)
-   =\{q\in Q^{\rm kin}(\widehat X_i):N=A=1\},\\
- &\mathcal E(Y_k)=\{\text{all displayed admissible exits}\},\\
- &\Gamma(Y_k,t)=\operatorname{eval}_t\mathcal E(Y_k).
-\end{aligned}
- \tag{11.2}
-$$
-
-Counts such as 129 complete representatives, 184 canonically serialized Type-II
-receipts, or relation-cover statistics are discovery diagnostics. They do not
-replace the equalities in (11.2) and are not required by the public release
-closure.
-
----
-
-## 12. Open Problems
-
-The present work leaves the following questions open.
-
-1. Determine whether relation-menu size admits a useful all-`n` bound.
-2. Find an intermediate representation that is lossless for the required
-   observable without becoming injective on the full context space.
-3. Characterize the class of theorem observables for which a source-addressed
-   local relation admits a noninjective sufficient quotient.
-
-Mechanism taxonomy, parameterized repayment families, credit accounting, and
-future-free return between sections remain outside the present theorem spine.
-In particular, no `n=8`,
-Forced FFS, B2-generalization, or all-rank mechanism result is part of Paper
-XXVII.
-
-Any enlargement of the present interface requires an additional typed state,
-an admitted return hidden by a third gate, an omitted strict exit, another
-failed quotient, or a performed replay that changes a theorem-facing relation.
-
----
-
-## 13. Conclusion
-
-The two fixed-rank analyses answer successive proof-interface questions:
-
-$$
- \boxed{
- \begin{aligned}
- n=6&\text{ chooses a legitimate checkpoint;}\\
- n=7&\text{ determines the relation structure it must retain}.
- \end{aligned}}
-$$
-
-At `n=6`, the correct object is an intrinsic entry section rather than a
-universal rank-four predicate. At `n=7`, the correct local object is a
-source-addressed, relation-valued completion interface rather than one chosen
-shortest representative or the particular injective full digest audited here.
-The resulting finite proofs separate theorem-facing equalities from bound
-computational evidence and provenance records.
-
-Mechanism classification remains outside the present theorem spine.
-
-These conclusions do not supply an all-rank section, a uniform bound on menu
-size, Forced FFS, General FFS, or a new proof of the Černý conjecture. Their
-role is narrower: they identify and verify a proof architecture on the two
-finite scopes studied here, where checkpoint choice and inherited relation
-structure can be observed together.
-
----
-
-## Appendix A: Claim Status
-
-| claim | status |
-| --- | --- |
-| mass/corridor/two-corridor accounting | exact framework input |
-| fixed-`n=6` rooted scope and section classification | computer-assisted classification |
-| fixed-`n=6` `1700+4` indexed section-graph theorem | computer-assisted classification |
-| extremal `n=7` carrier reconstruction | symbolic formulas plus finite parameterization |
-| five-cell canonical elimination | finite symbolic exhaustion, closed at declared scope |
-| Theorem 7.3 (Low-Transport) | finite symbolic consequence of the closed elimination |
-| identity boundary and 27-credit closure | symbolic finite completion |
-| all-`n` bounded relation menu | open |
-| Forced FFS / General FFS | open |
-| Černý conjecture | not claimed |
-
----
-
-## Appendix B: Complete Five-Cell Elimination
-
-This appendix records the complete theorem-facing finite equalities used in
-Section 6. It is included for human auditability. The bound artifacts check
-their transcription and provenance closure; any producer replay is recorded
-separately and is not assumed here. The artifacts are not premises for the
-completeness claims.
-
-### B.1 Empty Shallow Cell
-
-The fifth negative parameter cell is separate. Here the post-tag relation is
-explicitly the **shallow** relation
-
-$$
- \mathcal X_j^{\rm sh}(C)
- =\{\widehat X:\widehat X\text{ arises from a role-compatible marked }
- C_4\text{ association with }r\in\{0,1\}\}.
-$$
-
-No landing test occurs in this definition. The claim to prove is
-
-$$
- \boxed{\mathcal X_3^{\rm sh}(321;h=3,\beta=I)=\varnothing.}
- \tag{Empty-X}
-$$
-
-Carrier reconstruction gives
-
-$$
- d=(0,3,2,1,4,5,0),
- \qquad
- (F_4,s,D_1,D_2)=(0,1,2,4),
-$$
-
-and the marked moved edge is $3\to1$. Put $H=F_4+D_2$ after the first
-heavy-comb fusion. For corridor lengths $\ell_1,\ell_2$, the two surpluses are
-
-$$
- S_1=7-\ell_1,
- \qquad
- S_2=13-\ell_2.
-$$
-
-Thus a Type-II heavy comb requires
-
-$$
- \ell_1\ge8,
- \qquad
- \ell_1+\ell_2\le20.                            \tag{EX-A}
-$$
-
-The finite back-solving used below is entirely local. Reverse rotation is
-unique, and the inverse fibres of the defect are
-
-$$
- d^{-1}(0)=\{0,6\},\quad d^{-1}(1)=\{3\},\quad
- d^{-1}(3)=\{1\},\quad d^{-1}(i)=\{i\} (i=2,4,5).
- \tag{EX-B}
-$$
-
-Starting from the prescribed terminal fusion roles, iterate `(EX-B)` through
-rank-preserving predecessors. Mark a predecessor exactly when the incoming
-mass-two packet occupies coordinate `3`, and retain only marks with at most
-one later nonterminal `d`. Endpoint nonminimal branches and branches violating
-`(EX-A)` are discarded. This gives the following two exhaustive calculations.
-
-#### A first-corridor mark cannot be repaid
-
-Solving the first-corridor equations for both choices of incoming mass-two
-packet leaves exactly the five marked words below. Digits use $0=p,1=d$; the
-bracketed `1` is the marked occurrence. Every surviving row fuses `F4` with
-`D2`.
-
-| id | marked first word | $r$ | rank-three endpoint |
-| --- | --- | ---: | --- |
-| `F1` | `000101[1]01000001` | 1 | `0:H,3:D1,5:s` |
-| `F2` | `1000000[1]0100001` | 1 | `0:H,3:D1,5:s` |
-| `F3` | `10000010[1]0100001` | 1 | `0:H,2:s,3:D1` |
-| `F4` | `1000000[1]0000001` | 0 | `0:H,2:D1,3:s` |
-| `F5` | `000101[1]000001` | 0 | `0:H,1:s,5:D1` |
-
-Their accounting data are:
-
-| id | $\ell_1$ | minimum possible $\ell_2$ | total | exclusion |
-| --- | ---: | ---: | ---: | --- |
-| `F1` | 15 | 6 | 21 | $A$ |
-| `F2` | 15 | 6 | 21 | $A$ |
-| `F3` | 16 | 6 | 22 | $A$ |
-| `F4` | 15 | 12 | 27 | $A$ |
-| `F5` | 13 | 8 | 21 | $A$ |
-
-The minimum possible $\ell_2$ is the shortest strict second exit fusing $H$
-with $D_1$, over all exact rank-two endpoints. Consequently every row violates
-$\ell_1+\ell_2\le20$; no first-corridor mark defines a member of
-$\mathcal X_3^{\rm sh}$.
-
-#### A second-corridor mark is nonminimal
-
-The same back-solving without a mark gives exactly five first corridors that
-can satisfy the repayment bound:
-
-| id | complete first word | rank-three source $Z$ | $\ell_1$ | maximum $\ell_2$ |
-| --- | --- | --- | ---: | ---: |
-| `Z1` | `000010001` | `0:H,1:D1,3:s` | 9 | 11 |
-| `Z2` | `0000101001` | `0:H,2:s,5:D1` | 10 | 10 |
-| `Z3` | `00001011001` | `0:H,1:D1,2:s` | 11 | 9 |
-| `Z4` | `00010000001` | `0:H,1:s,4:D1` | 11 | 9 |
-| `Z5` | `00010100001` | `0:H,2:s,4:D1` | 11 | 9 |
-
-For a final singleton coordinate `t`, let
-
-$$
- L_{\rm sh}(Z,t)
-$$
-
-be the minimum length, within the displayed repayment bound, of a strict
-$H+D_1$ exit containing a shallow marked $3\to1$ edge. Let
-$L_{\min}(Z,t)$ be the unrestricted fixed-endpoint minimum. Solving the labelled
-pair-exit equations gives all finite shallow values:
-
-| source | `t : L_sh(Z,t) > L_min(Z,t)` |
-| --- | --- |
-| `Z1` | `1: 9>8`, `2: 9>7`, `3: 9>7`, `5: 10>7` |
-| `Z2` | `5: 10>8` |
-| `Z3` | `2: 9>8`, `3: 9>7`, `5: 9>7` |
-| `Z4` | none |
-| `Z5` | none |
-
-Every omitted coordinate has no shallow marked solution within the repayment
-bound. Every displayed solution is strictly longer than another word to the
-same mass endpoint, so fixed-endpoint normalization rejects it. This proves
-`(Empty-X)` before any return or rank-three continuation calculation.
-
-The superscript `sh` is essential. The full tagged relation is not empty:
-from $Z_1$, the endpoint-shortest word `00[1]01100001` contains the marked edge
-and has two later rank-preserving $d$ letters $(r=2)$. It is outside the
-canonical direct/one-return menu and is retained as a hostile control against
-the stronger, false untyped claim.
-
-### B.2 Back-Solving Exhaustion
-
-An accounting triple is $(S_{\rm in},k,b)$: surplus entering the marked corridor,
-marked-prefix length, and running balance after the tagged occurrence.
-
-The four nonempty carrier inputs, derived from Lemma 5.1 and (K), are:
-
-| cell | rooted defect | rank-four source | marked edge |
-| --- | --- | --- | --- |
-| `132/2,(3,I)` | `0132450` | `0:F4,3:D1,4:s,5:D2` | `2 -> 3` |
-| `213/2,(3,I)` | `0213450` | `0:F4,1:D1,3:D2,5:s` | `2 -> 1` |
-| `213/2,(3,S)` | `0213540` | `0:F4,1:D1,3:D2,4:s` | `2 -> 1` |
-| `213/2,(4,I)` | `0214350` | `0:F4,1:D1,4:D2,5:s` | `2 -> 1` |
-
-For a corridor source `Z`, incoming role `R`, and moved slot `j`, a
-back-solving solution is a marked prefix `u=u' d` such that:
-
-1. every `d` in `u` is rank-preserving;
-2. `R` occupies `lambda(j)` immediately before the final, marked `d` in `u`;
-3. the resulting post-tag state admits a direct or one-return suffix of the
-   prescribed fusion corridor;
-4. the full corridor is shortest for its exact mass endpoint and satisfies
-   the two-corridor accounting gate.
-
-For corridor one, `Z` is the displayed rank-four source. For corridor two,
-`Z` ranges over the rank-three endpoints of admissible first corridors. The
-inverse step is explicit:
-
-$$
- p^{-1}(i)=i-1\pmod 7,
- \qquad
- d^{-1}(0)=\{0,6\},
- \qquad
- d^{-1}(i)=\{\pi^{-1}(i)\}\quad(i\ne0).
- \tag{BT-inverse}
-$$
-
-Back-solving the terminal roles with `(BT-inverse)` and discarding a branch at
-its first `E`, `R`, `N`, or `A` violation is a finite inverse recurrence.  More
-explicitly, for each cell `b`, corridor `c`, and incoming role `R`, start from
-the two prescribed terminal fusion parents.  Reverse rotations uniquely.
-Whenever a reversed `d`-edge has image zero, branch over the two preimages
-`{0,6}`; every other nonzero coordinate has a unique predecessor.  Stop a
-branch when it reaches the marked equation
-
-$$
- R@\lambda(j)\xrightarrow d R@\alpha(j),       \tag{BT-mark}
-$$
-
-or at its first `E/R/N/A` violation.  Fixed-endpoint distance and the remaining
-debt budget bound the marked-prefix depth.  Subtracting the shortest admissible
-post-tag suffix from those bounds gives the channel caps in the next table.
-
-> **Inverse-Tree Termination and Completeness Lemma.** For every declared cell
-> and channel, the recurrence above terminates and enumerates every admissible
-> marked prefix within its stated depth cap. Reverse rotations are unique;
-> under `d^{-1}` a nonzero image has one predecessor and the collision image
-> zero has exactly the two predecessors `{0,6}`. Hence each reverse level lists
-> the full predecessor set. The fixed-endpoint and remaining-accounting bounds
-> give the finite depth cap. Moreover, an `E/R/N/A` exclusion is permanent
-> under further reverse extension: an early fusion cannot be undone, a role
-> violation contradicts the prescribed labelled trace, a shorter word to the
-> fixed endpoint remains shorter, and added prefix length cannot repair an
-> exceeded debt/length bound. Induction on reverse depth therefore proves both
-> termination and exhaustion; no unlisted admissible leaf exists.
-
-> **Back-Solving Exhaustion Lemma.** The inverse recurrence above has exactly
-> the source-addressed surviving leaves displayed below.  Every other inverse
-> leaf ends at its first `E`, `R`, `N`, or `A` exclusion.  A repeated word in
-> two rows denotes two different labelled corridor sources, not a quotient.
-
-| cell | `c/role` | cap | surviving prefixes |
-| --- | --- | ---: | --- |
-| `132/2,(3,I)` | `2/D1` | 3 | `011 -> X1` |
-| `132/2,(3,I)` | `1/D2` | 5 | `00001 -> X2` |
-| `132/2,(3,I)` | `2/D2` | 6 | `00001 -> X3`; `00001 -> X4`; `000101 -> X5`; `101001 -> X5`; `010101 -> X6` |
-| `213/2,(3,I)` | `1/D1` | 2 | `01 -> X8` |
-| `213/2,(3,I)` | `2/D2` | 2 | `1 -> X7`; `01 -> X9` |
-| `213/2,(3,S)` | `2/D2` | 2 | `01 -> X10` |
-| `213/2,(4,I)` | `1/D1` | 4 | `01 -> X13`; `0101 -> X17` |
-| `213/2,(4,I)` | `2/D1` | 3 | `1 -> X11`; `1 -> X12`; `01 -> X15`; `101 -> X16` |
-| `213/2,(4,I)` | `2/D2` | 2 | `01 -> X14` |
-
-All omitted `c/role` combinations have empty survivor sets under the same
-recurrence.  The cellwise checksum is
-
-$$
- (7\to6)+(3\to3)+(1\to1)+(7\to7)=18\to17,     \tag{BT-count}
-$$
-
-where only `X5` identifies two leaves.  That identification is legal because
-the two prefixes induce the same typed post-tag placement and the same full
-normalization/accounting gate semantics.  In contrast, no mass-endpoint
-quotient is used here.
-
-Expanding the 17 typed leaves gives the following prefix-solution table. The
-prefix set is part of the equality: two prefixes may be identified only when
-they induce the same displayed typed state and the same
-normalization/accounting semantics.
-
-The state identities and prefix data are:
-
-| id | negative cell | `c/role` | marked-prefix set | `k` |
-| --- | --- | --- | --- | ---: |
-| `X1` | `132/2,(3,I)` | `2/D1` | `{011}` | 3 |
-| `X2` | `132/2,(3,I)` | `1/D2` | `{00001}` | 5 |
-| `X3` | `132/2,(3,I)` | `2/D2` | `{00001}` | 5 |
-| `X4` | `132/2,(3,I)` | `2/D2` | `{00001}` | 5 |
-| `X5` | `132/2,(3,I)` | `2/D2` | `{000101,101001}` | 6 |
-| `X6` | `132/2,(3,I)` | `2/D2` | `{010101}` | 6 |
-| `X7` | `213/2,(3,I)` | `2/D2` | `{1}` | 1 |
-| `X8` | `213/2,(3,I)` | `1/D1` | `{01}` | 2 |
-| `X9` | `213/2,(3,I)` | `2/D2` | `{01}` | 2 |
-| `X10` | `213/2,(3,S)` | `2/D2` | `{01}` | 2 |
-| `X11` | `213/2,(4,I)` | `2/D1` | `{1}` | 1 |
-| `X12` | `213/2,(4,I)` | `2/D1` | `{1}` | 1 |
-| `X13` | `213/2,(4,I)` | `1/D1` | `{01}` | 2 |
-| `X14` | `213/2,(4,I)` | `2/D2` | `{01}` | 2 |
-| `X15` | `213/2,(4,I)` | `2/D1` | `{01}` | 2 |
-| `X16` | `213/2,(4,I)` | `2/D1` | `{101}` | 3 |
-| `X17` | `213/2,(4,I)` | `1/D1` | `{0101}` | 4 |
-
-The corresponding typed payloads are:
-
-| id | post-tag placement | accounting | corridor source |
-| --- | --- | --- | --- |
-| `X1` | `0:s,1:D2+F4,3:D1` | `(-3,3,-6)` | `0:D2+F4,2:D1,5:s` |
-| `X2` | `0:D1,1:s,3:D2,4:F4` | `(0,5,-5)` | `0:F4,3:D1,4:s,5:D2` |
-| `X3` | `0:s,3:D2,4:D1+F4` | `(-2,5,-7)` | `0:D1+F4,2:s,5:D2` |
-| `X4` | `1:s,3:D2,4:D1+F4` | `(-3,5,-8)` | `0:D1+F4,4:s,5:D2` |
-| `X5` | `0:s,2:D1+F4,3:D2` | `(-2,6,-8)` | `0:D1+F4,2:s,5:D2` |
-| `X6` | `2:s,3:D2,4:D1+F4` | `(-2,6,-8)` | `0:D1+F4,2:s,5:D2` |
-| `X7` | `0:D1+F4,1:D2,4:s` | `(-1,1,-2)` | `0:D1+F4,2:D2,4:s` |
-| `X8` | `0:s,1:D1,2:F4,4:D2` | `(0,2,-2)` | `0:F4,1:D1,3:D2,5:s` |
-| `X9` | `0:s,1:D2,2:D1+F4` | `(-1,2,-3)` | `0:D1+F4,1:D2,5:s` |
-| `X10` | `0:s,1:D2,2:D1+F4` | `(-1,2,-3)` | `0:D1+F4,1:D2,5:s` |
-| `X11` | `0:D2+F4,1:D1,4:s` | `(-1,1,-2)` | `0:D2+F4,2:D1,3:s` |
-| `X12` | `0:D2+F4,1:D1,5:s` | `(-2,1,-3)` | `0:D2+F4,2:D1,5:s` |
-| `X13` | `0:s,1:D1,2:F4,5:D2` | `(0,2,-2)` | `0:F4,1:D1,4:D2,5:s` |
-| `X14` | `1:D2,2:D1+F4,3:s` | `(-1,2,-3)` | `0:D1+F4,1:D2,3:s` |
-| `X15` | `0:s,1:D1,2:D2+F4` | `(-3,2,-5)` | `0:D2+F4,1:D1,5:s` |
-| `X16` | `0:s,1:D1,2:D2+F4` | `(-2,3,-5)` | `0:D2+F4,2:D1,5:s` |
-| `X17` | `0:D2,1:D1,2:s,4:F4` | `(0,4,-4)` | `0:F4,1:D1,4:D2,5:s` |
-
-Let
-
-$$
- \mathfrak B_{\ne\varnothing}
- =\{132/2,(3,I);\ 213/2,(3,I);\ 213/2,(3,S);\ 213/2,(4,I)\}.
-$$
-
-The theorem-facing equality is the disjoint-union statement
-
-$$
- \bigsqcup_{b\in\mathfrak B_{\ne\varnothing}}
- \operatorname{Sol}_{\rm BT}(b)
- =\{\widehat X_1,\ldots,\widehat X_{17}\}
-$$
-
-over the four nonempty negative cells, together with `(Empty-X)` for the fifth.
-There are 18 marked-prefix solutions because `X5` has two tied provenances,
-but exactly 17 typed states. No landing value is used in this elimination.
-
-### B.3 Return Admission
-
-For each $q\in Q^{\rm kin}(\widehat X)$, let $A_q(\widehat X)$ be the uniquely determined shallow
-candidate obtained after terminal-rotation elimination. Define
-
-$$
- \mathsf N(\widehat X,q)=1
- \iff A_q(\widehat X)\text{ has fixed-endpoint minimum length},
-$$
-
-and
-
-$$
- \mathsf A(\widehat X,q)=1
- \iff A_q(\widehat X)\text{ satisfies the applicable corridor balance and
- debt bound}.
-$$
-
-Rank preservation and the prescribed packet roles are already part of
-$Q^{\rm kin}$. The admitted relation is therefore
-
-$$
- Q(\widehat X)=
- \{q\in Q^{\rm kin}(\widehat X):
-   \mathsf N(\widehat X,q)=\mathsf A(\widehat X,q)=1\}.       \tag{Admission}
-$$
-
-If the marked prefix has length `k`, a one-return suffix has the forced form
-
-$$
- p^q d\,p^{a_q}d,
- \qquad
- L_q=k+q+a_q+2,                              \tag{RA-word}
-$$
-
-where adjacency uniquely determines `a_q`.  A direct suffix has the form
-$p^{a_D}d$ and length $L_D=k+a_D+1$. Write $L_*$ for the shortest length to
-the same exact mass endpoint.  Then
-
-$$
- \mathsf N=1\iff L=L_*.
-$$
-
-For a second-corridor candidate, its surplus is $S_2=13-L$; the typed state
-supplies $S_{\rm in}<0$, and
-
-$$
- \mathsf A=1\iff S_{\rm in}+S_2\ge0.          \tag{RA-2}
-$$
-
-For a first-corridor candidate, $S_1=7-L<0$. Its accounting entry below is
-`S1; r/m`, where $m$ is the number of role-compatible normalized second
-corridors and $r$ is the number that repay $-S_1$; here
-
-$$
- \mathsf A=1\iff r>0.                          \tag{RA-1}
-$$
-
-Mass endpoints are displayed as seven-coordinate strings. The following is
-the complete one-return elimination. In the accounting column, an expression
-$x+y=z$ means $S_{\rm in}+S_2=S_{\rm total}$. The decision column encodes the
-two gates: `in Q` or `direct` means $(N,A)=(1,1)$, `N` means $(0,1)$, `A`
-means $(1,0)$, and `N+A` means $(0,0)$.
-
-| `X` | `c` | `q` | `a_q` | endpoint | `L/L_*` | accounting | decision |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| `X1` | 2 | 0 | 5 | `6000010` | 10/8 | `-3+3=0` | `N` |
-| `X1` | 2 | 1 | 3 | `6000100` | 9/9 | `-3+4=1` | `in Q` |
-| `X1` | 2 | 5 | 6 | `6000100` | 16/9 | `-3-3=-6` | `N+A` |
-| `X2` | 1 | 1 | 2 | `4020010` | 10/10 | `S1=-3; 4/12` | `in Q` |
-| `X2` | 1 | 4 | 6 | `4020100` | 17/9 | `S1=-10; 0/8` | `N+A` |
-| `X3` | 2 | 1 | 2 | `6010000` | 10/9 | `-2+3=1` | `N` |
-| `X3` | 2 | 4 | 6 | `6010000` | 17/9 | `-2-4=-6` | `N+A` |
-| `X3` | 2 | 6 | 4 | `6000100` | 17/11 | `-2-4=-6` | `N+A` |
-| `X4` | 2 | 1 | 2 | `6000010` | 10/10 | `-3+3=0` | `in Q` |
-| `X4` | 2 | 4 | 6 | `6000100` | 17/9 | `-3-4=-7` | `N+A` |
-| `X4` | 2 | 6 | 4 | `6000100` | 17/9 | `-3-4=-7` | `N+A` |
-| `X5` | 2 | 0 | 4 | `6000100` | 12/11 | `-2+1=-1` | `N+A` |
-| `X5` | 2 | 2 | 2 | `6000010` | 12/10 | `-2+1=-1` | `N+A` |
-| `X5` | 2 | 5 | 6 | `6000100` | 19/11 | `-2-6=-8` | `N+A` |
-| `X6` | 2 | 1 | 2 | `6000100` | 11/11 | `-2+2=0` | `in Q` |
-| `X6` | 2 | 6 | 4 | `6000010` | 18/10 | `-2-5=-7` | `N+A` |
-| `X7` | 2 | 1 | 5 | `6001000` | 9/8 | `-1+4=3` | `N` |
-| `X7` | 2 | 3 | 3 | `6001000` | 9/8 | `-1+4=3` | `N` |
-| `X7` | 2 | 4 | 2 | `6000100` | 9/9 | `-1+4=3` | `in Q` |
-| `X8` | 1 | 0 | 5 | `4200010` | 9/8 | `S1=-2; 4/9` | `N` |
-| `X8` | 1 | 2 | 3 | `4002100` | 9/9 | `S1=-2; 0/7` | `A` |
-| `X8` | 1 | 3 | 2 | `4200010` | 9/8 | `S1=-2; 4/9` | `N` |
-| `X9` | 2 | 0 | 5 | `6000010` | 9/8 | `-1+4=3` | `N` |
-| `X9` | 2 | 2 | 3 | `6000100` | 9/7 | `-1+4=3` | `N` |
-| `X9` | 2 | 3 | 2 | `6000010` | 9/8 | `-1+4=3` | `N` |
-| `X10` | 2 | 0 | 5 | `6000100` | 9/8 | `-1+4=3` | `N` |
-| `X10` | 2 | 3 | 2 | `6000100` | 9/8 | `-1+4=3` | `N` |
-| `X11` | 2 | 1 | 5 | `6000100` | 9/8 | `-1+4=3` | `N` |
-| `X11` | 2 | 3 | 3 | `6000100` | 9/8 | `-1+4=3` | `N` |
-| `X12` | 2 | 1 | 5 | `6000010` | 9/9 | `-2+4=2` | `in Q` |
-| `X12` | 2 | 3 | 3 | `6000010` | 9/9 | `-2+4=2` | `in Q` |
-| `X13` | 1 | 0 | 5 | `4000210` | 9/8 | `S1=-2; 2/6` | `N` |
-| `X13` | 1 | 2 | 3 | `4001200` | 9/7 | `S1=-2; 7/10` | `N` |
-| `X14` | 2 | 0 | 5 | `6100000` | 9/7 | `-1+4=3` | `N` |
-| `X14` | 2 | 2 | 3 | `6010000` | 9/8 | `-1+4=3` | `N` |
-| `X15` | 2 | 0 | 5 | `6000010` | 9/8 | `-3+4=1` | `N` |
-| `X15` | 2 | 2 | 3 | `6001000` | 9/7 | `-3+4=1` | `N` |
-| `X16` | 2 | 0 | 5 | `6000010` | 10/9 | `-2+3=1` | `N` |
-| `X16` | 2 | 2 | 3 | `6001000` | 10/7 | `-2+3=1` | `N` |
-| `X17` | 1 | 0 | 4 | `4002010` | 10/10 | `S1=-3; 2/6` | `in Q` |
-
-The direct candidates are exhausted by the same formulas with no return
-exponent:
-
-| `X` | `c` | `a_D` | endpoint | `L/L_*` | accounting | decision |
-| --- | --- | --- | --- | --- | --- | --- |
-| `X2` | 1 | 3 | `4020100` | 9/9 | `S1=-2; 3/8` | direct |
-| `X3` | 2 | 3 | `6010000` | 9/9 | `-2+4=2` | direct |
-| `X4` | 2 | 3 | `6000100` | 9/9 | `-3+4=1` | direct |
-| `X5` | 2 | 4 | `6000100` | 11/11 | `-2+2=0` | direct |
-| `X6` | 2 | 3 | `6000010` | 10/10 | `-2+3=1` | direct |
-| `X7` | 2 | 6 | `6001000` | 8/8 | `-1+5=4` | direct |
-| `X8` | 1 | 5 | `4200010` | 8/8 | `S1=-1; 4/9` | direct |
-| `X9` | 2 | 5 | `6000010` | 8/8 | `-1+5=4` | direct |
-| `X10` | 2 | 5 | `6000100` | 8/8 | `-1+5=4` | direct |
-| `X11` | 2 | 6 | `6000100` | 8/8 | `-1+5=4` | direct |
-| `X12` | 2 | 6 | `6001000` | 8/7 | `-2+5=3` | `N` |
-| `X13` | 1 | 5 | `4000210` | 8/8 | `S1=-1; 4/6` | direct |
-| `X14` | 2 | 5 | `6010000` | 8/8 | `-1+5=4` | direct |
-| `X15` | 2 | 5 | `6000010` | 8/8 | `-3+5=2` | direct |
-| `X16` | 2 | 5 | `6000010` | 9/9 | `-2+4=2` | direct |
-
-Thus the rowwise equality `(Admission)` gives
-
-| id | `Q^kin(X)` | admitted `Q(X)` | direct |
-| --- | --- | --- | --- |
-| `X1` | `{0,1,5}` | `{1}` | none |
-| `X2` | `{1,4}` | `{1}` | admitted |
-| `X3` | `{1,4,6}` | empty | admitted |
-| `X4` | `{1,4,6}` | `{1}` | admitted |
-| `X5` | `{0,2,5}` | empty | admitted |
-| `X6` | `{1,6}` | `{1}` | admitted |
-| `X7` | `{1,3,4}` | `{4}` | admitted |
-| `X8` | `{0,2,3}` | empty | admitted |
-| `X9` | `{0,2,3}` | empty | admitted |
-| `X10` | `{0,3}` | empty | admitted |
-| `X11` | `{1,3}` | empty | admitted |
-| `X12` | `{1,3}` | `{1,3}` | rejected by `N` |
-| `X13` | `{0,2}` | empty | admitted |
-| `X14` | `{0,2}` | empty | admitted |
-| `X15` | `{0,2}` | empty | admitted |
-| `X16` | `{0,2}` | empty | admitted |
-| `X17` | `{0}` | `{0}` | none |
-
-Summing the rows gives
-
-$$
- 40=8_{\rm admitted}+21_{N}+1_A+10_{N+A},       \tag{Q-count}
-$$
-
-and the direct candidates give
-
-$$
- 15=14_{\rm admitted}+1_N.                      \tag{D-count}
-$$
-
-No return candidate passes both $N$ and $A$ while remaining outside $Q(\widehat X)$.
-No direct candidate passes its declared gate while remaining outside the
-direct relation. Thus endpoint normalization and accounting are the complete
-admission interface **on this five-cell surface**. This statement is not
-promoted to other ranks or ambient sizes.
-
-### B.4 Heavy-Pair Exit Exhaustion
-
-For a typed rank-three state `Y`, define
-
-$$
- \mathcal E(Y)=\{w:w\text{ is an admissible endpoint-normalized strict
- heavy-pair exit from }Y\},
-$$
-
-and
-
-$$
- \Gamma(Y,t)=\{w(t):w\in\mathcal E(Y)\}.        \tag{Gamma-image}
-$$
-
-Words use $0=p,1=d$ and act left to right. Completeness is obtained before
-the singleton is evaluated. On the finite rank-three mass graph, let
-$\delta_Y(M)$ be the shortest rank-preserving distance from the mass placement
-of $Y$ to $M$. Retain a parent edge $M\xrightarrow{a}M'$ exactly when
-
-$$
- \delta_Y(M)+1=\delta_Y(M'),                    \tag{Exit-DAG}
-$$
-
-and retain a strict terminal edge to `Z` exactly at the minimum distance to
-that exact endpoint `Z`.  Backtracking this shortest-parent DAG gives every
-tied endpoint-shortest exit word.  A terminal parent-role check then selects
-the exits fusing the two heavy packet identities.  Finally, the displayed
-debt bound discards the overlength exits.  No singleton landing is read in
-any of these three operations.
-
-The resulting equalities are below. An accepted entry records
-$(\text{word},\text{length},\text{target},t,S_2)$; its last two fields are
-obtained only by passive evaluation. The over-debt relation lists every other
-endpoint-shortest exit that fuses the correct heavy pair, together with its
-length and target.
-
-The admitted relation and its passive images are:
-
-| id | defect / typed `Y` | debt / max `ell_2` | complete `E(Y)` | `Gamma(Y,t)` |
-| --- | --- | --- | --- | --- |
-| `Y1` | `0132450`; `0:D2+F4,2:D1,4:s` | `2 / 11` | `0010001 [7,6010000,2,6]`; `010100001 [9,6000100,4,4]`; `0101001001 [10,6000010,5,3]` | `{2,4,5}` |
-| `Y2` | `0132450`; `0:D2+F4,2:D1,5:s` | `3 / 10` | `0010001 [7,6010000,2,6]`; `010001001 [9,6000100,4,4]`; `011010001 [9,6000100,4,4]`; `01000001 [8,6000010,5,5]` | `{2,4,5}` |
-| `Y3` | `0213450`; `0:D1+F4,1:D2,5:s` | `1 / 12` | `00001001 [8,6001000,3,5]`; `0000001 [7,6000100,4,6]`; `00010001 [8,6000010,5,5]`; `01000001 [8,6000010,5,5]` | `{3,4,5}` |
-| `Y4` | `0214350`; `0:D1+F4,4:D2,5:s` | `1 / 12` | `011000100001 [12,6010000,2,1]`; `011010000001 [12,6010000,2,1]`; `10100001 [8,6001000,3,5]`; `101010001 [9,6000010,5,4]` | `{2,3,5}` |
-| `Y5` | `0214350`; `0:D1+F4,3:D2,5:s` | `3 / 10` | `0100001 [7,6001000,3,6]`; `01010001 [8,6000010,5,5]` | `{3,5}` |
-
-For the checksum below, write
-
-$$
- (a,o,w)=(\text{admitted},\text{over-debt},\text{wrong-pair}).
-$$
-
-The rejected correct-pair exits and complete endpoint-shortest checksums are:
-
-| id | split $(a,o,w)$ |
-| --- | --- |
-| $Y_1$ | $(3,5,16)$ |
-| $Y_2$ | $(4,8,13)$ |
-| $Y_3$ | $(4,5,15)$ |
-| $Y_4$ | $(4,2,17)$ |
-| $Y_5$ | $(2,4,16)$ |
-
-The complete over-debt relation is:
-
-| id | word | length | endpoint |
-| --- | --- | ---: | --- |
-| $Y_1$ | `00000010000001` | 14 | `6100000` |
-| $Y_1$ | `000000100001001` | 15 | `6001000` |
-| $Y_1$ | `000000110000001` | 15 | `6001000` |
-| $Y_1$ | `00010101000001` | 14 | `6100000` |
-| $Y_1$ | `000101010001001` | 15 | `6001000` |
-| $Y_2$ | `0001010010001` | 13 | `6100000` |
-| $Y_2$ | `00010100101001` | 14 | `6001000` |
-| $Y_2$ | `00010101000001` | 14 | `6001000` |
-| $Y_2$ | `1000101000001` | 13 | `6100000` |
-| $Y_2$ | `10001010001001` | 14 | `6001000` |
-| $Y_2$ | `1010010010001` | 13 | `6100000` |
-| $Y_2$ | `10100100101001` | 14 | `6001000` |
-| $Y_2$ | `10100101000001` | 14 | `6001000` |
-| $Y_3$ | `000001010100001` | 15 | `6100000` |
-| $Y_3$ | `0000101000100001` | 16 | `6010000` |
-| $Y_3$ | `100000010100001` | 15 | `6100000` |
-| $Y_3$ | `100101010000001` | 15 | `6100000` |
-| $Y_3$ | `1001010110100001` | 16 | `6010000` |
-| $Y_4$ | `0110101000001` | 13 | `6100000` |
-| $Y_4$ | `0110110101001` | 13 | `6000100` |
-| $Y_5$ | `001000100001` | 12 | `6010000` |
-| $Y_5$ | `001010000001` | 12 | `6010000` |
-| $Y_5$ | `0010101000001` | 13 | `6100000` |
-| $Y_5$ | `0010110101001` | 13 | `6000100` |
-
-Thus each row proves a word-set equality, not merely the existence of enough
-witnesses.  Across the five rows the complete rank-three relation contains
-17 admitted heavy-pair exits, 24 correct-pair exits rejected only by the debt
-bound, and 77 tied endpoint-shortest exits rejected by the terminal packet
-roles.  The singleton images in `Gamma` are derived images of the admitted
-word sets.
-
-### B.5 Derived Negative Spectra
-
-Composing the first-corridor images with `Gamma` and adjoining the local
-second-corridor images gives:
-
-| cell | direct spectrum | one-return spectrum |
-| --- | --- | --- |
-| `132/2,(3,I)` | `{2,4,5}` | `{2,4,5}` |
-| `213/2,(3,I)` | `{3,4,5}` | `{4}` |
-| `213/2,(3,S)` | `{4}` | empty |
-| `213/2,(4,I)` | `{2,3,4,5}` | `{3,5}` |
-| `321/3,(3,I)` | empty by `(Empty-X)` | empty by `(Empty-X)` |
-
-No displayed spectrum contains offset one. This final table is a set-image
-calculation; all universal work is confined to Back-Solving, Return Admission,
-and Heavy-Pair Exit Exhaustion above.
-
----
-
-## Appendix C: Computational Artifacts
-
-All listed artifacts are available in the
-[RIME repository](https://github.com/dooven-prime/rime-lite) under
-`experiments/paper27/`; short paths are relative to that directory.
-
-| artifact surface | role | short path |
-| --- | --- | --- |
-| theorem-facing records | fixed-scope classifications and symbolic tables | `results/` |
-| producers | entry-section, relation, return, and exit enumeration | `*.py` |
-| validators | formula checks, source binding, and closure checks | `validation/` |
-| release manifest | ordered exact-byte closure and closure-class policy | `release-manifest.json` |
-| validation receipt | local closure verification, excluded from its own closure | `results/*validation-receipt.json` |
-
-The release identity contains only the canonical manuscript and theorem-facing
-closure. Package-only, historical, and receipt artifacts do not alter theorem
-identity.
-
-The receipt records local closure verification, not independent mathematical
-validation. Replay flags state which producers were re-executed for that
-receipt; a bound artifact digest does not by itself establish theorem truth.
+For the offset-one heavy combs the remaining $(6,1)$ state resets by
+$p^6d$, using the seven units in (8.1). The adjacent predecessor cell is
+handled by its own section, outside $\mathcal C_{\rm sel}^{(7)}$.
+
+## 9. Sufficient Completion Interfaces
+
+### 9.1. Checkpoints and local information
+
+A section determines where descent begins. A completion relation describes
+what can be done from the chosen checkpoint. The two roles are distinct:
+activation is necessary for the $n=6$ section, but does not ensure that
+every activated endpoint descends. At a fixed source, Theorem 4.3 shows
+why one shortest word per mass endpoint is not sufficient for a
+packet-addressed completion relation.
+
+On the $n=7$ carrier a finite menu is sufficient when it represents at
+least one admissible descending receipt. Distinct receipts may realize
+the same role channel. This is a sufficiency statement about the
+specified observable, not a minimum-size result.
+
+### 9.2. Size of the shortest-exit representation
+
+For a source mass with $r$ nonempty packets, let $m_s$ be the number of
+packets of mass $s$. Rank-preserving steps keep these multiplicities. The
+number of mass states on the plateau is therefore at most
+
+$$
+N_\mu=\frac{n!}{(n-r)!\prod_s m_s!}.
+$$
+
+Keep the labelled plateau edges increasing the distance from the source
+by one. For each strict-exit target, attach the outgoing defect edges whose
+prefix distance plus one is minimal for that target. A shortest strict exit
+must use a shortest rank-preserving prefix to its pre-exit mass: replacing
+a longer prefix with a shorter one preserves the final mass transition.
+Conversely, the retained paths and exit edges attain the target's minimal
+length. This gives a directed acyclic graph with at most $N_\mu$ plateau
+vertices and $2N_\mu$ labelled edges, counting the exit edges. The longest
+endpoint-shortest exit has length at most $N_\mu$. At fixed rank this is an
+$O(n^r)$ representation of the word relation. It need not have polynomially
+many paths, and the argument does not give the same bound after adding
+constraints on packet ancestry or accounting. The number of role conditions
+needed for descent at general $n$ is a separate question.
+
+### 9.3. Same-witness typed bridge
+
+On the 35 selected contexts at $n=7$, a packetwise atom bijection connects
+the actual rank-four state to its canonical typed state. Together with the
+rank-five-to-rank-four transfer and the rank-four return, it gives the
+$30\to27\to0$ credit chain in the interface of Paper XXVIII [@paper28].
+The same construction supplies a projectable origin on each of these
+contexts.
+
+A raw witness records the labelled source, its strict first-exit word and
+its actual replay target. Membership in the typed relation adds role and
+ancestry data; projectability requires authorization and `Proj_ISE` on
+that same transfer. In common atom coordinates, the lift identifies the
+sources and the actual targets:
+
+$$
+\operatorname{source}_{\mathrm{typed}}=\operatorname{source}_{\mathrm{raw}},
+\qquad
+\operatorname{actualTarget}_{\mathrm{typed}}=\operatorname{target}_{\mathrm{raw}}.
+$$
+
+It also preserves the defect and word. The source, actual target, and
+canonical target must have section-rank labels equal to their mass ranks.
+A packetwise handoff preserves the mass rank; transfer of this
+well-typedness to the canonical target also requires preservation of
+the section label.
+
+Replay sends each source atom to its prescribed coordinate. It allows the
+target distinguished packet to be selected by its target role. This is
+distinct from requiring ancestry-continuous transport,
+
+$$
+\operatorname{distCoord}_{\mathrm{target}}
+=w(\operatorname{distCoord}_{\mathrm{source}}).
+$$
+
+Raw origin supply together with a faithful projectable lift gives
+Projectable-Origin Supply (POS) on the same witness. The construction
+establishes this implication on the 35 selected contexts. The general
+adapter alignment transports returns. Supplying raw origins at general
+$n$ is a separate problem (Paper XXVIII, Open Problem 7.1, and Paper XXIX,
+Section 7 [@paper28; @paper29]). The XXVIII contexts with kernels
+$\{0,6\}$ or $\{0,2\}$ do not cover the canonical XXIX example at $n=7$,
+whose kernel is $\{0,1\}$. Also, replacing a raw exit by a chosen
+endpoint-shortest representative can change the fused packet
+(Theorem 4.3). A restricted raw relation would suffice if it supplied an
+origin with a faithful projectable lift for every inherited context.
+
+## 10. Related Work
+
+The full-cycle letter places these actions in the class of circular
+automata, for which Dubuc proved the Černý bound [@dubuc1998]. Steinberg
+treated prime-cycle one-cluster automata [@steinberg2011onecluster], and
+Zhu's preprint treats the positive-level one-cluster case
+[@zhu2026onecluster]. For the broader reset-bound context see
+[@volkov2026results; @szykula2026open]. Here the question is how to select
+and describe local descent certificates within a class whose numerical
+reset bound is already known.
+
+Permutation letters with a rank-$(n-1)$ merging letter also occur in work
+on generating slowly synchronizing automata and on complete reachability
+for almost-group automata [@catalanoJungers2018; @casasTorres2024]. Rystsov
+studies the subclass generated by a simple idempotent and a regular
+permutation group [@rystsov2025]. Synchronizing-group and
+transformation-monoid methods provide a wider setting
+[@araujoCameronSteinberg2017; @steinberg2008representation]. Complete
+reachability asks for words with prescribed image subsets
+[@bondarVolkov2016]; its decision and reaching bounds are studied in
+[@ferensSzykula2026; @zhu2024don]. A prescribed mass endpoint in the present
+paper also gives multiplicities, and the completion relation records the
+source packets merged on the way to it.
+
+Subset extension analyzes words increasing preimage size, including
+quadratic examples for the shortest extension of a specified subset
+[@kisielewiczSzykula2016]. Rodaro and Venturi instead ask when a reset
+bound lifts from a quotient automaton [@rodaroVenturi2026]. Our quotient
+acts on proof data for a fixed automaton: the question is whether an
+observable of its fusion history factors through the mass endpoint.
+
+## 11. Computational Artifacts
+
+The [RIME Lite repository](https://github.com/dooven-prime/rime-lite)
+provides the Lean companion, statement map, and replay instructions under
+`experiments/paper27/`. The companion checks the entry classification, the
+two-witness obstruction, and the finite closure and typed handoff. The full
+fiber classification uses the finite and affine arguments of Section 4.
+Strict-exit minimality for the positive Low-Transport words is checked by
+the distance test of Section 7.
+
+## 12. Conclusion
+
+Choosing a descent checkpoint and recording its completions are different
+tasks. The entry section solves the first at $n=6$. The tied-exit
+classification shows why the second cannot in general use mass endpoints
+alone, while the $n=7$ construction shows how a finite relation retaining
+packet identity can support both descent and a typed handoff.
