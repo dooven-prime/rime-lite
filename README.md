@@ -50,7 +50,8 @@ predecessor.
 | Paper XXIII | pair hitting, marked-kernel corridors, Schreier waiting, and exact binary clean depth | <https://doi.org/10.5281/zenodo.22136087> |
 | Paper XXIV | finite typed-context descent, semantic visibility, relational acyclicity, and comparison reconstruction | <https://doi.org/10.5281/zenodo.22140377> |
 | Paper XXV | aligned diagnostic transport, carrier-local perturbation, and minimax information bounds | <https://doi.org/10.5281/zenodo.22429890> |
-| Paper XXVI | pair-chain transfer operators, random synchronization, and sharp reset-word waiting envelopes | <https://doi.org/10.5281/zenodo.22637317> |
+| Paper XXVI v2.0 | sharp distance-layer survival, mean, and Perron bounds with a common equality criterion | <https://doi.org/10.5281/zenodo.25775588> |
+| Paper XXVI v1.0 (historical) | pair-chain transfer operators, random synchronization, and sharp reset-word waiting envelopes | <https://doi.org/10.5281/zenodo.22637317> |
 | Paper XXVII | entry sections, source-addressed completion relations, and fixed-scope relation-valued descent | <https://doi.org/10.5281/zenodo.22853891> |
 | Paper XXVIII | finite mechanism structure, exact credit composition, and fixed-scope recursive return | <https://doi.org/10.5281/zenodo.22980858> |
 | Paper XXIX | cyclic lineage dynamics and rank-five raw first-exit frontiers | <https://doi.org/10.5281/zenodo.23028361> |
@@ -233,9 +234,9 @@ automata line built from rank escape, marked-kernel corridors, and Schreier
 waiting. Paper XXIV begins a separate finite contextual/descent line. None
 continues the SOF protocol authority chain. Paper XXV develops a separate
 finite-dimensional methods layer for aligned generator-resolved diagnostics.
-Paper XXVI develops the stochastic pair-transfer branch, separating
-deterministic reset scales from random pair absorption and proving a sharp
-reset-word waiting envelope.
+Paper XXVI develops the stochastic pair-transfer branch. Version 2.0 adds
+sharp distance-layer survival, mean, and Perron bounds and characterizes
+when the bounds are attained.
 Paper XXVII develops fixed-scope entry sections and source-addressed
 relation-valued completion interfaces for single-defect circular automata.
 Paper XXVIII develops finite mechanism quotients, exact credit composition,
@@ -368,7 +369,7 @@ remain separate from the proved bounds and noncommuting retention limits.
 | XXIII | [`Paper XXIII.md`](papers/paper23/Paper%20XXIII.md) | [`experiments/paper23/`](experiments/paper23/) | pair hitting, marked-kernel corridors, Schreier waiting, and exact binary clean depth |
 | XXIV | [`Paper XXIV.md`](papers/paper24/Paper%20XXIV.md) | [`experiments/paper24/`](experiments/paper24/) | semantic visibility for typed section descent, imported relational acyclicity, and fixed-alignment comparison reconstruction |
 | XXV | [`Paper XXV.md`](papers/paper25/Paper%20XXV.md) | [`experiments/paper25/`](experiments/paper25/) | aligned unitary transport, carrier-local perturbation, minimax information bounds, and typed semantic-lift boundaries |
-| XXVI | [`Paper XXVI.md`](papers/paper26/Paper%20XXVI.md) | [`experiments/paper26/`](experiments/paper26/) | pair-chain transfer operators, random pair absorption, Perron asymptotics, and sharp reset-word waiting envelopes |
+| XXVI | [Reader and versions](papers/paper26/README.md) | [v2 companion](experiments/paper26/README.v2.md) | pair-chain transfer operators, sharp distance-layer bounds and equality, and Perron asymptotics |
 | XXVII | [`Paper XXVII.md`](papers/paper27/Paper%20XXVII.md) | [`experiments/paper27/`](experiments/paper27/) | intrinsic entry sections, source-addressed completion relations, and fixed-scope relation-valued descent |
 | XXVIII | [`Paper XXVIII.md`](papers/paper28/Paper%20XXVIII.md) | [`experiments/paper28/`](experiments/paper28/) | finite mechanism quotients, exact credit composition, fixed-scope recursive return, and canonical path alignment |
 | XXIX | [`Paper XXIX.md`](papers/paper29/Paper%20XXIX.md) | [`experiments/paper29/`](experiments/paper29/) | cyclic lineage dynamics, spectator-safe reachability, and the all-`n` raw rank-five first-exit frontier |

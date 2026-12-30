@@ -1,83 +1,22 @@
 # Pair-Chain Transfer Operators and Random Synchronization
-## Diffusive pair absorption, rare-run waiting, and a sharp reset-word envelope
+
+### Diffusive pair absorption, distance-layer envelopes, and sharp Perron bounds
 
 **WuJun Chen**
 
-Independent Researcher | RIME Program | 2026
+Independent Researcher
 
-*This paper (Paper XXVI of the RIME program) develops a stochastic
-pair-transfer line for synchronizing automata. It separates deterministic
-pair control, global reset control, pairwise random absorption, and global
-random synchronization.*
+*RIME Paper XXVI, version 2.0. Pair-chain transfer operators for random synchronization, with distance-layer absorption envelopes and sharp Perron bounds.*
 
----
+***
 
 ## Abstract
 
-**Problem.** Deterministic pair control, global reset control, pairwise random
-absorption, and global random synchronization are distinct quantities, and
-their asymptotic scales need not agree.
+For a synchronizing automaton driven by independent uniform letters, let $D$ be the maximum over pairs of their shortest merging-word lengths. Every pair's survival probability is bounded by that of a depth-$D$ distance-reset chain. This gives sharp bounds $H_2(A)\le(k^{D+1}-k)/(k-1)$ for the worst-pair mean and $\rho(Q_A)\le\lambda_{k,D}$ for the Perron root, where $k$ is the alphabet size and $\lambda_{k,D}$ is the comparison chain's Perron root. Equality in either bound is equivalent to a nonempty forward-closed set of pairs realizing the extremal transitions. For the Černý family the gap is asymptotic to $\pi^2/(8n^3)$, with a second-order refinement; for the advance/reset family it is asymptotic to $2^{-n}$. The corresponding gap--mean products tend to $\pi^2/8$ and $1$. We also characterize equality in the reset-word bound for the mean global synchronization time.
 
-**Approach.** We retain the labelled unordered-pair graph exactly: its integer
-adjacency counts the letters that preserve a distinct pair, and normalization
-produces a substochastic transfer operator. The fundamental matrix describes
-expected absorption, while Perron--Frobenius theory describes the dominant
-tail scale.
+**Keywords:** synchronizing automata; pair automaton; transfer operator; Perron--Frobenius theory; absorbing Markov chains; pattern waiting time; Černý automata.
 
-**Results.** For the standard Černý family, we recover the known uniform-input
-worst-pair mean in pair-transfer coordinates,
-
-$$
-H_2(C_n)
-=n^3-\frac32n^2+\frac{n\bmod2}{2}
-$$
-
-and derive the Perron asymptotic
-
-$$
-1-\rho(Q_{C_n})=\frac{\pi^2}{8n^3}(1+o(1)).
-$$
-
-Thus its worst-pair mean is cubic although its deterministic reset threshold
-is quadratic. An extremal advance/reset family gives
-
-$$
-rt(R_n)=n-1,
-\qquad H_2(R_n)=E[\tau_{\mathrm{sync}}]=2^n-2,
-\qquad 1-\rho(Q_{R_n})\sim2^{-n}.
-$$
-
-Finally, for an alphabet of size $k$ and reset threshold $r$, we prove the
-sharp universal waiting envelope
-
-$$
-H_2(A)\le E[\tau_{\mathrm{sync}}]
-\le\frac{k^{r+1}-k}{k-1}.
-$$
-
-The bound is sharp for every $k\ge2$: a generalized advance/reset family
-attains equality. Equality requires two simultaneous extremal features: a
-shortest reset word of maximal self-overlap, necessarily a constant-letter
-word $a^r$, and a pair that does not absorb before the first occurrence of
-that pattern. The comparison separates optimal deterministic control,
-pairwise control, and random-word absorption. In particular, polynomial
-deterministic synchronization does not imply polynomial stochastic absorption
-without additional structural hypotheses.
-
-**Boundary.** Exact Bernoulli-input worst-pair formulas for the Černý family
-and the qualitative existence of exponentially slow random synchronization
-families are prior results. The paper does not claim a general polynomial
-relation between reset threshold and random absorption, a spectral proof of
-the deterministic Černý conjecture, or a nontrivial zero theory for the finite
-determinant function introduced below. Appendix A supplies the perturbative
-control used by the leading Perron result and proves a further second-order
-refinement; it is not used by TA-II or TA-III.
-
-**Keywords:** synchronizing automata; pair automaton; transfer operator;
-Perron--Frobenius theory; absorbing Markov chains; pattern waiting time;
-Černý automata.
-
-## Notation {.unnumbered}
+## Notation Table
 
 | Symbol | Meaning |
 |---|---|
@@ -94,133 +33,58 @@ Perron--Frobenius theory; absorbing Markov chains; pattern waiting time;
 | $\tau_{\mathrm{sync}}$ | first time all pairs have merged under one common random word |
 | $E[\tau_{\mathrm{sync}}]$ | mean global random synchronization time |
 | $\rho(Q_A)$ | Perron root of the transient matrix |
+| $M_{k,D}$ | distance-reset mean $(k^{D+1}-k)/(k-1)$ |
+| $\lambda_{k,D}$ | Perron root of the distance-reset chain of depth $D$ |
+| $T_D$ | waiting time for $D$ consecutive successes of probability $1/k$ |
 
----
+## 1. Introduction
 
-## Introduction
+A synchronizing automaton admits a word that sends all states to one state. Its reset threshold $rt(A)$ is the length of a shortest such word \cite{cerny1964,volkov2008}. Under random input the relevant times are different: a pair merges on hitting the diagonal, and the full image collapses only when all pairs have merged under the same input.
 
-A deterministic synchronizing automaton admits a word that sends all states
-to one state. The classical extremal quantity is the reset threshold
-$rt(A)$, the minimum length of such a word. It is an optimal-control
-quantity: at each step the controller chooses the next letter
-\cite{cerny1964,volkov2008}.
+The unordered-pair transfer matrix turns independent uniform input into a finite absorption problem. Our comparison uses the shortest merging distance of each pair, rather than one word that resets the full state set. A letter on a shortest path decreases the distance by one; treating every other letter as a return to the largest distance gives the extremal chain in Section 6. This comparison determines when both the mean and Perron bounds are attained.
 
-There is a different natural experiment. Draw letters independently and
-uniformly from $\Sigma$ and ask how long a given pair takes to merge. This is
-not optimal control. It is absorption in a finite substochastic Markov chain.
-The two experiments share the same automaton but need not share a complexity
-scale.
+Two examples show how differently absorption can behave. The Černý family has quadratic reset length and cubic worst-pair mean, whereas the advance/reset family has linear reset length and exponential mean. Sections 4 and 5 calculate their Perron gaps; Appendix A derives the uniform estimates for the Černý expansion.
 
-The exact carrier of the random experiment is the unordered-pair transfer
-operator:
+### 1.1. Related work
 
-$$
-\boxed{
-A\longmapsto\widehat T_A\longmapsto Q_A
-\longmapsto\bigl((I-Q_A)^{-1},\rho(Q_A)\bigr).
-}
-$$
+The pair graph is classical in deterministic synchronization, where it supports pair-merging distances and reset-word arguments \cite{volkov2008,gonzeEtAl2019,ananichevVolkovZaks2007}. Paper XXIII \cite{paper23} retains marked transformation kernels and Schreier-corridor geometry for controlled pair hitting. Here every letter-preserving pair transition is kept with its integer multiplicity and then normalized to a substochastic matrix.
 
-This representation should be compared with, but not identified with, the
-deterministic transformation-semigroup and mass-quotient representations:
+Gusev obtained the Černý worst-pair means under Bernoulli input and gave examples with exponential random synchronization time \cite{gusev2014}. Theorem 4.2 recovers the uniform-input specialization using the same boundary coordinates as the spectral analysis. The advance/reset family considered here realizes a consecutive-run waiting time and attains the distance-layer bounds. Studies of randomly sampled automata address a different source of randomness \cite{skvortsovZaks2010,berlinkovNicaud2018,chapuyPerarnau2025}.
 
-$$
-\text{one automaton}
-\longrightarrow
-\begin{cases}
-\text{controlled words and rank descent},\\
-\text{random letters and pair absorption}.
-\end{cases}
-$$
+The reset-word envelope uses classical border and overlap formulae for waiting for one prescribed word \cite{guibasOdlyzko1980,guibasOdlyzko1981Periods,guibasOdlyzko1981Overlap}. The spectral analysis uses standard tools for absorbing chains and nonnegative matrices \cite{kemenySnell1961,darrochSeneta1965,seneta1967,seneta2006}.
 
-The deterministic pair-hitting, marked-kernel, and Schreier viewpoints used
-for comparison here were developed in the previous deterministic study
-\cite{paper23}. That work studies controlled rank descent, whereas this paper
-studies random absorption for a fixed automaton.
+### 1.2. Corrections
 
-The distinction is forced by the examples considered here. The Černý family
-has quadratic optimal reset and cubic random absorption. The advance/reset
-family has linear optimal reset and exponential random absorption.
-Deterministic and stochastic scales are therefore not monotone across
-families. The qualitative separation and the exact Černý mean have prior
-antecedents; Section 8 states the attribution boundary precisely.
+Relative to the [version 1.0 deposit](https://doi.org/10.5281/zenodo.22637317), this version strengthens the pair bounds in Section 6 and characterizes equality. It also makes the transience hypothesis explicit in Proposition 2.4, justifies the Perron-root selections in Lemma 4.5 and Theorem 5.2, corrects the overlap citation, and gives a revised proof of the Černý expansion using a Perron-row norm estimate.
 
-### Contributions
+## 2. The exact pair-chain representation
 
-The paper organizes its results into one exact representation and three
-theorem groups.
+Throughout, automata are complete and deterministic, with $n\ge2$ states and
+alphabet size $k\ge2$.
 
-1. The pair-chain transfer operator is exact: it is the integer adjacency of
-   a labelled multigraph, not a norm-based coarse graining.
-2. **TA-I (diffusive Černý regime).** The known uniform-input worst-pair mean
-   is recovered in pair-transfer coordinates, and the PF gap is shown to have
-   leading constant $\pi^2/8$ at scale $n^{-3}$ together with a second-order
-   refinement.
-3. **TA-II (extremal rare-run regime).** An advance/reset family attains the
-   exact value $2^n-2$ for both worst-pair and global random synchronization
-   means, and its PF gap is asymptotic to $2^{-n}$.
-4. **TA-III (sharp reset-word envelope).** For alphabet size $k$ and reset
-   threshold $r$, both the worst-pair mean and the global random
-   synchronization mean are bounded by $(k^{r+1}-k)/(k-1)$, and this
-   envelope is sharp for every $k\ge2$.
-
-### Claim boundary
-
-This paper does not prove a deterministic reset bound from a spectral gap. It
-does not identify $D_2(A)$ with $rt(A)$, and it does not infer random
-absorption from a deterministic mass potential. It also does not claim the
-known exact Černý mean or the qualitative existence of exponential
-random-input examples as new results.
-
-The leading Černý spectral argument is part of the main theorem surface.
-Appendix A supplies its uniform perturbation and root-window estimates and
-then continues to the second-order refinement. The refinement is not needed
-for the elementary TA-II/TA-III results.
-
----
-
-## The exact pair-chain representation
-
-Let
+Let $\mathcal P_2(Q)=\{\{x,y\}:x,y\in Q,\ x\ne y\}$. A letter either
+sends $p=\{x,y\}$ to a distinct pair or merges it. Define the transition
+and merge multiplicities by
 
 $$
-\mathcal P_2(Q)=\{\{x,y\}:x,y\in Q,\ x\ne y\}.
-$$
-
-For $p=\{x,y\}$ and $a\in\Sigma$, either $a(p)$ is another distinct pair or
-$a(x)=a(y)$ and the pair has merged. Define
-
-$$
-\widehat T_A[p,q]
-=\#\{a\in\Sigma:a(p)=q\},
-$$
-
-and the merge multiplicity
-
-$$
+\widehat T_A[p,q]=\#\{a\in\Sigma:a(p)=q\},
+\qquad
 m_A(p)=\#\{a\in\Sigma:a(x)=a(y)\}.
 $$
 
-Every row satisfies the exact conservation law
+The row identity and corresponding transient matrix are
 
 $$
-\sum_q\widehat T_A[p,q]+m_A(p)=k.
+\sum_q\widehat T_A[p,q]+m_A(p)=k,
+\qquad Q_A=\frac1k\widehat T_A.
 $$
 
-Consequently
-
-$$
-Q_A=\frac1k\widehat T_A
-$$
-
-is substochastic. Missing row mass is precisely one-step absorption
-probability.
+The missing mass in row $p$ of $Q_A$ is the one-step absorption probability.
 
 ### Proposition 2.1 (exactness)
 
 $\widehat T_A$ is the source-row adjacency matrix of the transient unordered-
 pair multigraph, with one edge for every letter that preserves distinctness.
-No numerical quotient or norm aggregation enters its definition.
 
 **Proof.** A deterministic letter maps each pair to exactly one image. If the
 image is distinct it contributes one to exactly one matrix entry; otherwise it
@@ -275,7 +139,8 @@ maximum.
 
 ### Proposition 2.4 (PF hitting sandwich)
 
-Suppose $Q_A$ is irreducible and let $v>0$ be a right Perron vector. Then
+Suppose $A$ is synchronizing and $Q_A$ is irreducible, and let $v>0$ be a
+right Perron vector. Thus $\rho(Q_A)<1$ by Proposition 2.2. Then
 
 $$
 \frac1{1-\rho(Q_A)}
@@ -299,9 +164,7 @@ which gives the upper bound. $\square$
 The eigenvector ratio is essential. Reversibility can make spectral analysis
 easier, but does not by itself bound $v_{\max}/v_{\min}$ uniformly.
 
----
-
-## Four inequivalent synchronization scales
+## 3. Four inequivalent synchronization scales
 
 The pair-chain representation makes four scales visible:
 
@@ -323,19 +186,26 @@ $$
 D_2(A)\le rt(A).
 $$
 
-The inequality is generally strict. For the Černý family,
+The inequality is generally strict. For the Černý family
+\cite{cerny1964,casasMontoya2018},
 
 $$
 D_2(C_n)=\frac{n(n-1)}2,
 \qquad rt(C_n)=(n-1)^2.
 $$
 
-No corresponding general polynomial comparison with $H_2(A)$ or
-$E[\tau_{\mathrm{sync}}]$ exists;
-Section 5 gives an exact counterexample.
+There is a one-sided comparison: every pair needs at least its shortest
+merging-word length before absorption, and successive pair mergers reduce
+the current image in at most $n-1$ stages. Thus
 
-The two families studied below also reverse the deterministic ordering. For
-all sufficiently large $n$,
+$$
+D_2(A)\le H_2(A),
+\qquad
+rt(A)\le(n-1)D_2(A)\le(n-1)H_2(A).
+$$
+
+The two families in Figure 1 reverse the ordering between reset length and
+random absorption. For all sufficiently large $n$,
 
 $$
 rt(R_n)=n-1<rt(C_n)=(n-1)^2,
@@ -343,34 +213,19 @@ rt(R_n)=n-1<rt(C_n)=(n-1)^2,
 H_2(R_n)=2^n-2>H_2(C_n).
 $$
 
-Thus the family with the shorter deterministic reset threshold can have the
-larger random pair-absorption scale. Any bridge between these carriers must
-retain information about the distribution and overlap structure of useful
-words; deterministic reset complexity alone cannot supply it.
+![Exact reset thresholds and worst-pair means for $C_n$ and $R_n$ on a
+common log scale. Among the displayed sizes, $R_n$ has the shorter reset
+threshold throughout and the larger worst-pair mean from $n=10$ onward.](../../figures/paper26/v2/fig1_scale_comparison.pdf)
 
-![The Černý and advance/reset families reverse their ordering between
-deterministic reset threshold and worst-pair random absorption. The former
-has quadratic reset and cubic absorption scales; the latter has linear reset
-and exponential absorption scales.](../../figures/paper26/fig1_deterministic_stochastic_separation.png)
-
----
-
-## The diffusive Černý pair chain
+## 4. The diffusive Černý pair chain
 
 Let $C_n$ have state set $\mathbb Z/n\mathbb Z$ and two letters:
 
 $$
-a(x)=x+1\pmod n,
-$$
-
-and
-
-$$
+a(x)=x+1\pmod n,\qquad
 b(n-1)=0,
 \qquad b(x)=x\quad(x\ne n-1).
 $$
-
-The deterministic identity $rt(C_n)=(n-1)^2$ is classical.
 
 ### Lemma 4.1 (phase reduction)
 
@@ -386,7 +241,7 @@ Solving this recurrence together with the boundary equations at $j=n-1$
 gives the exact phase formula
 
 $$
-\boxed{H(i,j)=g(j-i)-2i.}
+H(i,j)=g(j-i)-2i.
 $$
 
 In particular $H(i,j)\le g(j-i)$, so a worst pair can always be chosen with
@@ -404,20 +259,17 @@ proves the formula. $\square$
 For $n\ge3$,
 
 $$
-\boxed{
 H_2(C_n)
 =n^3-\frac32n^2+\frac{n\bmod2}{2}.
-}
 $$
 
 This is the uniform-input specialization of Gusev's Bernoulli-input
 worst-pair formula \cite{gusev2014}. The proof below recovers it directly in
 the pair-transfer coordinates used here.
 
-**Proof.** By Lemma 4.1, it remains to compute
-$g(d)=E_{\{0,d\}}[\tau]$, $1\le d\le n-1$; no rotation symmetry of the
-full pair chain is being assumed. Eliminating the deterministic
-interior rotations between visits to the defect gives
+**Proof.** By Lemma 4.1, it suffices to compute
+$g(d)=E_{\{0,d\}}[\tau]$ for $1\le d\le n-1$. Substitution into the
+defect-boundary equations gives
 
 $$
 g(d)=2(n-1-d)+1
@@ -483,9 +335,7 @@ $$
 with all other entries zero. Then the boundary system is
 
 $$
-\boxed{
 \left(I-\frac z2C_n(z)R_0\right)G(z)=\frac z2e_{n-1}.
-}
 $$
 
 **Proof.** In the interior, $b$ fixes the pair and $a$ advances both
@@ -499,11 +349,9 @@ is absorption. $\square$
 Put $\theta=\pi/(2n-1)$. The eigenpairs of $R_0/2$ are
 
 $$
-\boxed{
 \lambda_k=(-1)^{k+1}\cos(k\theta),
 \qquad u_k(d)=\sin(2kd\theta),
 \quad 1\le k,d\le n-1.
-}
 $$
 
 In particular the base Perron eigenvalue and a positive Perron vector are
@@ -534,53 +382,107 @@ Positivity identifies $k=1$ as the Perron mode. $\square$
 
 ### Lemma 4.5 (Perron pole and pencil root)
 
-Define
+For $n\ge3$ and $0<z<2$, define
 
 $$
 S_n(z)=\frac z2C_n(z)^{1/2}R_0C_n(z)^{1/2}.
 $$
 
-If $z_*>1$ is the first positive solution of
-$\lambda_{\max}(S_n(z))=1$, then
+The transient pair matrix is primitive and satisfies
+$1/2<\rho(Q_{C_n})<1$.
+
+The equation $\lambda_{\max}(S_n(z))=1$ has a unique solution in
+$(0,2)$, and
 
 $$
-\boxed{z_*=\rho(Q_{C_n})^{-1}.}
+1<z_*=\rho(Q_{C_n})^{-1}<2.
 $$
 
-**Proof.** The transient pair graph of $C_n$ is irreducible and has a
-self-loop, hence $Q_{C_n}$ is primitive. The positive left and right Perron
-vectors imply that the Perron pole has nonzero residue in every pair-hitting
-generating function, whose common radius is therefore $\rho(Q_{C_n})^{-1}$.
-Lemma 4.3 is an exact elimination of those functions. Moreover,
-Since $C_n(z)$ is positive diagonal for $1<z<2$, there is an actual
-similarity
+This is the first positive zero of $\det(I-S_n(z))$ in that domain and the
+common, nonremovable positive pole of the pair-hitting generating functions.
+
+**Proof.** *Pair-graph connectivity.* Put $m=\lfloor n/2\rfloor$. The
+pairs at each cyclic distance $d\in\{1,\ldots,m\}$ form one orbit of the
+rotation $a$, and every such orbit is strongly connected using powers of
+$a$. For $2\le d\le m$, rotate $\{0,d\}$ to $\{n-1,d-1\}$ and apply $b$;
+the result is $\{0,d-1\}$. For $1\le d<m$, rotate $\{0,d\}$ to
+$\{n-1-d,n-1\}$ and apply $b$; the result is $\{0,n-1-d\}$, at cyclic
+distance $d+1$. All these pairs remain distinct. Thus adjacent distance
+orbits communicate in both directions, proving irreducibility. The
+$b$-self-loop at $s=\{0,1\}$ gives aperiodicity, hence primitivity.
+
+*Spectral interval.* Write $Q=Q_{C_n}$, $\rho=\rho(Q)$, and choose right
+and left Perron vectors $u,\ell>0$ with $\ell^Tu=1$. The one-step
+absorption vector is
+$\beta=\mathbf1-Q\mathbf1=\tfrac12 e_{\{0,n-1\}}$. Consequently
 
 $$
-C_n(z)^{-1/2}\left(\frac z2 C_n(z)R_0\right)C_n(z)^{1/2}
-=\frac z2 C_n(z)^{1/2}R_0C_n(z)^{1/2}=S_n(z).
+(1-\rho)\ell^T\mathbf1=\ell^T\beta>0,
+\qquad
+\rho u_s=\tfrac12 u_s+\tfrac12u_{a(s)}>\tfrac12u_s.
 $$
 
-Hence $I-(z/2)C_n(z)R_0$ is similar to $I-S_n(z)$.
-For $1<z<2$, the matrix $S_n(z)$ is nonnegative and entrywise increasing;
-therefore its Perron eigenvalue is the first eigenvalue to reach one. This
-identifies its first positive root with the Perron pole. $\square$
+These inequalities give $1/2<\rho<1$, so
+$\zeta=\rho^{-1}\in(1,2)$ independently of any pencil-root calculation.
+
+*Homogeneous elimination and root selection.* Apply the elimination of
+Lemma 4.3 to $u=\zeta Qu$, assigning value zero to the absorbed state.
+With $w_d=u_{\{0,d\}}>0$ and $B_n(z)=(z/2)C_n(z)R_0$, its homogeneous
+boundary equation is
+
+$$
+B_n(\zeta)w=w.
+$$
+
+In particular, the last row is $w_{n-1}=(\zeta/2)w_1$, with no absorption
+constant. No pole limit is used in this elimination: $2-\zeta>0$.
+For every $0<z<2$, the diagonal matrix $C_n(z)$ is positive and
+
+$$
+C_n(z)^{-1/2}B_n(z)C_n(z)^{1/2}=S_n(z).
+$$
+
+The support of $R_0$ is connected: for $1\le d\le n-2$, it contains the
+two-step walk $d\to n-1-d\to d+1$. Thus $S_n(z)$ is irreducible.
+The positive vector $C_n(\zeta)^{-1/2}w$ identifies its eigenvalue $1$ as
+the Perron eigenvalue, not a different determinant root.
+Every nonzero entry of $S_n(z)$ strictly increases on $(0,2)$. Evaluating
+the Rayleigh quotient at a positive Perron vector therefore shows that
+$\lambda_{\max}(S_n(z))$ is strictly increasing. Since
+$\lambda_{\max}(S_n(1))=\cos(\pi/(2n-1))<1$, its unique crossing of $1$
+is $z_*=\zeta$. For $0<z<z_*$, every eigenvalue has modulus below $1$, so
+$\det(I-S_n(z))\ne0$.
+
+*Nonremovable generating-function pole.* The full vector of pair-hitting
+generating functions is
+$F(z)=z(I-zQ)^{-1}\beta$ for $0\le z<\zeta$. Simplicity of the Perron
+eigenvalue gives, as $z\uparrow\zeta$,
+
+$$
+F_p(z)=\frac{z\,u_p(\ell^T\beta)}{1-z\rho}+O(1).
+$$
+
+The numerator is strictly positive for every pair $p$. Thus the pole cannot
+cancel in any component, and the power series all have radius $\zeta$.
+This identifies the pencil crossing with the actual positive Perron pole.
+$\square$
+
+For $n=2$, the sole transient pair has $Q_{C_2}=[1/2]$ and
+$S_2(z)=[z/2]$, so the root is $z_*=2$. This exceptional endpoint is why
+Lemma 4.5 specifies $n\ge3$.
 
 ### Theorem 4.6 (Černý PF asymptotic)
 
 Let $\rho_n=\rho(Q_{C_n})$. Then
 
 $$
-\boxed{
 1-\rho_n=\frac{\pi^2}{8n^3}(1+o(1)).
-}
 $$
 
 Consequently
 
 $$
-\boxed{
 (1-\rho_n)H_2(C_n)\longrightarrow\frac{\pi^2}{8}.
-}
 $$
 
 **Proof.** By Lemmas 4.3 and 4.5, $z_*=1+\varepsilon_*$ is characterized by
@@ -622,18 +524,11 @@ $$
 
 The product limit follows from Theorem 4.2. $\square$
 
-### Second-order refinement
+Theorem A.1 gives the second-order expansion. In particular, the relative
+$n^{-1}$ term in $(1-\rho_n)H_2(C_n)$ cancels, and the relative $n^{-2}$
+coefficient is $\pi^2/24-3/4$.
 
-A sharper analytic refinement is given by Theorem A.1. It identifies the
-coefficient $\gamma_2=\pi^2/24-3/4$ for the normalized product
-$(1-\rho_n)H_2(C_n)$ and includes the uniform third-order remainder, the parity
-bookkeeping, and the root-window argument. The leading controls in Appendix A
-are required by Theorem 4.6; the additional second-order conclusion is not
-used by TA-II or TA-III.
-
----
-
-## The rare-run regime
+## 5. The rare-run regime
 
 Let $R_n$ have states $\{0,\ldots,n-1\}$, put $z=n-1$, and define
 
@@ -648,10 +543,8 @@ $$
 For $n\ge2$,
 
 $$
-\boxed{
 rt(R_n)=n-1,
 \qquad H_2(R_n)=E[\tau_{\mathrm{sync}}]=2^n-2.
-}
 $$
 
 **Proof.** The word $a^{n-1}$ sends every state to $z$, so
@@ -668,20 +561,25 @@ $$
 E[T_r]=2+2^2+\cdots+2^r=2^{r+1}-2.
 $$
 
-With $r=n-1$, this is $2^n-2$. For $i>0$, the pair $\{i,z\}$ starts with
-partial progress toward the same run and has expectation
-$2^n-2^{i+1}<2^n-2$. A pair not initially containing $z$ either merges at
-the next $b$, or enters one of these $z$-pair states after a run of $a$'s;
-its first-step recurrence is therefore also bounded by the $\{0,z\}$ value.
-The whole automaton also synchronizes exactly at the first run of $n-1$
+With $r=n-1$, this is $2^n-2$. The whole automaton synchronizes exactly at
+the first run of $n-1$
 copies of $a$: state $0$ cannot reach the fixed state $z$ sooner, whereas
 such a run sends every state to $z$. Hence the worst-pair and global means
-coincide.
+coincide: every pair absorbs no later than this run, and the pair $\{0,z\}$
+absorbs exactly then.
 $\square$
 
 ### Theorem 5.2 (rare-run PF gap)
 
-Let $\rho_n=\rho(Q_{R_n})$. Then
+For $n\ge2$, let $\rho_n=\rho(Q_{R_n})$. The number $x_n=2\rho_n$ is the
+unique positive root of
+
+$$
+x^{n-1}-\sum_{j=0}^{n-2}x^j=0.
+$$
+
+For $n=2$, $x_n=1$ and $\rho_n=1/2$. For $n\ge3$, $1<x_n<2$.
+In every case,
 
 $$
 2(1-\rho_n)(2\rho_n)^{n-1}=1
@@ -690,10 +588,8 @@ $$
 and hence
 
 $$
-\boxed{
 1-\rho_n
 =2^{-n}\bigl(1+O(n2^{-n})\bigr).
-}
 $$
 
 In particular,
@@ -703,24 +599,48 @@ $$
 $$
 
 **Proof.** Ordering transient pairs by whether they contain $z$, the full
-matrix is block triangular. The block of pairs not containing $z$ is
-nilpotent, while the $z$-pair block is irreducible and carries the Perron
-root. This Perron block consists of
+matrix is block triangular. The block on pairs not containing $z$ is
+nilpotent: $b$ merges such a pair, and repeated $a$ steps eventually reach
+a pair containing $z$. Hence the irreducible $z$-pair block carries the
+Perron root. It consists of
 $\{0,z\},\ldots,\{n-2,z\}$. With $v_0=1$, its right eigenvector recurrence is
 
 $$
 v_{j+1}=2\rho_nv_j-1,
 $$
 
-and therefore
+and therefore, without division,
 
 $$
-v_j=(2\rho_n)^j
--\frac{(2\rho_n)^j-1}{2\rho_n-1}.
+v_j=x_n^j-\sum_{\ell=0}^{j-1}x_n^\ell,
+\qquad x_n=2\rho_n,
 $$
 
-The absorbing boundary $v_{n-1}=0$ gives the characteristic equation. Writing
-$\varepsilon_n=1-\rho_n$ in that equation gives
+where the sum is empty for $j=0$. The absorbing boundary $v_{n-1}=0$
+gives the stated polynomial. For positive $x$, its root condition is
+$\sum_{j=1}^{n-1}x^{-j}=1$, whose left side is strictly decreasing.
+For $n=2$ the root is $1$; for $n\ge3$, the values at $1$ and $2$ lie
+strictly above and below $1$. This selects the Perron root independently
+of any subsequent algebraic transformation. Multiplying the polynomial by
+$x-1$ gives $(2-x)x^{n-1}=1$. For $n\ge3$ this transformation adds the
+extraneous root $x=1$, which is not the selected root.
+
+It remains to justify the asymptotic scale before expanding. Put
+$\varepsilon_n=1-\rho_n$ and
+$f_n(e)=2e[2(1-e)]^{n-1}$. For $n\ge3$,
+
+$$
+f_n(2^{-n})<1,
+\qquad
+f_n(2^{1-n})=2(1-2^{1-n})^{n-1}>1.
+$$
+
+The second inequality is direct for $n=3$; for $n\ge4$, Bernoulli's
+inequality gives the lower bound $2[1-(n-1)2^{1-n}]>1$.
+Since $f_n$ is strictly increasing for $0<e<1/n$ and
+$2^{1-n}<1/n$, these bounds isolate a root in
+$(2^{-n},2^{1-n})$. It corresponds to $x=2(1-e)\in(1,2)$, so it is the
+selected root. Hence $\varepsilon_n=O(2^{-n})$ and
 
 $$
 \varepsilon_n
@@ -730,68 +650,363 @@ $$
 
 The product limit follows from Theorem 5.1. $\square$
 
-### Corollary 5.3 (no unconditional polynomial bridge)
+The same root is the distance-reset Perron root $\lambda_{2,n-1}$ of
+Section 6. For $R_n$ one has $D_2(R_n)=rt(R_n)=n-1$. The sink-containing
+pair block realizes the extremal distance-reset chain exactly.
 
-There is no universal implication from a polynomial reset threshold to either
-random-input mean:
+### Corollary 5.3 (separation from deterministic reset length)
 
-$$
-rt(A_n)=\operatorname{poly}(n)
-\not\Longrightarrow
-\left\{
-\begin{array}{l}
-H_2(A_n)=\operatorname{poly}(n),\\
-E[\tau_{\mathrm{sync}}]=\operatorname{poly}(n).
-\end{array}
-\right.
-$$
+A polynomial bound on reset length does not imply a polynomial bound on
+either random-input mean or an inverse-polynomial lower bound on the Perron
+gap. Indeed, $R_n$ has linear reset length, exponential worst-pair and
+global means, and an exponentially small gap.
 
-and no universal polynomial lower bound on $1-\rho(Q_A)$ can follow from a
-polynomial reset threshold alone.
+## 6. Distance-layer envelopes
 
----
+Throughout this section, $n\ge2$ and $k\ge2$. The shortest pair-merging
+distance controls random absorption without the full reset threshold. Write
+$D=D_2(A)$ and $d(p)=d_2(x,y)$ for a transient pair $p=\{x,y\}$, and set
+the distance of the absorbed state equal to zero. For every transient pair
+there is at least one letter that decreases this distance by one, while
+every other letter produces a distance at most $D$. The extremal random
+distance process therefore decreases the distance by one with probability
+$1/k$ and resets it to $D$ with probability $(k-1)/k$. This is the distance
+process of the sink-containing pair block of the advance/reset family of
+depth $D$.
 
-## A sharp reset-word waiting envelope
-
-For a word $w$ of length $r$, let $B(w)\subseteq\{1,\ldots,r\}$ be its border
-lengths, including $r$ itself. For an iid uniform $k$-letter stream, the exact
-pattern waiting formula is
-
-$$
-E[T_w]=\sum_{j\in B(w)}k^j.
-$$
-
-### Theorem 6.1 (universal envelope)
-
-Let $A$ be a synchronizing automaton with at least two states over an alphabet
-of size $k\ge2$, and let $rt(A)=r\ge1$. Then
+Let $s_t(j)$ be the probability that the extremal process, started at
+distance $j$, has not been absorbed after $t$ steps. Then $s_t(0)=0$,
+$s_0(j)=1$ for $j\ge1$, and
 
 $$
-\boxed{
+s_{t+1}(j)
+=\frac{s_t(j-1)+(k-1)s_t(D)}{k}.
+$$
+
+Let $T_D$ be the waiting time for $D$ consecutive successes in a sequence of
+independent trials of success probability $1/k$. Started at distance $D$,
+the extremal process is absorbed exactly at that waiting time.
+
+### Theorem 6.1 (distance-layer survival comparison)
+
+Let $A$ be a synchronizing automaton with $k\ge2$ letters, and put
+$D=D_2(A)$. For every transient pair $p$ and every integer $t\ge0$,
+
+$$
+P_p(\tau_p>t)
+\le s_t\bigl(d(p)\bigr)
+\le P(T_D>t).
+$$
+
+**Proof.** First, $s_t(j)$ is nondecreasing in $j$. This is immediate for
+$t=0$. If it holds at time $t$, then the recurrence and the inductive
+monotonicity give the claim at time $t+1$.
+
+The survival comparison is proved by induction on $t$. At time $0$ both
+sides equal $1$. Assume the claim at time $t$. First-step decomposition
+gives
+
+$$
+P_p(\tau_p>t+1)
+=\frac1k\sum_{a\in\Sigma}P_{a(p)}(\tau>t),
+$$
+
+where the summand is zero if $a$ absorbs $p$. At least one letter sends $p$
+to distance $d(p)-1$ or to absorption, and every image has distance at most
+$D$. The inductive bound and the monotonicity of $s_t$ therefore give
+
+$$
+P_p(\tau_p>t+1)
+\le\frac{s_t\bigl(d(p)-1\bigr)+(k-1)s_t(D)}{k}
+=s_{t+1}\bigl(d(p)\bigr).
+$$
+
+The second inequality is the same monotonicity, since $d(p)\le D$. Started
+at distance $D$, the extremal survival probability is exactly
+$P(T_D>t)$. $\square$
+
+### Theorem 6.2 (sharp distance mean envelope)
+
+Under the hypotheses of Theorem 6.1, every transient pair satisfies
+
+$$
+E_p[\tau_p]
+\le
+\frac{k^{D+1}-k^{D-d(p)+1}}{k-1}.
+$$
+
+In particular,
+
+$$
+H_2(A)\le M_{k,D}
+=\frac{k^{D+1}-k}{k-1}.
+$$
+
+Since $D_2(A)\le rt(A)$, this bound is at most the reset-word envelope of
+Theorem 6.6. For every $k\ge2$ and $D\ge1$, the advance/reset automaton of
+depth $D$ attains equality.
+
+**Proof.** Summing the survival bound of Theorem 6.1 over $t\ge0$ gives
+$E_p[\tau_p]\le\sum_{t\ge0}s_t(d(p))$. The right-hand side is the mean
+absorption time $m_{d(p)}$ of the extremal chain. These means satisfy
+$m_0=0$ and
+
+$$
+m_j=1+\frac{m_{j-1}+(k-1)m_D}{k}.
+$$
+
+The closed form
+
+$$
+m_j=\frac{k^{D+1}-k^{D-j+1}}{k-1}
+$$
+
+satisfies the same recurrence: the value at $j=D$ is $M_{k,D}$, and
+substitution of the closed form at $j-1$ and at $D$ recovers the value at
+$j$. The extremal chain is transient on its positive distances, since a run
+of $D$ successes absorbs it from any starting distance. Its mean system
+therefore has a unique solution. Taking $j=D$ gives the bound for $H_2(A)$.
+
+The advance/reset automaton of depth $D$ has one advancing letter and
+$k-1$ reset letters. The sink-containing pair block realizes the extremal
+distance-reset chain exactly, and $D_2=D$. The worst-pair mean is therefore
+$M_{k,D}$. $\square$
+
+### Theorem 6.3 (sharp distance Perron envelope)
+
+Let $\lambda_{k,D}$ be the Perron root of the extremal distance-reset chain
+of depth $D$, and put $x=k\lambda_{k,D}$. Then $x$ is the unique positive
+root of
+
+$$
+x^D-(k-1)\sum_{j=0}^{D-1}x^j=0
+$$
+
+equivalently of $(k-1)\sum_{j=1}^D x^{-j}=1$. For $(k,D)=(2,1)$,
+$x=1$ and $\lambda_{2,1}=1/2$. Otherwise $1<x<k$. For every synchronizing
+automaton with $k$ letters,
+
+$$
+\rho(Q_A)\le\lambda_{k,D_2(A)}.
+$$
+
+In particular,
+
+$$
+1-\rho(Q_A)
+\ge1-\lambda_{k,D_2(A)}
+\ge1-\lambda_{k,rt(A)}.
+$$
+
+The advance/reset automaton of depth $D$ attains equality. The root
+$\lambda_{k,D}$ is strictly increasing in $D$. For fixed $k$ and
+$D\to\infty$,
+
+$$
+1-\lambda_{k,D}
+=\frac{k-1}{k^{D+1}}
+\bigl(1+O_k(Dk^{-D})\bigr).
+$$
+
+**Proof.** On the extremal chain the Perron equations, normalized by
+$v_0=0$ and $v_D=1$, read
+$\lambda_{k,D}v_j=(v_{j-1}+(k-1))/k$. With $x=k\lambda_{k,D}$ this is
+$v_j=(v_{j-1}+(k-1))/x$, hence
+$v_j=(k-1)\sum_{\ell=1}^j x^{-\ell}$. The normalization $v_D=1$ is the
+displayed reciprocal equation. Clearing the negative powers gives the
+polynomial equation. The reciprocal sum is strictly decreasing in $x>0$,
+so the positive root is unique. For $(k,D)=(2,1)$ the root is $1$;
+otherwise the reciprocal values at $1$ and $k$ lie strictly above and below
+$1$, so $1<x<k$. This selects the Perron root independently of any
+subsequent algebraic transformation. Multiplying the polynomial by $x-1$
+gives $(k-x)x^D=k-1$. Except in the case $(k,D)=(2,1)$, this
+transformation adds the extraneous root $x=1$, which is not the selected
+root.
+
+The comparison vector $v_j$ is strictly increasing:
+$0=v_0<v_1<\cdots<v_D=1$. Lift it to the pair chain by $V(p)=v_{d(p)}$.
+Every letter sends a transient pair to absorption or to a distance at most
+$D$, and at least one letter decreases the distance by one. Monotonicity of
+$v_j$ therefore gives
+
+$$
+(Q_AV)(p)
+\le\frac{v_{d(p)-1}+(k-1)v_D}{k}
+=\lambda_{k,D}V(p).
+$$
+
+Thus $Q_AV\le\lambda_{k,D}V$ with $V>0$. The Collatz--Wielandt bound yields
+$\rho(Q_A)\le\lambda_{k,D}$. The argument does not require $Q_A$ to be
+irreducible.
+
+The reciprocal equation gains a positive term when $D$ increases, so the
+positive root $x$, and therefore $\lambda_{k,D}$, strictly increases. Since
+$D_2(A)\le rt(A)$, the reset-threshold comparison follows.
+
+For the asymptotic, fix $k$ and write
+$a_D=(k-1)/k^{D+1}$, $f_D(e)=e(1-e)^D$, and
+$\varepsilon=1-\lambda_{k,D}$. The selected equation
+$(k-x)x^D=k-1$ is $f_D(\varepsilon)=a_D$. For large $D$,
+$f_D(a_D)=a_D(1-a_D)^D<a_D$, while
+$f_D(2a_D)=2a_D(1-2a_D)^D>a_D$ because $Da_D\to0$. On this window
+$f_D$ is strictly increasing. For large $D$, the root $e$ in $(a_D,2a_D)$
+gives $x=k(1-e)>1$. Thus $x$ solves the original polynomial, so uniqueness
+of its positive root gives $e=\varepsilon$. Substituting this window into
+the selected equation gives
+$\varepsilon=a_D\bigl(1+O_k(Dk^{-D})\bigr)$.
+
+The sink-containing pair block of the advance/reset automaton of depth $D$
+realizes the extremal distance-reset chain exactly, so its Perron root
+equals $\lambda_{k,D}$. $\square$
+
+Theorem 5.2 is the case $k=2$ and $D=n-1$. The Černý family has
+$D_2(C_n)=n(n-1)/2$, so Theorem 6.3 gives only an exponentially small lower
+bound for its gap. The cubic scale of Theorem 4.6 is a separate
+computation on that pair chain.
+
+### Theorem 6.4 (common equality mechanism)
+
+Let $A$ be synchronizing on $n\ge2$ states with $k\ge2$ letters and
+$D=D_2(A)$. Call a transient pair $p$ tight when the multiset of successor
+distances is
+
+$$
+\bigl\{d(a(p)):a\in\Sigma\bigr\}
+=\{d(p)-1,D,\ldots,D\},
+$$
+
+with absorption counted as distance zero. The following are equivalent:
+
+1. $H_2(A)=M_{k,D}$;
+2. $\rho(Q_A)=\lambda_{k,D}$;
+3. some nonempty set of tight transient pairs is forward closed under
+   transient pair transitions.
+
+Forward closure permits absorption and forbids passage to a transient pair
+outside the set.
+
+**Proof.** Let $m_j$ be the extremal means of Theorem 6.2, and set
+$M(p)=m_{d(p)}$. The distance comparison gives
+$M\ge\mathbf1+Q_AM$. Write $\eta=M-\mathbf1-Q_AM\ge0$. The true mean
+vector satisfies $h=\mathbf1+Q_Ah$, so
+
+$$
+M-h=(I-Q_A)^{-1}\eta=\sum_{t\ge0}Q_A^t\eta.
+$$
+
+Every term is nonnegative. Thus a pair attains its distance-layer mean
+bound if and only if every transient pair reachable from it has $\eta=0$.
+Since $m_j$ is strictly increasing, $\eta(p)=0$ if and only if $p$ is
+tight. Therefore $H_2(A)=M_{k,D}$ if and only if some pair of distance $D$
+attains $m_D$, if and only if a nonempty forward-closed tight set exists.
+Any such set contains a pair of distance $D$: a tight pair has a reset
+letter sending it to distance $D$, and that image remains in the set.
+
+Now suppose $\rho(Q_A)=\lambda_{k,D}$. Let $\ell\ne0$ be a nonnegative left
+Perron vector. Then
+$\ell^T(\lambda_{k,D}V-Q_AV)=0$. The vector in parentheses is nonnegative
+and $V>0$, so the support of $\ell$ is contained in the zero set of the
+slack, which is exactly the set of tight pairs. The left eigen-equation
+propagates that support along every positive transient transition, so the
+support is forward closed.
+
+Conversely, on a forward-closed tight set the lifted vector $V$ is an
+exact positive eigenvector of eigenvalue $\lambda_{k,D}$ for the restricted
+chain. Hence $\rho(Q_A)\ge\lambda_{k,D}$. Theorem 6.3 gives the reverse
+inequality. The same closed set attains the mean bound, by the first
+paragraph. $\square$
+
+### Example 6.5 (the three-state Černý automaton)
+
+The three-state Černý automaton separates the two envelopes. One has
+$D_2(C_3)=3$ and $rt(C_3)=4$. The three transient pairs have distances
+$3$, $2$, and $1$, and their transitions realize the extremal distance
+chain. The exact values are
+
+$$
+H_2(C_3)=14,
+\qquad
+E[\tau_{\mathrm{sync}}]=16,
+\qquad
+M_{2,3}=14,
+\qquad
+M_{2,4}=30.
+$$
+
+Thus $H_2(C_3)=M_{2,3}$ and $\rho(Q_{C_3})=\lambda_{2,3}$, while the
+reset-word envelope is not attained.
+
+**Proof.** Label the states by $\mathbb Z/3\mathbb Z$, with the Černý
+letters of Section 4. The pair distances are
+$d(\{0,2\})=1$, $d(\{1,2\})=2$, and $d(\{0,1\})=3$. The letter $b$ absorbs
+$\{0,2\}$, and the letter $a$ sends $\{0,2\}$ to $\{0,1\}$. The pair
+$\{1,2\}$ moves to distances $1$ and $3$, and the pair $\{0,1\}$ moves to
+distances $2$ and $3$. Every pair is therefore tight, and the three pairs
+form a forward-closed set. Theorem 6.4 gives both equalities at depth $3$.
+
+The absorption equations are
+$h_{\{0,2\}}=1+\frac12 h_{\{0,1\}}$,
+$h_{\{1,2\}}=1+\frac12 h_{\{0,2\}}+\frac12 h_{\{0,1\}}$, and
+$h_{\{0,1\}}=1+\frac12 h_{\{1,2\}}+\frac12 h_{\{0,1\}}$.
+The unique solution is $8$, $12$, and $14$, so $H_2(C_3)=14=M_{2,3}$.
+From the full state set, letter $a$ preserves the set and letter $b$ leaves
+the pair $\{0,1\}$, whose remaining synchronization mean is $14$. The
+global equation therefore gives $E[\tau_{\mathrm{sync}}]=16$. The reset
+threshold is $4$, and $M_{2,4}=30$. $\square$
+
+For $n\ge4$, $C_n$ does not attain the distance envelopes. A shortest path
+from a pair at distance $D=\binom n2$ uses all $\binom n2$ distinct pairs,
+so just one pair has distance $D$. The defect fixes every pair avoiding
+$n-1$, including at least one at distance below $D$. Such a pair is not
+tight. Irreducibility (Lemma 4.5) rules out a nonempty forward-closed
+tight set.
+
+### Theorem 6.6 (reset-word envelope)
+
+Let $A$ be a synchronizing automaton with at least two states over an
+alphabet of size $k\ge2$, and let $rt(A)=r\ge1$. Then
+
+$$
 H_2(A)
 \le E[\tau_{\mathrm{sync}}]
 \le\frac{k^{r+1}-k}{k-1}.
-}
 $$
 
-**Proof.** Fix a shortest reset word $w$ of length $r$. Whenever $w$ occurs as
-a contiguous block in the random stream, every currently surviving pair is
-merged by the end of that block. Thus $\tau_p\le T_w$ under the natural
-coupling, for every initial pair $p$. The border formula and
-$B(w)\subseteq\{1,\ldots,r\}$ give
+**Proof.** Fix a shortest reset word $w$ of length $r$. Its first occurrence
+as a contiguous block has completion time $T_w$. Every pair is merged by
+then, so $\tau_{\mathrm{sync}}\le T_w$ on the common input stream. Let
+$B(w)\subseteq\{1,\ldots,r\}$ be its border lengths, including $r$ itself.
+The classical border formula
+\cite{guibasOdlyzko1980,guibasOdlyzko1981Overlap} gives
+$E[T_w]=\sum_{j\in B(w)}k^j$. Since $B(w)\subseteq\{1,\ldots,r\}$,
 
 $$
-E[\tau_p]\le E[T_w]
+H_2(A)\le E[\tau_{\mathrm{sync}}]\le E[T_w]
 \le k+k^2+\cdots+k^r
 =\frac{k^{r+1}-k}{k-1}.
 $$
 
-The first inequality was established after Proposition 2.3. The occurrence of
-$w$ merges all pairs under the same coupling, so
-$\tau_{\mathrm{sync}}\le T_w$ almost surely. Taking expectations gives the
-second inequality. $\square$
+$\square$
 
-### Proposition 6.2 (sharpness for every alphabet size)
+### Corollary 6.7 (global mean bounds)
+
+For every synchronizing automaton on $n$ states,
+
+$$
+E[\tau_{\mathrm{sync}}]
+\le
+\min\bigl\{(n-1)H_2(A),\,M_{k,rt(A)}\bigr\}.
+$$
+
+**Proof.** The second term is Theorem 6.6. For the first, start from the
+full state set and repeat the following step while more than one state
+remains. Choose a pair in the current image and wait until that pair
+merges. The conditional expected waiting time is at most $H_2(A)$, because
+the future letters are fresh and the current pair is a pair of the original
+automaton. Each merge reduces the image size by at least one, so at most
+$n-1$ waits occur. $\square$
+
+### Proposition 6.8 (reset-word sharpness)
 
 For every $k\ge2$ and $r\ge1$, there exists a synchronizing automaton with
 alphabet size $k$, reset threshold $r$, and
@@ -803,264 +1018,129 @@ $$
 **Proof.** Use states $\{0,\ldots,r\}$ with sink $z=r$. Let one letter $a$
 advance $i\mapsto i+1$ until $z$, and let each of the other $k-1$ letters
 reset every non-sink state to $0$ while fixing $z$. Then $a^r$ is a shortest
-reset word. The pair $\{0,z\}$ and the full state set synchronize exactly when
-the random stream first contains $r$ consecutive copies of $a$. For success
-probability $1/k$, the
-classical run-waiting expectation is
+reset word. These $k-1$ letters are distinct labels with the same state
+action; alphabet size counts labels, not distinct transformations. The pair
+$\{0,z\}$ and the full state set synchronize exactly when the random stream
+first contains $r$ consecutive copies of $a$. For success probability
+$1/k$, the classical run-waiting expectation is
 
 $$
 E[T_{a^r}]
-= k+k^2+\cdots+k^r
+=k+k^2+\cdots+k^r
 =\frac{k^{r+1}-k}{k-1}.
 $$
 
-Thus both inequalities in Theorem 6.1 are sharp for every $k\ge2$. $\square$
+Thus both inequalities in Theorem 6.6 are sharp for every $k\ge2$. The
+sink-containing pair block realizes the extremal distance-reset chain
+exactly, so the same automaton attains the distance envelopes of Theorems
+6.2 and 6.3, and $D_2=r$. $\square$
 
-### Proposition 6.3 (equality mechanism)
+### Proposition 6.9 (reset-word equality)
 
-Let $A$ have alphabet size $k$ and reset threshold $r$. The pairwise endpoint
-$H_2(A)$ equals the upper envelope in Theorem 6.1 if and only if there exist a
-letter $a$ and a pair $p$ such that
-$a^r$ is a shortest reset word and, under the uniform random input,
-
-$$
-\tau_p=T_{a^r}\qquad\text{almost surely}.
-$$
-
-Equivalently, the extremal case combines maximal reset-word autocorrelation
-with no premature absorption of the extremal pair.
-
-**Proof.** If these conditions hold, $a^r$ has every border length
-$1,\ldots,r$, so its waiting time attains the upper bound in Theorem 6.1, and
-the pair attains the same expectation. Conversely, suppose equality holds and
-choose a pair $p$ attaining $H_2(A)$. For any shortest reset word $w$ of
-length $r$, the natural
-coupling gives $\tau_p\le T_w$ almost surely. Hence equality of the universal
-bound forces equality throughout
+Let $A$ be synchronizing on $n\ge2$ states, with alphabet size $k\ge2$ and
+reset threshold $r$. The following are equivalent:
 
 $$
-E[\tau_p]\le E[T_w]\le\sum_{j=1}^r k^j.
+H_2(A)=M_{k,r}
+\iff
+E[\tau_{\mathrm{sync}}]=M_{k,r}
+\iff
+\rho(Q_A)=\lambda_{k,r}.
 $$
 
-The second equality requires all border lengths $1,\ldots,r$, which forces
-$w=a^r$ for some letter $a$. Since $T_w-\tau_p\ge0$ and has expectation zero,
-$T_w=\tau_p$ almost surely. $\square$
+Each condition holds if and only if there exist a letter $a$ and a pair $p$
+such that $a^r$ is a shortest reset word and
+$\tau_p=T_{a^r}$ almost surely.
 
-The envelope is exponential in reset threshold and therefore cannot support
-a general polynomial spectral shortcut. The Černý family lies far below this
-worst envelope, whereas the generalized rare-run construction saturates it.
-This separates diffusive pair transport from pattern-autocorrelation
-slowness.
+**Proof.** If a pair attains $T_{a^r}$ almost surely, then
+$H_2(A)=M_{k,r}$, because $a^r$ has every border length. The inequality
+$H_2\le E[\tau_{\mathrm{sync}}]\le M_{k,r}$ then forces global equality as
+well. Theorem 6.4 and $D_2(A)\le r$ give the spectral equality: the mean
+equality forces $D_2(A)=r$ and $\rho(Q_A)=\lambda_{k,r}$.
 
----
+Conversely, suppose $H_2(A)=M_{k,r}$. Choose a pair $p$ attaining this
+value. For any shortest reset word $w$, the coupling gives
+$\tau_p\le T_w$ almost surely, so equality throughout
+$E[\tau_p]\le E[T_w]\le\sum_{j=1}^r k^j$ forces $w=a^r$ and
+$\tau_p=T_{a^r}$ almost surely.
 
-## Discussion: determinant encoding
+It remains to treat global equality. Suppose
+$E[\tau_{\mathrm{sync}}]=M_{k,r}$, and fix a shortest reset word $w$. The
+same border comparison forces $w=a^r$ and
+$\tau_{\mathrm{sync}}=T_{a^r}$ almost surely. Every finite word has positive
+probability, so no word avoiding $a^r$ is a reset word. Let
+$L=\{u\in\Sigma^*:a^r\text{ is not a factor of }u\}$. Suppose every pair
+could be merged by some word in $L$. Starting from the full state set,
+apply a separator letter $b\ne a$. If the image still has two or more
+states, choose a pair in that image and apply a word in $L$ merging it.
+Repeat until the image is a singleton; each stage strictly reduces its
+size. The separators prevent occurrences of $a^r$ across the boundaries
+of the words in $L$. The constructed reset word therefore lies in $L$,
+a contradiction.
+Hence some pair is merged by no word in $L$. Since $a^r$ itself is a reset
+word, that pair satisfies $\tau_p=T_{a^r}$ almost surely, and therefore
+$H_2(A)=M_{k,r}$.
 
-For any finite transfer matrix $T$, one may define
+Finally, if $\rho(Q_A)=\lambda_{k,r}$, then
+$\lambda_{k,D_2(A)}\ge\rho(Q_A)=\lambda_{k,r}$. Strict monotonicity of
+$\lambda_{k,D}$ and $D_2(A)\le r$ force $D_2(A)=r$ and
+$\rho(Q_A)=\lambda_{k,D_2(A)}$. Theorem 6.4 yields
+$H_2(A)=M_{k,r}$. $\square$
 
-$$
-Z_T(s)=\det(I-sT)^{-1}.
-$$
+## 7. Computational Artifacts
 
-This is a rational function. It is analytic near $s=0$ and has automatic
-meromorphic continuation to the Riemann sphere. Its finite poles are the
-reciprocals of the nonzero eigenvalues of $T$, counted with algebraic
-multiplicity. Because its numerator is the constant one, it has no finite
-zeros.
+The [RIME Lite repository](https://github.com/dooven-prime/rime-lite) provides Lean sources, a statement map, and replay instructions under `experiments/paper26/`. The formalization covers selected finite and algebraic steps; the stochastic comparisons and spectral asymptotics are proved in the text. Exact finite controls include all labelled binary automata on two or three states and 18 advance/reset instances.
 
-Equivalently, the reciprocal polynomial
+## 8. Conclusion
 
-$$
-L_T(s)=\det(I-sT)
-$$
-
-has zeros at the reciprocal eigenvalues. This repackages finite spectral data;
-it does not by itself create a nontrivial analytic-continuation or critical-
-line problem. For the pair chain, the meaningful dominant singularity is
-$s=\rho(Q_A)^{-1}$, because it controls absorption asymptotics.
-
-Accordingly, the proof-facing objects are $Q_A$, its resolvent, its Perron
-eigenpair, and explicit family geometry. The determinant notation is only a
-compact encoding of finite spectral data, not a separate zeta theory.
-
----
-
-## Related Work and Novelty Boundary
-
-### Deterministic synchronization
-
-The deterministic line asks for one controlled word or one admissible rank-
-descent route. Its algebra is existential and min-plus. The pair-chain line
-averages all letters under a fixed random policy. Its algebra is linear and
-Perron--Frobenius.
-
-The rare-run theorem shows that a bridge cannot depend only on $rt(A)$ or on a
-deterministic potential that merely bounds $rt(A)$. A valid future bridge must
-add information controlling the distribution of useful words. Plausible
-hypotheses include:
-
-- bounded reset-word border complexity or autocorrelation;
-- a Doeblin or minorization condition on rank-decreasing events
-  \cite{meynTweedie2009};
-- reversible pair chains with a controlled Perron eigenvector ratio
-  \cite{levinPeresWilmer2017};
-- typed per-rank coupling between random pair motion and deterministic
-  checkpoint geometry.
-
-None of these is asserted generally here. The current conclusion is a clean
-separation of representations:
-
-$$
-\boxed{
-\text{same automaton, different carriers, different complexity notions}.
-}
-$$
-
-### Random-input and transfer-operator literature
-
-The pair graph is classical in deterministic synchronization theory, where it
-supports pair-merging distances and reset-word arguments
-\cite{volkov2008,gonzeEtAl2019,ananichevVolkovZaks2007}. The recent
-deterministic treatment \cite{paper23} further retains marked transformation
-kernels and Schreier-corridor geometry. The present use is different: every
-letter-preserving pair transition is retained with its integer multiplicity and
-then normalized to a substochastic matrix. The resulting fundamental matrix
-and Perron root belong to the random-input problem, not to the optimal-control
-problem.
-
-Gusev derived exact worst-pair mean formulas for the Černý family under
-Bernoulli input and showed that the selected central pair is maximal
-\cite{gusev2014}. Setting both letter probabilities to $1/2$ yields Theorem
-4.2. Gusev's cycle and defect letters are named oppositely to ours, so any
-comparison of the nonuniform formulas must swap the associated probability
-labels. Theorem 4.2 is therefore a recovery in the present transfer notation,
-not a new expectation formula.
-
-The same work also exhibited a fixed automaton family with exponential random
-synchronization time under a linearly long prescribed pattern
-\cite{gusev2014}. Related studies treat random automaton models and random-input
-synchronization under their respective hypotheses
-\cite{skvortsovZaks2010,berlinkovNicaud2018,chapuyPerarnau2025}. Accordingly,
-TA-II does not claim the qualitative deterministic--stochastic separation as
-new. Its contribution is the extremal advance/reset realization with exact
-mean $2^n-2$, its Perron-gap asymptotic, and its role in attaining the sharp
-universal envelope and equality mechanism of Section 6.
-
-The reset-word envelope uses classical border and overlap formulas for waiting
-for one prescribed word \cite{guibasOdlyzko1980,guibasOdlyzko1981Periods,
-guibasOdlyzko1981Overlap}. A full pair chain can absorb through many words, so
-the single-pattern formula is an upper-bound device rather than a complete
-description of its spectrum. Absorbing-chain and quasi-stationary arguments
-used here are standard \cite{kemenySnell1961,darrochSeneta1965,seneta1967,
-seneta2006}.
-
-The references listed below are the release bibliography. The comparison is
-bounded to the cited literature and is not an exhaustive novelty claim.
-
----
-
-## Claim status and evidence
-
-The paper keeps proof, exact finite calculation, and bounded computation
-separate. The following table is the reader-facing claim map.
-
-| Claim | Status | Carrier or source |
-|---|---|---|
-| Exact pair-chain representation and absorbing-chain equations | Theorem | Sections 2--3 |
-| Known uniform-input Černý expectation, recovered | Theorem | Theorem 4.2; Gusev \cite{gusev2014} |
-| TA-I leading Perron-gap asymptotic | Theorem | Theorem 4.6 |
-| TA-II extremal rare-run formulas and Perron gap | Theorem | Theorems 5.1--5.2 |
-| TA-III universal waiting envelope | Theorem | Theorem 6.1 |
-| TA-III sharpness and equality mechanism | Theorem / Proposition | Propositions 6.2--6.3 |
-| Second-order Černý refinement | Theorem | Theorem A.1 |
-
-The numerical scripts validate exact constructions, reproduce the displayed
-finite observations, or cross-check asymptotic formulas. They do not upgrade a
-computational observation to a theorem. The public evidence companion is in
-`experiments/paper26/`.
-
-## Conclusion and outlook
-
-The unordered-pair transfer operator is an exact stochastic carrier for a
-fixed deterministic automaton. It makes four scales explicit: one-pair
-control, simultaneous reset, pairwise random absorption, and global random
-synchronization. The Černý and rare-run families show that these scales
-can separate, while the reset-word envelope identifies the sharp
-pattern-waiting obstruction. In particular, the two families reverse their
-ordering between deterministic reset threshold and worst-pair random
-absorption.
-
-The new results concern the Černý pair-chain Perron asymptotics and
-second-order refinement, the exact extremal rare-run realization, and the
-sharp reset-word envelope with its equality mechanism. They do not form a
-bridge from random spectra to the deterministic Černý conjecture. A
-future bridge would need hypotheses controlling useful-word distribution or
-the geometry of the Perron eigenvector. The deterministic mass/macrograph
-program and the stochastic pair-chain program may share automata, but they do
-not share a theorem interface automatically.
-
-The finite determinant function $Z_T(s)=\det(I-sT)^{-1}$ remains useful as a
-compact encoding of finite spectral data. Its rationality and meromorphic
-continuation are automatic; any deeper zero statement would be a different
-problem and is outside the scope of this paper.
+Pair-merging distance yields sharp stochastic bounds without fixing a
+reset word. Equality occurs when a forward-closed family of pairs realizes
+the extremal distance-reset chain. The case $C_3$ shows that this can hold
+even when waiting for a shortest reset word is strictly slower.
 
 ## Appendix A: Explicit Černý second-order refinement
 
-The proof below records the exact pencil, selection-rule estimates, uniform
-third-order bound, and root expansion needed for the second-order coefficient.
-The paper-owned companion contains a supplementary line-by-line verification
-of the explicit constants; that record is not a logical premise of the theorem.
-
-**Theorem A.1 (Second-order Černý refinement).**
+### Theorem A.1 (Second-order Černý refinement)
 
 As $n\to\infty$,
 
 $$
-\boxed{
 1-\rho_n=\frac{\pi^2}{8n^3}
 \left[1+\frac{3}{2n}
 +\left(\frac32+\frac{\pi^2}{24}\right)\frac1{n^2}
-+o(n^{-2})\right].
-}
++O(n^{-3})\right].
 $$
 
 Consequently,
 
 $$
-\boxed{
 (1-\rho_n)H_2(C_n)=\frac{\pi^2}{8}
 \left[1+\left(\frac{\pi^2}{24}-\frac34\right)\frac1{n^2}
-+o(n^{-2})\right].
-}
++O(n^{-3})\right].
 $$
 
 In particular, the relative $n^{-1}$ coefficient vanishes and
 
 $$
-\boxed{
 \gamma_1=0,
 \qquad
 \gamma_2=\frac{\pi^2}{24}-\frac34.
-}
 $$
 
-The proof occupies Sections A.1--A.4.
 
-### Uniform Feshbach estimate
+### A.1 Uniform Feshbach estimate
 
 Let $\theta=\pi/(2n-1)$, $\rho_0=\cos\theta$, and write the symmetrized
 two-channel pencil in the eigenbasis of the unperturbed operator as
 $H(\varepsilon)=a(\varepsilon)\Lambda+b(\varepsilon)\widetilde D$, where
 
 $$
-\boxed{
 \begin{gathered}
 f_m(\varepsilon)=\frac{1+\varepsilon}{2}
 \left(\frac{1+\varepsilon}{1-\varepsilon}\right)^m,\\
 A=f_{(n-2)/2},\qquad B=f_{(n-1)/2},\qquad
 a=A+B,\qquad b=\frac{B-A}{2}.
 \end{gathered}
-}
 $$
 
 For completeness, split the matrix of Lemma 4.3 as $R_0=R_a+R_b$,
@@ -1078,7 +1158,7 @@ fix the later notation
 $g_k=\rho_0-\lambda_k$ and
 $v=(\widetilde D_{21},\ldots,\widetilde D_{n-1,1})^T$.
 
-For the audited constants $N_3=64$ and $c_0=4$, and for
+For the explicit constants $N_3=64$ and $c_0=4$, and for
 $n\ge N_3$ and $0\le\varepsilon\le c_0n^{-3}$, Taylor's theorem gives
 
 $$
@@ -1097,13 +1177,42 @@ a_1=n-\frac12,\qquad a_2=\frac{2n^2-2n-1}{4},
 \qquad b_1=\frac14,\qquad b_2=\frac{2n-1}{8}.
 $$
 
-The derivative bounds behind these constants are uniform on the whole
-window: $f_m\le0.501$, $|L_m'|\le1.001n$, $|L_m''|\le2$, and
-$|L_m'''|\le2.01n$, where $L_m=\log f_m$. For the odd channel, writing
-$q=((1+\varepsilon)/(1-\varepsilon))^{1/2}$ and $b=A(q-1)/2$ gives
-$|b'''|\le48n^2$.
+Here are uniform derivative estimates giving these Taylor bounds. Set
+$L_m=\log f_m$. Since $\varepsilon\le1/65536$ and $m\le(n-1)/2$,
 
-### Lower-block control
+$$
+\begin{aligned}
+L_m'&=\frac1{1+\varepsilon}+\frac{2m}{1-\varepsilon^2},\\
+L_m''&=-\frac1{(1+\varepsilon)^2}
+       +\frac{4m\varepsilon}{(1-\varepsilon^2)^2},\\
+L_m'''&=\frac2{(1+\varepsilon)^3}
+       +\frac{4m(1+3\varepsilon^2)}{(1-\varepsilon^2)^3}.
+\end{aligned}
+$$
+
+Moreover, $\log(2f_m)\le\varepsilon+(n-1)\varepsilon/(1-\varepsilon)<0.001$.
+Substitution in the displayed derivatives gives
+$f_m\le0.501$, $|L_m'|\le1.001n$, $|L_m''|\le2$, and
+$|L_m'''|\le2.01n$. Hence
+$f_m'''=f_m[(L_m')^3+3L_m'L_m''+L_m''']$ implies
+$|f_m'''|\le2n^3$, more than sufficient for the stated bound on $r_a$.
+For the odd channel put
+$q=((1+\varepsilon)/(1-\varepsilon))^{1/2}$, so $b=A(q-1)/2$.
+The same interval gives
+$|q-1|\le2\varepsilon$, $|q'|\le2$, $|q''|\le4$, $|q'''|\le16$,
+and $|A'|\le n$, $|A''|\le2n^2$, $|A'''|\le2n^3$.
+Leibniz's rule therefore yields
+
+$$
+|b'''|\le\frac12\bigl(4n^3\varepsilon+12n^2+12n+16(0.501)\bigr)
+\le48n^2.
+$$
+
+Taylor's remainder is at most $\sup|b'''|\varepsilon^3/6$.
+We shall also use $|a-1|\le2n\varepsilon$ and $|b|\le\varepsilon$,
+which follow from $a(0)=1$, $b(0)=0$, and the same first-derivative bounds.
+
+### A.2 Lower-block control
 
 The mode gaps satisfy
 
@@ -1112,64 +1221,90 @@ g_k=\rho_0-\lambda_k,\qquad
 g_k\ge4n^{-2}\quad(k\ge2),
 $$
 
-using the even/odd parity split of the cosine modes. If $G=\operatorname{diag}
-(g_k)_{k\ge2}$ and $v$ is the Perron-row coupling, the selection-rule sums
-can be made explicit as follows.
-
-**Lemma A.2 (Perron-row selection rule).** For $2\le k\le n-1$,
+Indeed, even modes have $g_k=\cos\theta+\cos(k\theta)\ge1/2$.
+For odd $k\ge3$,
 
 $$
-\boxed{
-\widetilde D_{1k}=(-1)^k\frac{4\sin\theta}{2n-1}
-\frac{\sin(k\theta)}
-{\cos\theta-(-1)^k\cos(k\theta)}.
-}
+g_k\ge\cos\theta-\cos(3\theta)
+=2\sin(2\theta)\sin\theta
+\ge\frac{16\theta^2}{\pi^2}
+=\frac{16}{(2n-1)^2}\ge\frac4{n^2}.
 $$
 
-Moreover, for even $k$,
+Put $G=\operatorname{diag}(g_k)_{k\ge2}$; then $\|G^{-1}\|\le n^2/4$.
+The Perron-row coupling is controlled by the following norm estimate.
+
+### Lemma A.2 (Perron-row norm)
+
+Let $\widehat u_1=u_1/\|u_1\|$ and
+$v=(\widetilde D_{21},\ldots,\widetilde D_{n-1,1})^T$. Then
 
 $$
-|\widetilde D_{1k}|\le\frac{8\pi^2}{3(2n-1)k},
-\qquad g_k=\cos\theta+\cos(k\theta)\ge\frac12,
-$$
-
-whereas for odd $k\ge3$,
-
-$$
-|\widetilde D_{1k}|\le\frac{8\pi^2k}{(2n-1)^3},
+\|D\widehat u_1\|^2
+=4\sin^2\theta\,\frac{2n-3}{2n-1},
 \qquad
-g_k=\cos\theta-\cos(k\theta)
-\ge\frac{16k^2\theta^2}{9\pi^2}.
+\|v\|^2\le\|D\widehat u_1\|^2.
 $$
 
-**Proof.** By the finite sine orthogonality identity in Lemma 4.4, the
-unnormalized vectors satisfy $\|u_k\|^2=(2n-1)/4$. Evaluating $u_1^TDu_k$
-with the finite Dirichlet sine sum gives the boxed identity. For even $k$, factor
-$\cos\theta-\cos(k\theta)$ into two sines; for odd $k$, use
-$\cos\theta+\cos(k\theta)\ge\cos\theta$. The elementary bounds
-$2x/\pi\le\sin x\le x$ on $[0,\pi/2]$ give the two displayed estimates.
-Summing the even and odd classes separately, using
-$\sum_{k\ge1}k^{-2}=\pi^2/6$, gives
+Consequently, uniformly for $n\ge64$,
 
 $$
-\begin{aligned}
-v^TG^{-1}v
-&\le \frac{16\pi^6}{27(2n-1)^2}
-+\frac{18\pi^4}{(2n-1)^3},\\
-v^TG^{-2}v
-&\le \frac{1}{(2n-1)^2}
-\left(\frac{32\pi^6}{27}+\frac{81\pi^6}{32}\right).
-\end{aligned}
+v^TG^{-1}v\le n^2\theta^2\le3.
 $$
 
-In particular, for $n\ge64$,
+**Proof.** Write $L=2n-1$, so $\theta=\pi/L$ and
+$u_1(d)=\sin(2d\theta)$ for $1\le d\le n-1$. The reflection matrices act by
+$(R_au_1)(d)=u_1(n-d)$ and, for $d\le n-2$,
+$(R_bu_1)(d)=u_1(n-1-d)$, while the last row of $R_b$ vanishes. The
+elementary evaluations
+$u_1(n-d)=\sin((2d-1)\theta)$ and
+$u_1(n-1-d)=\sin((2d+1)\theta)$ therefore give, on every row,
 
 $$
-v^TG^{-1}v\le200n^{-2},\qquad
-v^TG^{-2}v\le1000n^{-2}.
+(Du_1)(d)
+=\sin((2d+1)\theta)-\sin((2d-1)\theta)
+=2\sin\theta\cos(2d\theta).
 $$
 
-Finally, $\|\widetilde D\|=\|D\|\le2$ by orthogonal invariance. $\square$
+The finite sine identity of Lemma 4.4 gives $\|u_1\|^2=L/4$. It remains
+only to evaluate the cosine sum. The geometric sum yields
+
+$$
+\sum_{d=1}^{n-1}\cos(4d\theta)=-\frac12,
+$$
+
+because $2(n-1)\theta=\pi-\theta$ and $2n\theta=\pi+\theta$. Hence
+
+$$
+\sum_{d=1}^{n-1}\cos^2(2d\theta)
+=\frac{n-1}2-\frac14
+=\frac{2n-3}4,
+$$
+
+and
+
+$$
+\|Du_1\|^2
+=4\sin^2\theta\cdot\frac{2n-3}4
+=\sin^2\theta\,(2n-3).
+$$
+
+Dividing by $\|u_1\|^2$ gives the displayed formula for
+$\|D\widehat u_1\|^2$. The vector $v$ is the tail of the orthonormal
+expansion of $D\widehat u_1$, so $\|v\|^2\le\|D\widehat u_1\|^2$.
+
+Since $\sin\theta\le\theta$ and $(2n-3)/(2n-1)\le1$,
+
+$$
+\|v\|^2\le4\theta^2.
+$$
+
+The gap bound then gives
+$v^TG^{-1}v\le\|G^{-1}\|\|v\|^2\le n^2\theta^2$.
+For $n\ge64$ one has $n/(2n-1)\le64/127$, hence
+$n\theta\le\pi\cdot64/127$ and $n^2\theta^2<3$. Finally,
+$\|\widetilde D\|=\|D\|\le2$ by orthogonal invariance. $\square$
+
 
 Relative to the Perron mode, the exact block decomposition is
 
@@ -1181,41 +1316,54 @@ bv & a\Lambda_\perp+b\widetilde D_\perp
 \end{pmatrix}.
 $$
 
-For an eigenvalue $\lambda$ in the Perron branch, define the lower Schur block
+For $\lambda=\lambda_{\max}(H(\varepsilon))$, define the lower Schur block
 
 $$
-\boxed{
 K(\lambda,\varepsilon)
 =\lambda I-\bigl(a\Lambda_\perp+b\widetilde D_\perp\bigr).
-}
 $$
 
-The diagonal entry obeys $|\widetilde D_{11}|\le3n^{-3}$. Weyl's
-inequality and the scalar bounds imply, throughout the same window,
+The row formula in Lemma A.2 gives
+$\widetilde D_{11}=-2\sin^2\theta/((2n-1)\cos\theta)$, using
+$\sum_{d=1}^{n-1}\sin(4d\theta)=-\tfrac12\tan\theta$. Thus
+$n^3|\widetilde D_{11}|\le2\pi^2(64/127)^3/0.99<3$.
+Since $a>0$, Weyl's inequality gives
+$|\lambda-a\rho_0|\le |b|\|\widetilde D\|\le2\varepsilon$.
+Writing $K=G^{1/2}(I+E)G^{1/2}$ gives exactly
 
 $$
 E=(a-1)I+(\lambda-a\rho_0)G^{-1}
 -bG^{-1/2}\widetilde D_\perp G^{-1/2},
 $$
 
-and hence
+Using $\|\widetilde D_\perp\|\le2$ and $\|G^{-1}\|\le n^2/4$,
 
 $$
-\|E\|\le2n\varepsilon+n^2\varepsilon
-\le\frac8{n^2}+\frac4n<\frac12,
+\begin{aligned}
+\|E\|
+&\le |a-1|+|\lambda-a\rho_0|\|G^{-1}\|
+   +|b|\|G^{-1/2}\widetilde D_\perp G^{-1/2}\|\\
+&\le2n\varepsilon+2\varepsilon\frac{n^2}{4}
+             +\varepsilon\frac{2n^2}{4}\\
+&=2n\varepsilon+n^2\varepsilon
+\le\frac8{n^2}+\frac4n<\frac12.
+\end{aligned}
 $$
 
-for the weighted lower-block perturbation
-$K(\lambda,\varepsilon)=G^{1/2}(I+E)G^{1/2}$. Thus $K$ is invertible before
-the Perron root is specialized, and
+Thus $K$ is invertible over the complete window, before the pencil root is
+specialized, and $\|(I+E)^{-1}\|\le2$. Lemma A.2 therefore gives
 
 $$
-\left|v^T(K^{-1}-G^{-1})v\right|\le800\varepsilon.
+v^TK^{-1}v
+\le2\,v^TG^{-1}v
+\le6.
 $$
 
-### Remainder and coefficient assembly
+### A.3 Remainder and coefficient assembly
 
-Taking the Schur complement of the displayed block gives the exact identity
+The Perron eigenvector has nonzero first coordinate: otherwise its remaining
+coordinates would give a nonzero vector in $\ker K$. Taking the Schur
+complement therefore gives the exact identity
 
 $$
 \lambda=a\rho_0+b\widetilde D_{11}+b^2v^TK^{-1}v.
@@ -1224,84 +1372,108 @@ $$
 Consequently
 
 $$
-\lambda=\rho_0+\mu_0\varepsilon+\nu_0\varepsilon^2+R_3(n,\varepsilon),
+\lambda=\rho_0+\mu_0\varepsilon+a_2\rho_0\varepsilon^2+R(n,\varepsilon),
 $$
 
 where
 
 $$
-\mu_0=a_1\rho_0+b_1\widetilde D_{11},
-\qquad
-\nu_0=a_2\rho_0+b_2\widetilde D_{11}+b_1^2v^TG^{-1}v,
+\mu_0=a_1\rho_0+b_1\widetilde D_{11}
 $$
 
 and
 
 $$
-\boxed{|R_3(n,\varepsilon)|\le16n^3\varepsilon^3.}
+|R(n,\varepsilon)|\le8n^3\varepsilon^3+7\varepsilon^2.
 $$
 
-The four contributions are bounded respectively by
-$8n^3\varepsilon^3$, $24\varepsilon^3/n$, $800\varepsilon^3$, and
-$2\varepsilon^3$. The last bound uses
+In detail, the remainder after extracting the displayed linear and
+quadratic terms is
 
 $$
-|b-b_1\varepsilon|\le\left(\frac n4+\frac{32}{n}\right)\varepsilon^2,
-\qquad |b+b_1\varepsilon|\le\frac{3}{4}\varepsilon.
+R=\rho_0 r_a+\widetilde D_{11}(b_2\varepsilon^2+r_b)
++b^2v^TK^{-1}v.
 $$
 
-### Root window and the coefficient
+The first term is at most $8n^3\varepsilon^3$. The diagonal estimates
+$|\widetilde D_{11}|\le3n^{-3}$ and $b_2=(2n-1)/8$ give
+$|\widetilde D_{11}b_2\varepsilon^2|\le\varepsilon^2/n^2$. The bound
+$|r_b|\le8n^2\varepsilon^3$ gives
+$|\widetilde D_{11}r_b|\le24\varepsilon^3/n$. Finally,
+$|b|\le\varepsilon$ and $v^TK^{-1}v\le6$ give
+$b^2v^TK^{-1}v\le6\varepsilon^2$. Adding these contributions and using
+$n\ge64$ yields the claimed remainder.
 
-The same estimates give $\mu_0\ge0.95n$ and $\nu_0>0$. Put
+### A.4 Root window and the coefficient
+
+Set $\delta=1-\rho_0$. The preceding bounds give
 
 $$
-\varepsilon_b=\frac{2(1-\rho_0)}{\mu_0}.
+\mu_0\ge0.99(n-1/2)-\frac{3}{4n^3}\ge0.95n.
 $$
 
-Then
+Put
 
 $$
-\varepsilon_b<4n^{-3},
-\qquad
-|R_3(n,\varepsilon_b)|<\frac{1-\rho_0}{2}.
+\varepsilon_b=\frac{2\delta}{\mu_0}.
 $$
 
-Since $\lambda_{\max}(H(\varepsilon_b))>1$ and the original symmetrized
+Since $2(1-\rho_0)\le\theta^2$,
+
+$$
+\varepsilon_b\le\frac{\pi^2}{0.95n(2n-1)^2}<4n^{-3}.
+$$
+
+The remainder bound on this already established window gives
+
+$$
+|R(n,\varepsilon_b)|
+\le8n^3(4n^{-3})^3+7(4n^{-3})^2
+\le624n^{-6}
+<\frac{\theta^2}{6}\le\frac{1-\rho_0}{2}.
+$$
+
+Here $\theta^2/6>\pi^2/(24n^2)$ and
+$1-\cos\theta\ge\theta^2/2-\theta^4/24\ge\theta^2/3$ for $n\ge64$.
+
+The quadratic coefficient $a_2\rho_0$ is positive, so
+$\lambda_{\max}(H(\varepsilon_b))\ge1+\delta-|R(n,\varepsilon_b)|>1$.
+Since the original symmetrized
 matrix $S_n(z)$ is entrywise nonnegative with every nonzero entry strictly
 increasing for $z\in(1,2)$, its Perron eigenvalue is strictly increasing.
 Hence its unique root lies in the stated window.
-At that root, put $\delta=1-\rho_0$. The expansions used in the coefficient
-assembly are
+At that root the coefficient expansions are
 
 $$
 \mu_0=n-\frac12-\frac{\pi^2}{8n}-\frac{\pi^2}{16n^2}+O(n^{-3}),
 \qquad
-\nu_0=\frac{n^2}{2}+O(n),
+a_2\rho_0=\frac{n^2}2+O(n),
 $$
 
 and the root equation gives
 
 $$
 \varepsilon_*=\frac{\delta}{\mu_0}
--\frac{\nu_0\delta^2}{\mu_0^3}+O(n^{-7}).
+-\frac{a_2\rho_0\,\delta^2}{\mu_0^3}+O(n^{-7}).
 $$
 
-Substitution, followed by the elementary expansion of $\rho_0$, yields
+The coupling and the third-order Taylor remainder contribute only
+$O(n^{-7})$ to the root, which is absorbed by the displayed error.
+Substitution, followed by the elementary expansion of $\rho_0$ and by
+$1-\rho_n=\varepsilon_*/(1+\varepsilon_*)$, yields
 
 $$
 1-\rho_n=\frac{\pi^2}{8n^3}
 \left[1+\frac{3}{2n}
-+\frac{3/2+\pi^2/24}{n^2}+o(n^{-2})\right],
++\frac{3/2+\pi^2/24}{n^2}+O(n^{-3})\right],
 $$
 
 and, using Theorem 4.2,
 
 $$
-\boxed{
 (1-\rho_n)H_2(C_n)
 =\frac{\pi^2}{8}
-\left[1+\frac{\pi^2/24-3/4}{n^2}+o(n^{-2})\right].
-}
+\left[1+\frac{\pi^2/24-3/4}{n^2}+O(n^{-3})\right].
 $$
 
 The relative $n^{-2}$ coefficient separates into
@@ -1315,33 +1487,7 @@ $$
 Therefore
 
 $$
-\boxed{\gamma_2=\frac{\pi^2}{24}-\frac34.}
+\gamma_2=\frac{\pi^2}{24}-\frac34.
 $$
 
-The proof is uniform for $n\ge64$, which is sufficient for the asserted
-asymptotic expansion. No numerical regression enters the argument. This proves
-Theorem A.1. $\square$
-
----
-
-## Appendix B: Computational Artifacts
-
-All listed artifacts are available in the
-[RIME repository](https://github.com/dooven-prime/rime-lite) under
-`experiments/paper26/`; short paths below are relative to that directory.
-
-| Artifact | Role | Short path |
-|---|---|---|
-| implementation | pair transfer, absorption, Perron gap, and reset length | `pair_chain.py` |
-| producer | Černý and rare-run finite records | `generate_family_results.py` |
-| family records | exact fields and bounded float64 spectral observations | `results/` |
-| analytic supplement | explicit constants and root-window verification | `u3-proof.md` |
-| partial formalization | TA-III arithmetic and conditional certificate chain | `lean/` |
-| claim and closure metadata | attribution, evidence status, and exact release inventory | `claim-surface-map.json`; `release-manifest.json` |
-| validation | source digests, finite replay, and Lean closure | `validation/` |
-
-The JSON records reproduce finite instances of the exact family formulas; they
-do not prove the asymptotic statements. The explicit U3 document is
-supplementary verification for Theorem A.1. A passing package validator
-establishes local path, status, hash, and replay closure. It is not independent
-mathematical validation and does not replace the manuscript proofs.
+The estimates are uniform for $n\ge64$, proving Theorem A.1.

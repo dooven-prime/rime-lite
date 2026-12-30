@@ -1,0 +1,57 @@
+{
+  "arithmetic": "exact integers and fractions",
+  "steps": 40,
+  "enumeration": [
+    {
+      "n": 2,
+      "k": 2,
+      "mode": "all",
+      "automata": 16,
+      "synchronizing": 12,
+      "distance_equal": 8,
+      "reset_equal": 8,
+      "strict_D": 0
+    },
+    {
+      "n": 3,
+      "k": 2,
+      "mode": "all",
+      "automata": 729,
+      "synchronizing": 549,
+      "distance_equal": 180,
+      "reset_equal": 156,
+      "strict_D": 24
+    },
+    {
+      "n": 2,
+      "k": 3,
+      "mode": "all",
+      "automata": 64,
+      "synchronizing": 56,
+      "distance_equal": 24,
+      "reset_equal": 24,
+      "strict_D": 0
+    },
+    {
+      "n": 4,
+      "k": 2,
+      "mode": "sample",
+      "automata": 500,
+      "synchronizing": 390,
+      "distance_equal": 47,
+      "reset_equal": 30,
+      "strict_D": 71
+    }
+  ],
+  "cerny3": {
+    "D": 3,
+    "r": 4,
+    "H": "14",
+    "global_mean": "16",
+    "distance_equal": true,
+    "reset_equal": false,
+    "strict_D": true
+  },
+  "rare_run_cases": 18,
+  "status": "PASS"
+}
