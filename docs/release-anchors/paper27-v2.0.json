@@ -1,0 +1,67 @@
+{
+  "schema": "rime.paper-post-release-anchor.v1",
+  "paper_id": "PAPER27",
+  "release_version": "2.0",
+  "publication_status": "PUBLISHED",
+  "release_identity_claimed": true,
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "release_tag": {
+    "name": "paper27-v2.0",
+    "tag_object_sha": "782b7b0537450148275811ab82520c905b770681",
+    "target_commit_sha": "c31f413a728d1364b1e5c79b9508e0de5aeb07b2"
+  },
+  "pre_release_evidence": [
+    {
+      "role": "candidate-reader-and-replay",
+      "path": "experiments/paper27/results/candidate.v2.json",
+      "sha256_at_tag": "7bf39ad488b759bc83633c6bf0218e50a3e46437e5b629fe683ba7e47a1335f1",
+      "size_at_tag": 9737,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "schema": "rime.paper27.reader-candidate.v2"
+      }
+    }
+  ],
+  "post_release_supplements": [],
+  "external_anchor": {
+    "provider": "Zenodo",
+    "doi": "10.5281/zenodo.25783419",
+    "record_id": "25783419",
+    "record_url": "https://zenodo.org/records/25783419",
+    "publication_date": "2026-12-30",
+    "deposited_files": [
+      {
+        "remote_name": "paper27_v2_arxiv.pdf",
+        "source_path_at_tag": "papers/paper27/paper27_v2_arxiv.pdf",
+        "sha256": "9bbcd98abccbe42520cc8c359ffff3d1878e42c35f64d950e621b1d4714f4343",
+        "size": 195917
+      },
+      {
+        "remote_name": "paper27_v2_five_cell_supplement.pdf",
+        "source_path_at_tag": "papers/paper27/paper27_v2_five_cell_supplement.pdf",
+        "sha256": "d91a5296f3a1fb797eed30d5ae954ea8b3645b8b716a2cc5b67030dc979c4db6",
+        "size": 78100
+      }
+    ]
+  },
+  "versioned_repin_policy": {
+    "pre_release_manifest_mutation_allowed": false,
+    "pre_release_receipt_mutation_allowed": false,
+    "current_head_fallback_allowed": false,
+    "owner_change_requires_new_owner_version": true,
+    "consumer_change_requires_new_consumer_version_and_repin": true,
+    "shared_file_in_place_update_allowed": false
+  },
+  "authority_boundary": [
+    "The anchor establishes release-tag, evidence-root, and deposited-file byte identity only.",
+    "A DOI anchors only files actually deposited in that record.",
+    "Local closure verification is not independent mathematical validation.",
+    "Publication anchoring does not establish theorem truth or scientific adequacy.",
+    "The anchor is downstream metadata and is not part of the release tag it records."
+  ],
+  "notes": [
+    "The Zenodo record archives the reader and its mathematical supplement. The Lean sources, bridge contract, and exact replays remain at the content tag.",
+    "GitHub Actions run 52706750507 accepted the tagged content, both finite replays, a strict Lean build, and 212 axiom declarations.",
+    "The v1.0 reader remains in the earlier version record 10.5281/zenodo.22853891."
+  ]
+}
