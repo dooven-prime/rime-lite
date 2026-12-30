@@ -52,7 +52,8 @@ predecessor.
 | Paper XXV | aligned diagnostic transport, carrier-local perturbation, and minimax information bounds | <https://doi.org/10.5281/zenodo.22429890> |
 | Paper XXVI v2.0 | sharp distance-layer survival, mean, and Perron bounds with a common equality criterion | <https://doi.org/10.5281/zenodo.25775588> |
 | Paper XXVI v1.0 (historical) | pair-chain transfer operators, random synchronization, and sharp reset-word waiting envelopes | <https://doi.org/10.5281/zenodo.22637317> |
-| Paper XXVII | entry sections, source-addressed completion relations, and fixed-scope relation-valued descent | <https://doi.org/10.5281/zenodo.22853891> |
+| Paper XXVII v2.0 | entry sections, exact shortest-exit fibers, and a finite raw-to-typed completion bridge | <https://doi.org/10.5281/zenodo.25783419> |
+| Paper XXVII v1.0 (historical) | entry sections, source-addressed completion relations, and fixed-scope relation-valued descent | <https://doi.org/10.5281/zenodo.22853891> |
 | Paper XXVIII | finite mechanism structure, exact credit composition, and fixed-scope recursive return | <https://doi.org/10.5281/zenodo.22980858> |
 | Paper XXIX | cyclic lineage dynamics and rank-five raw first-exit frontiers | <https://doi.org/10.5281/zenodo.23028361> |
 | Paper XXX | universal return groups, exact orbit reduction, and punctured rotations | <https://doi.org/10.5281/zenodo.23034428> |
@@ -239,6 +240,8 @@ sharp distance-layer survival, mean, and Perron bounds and characterizes
 when the bounds are attained.
 Paper XXVII develops fixed-scope entry sections and source-addressed
 relation-valued completion interfaces for single-defect circular automata.
+Version 2.0 classifies the designated shortest-exit fiber for every `n >= 7`
+and gives a same-witness raw-to-typed bridge on 35 selected contexts at `n = 7`.
 Paper XXVIII develops finite mechanism quotients, exact credit composition,
 five fixed-scope recursive-return surfaces, and canonical path alignment while
 leaving Projectable-Origin Supply open at arbitrary ambient size.
