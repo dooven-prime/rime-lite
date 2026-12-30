@@ -4,7 +4,12 @@
 [Bibliography](references.bib) |
 [Source and controls](../../../experiments/farey_bad_prime_depth/README.md)
 
-Unnumbered mathematical manuscript. The first instability cutoff for the
+[Zenodo v0.1](https://doi.org/10.5281/zenodo.25798843) archives only the
+reader PDF. The [publication anchor](../../../docs/release-anchors/farey-bad-prime-depth-v0.1.json)
+binds that PDF to the Git source snapshot, including the finite controls
+kept in this repository.
+
+The first instability cutoff for the
 defect graph of Paper XXII is a first divisibility depth in the positive
 Farey tree. Whole-run growth bounds control sublogarithmic excess windows,
 and weighted coordinate moments control fixed relative windows. In
