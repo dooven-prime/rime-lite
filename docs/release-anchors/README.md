@@ -43,6 +43,7 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 | Paper XLIV v1.0 | [paper44-v1.0.json](paper44-v1.0.json) |
 | Paper XLV v1.0 | [paper45-v1.0.json](paper45-v1.0.json) |
 | Paper XLV v2.0 and separate Lean companion | [paper45-v2.0-publication.json](paper45-v2.0-publication.json) |
+| Fusion-log representation v0.1 (unnumbered, PDF only) | [fusion-log-representation-v0.1.json](fusion-log-representation-v0.1.json) |
 | Paper XLVI v1.0 | [paper46-v1.0.json](paper46-v1.0.json) |
 | Paper XLVII v1.0 | [paper47-v1.0.json](paper47-v1.0.json) |
 | Paper XLVII v1.1 | [paper47-v1.1.json](paper47-v1.1.json) |
