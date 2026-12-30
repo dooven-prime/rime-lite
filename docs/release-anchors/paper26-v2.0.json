@@ -1,0 +1,82 @@
+{
+  "schema": "rime.paper-post-release-anchor.v1",
+  "paper_id": "PAPER26",
+  "release_version": "2.0",
+  "publication_status": "PUBLISHED",
+  "release_identity_claimed": true,
+  "anchor_role": "DOWNSTREAM_PUBLICATION_METADATA",
+  "release_tag": {
+    "name": "paper26-v2.0",
+    "tag_object_sha": "69dbb1fad2b264284d13f715bff45f61179d16d6",
+    "target_commit_sha": "c94e6fc97effb915375b443a0b9bc5945de3cc67"
+  },
+  "pre_release_evidence": [
+    {
+      "role": "candidate-reader-and-replay",
+      "path": "experiments/paper26/results/candidate.v2.json",
+      "sha256_at_tag": "91ee3889d4f545cb63267b9994d9de4064dfbebd0fcc4a16ab473103b4f8f334",
+      "size_at_tag": 4037,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES",
+      "declared_state_at_tag": {
+        "schema": "rime.paper26.reader-candidate.v2"
+      }
+    },
+    {
+      "role": "formalization-map",
+      "path": "experiments/paper26/FORMALIZATION_MAP.v2.md",
+      "sha256_at_tag": "041469a93452630558cba13e388b65c98dfb04922ac394ef1c4bff19d96c126e",
+      "size_at_tag": 5929,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES"
+    },
+    {
+      "role": "lean-dependency-lock",
+      "path": "experiments/paper26/lean/lake-manifest.json",
+      "sha256_at_tag": "1a87a4681f2a6632ffa5b49898921f839bfdd6017f589af908650df21ca6cb63",
+      "size_at_tag": 3163,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES"
+    },
+    {
+      "role": "retained-axiom-audit",
+      "path": "experiments/paper26/logs/axiom_audit.log",
+      "sha256_at_tag": "f5e2646458f5008b3da2ee64be1b6693f4bf0853995094dd9fef8ea9e3e77e38",
+      "size_at_tag": 15364,
+      "mutation_policy": "IMMUTABLE_TAG_BYTES"
+    }
+  ],
+  "post_release_supplements": [],
+  "external_anchor": {
+    "provider": "Zenodo",
+    "doi": "10.5281/zenodo.25775588",
+    "record_id": "25775588",
+    "record_url": "https://zenodo.org/records/25775588",
+    "publication_date": "2026-12-30",
+    "deposited_files": [
+      {
+        "remote_name": "paper26_v2_arxiv.pdf",
+        "source_path_at_tag": "papers/paper26/paper26_v2_arxiv.pdf",
+        "sha256": "a87fef6aabccc226ffddc8c2d491bc63f3e45cd039c5146ee25b14bd549a8cb7",
+        "size": 177095
+      }
+    ]
+  },
+  "versioned_repin_policy": {
+    "pre_release_manifest_mutation_allowed": false,
+    "pre_release_receipt_mutation_allowed": false,
+    "current_head_fallback_allowed": false,
+    "owner_change_requires_new_owner_version": true,
+    "consumer_change_requires_new_consumer_version_and_repin": true,
+    "shared_file_in_place_update_allowed": false
+  },
+  "authority_boundary": [
+    "The anchor establishes release-tag, evidence-root, and deposited-file byte identity only.",
+    "A DOI anchors only files actually deposited in that record.",
+    "Local closure verification is not independent mathematical validation.",
+    "Publication anchoring does not establish theorem truth or scientific adequacy.",
+    "The anchor is downstream metadata and is not part of the release tag it records."
+  ],
+  "notes": [
+    "This Zenodo version archives only the reader PDF. The Lean sources, dependency locks, and exact controls are fixed at the content tag.",
+    "GitHub Actions run 52661373767 accepted the exact finite replays, the strict v2 Lean build, and 175 axiom declarations on the tagged content.",
+    "The byte-identical v1.0 reader remains at the earlier version DOI 10.5281/zenodo.22637317."
+  ]
+}

@@ -21,6 +21,7 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 | Paper XXI v2.0, PDF only | [paper21-v2.0.json](paper21-v2.0.json) |
 | Paper XXII v2.0, PDF only | [paper22-v2.0.json](paper22-v2.0.json) |
 | Paper XXIII v1.0 | [paper23-v1.0.json](paper23-v1.0.json) |
+| Paper XXVI v2.0, PDF only | [paper26-v2.0.json](paper26-v2.0.json) |
 | Paper XXVII v1.0 | [paper27-v1.0.json](paper27-v1.0.json) |
 | Paper XXVIII v1.0 | [paper28-v1.0.json](paper28-v1.0.json) |
 | Paper XXIX v1.0 | [paper29-v1.0.json](paper29-v1.0.json) |
@@ -117,6 +118,9 @@ from the PDF-only Zenodo record.
 Paper XXII v2.0's anchor binds the reader PDF to `paper22-v2.0`. The
 finite controls and Lean proofs remain at that tag, including the
 arithmetic companion added after the v1 paper release.
+
+Paper XXVI v2.0's anchor binds the single deposited reader PDF to
+`paper26-v2.0`. The finite replays and Lean companion remain at that tag.
 
 Paper XLI's anchor binds its tagged candidate manifest and local replay
 receipt to the single reader PDF deposited at Zenodo. The historical HAL

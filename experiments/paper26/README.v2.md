@@ -3,6 +3,10 @@
 This directory keeps the published v1.0 evidence files unchanged. Version
 2.0 adds an extended Lean companion and exact finite review controls.
 
+The v2.0 [Zenodo DOI](https://doi.org/10.5281/zenodo.25775588) archives the
+reader PDF only. This companion is fixed at the
+[paper26-v2.0 content tag](https://github.com/dooven-prime/rime-lite/tree/paper26-v2.0/experiments/paper26).
+
 | Role | Path |
 | --- | --- |
 | v2 Lean entry | `lean/Paper26V2.lean` |
