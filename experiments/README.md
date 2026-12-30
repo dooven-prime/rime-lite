@@ -114,7 +114,7 @@ not backfilled during later migration.
 
 | Companion | Entry | Role |
 | --- | --- | --- |
-| Fusion-log representation theory | [fusion_log_representation/COMPANION.md](fusion_log_representation/COMPANION.md) | actual log/endpoint modules, prefix-observation towers, and Fourier multiplicities |
+| Fusion-log representation theory | [Reading draft](../papers/unnumbered/fusion_log_representation/README.md) / [finite controls](fusion_log_representation/README.md) | actual log/endpoint modules, prefix-observation towers, and Fourier multiplicities |
 
 ## Shared Diagnostics
 
