@@ -1,0 +1,10 @@
+name = "rime_paper27"
+version = "0.2.0"
+defaultTargets = ["Paper27"]
+
+[[lean_lib]]
+name = "Paper28"
+srcDir = "vendor/paper28"
+
+[[lean_lib]]
+name = "Paper27"
