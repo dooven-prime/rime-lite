@@ -1,0 +1,159 @@
+{
+  "schema": "rime.paper26.lean-formalization-manifest.v2",
+  "formalization_id": "PAPER26-V2-PAIR-CHAIN-LEAN",
+  "status": "EXTENDED_PARTIAL_FORMALIZATION",
+  "validation_mode": "LOCAL_CLOSURE_VERIFICATION",
+  "entry_point": "experiments/paper26/lean/Paper26V2.lean",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_revision": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "vendored_unchanged": [
+    {
+      "path": "experiments/paper26/lean/Formalization/TAIII.lean",
+      "sha256": "82b141cca408a88bfe0f6480a0bd8420e0588ecdc3b68a1fc4c47faf2d7ac7fe",
+      "source": "experiments/paper26/lean/Formalization/TAIII.lean (Paper XXVI v1.0)"
+    }
+  ],
+  "source_files": [
+    "experiments/paper26/lean/Paper26V2.lean",
+    "experiments/paper26/lean/Formalization/TAIII.lean",
+    "experiments/paper26/lean/Formalization/PFSandwich.lean",
+    "experiments/paper26/lean/Formalization/CernyAlgebra.lean",
+    "experiments/paper26/lean/Formalization/RareRun.lean",
+    "experiments/paper26/lean/Formalization/TAIIICompletion.lean",
+    "experiments/paper26/lean/Formalization/DistanceEnvelope.lean",
+    "experiments/paper26/lean/Formalization/PairDistance.lean",
+    "experiments/paper26/lean/Formalization/SpectralEnvelope.lean",
+    "experiments/paper26/lean/Formalization/EnvelopeEquality.lean"
+  ],
+  "modules": {
+    "Formalization.TAIII": {
+      "origin": "Paper XXVI v1.0, vendored unchanged",
+      "coverage": [
+        "finite border-sum monotonicity and closed geometric envelope in Theorem 6.6",
+        "conditional pair/global comparison chain in Theorem 6.6",
+        "arithmetic complete-border sharpness supporting Proposition 6.8"
+      ]
+    },
+    "Formalization.PFSandwich": {
+      "coverage": [
+        "Proposition 2.3: absorption equation h = 1 + Q h equivalent to the coordinate form of (I - Q) h = 1, and uniqueness",
+        "Proposition 2.4: pointwise and uniform PF sandwich, displayed bounds 1/(1-rho) <= max h <= (v_max/v_min)/(1-rho), and max h / min h <= (v_max/v_min)^2"
+      ],
+      "main_declarations": [
+        "absorptionEquation_iff_fundamental",
+        "absorptionEquation_unique",
+        "pf_sandwich_pointwise",
+        "pf_sandwich_uniform",
+        "proposition_2_4",
+        "pf_max_min_ratio"
+      ]
+    },
+    "Formalization.CernyAlgebra": {
+      "coverage": [
+        "Lemma 4.1: phase reduction of the Cerny pair chain, reduced boundary system, phase formula, and uniqueness",
+        "Theorem 4.2: explicit quadratic solves the reduced system and the pair-chain equations; maximum equals n^3 - (3/2) n^2 + (n mod 2)/2",
+        "Lemma 4.4: sine eigenpairs of the base operator R_0, positivity of u_1 and of lambda_1 = cos theta"
+      ],
+      "main_declarations": [
+        "lemma_4_1_phase_formula",
+        "lemma_4_1_unique",
+        "theorem_4_2",
+        "lemma_4_4_eigen",
+        "lemma_4_4_perron_vector_pos",
+        "lemma_4_4_perron_eigenvalue_pos"
+      ]
+    },
+    "Formalization.RareRun": {
+      "coverage": [
+        "Theorem 5.1: rare-run automaton, rt(R_n) = n - 1, synchronization exactly at the first run of n - 1 letters a, run-equation solution 2^n - 2",
+        "Theorem 5.2: division-free polynomial, n = 2 endpoint, unique positive root in (1, 2) for n >= 3, identity 2(1-rho)(2 rho)^(n-1) = 1, root window 2^(-n) < epsilon_n < 2^(1-n)"
+      ],
+      "main_declarations": [
+        "theorem_5_1_reset_threshold",
+        "theorem_5_1_reset_characterization",
+        "theorem_5_1_mean",
+        "theorem_5_2_n2",
+        "theorem_5_2_root",
+        "theorem_5_2_identity",
+        "theorem_5_2_root_window"
+      ]
+    },
+    "Formalization.TAIIICompletion": {
+      "coverage": [
+        "Proposition 6.8: k-letter advance/reset automaton, a^r is a shortest reset word, a word merges {0, r} iff it contains a^r and then resets every state, envelope value",
+        "Proposition 6.9: for r >= 2, border of length r - 1 iff constant word iff every border length; envelope equality forces the complete border set; nonnegative sum zero implies termwise zero"
+      ],
+      "main_declarations": [
+        "proposition_6_2",
+        "proposition_6_2_envelope",
+        "proposition_6_3_borders",
+        "border_sum_eq_envelope_iff",
+        "proposition_6_3_equality",
+        "nonnegative_sum_zero"
+      ]
+    },
+    "Formalization.DistanceEnvelope": {
+      "coverage": [
+        "Theorem 6.1: extremal survival word-count recurrence, absorption, and monotonicity in the starting distance",
+        "Theorem 6.2: closed distance-reset means, positivity of the envelope, strict increase in depth, and the extremal mean recurrence",
+        "Theorem 6.3: reciprocal Perron equation, unique positive root, and strict increase of that root in the depth"
+      ],
+      "main_declarations": [
+        "survivalCount_succ",
+        "survivalCount_mono",
+        "distanceMean_recurrence",
+        "distanceMean_depth",
+        "distanceEnvelope_pos",
+        "distancePoly_eq_recip",
+        "distanceRoot_exists",
+        "distanceRoot_unique",
+        "distanceRoot_strictMono_depth"
+      ]
+    },
+    "Formalization.PairDistance": {
+      "coverage": [
+        "Theorem 6.1: a minimal merging word supplies a letter that decreases pair distance by one, and every letter image has merging distance at most D when every distinct pair does"
+      ],
+      "main_declarations": [
+        "exists_decreasing_letter",
+        "image_distance_le"
+      ]
+    },
+    "Formalization.SpectralEnvelope": {
+      "coverage": [
+        "Theorem 6.3: positivity and monotonicity of the comparison weights, and the Collatz-Wielandt bound that a positive super-eigenvector bounds every real eigenvalue of a finite nonnegative matrix",
+        "the rare-run polynomial equals the two-letter distance polynomial"
+      ],
+      "main_declarations": [
+        "distanceWeight_pos",
+        "distanceWeight_le_depth",
+        "eigenvalue_le_of_positive_vector",
+        "rareRunPoly_eq_distancePoly"
+      ]
+    },
+    "Formalization.EnvelopeEquality": {
+      "coverage": [
+        "Theorem 6.4: tight successor predicate requiring exactly one advancing letter",
+        "Theorem 6.4: two absorbing letters are rejected by the tightness predicate",
+        "Proposition 6.9: inserting a separator letter different from the repeated reset letter preserves avoidance of that constant factor"
+      ],
+      "main_declarations": [
+        "not_tightSuccessors_two_absorbing_letters",
+        "avoidsFactor_append_of_separator"
+      ]
+    }
+  },
+  "audited_declarations": 175,
+  "axiom_policy": "subset of [propext, Classical.choice, Quot.sound]",
+  "explicit_noncoverage": [
+    "probability-space construction identifying the absorption solution with expected hitting times",
+    "distance-layer survival comparison on a general pair chain, and the lift of the comparison vector to that chain",
+    "probability-space construction of the Guibas-Odlyzko pattern waiting-time identity",
+    "block-triangular reduction identifying rho(Q_{R_n}) with the selected polynomial root in Theorem 5.2",
+    "asymptotic expansions epsilon_n = 2^(-n) (1 + O(n 2^(-n))) and the gap-mean limits",
+    "Lemma 4.3, Lemma 4.5, Theorem 4.6 and Theorem A.1 asymptotic perturbation analysis of Appendix A",
+    "finite sine orthogonality in Lemma 4.4, hence completeness of the sine eigenbasis",
+    "common-stream coupling tau_p <= T_w used in Theorem 6.6",
+    "matrix inverse form (I - Q)^(-1) of Proposition 2.3; the equivalent equation (I - Q) h = 1 is formalized coordinatewise"
+  ]
+}

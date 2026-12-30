@@ -1,0 +1,101 @@
+name: Paper XXVI v2 Candidate
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/paper26-v2-candidate.yml"
+      - "experiments/paper26/**"
+      - "papers/paper26/**"
+      - "figures/paper26/**"
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/paper26-v2-candidate.yml"
+      - "experiments/paper26/**"
+      - "papers/paper26/**"
+      - "figures/paper26/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: paper26-v2-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  LEAN_NUM_THREADS: "1"
+
+jobs:
+  reader-controls-and-lean:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.13"
+
+      - name: Check the retained reader and replay the finite controls
+        shell: bash
+        run: |
+          python -O -B experiments/paper26/validation/validate_v2_candidate.py --replay \
+            | tee "$RUNNER_TEMP/paper26-v2-controls.run.log"
+
+      - name: Install the pinned Lean toolchain
+        uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64 # v1
+        with:
+          lake-package-directory: experiments/paper26/lean
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "false"
+          use-github-cache: "false"
+
+      - name: Fetch the pinned Mathlib cache
+        working-directory: experiments/paper26/lean
+        shell: bash
+        env:
+          MATHLIB_CACHE_GET_URL: https://cache.mathlib.org/mathlib4
+        run: |
+          for attempt in 1 2 3; do
+            if lake --file=lakefile.v2.toml exe cache get; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              sleep "$((15 * attempt))"
+            fi
+          done
+          exit 1
+
+      - name: Build Paper26V2 strictly and audit axioms
+        working-directory: experiments/paper26/lean
+        shell: bash
+        run: |
+          lake --file=lakefile.v2.toml --no-cache --wfail build Paper26V2 2>&1 \
+            | tee "$RUNNER_TEMP/paper26-v2-build.run.log"
+          lake --file=lakefile.v2.toml env lean -j1 -DwarningAsError=true Paper26AxiomAudit.lean \
+            2>&1 | tee "$RUNNER_TEMP/paper26-v2-audit.run.log"
+
+      - name: Compare the runner audit and check tracked inputs are unchanged
+        shell: bash
+        run: |
+          python -O -B experiments/paper26/validation/validate_v2_candidate.py \
+            --audit-log "$RUNNER_TEMP/paper26-v2-audit.run.log"
+          git diff --exit-code HEAD
+
+      - name: Retain successful runner logs
+        if: success()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: paper26-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/paper26-v2-controls.run.log
+            ${{ runner.temp }}/paper26-v2-build.run.log
+            ${{ runner.temp }}/paper26-v2-audit.run.log
+          if-no-files-found: error
