@@ -1,0 +1,2740 @@
+{
+  "schema": "rime.exploratory.farey-bad-prime-depth.v1",
+  "status": "exact finite enumeration; not an all-prime theorem",
+  "conventions": {
+    "depth_zero_roots": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "left_move": "(a,b) -> (a,a+b)",
+    "right_move": "(a,b) -> (a+b,b)",
+    "kappa_depth": "number of moves; corresponds to V_(k+1) in Paper XXII v2"
+  },
+  "scope": {
+    "max_depth": 16,
+    "prime_cutoff": 1000
+  },
+  "summary": {
+    "primes_checked": 168,
+    "primes_hit_by_max_depth": 168,
+    "primes_not_hit_by_max_depth": [],
+    "depth_histogram": {
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 2,
+      "7": 2,
+      "8": 3,
+      "9": 4,
+      "10": 8,
+      "11": 7,
+      "12": 16,
+      "13": 21,
+      "14": 26,
+      "15": 42,
+      "16": 33
+    },
+    "fibonacci_excess_histogram": {
+      "0": 101,
+      "1": 67
+    },
+    "largest_coordinate_at_max_depth": 1597
+  },
+  "records": [
+    {
+      "prime": 2,
+      "kappa": 2,
+      "fibonacci_floor_depth": 2,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RL",
+        "pair": [
+          1,
+          2
+        ],
+        "coordinate": "b",
+        "value": 2
+      }
+    },
+    {
+      "prime": 3,
+      "kappa": 3,
+      "fibonacci_floor_depth": 3,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLL",
+        "pair": [
+          1,
+          3
+        ],
+        "coordinate": "b",
+        "value": 3
+      }
+    },
+    {
+      "prime": 5,
+      "kappa": 4,
+      "fibonacci_floor_depth": 4,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRL",
+        "pair": [
+          3,
+          5
+        ],
+        "coordinate": "b",
+        "value": 5
+      }
+    },
+    {
+      "prime": 7,
+      "kappa": 5,
+      "fibonacci_floor_depth": 5,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRL",
+        "pair": [
+          4,
+          7
+        ],
+        "coordinate": "b",
+        "value": 7
+      }
+    },
+    {
+      "prime": 11,
+      "kappa": 6,
+      "fibonacci_floor_depth": 6,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLL",
+        "pair": [
+          4,
+          11
+        ],
+        "coordinate": "b",
+        "value": 11
+      }
+    },
+    {
+      "prime": 13,
+      "kappa": 6,
+      "fibonacci_floor_depth": 6,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRL",
+        "pair": [
+          8,
+          13
+        ],
+        "coordinate": "b",
+        "value": 13
+      }
+    },
+    {
+      "prime": 17,
+      "kappa": 7,
+      "fibonacci_floor_depth": 7,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLL",
+        "pair": [
+          7,
+          17
+        ],
+        "coordinate": "b",
+        "value": 17
+      }
+    },
+    {
+      "prime": 19,
+      "kappa": 7,
+      "fibonacci_floor_depth": 7,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLRL",
+        "pair": [
+          11,
+          19
+        ],
+        "coordinate": "b",
+        "value": 19
+      }
+    },
+    {
+      "prime": 23,
+      "kappa": 8,
+      "fibonacci_floor_depth": 8,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRL",
+        "pair": [
+          14,
+          23
+        ],
+        "coordinate": "b",
+        "value": 23
+      }
+    },
+    {
+      "prime": 29,
+      "kappa": 8,
+      "fibonacci_floor_depth": 8,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLL",
+        "pair": [
+          11,
+          29
+        ],
+        "coordinate": "b",
+        "value": 29
+      }
+    },
+    {
+      "prime": 31,
+      "kappa": 8,
+      "fibonacci_floor_depth": 8,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRRLL",
+        "pair": [
+          13,
+          31
+        ],
+        "coordinate": "b",
+        "value": 31
+      }
+    },
+    {
+      "prime": 37,
+      "kappa": 9,
+      "fibonacci_floor_depth": 9,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLL",
+        "pair": [
+          14,
+          37
+        ],
+        "coordinate": "b",
+        "value": 37
+      }
+    },
+    {
+      "prime": 41,
+      "kappa": 9,
+      "fibonacci_floor_depth": 9,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRLL",
+        "pair": [
+          15,
+          41
+        ],
+        "coordinate": "b",
+        "value": 41
+      }
+    },
+    {
+      "prime": 43,
+      "kappa": 9,
+      "fibonacci_floor_depth": 9,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRRLL",
+        "pair": [
+          18,
+          43
+        ],
+        "coordinate": "b",
+        "value": 43
+      }
+    },
+    {
+      "prime": 47,
+      "kappa": 9,
+      "fibonacci_floor_depth": 9,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRL",
+        "pair": [
+          29,
+          47
+        ],
+        "coordinate": "b",
+        "value": 47
+      }
+    },
+    {
+      "prime": 53,
+      "kappa": 10,
+      "fibonacci_floor_depth": 9,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRRLLRL",
+        "pair": [
+          31,
+          53
+        ],
+        "coordinate": "b",
+        "value": 53
+      }
+    },
+    {
+      "prime": 59,
+      "kappa": 10,
+      "fibonacci_floor_depth": 10,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRRLRLL",
+        "pair": [
+          23,
+          59
+        ],
+        "coordinate": "b",
+        "value": 59
+      }
+    },
+    {
+      "prime": 61,
+      "kappa": 10,
+      "fibonacci_floor_depth": 10,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRRLLL",
+        "pair": [
+          18,
+          61
+        ],
+        "coordinate": "b",
+        "value": 61
+      }
+    },
+    {
+      "prime": 67,
+      "kappa": 10,
+      "fibonacci_floor_depth": 10,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRLRL",
+        "pair": [
+          41,
+          67
+        ],
+        "coordinate": "b",
+        "value": 67
+      }
+    },
+    {
+      "prime": 71,
+      "kappa": 10,
+      "fibonacci_floor_depth": 10,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLRLRL",
+        "pair": [
+          44,
+          71
+        ],
+        "coordinate": "b",
+        "value": 71
+      }
+    },
+    {
+      "prime": 73,
+      "kappa": 10,
+      "fibonacci_floor_depth": 10,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLRRLRL",
+        "pair": [
+          46,
+          73
+        ],
+        "coordinate": "b",
+        "value": 73
+      }
+    },
+    {
+      "prime": 79,
+      "kappa": 10,
+      "fibonacci_floor_depth": 10,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLRLRLL",
+        "pair": [
+          30,
+          79
+        ],
+        "coordinate": "b",
+        "value": 79
+      }
+    },
+    {
+      "prime": 83,
+      "kappa": 11,
+      "fibonacci_floor_depth": 10,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLRRL",
+        "pair": [
+          60,
+          83
+        ],
+        "coordinate": "b",
+        "value": 83
+      }
+    },
+    {
+      "prime": 89,
+      "kappa": 10,
+      "fibonacci_floor_depth": 10,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRLRLRL",
+        "pair": [
+          55,
+          89
+        ],
+        "coordinate": "b",
+        "value": 89
+      }
+    },
+    {
+      "prime": 97,
+      "kappa": 11,
+      "fibonacci_floor_depth": 11,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLRLL",
+        "pair": [
+          37,
+          97
+        ],
+        "coordinate": "b",
+        "value": 97
+      }
+    },
+    {
+      "prime": 101,
+      "kappa": 11,
+      "fibonacci_floor_depth": 11,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLRRLRL",
+        "pair": [
+          64,
+          101
+        ],
+        "coordinate": "b",
+        "value": 101
+      }
+    },
+    {
+      "prime": 103,
+      "kappa": 11,
+      "fibonacci_floor_depth": 11,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLLRLRLL",
+        "pair": [
+          39,
+          103
+        ],
+        "coordinate": "b",
+        "value": 103
+      }
+    },
+    {
+      "prime": 107,
+      "kappa": 11,
+      "fibonacci_floor_depth": 11,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRLRRRLL",
+        "pair": [
+          47,
+          107
+        ],
+        "coordinate": "b",
+        "value": 107
+      }
+    },
+    {
+      "prime": 109,
+      "kappa": 11,
+      "fibonacci_floor_depth": 11,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLLRLL",
+        "pair": [
+          40,
+          109
+        ],
+        "coordinate": "b",
+        "value": 109
+      }
+    },
+    {
+      "prime": 113,
+      "kappa": 12,
+      "fibonacci_floor_depth": 11,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLLRRLRLRL",
+        "pair": [
+          70,
+          113
+        ],
+        "coordinate": "b",
+        "value": 113
+      }
+    },
+    {
+      "prime": 127,
+      "kappa": 12,
+      "fibonacci_floor_depth": 11,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLLRRLRL",
+        "pair": [
+          80,
+          127
+        ],
+        "coordinate": "b",
+        "value": 127
+      }
+    },
+    {
+      "prime": 131,
+      "kappa": 11,
+      "fibonacci_floor_depth": 11,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRLRLLRL",
+        "pair": [
+          76,
+          131
+        ],
+        "coordinate": "b",
+        "value": 131
+      }
+    },
+    {
+      "prime": 137,
+      "kappa": 12,
+      "fibonacci_floor_depth": 11,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLLRLRLL",
+        "pair": [
+          52,
+          137
+        ],
+        "coordinate": "b",
+        "value": 137
+      }
+    },
+    {
+      "prime": 139,
+      "kappa": 12,
+      "fibonacci_floor_depth": 11,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLLRLL",
+        "pair": [
+          51,
+          139
+        ],
+        "coordinate": "b",
+        "value": 139
+      }
+    },
+    {
+      "prime": 149,
+      "kappa": 12,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRRLRLRLL",
+        "pair": [
+          57,
+          149
+        ],
+        "coordinate": "b",
+        "value": 149
+      }
+    },
+    {
+      "prime": 151,
+      "kappa": 12,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLRRRLLRL",
+        "pair": [
+          89,
+          151
+        ],
+        "coordinate": "b",
+        "value": 151
+      }
+    },
+    {
+      "prime": 157,
+      "kappa": 12,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLRLRL",
+        "pair": [
+          97,
+          157
+        ],
+        "coordinate": "b",
+        "value": 157
+      }
+    },
+    {
+      "prime": 163,
+      "kappa": 12,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRRLRLL",
+        "pair": [
+          63,
+          163
+        ],
+        "coordinate": "b",
+        "value": 163
+      }
+    },
+    {
+      "prime": 167,
+      "kappa": 12,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLLRRLL",
+        "pair": [
+          69,
+          167
+        ],
+        "coordinate": "b",
+        "value": 167
+      }
+    },
+    {
+      "prime": 173,
+      "kappa": 12,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLRRLRRLL",
+        "pair": [
+          73,
+          173
+        ],
+        "coordinate": "b",
+        "value": 173
+      }
+    },
+    {
+      "prime": 179,
+      "kappa": 12,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRRLRLRL",
+        "pair": [
+          111,
+          179
+        ],
+        "coordinate": "b",
+        "value": 179
+      }
+    },
+    {
+      "prime": 181,
+      "kappa": 12,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRLLRL",
+        "pair": [
+          105,
+          181
+        ],
+        "coordinate": "b",
+        "value": 181
+      }
+    },
+    {
+      "prime": 191,
+      "kappa": 12,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRRLRLLRL",
+        "pair": [
+          111,
+          191
+        ],
+        "coordinate": "b",
+        "value": 191
+      }
+    },
+    {
+      "prime": 193,
+      "kappa": 12,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRRLRLRLLRL",
+        "pair": [
+          112,
+          193
+        ],
+        "coordinate": "b",
+        "value": 193
+      }
+    },
+    {
+      "prime": 197,
+      "kappa": 13,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRRLRLLL",
+        "pair": [
+          55,
+          197
+        ],
+        "coordinate": "b",
+        "value": 197
+      }
+    },
+    {
+      "prime": 199,
+      "kappa": 12,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRLRLL",
+        "pair": [
+          76,
+          199
+        ],
+        "coordinate": "b",
+        "value": 199
+      }
+    },
+    {
+      "prime": 211,
+      "kappa": 13,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRRLLRLL",
+        "pair": [
+          78,
+          211
+        ],
+        "coordinate": "b",
+        "value": 211
+      }
+    },
+    {
+      "prime": 223,
+      "kappa": 13,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLRLRRRLL",
+        "pair": [
+          98,
+          223
+        ],
+        "coordinate": "b",
+        "value": 223
+      }
+    },
+    {
+      "prime": 227,
+      "kappa": 13,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLLRLRL",
+        "pair": [
+          139,
+          227
+        ],
+        "coordinate": "b",
+        "value": 227
+      }
+    },
+    {
+      "prime": 229,
+      "kappa": 13,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRRLRLRL",
+        "pair": [
+          142,
+          229
+        ],
+        "coordinate": "b",
+        "value": 229
+      }
+    },
+    {
+      "prime": 233,
+      "kappa": 12,
+      "fibonacci_floor_depth": 12,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRLRLRLRL",
+        "pair": [
+          144,
+          233
+        ],
+        "coordinate": "b",
+        "value": 233
+      }
+    },
+    {
+      "prime": 239,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRLLLRL",
+        "pair": [
+          134,
+          239
+        ],
+        "coordinate": "b",
+        "value": 239
+      }
+    },
+    {
+      "prime": 241,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRRLRLRLRL",
+        "pair": [
+          149,
+          241
+        ],
+        "coordinate": "b",
+        "value": 241
+      }
+    },
+    {
+      "prime": 251,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRRLLRRLL",
+        "pair": [
+          104,
+          251
+        ],
+        "coordinate": "b",
+        "value": 251
+      }
+    },
+    {
+      "prime": 257,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRLRLLRL",
+        "pair": [
+          149,
+          257
+        ],
+        "coordinate": "b",
+        "value": 257
+      }
+    },
+    {
+      "prime": 263,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRRLRLRL",
+        "pair": [
+          163,
+          263
+        ],
+        "coordinate": "b",
+        "value": 263
+      }
+    },
+    {
+      "prime": 269,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRRLLRLRL",
+        "pair": [
+          165,
+          269
+        ],
+        "coordinate": "b",
+        "value": 269
+      }
+    },
+    {
+      "prime": 271,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRRLLRL",
+        "pair": [
+          159,
+          271
+        ],
+        "coordinate": "b",
+        "value": 271
+      }
+    },
+    {
+      "prime": 277,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLLRLRLRL",
+        "pair": [
+          171,
+          277
+        ],
+        "coordinate": "b",
+        "value": 277
+      }
+    },
+    {
+      "prime": 281,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRRLRRLLRL",
+        "pair": [
+          165,
+          281
+        ],
+        "coordinate": "b",
+        "value": 281
+      }
+    },
+    {
+      "prime": 283,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRLRLRLL",
+        "pair": [
+          108,
+          283
+        ],
+        "coordinate": "b",
+        "value": 283
+      }
+    },
+    {
+      "prime": 293,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRLRRLL",
+        "pair": [
+          123,
+          293
+        ],
+        "coordinate": "b",
+        "value": 293
+      }
+    },
+    {
+      "prime": 307,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRRLRLRRLL",
+        "pair": [
+          129,
+          307
+        ],
+        "coordinate": "b",
+        "value": 307
+      }
+    },
+    {
+      "prime": 311,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLRRLRLRLL",
+        "pair": [
+          119,
+          311
+        ],
+        "coordinate": "b",
+        "value": 311
+      }
+    },
+    {
+      "prime": 313,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRLLRRLRLL",
+        "pair": [
+          121,
+          313
+        ],
+        "coordinate": "b",
+        "value": 313
+      }
+    },
+    {
+      "prime": 317,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRLRLLRRLL",
+        "pair": [
+          131,
+          317
+        ],
+        "coordinate": "b",
+        "value": 317
+      }
+    },
+    {
+      "prime": 331,
+      "kappa": 14,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRRLLRRLRLL",
+        "pair": [
+          128,
+          331
+        ],
+        "coordinate": "b",
+        "value": 331
+      }
+    },
+    {
+      "prime": 337,
+      "kappa": 13,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRLLRLRLRL",
+        "pair": [
+          208,
+          337
+        ],
+        "coordinate": "b",
+        "value": 337
+      }
+    },
+    {
+      "prime": 347,
+      "kappa": 14,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLLRRLRLRL",
+        "pair": [
+          215,
+          347
+        ],
+        "coordinate": "b",
+        "value": 347
+      }
+    },
+    {
+      "prime": 349,
+      "kappa": 14,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRRRLRLLRL",
+        "pair": [
+          203,
+          349
+        ],
+        "coordinate": "b",
+        "value": 349
+      }
+    },
+    {
+      "prime": 353,
+      "kappa": 14,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLLLRRLRL",
+        "pair": [
+          222,
+          353
+        ],
+        "coordinate": "b",
+        "value": 353
+      }
+    },
+    {
+      "prime": 359,
+      "kappa": 14,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLLRLRLRLL",
+        "pair": [
+          137,
+          359
+        ],
+        "coordinate": "b",
+        "value": 359
+      }
+    },
+    {
+      "prime": 367,
+      "kappa": 14,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLLRLRLRLL",
+        "pair": [
+          140,
+          367
+        ],
+        "coordinate": "b",
+        "value": 367
+      }
+    },
+    {
+      "prime": 373,
+      "kappa": 14,
+      "fibonacci_floor_depth": 13,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRLLRRLRL",
+        "pair": [
+          235,
+          373
+        ],
+        "coordinate": "b",
+        "value": 373
+      }
+    },
+    {
+      "prime": 379,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRRRLRLL",
+        "pair": [
+          148,
+          379
+        ],
+        "coordinate": "b",
+        "value": 379
+      }
+    },
+    {
+      "prime": 383,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRRLLRRL",
+        "pair": [
+          271,
+          383
+        ],
+        "coordinate": "b",
+        "value": 383
+      }
+    },
+    {
+      "prime": 389,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRRLRLLRL",
+        "pair": [
+          226,
+          389
+        ],
+        "coordinate": "b",
+        "value": 389
+      }
+    },
+    {
+      "prime": 397,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLLRLLRLRL",
+        "pair": [
+          243,
+          397
+        ],
+        "coordinate": "b",
+        "value": 397
+      }
+    },
+    {
+      "prime": 401,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRRLRLLL",
+        "pair": [
+          112,
+          401
+        ],
+        "coordinate": "b",
+        "value": 401
+      }
+    },
+    {
+      "prime": 409,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLRLRRLLRL",
+        "pair": [
+          240,
+          409
+        ],
+        "coordinate": "b",
+        "value": 409
+      }
+    },
+    {
+      "prime": 419,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRRLRRLL",
+        "pair": [
+          177,
+          419
+        ],
+        "coordinate": "b",
+        "value": 419
+      }
+    },
+    {
+      "prime": 421,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLLRLRLRRLLRL",
+        "pair": [
+          247,
+          421
+        ],
+        "coordinate": "b",
+        "value": 421
+      }
+    },
+    {
+      "prime": 431,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLRRLRLRLL",
+        "pair": [
+          165,
+          431
+        ],
+        "coordinate": "b",
+        "value": 431
+      }
+    },
+    {
+      "prime": 433,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLRLRLLRLL",
+        "pair": [
+          159,
+          433
+        ],
+        "coordinate": "b",
+        "value": 433
+      }
+    },
+    {
+      "prime": 439,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLLRRLLRLRLRL",
+        "pair": [
+          271,
+          439
+        ],
+        "coordinate": "b",
+        "value": 439
+      }
+    },
+    {
+      "prime": 443,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLRLRLRRLL",
+        "pair": [
+          186,
+          443
+        ],
+        "coordinate": "b",
+        "value": 443
+      }
+    },
+    {
+      "prime": 449,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLRLRRLLRLL",
+        "pair": [
+          166,
+          449
+        ],
+        "coordinate": "b",
+        "value": 449
+      }
+    },
+    {
+      "prime": 457,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLRRLRLRRLL",
+        "pair": [
+          192,
+          457
+        ],
+        "coordinate": "b",
+        "value": 457
+      }
+    },
+    {
+      "prime": 461,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLLRRLRLRRL",
+        "pair": [
+          334,
+          461
+        ],
+        "coordinate": "b",
+        "value": 461
+      }
+    },
+    {
+      "prime": 463,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRLRRLRL",
+        "pair": [
+          293,
+          463
+        ],
+        "coordinate": "b",
+        "value": 463
+      }
+    },
+    {
+      "prime": 467,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRLLRLRL",
+        "pair": [
+          286,
+          467
+        ],
+        "coordinate": "b",
+        "value": 467
+      }
+    },
+    {
+      "prime": 479,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLLRRLRLRLRLL",
+        "pair": [
+          183,
+          479
+        ],
+        "coordinate": "b",
+        "value": 479
+      }
+    },
+    {
+      "prime": 487,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLRLRLRLRL",
+        "pair": [
+          301,
+          487
+        ],
+        "coordinate": "b",
+        "value": 487
+      }
+    },
+    {
+      "prime": 491,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLLRLRRLLRL",
+        "pair": [
+          288,
+          491
+        ],
+        "coordinate": "b",
+        "value": 491
+      }
+    },
+    {
+      "prime": 499,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRLRRLRLLRL",
+        "pair": [
+          290,
+          499
+        ],
+        "coordinate": "b",
+        "value": 499
+      }
+    },
+    {
+      "prime": 503,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLRRLRLRLRL",
+        "pair": [
+          311,
+          503
+        ],
+        "coordinate": "b",
+        "value": 503
+      }
+    },
+    {
+      "prime": 509,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRRLLRRLRL",
+        "pair": [
+          321,
+          509
+        ],
+        "coordinate": "b",
+        "value": 509
+      }
+    },
+    {
+      "prime": 521,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRLRLRLL",
+        "pair": [
+          199,
+          521
+        ],
+        "coordinate": "b",
+        "value": 521
+      }
+    },
+    {
+      "prime": 523,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRLLLRLRLL",
+        "pair": [
+          198,
+          523
+        ],
+        "coordinate": "b",
+        "value": 523
+      }
+    },
+    {
+      "prime": 541,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLLRRLRLRLL",
+        "pair": [
+          207,
+          541
+        ],
+        "coordinate": "b",
+        "value": 541
+      }
+    },
+    {
+      "prime": 547,
+      "kappa": 14,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRLRLRRLRLL",
+        "pair": [
+          212,
+          547
+        ],
+        "coordinate": "b",
+        "value": 547
+      }
+    },
+    {
+      "prime": 557,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLLLRLRRLL",
+        "pair": [
+          233,
+          557
+        ],
+        "coordinate": "b",
+        "value": 557
+      }
+    },
+    {
+      "prime": 563,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLLRLRRRLL",
+        "pair": [
+          247,
+          563
+        ],
+        "coordinate": "b",
+        "value": 563
+      }
+    },
+    {
+      "prime": 569,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRRRLRLRLL",
+        "pair": [
+          218,
+          569
+        ],
+        "coordinate": "b",
+        "value": 569
+      }
+    },
+    {
+      "prime": 571,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRLLRLLRLL",
+        "pair": [
+          209,
+          571
+        ],
+        "coordinate": "b",
+        "value": 571
+      }
+    },
+    {
+      "prime": 577,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLLRRRLRLL",
+        "pair": [
+          225,
+          577
+        ],
+        "coordinate": "b",
+        "value": 577
+      }
+    },
+    {
+      "prime": 587,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLLRRLRRLRL",
+        "pair": [
+          372,
+          587
+        ],
+        "coordinate": "b",
+        "value": 587
+      }
+    },
+    {
+      "prime": 593,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLLRLRLRL",
+        "pair": [
+          366,
+          593
+        ],
+        "coordinate": "b",
+        "value": 593
+      }
+    },
+    {
+      "prime": 599,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRLRRLRRLL",
+        "pair": [
+          253,
+          599
+        ],
+        "coordinate": "b",
+        "value": 599
+      }
+    },
+    {
+      "prime": 601,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRRLRRLRRLL",
+        "pair": [
+          254,
+          601
+        ],
+        "coordinate": "b",
+        "value": 601
+      }
+    },
+    {
+      "prime": 607,
+      "kappa": 15,
+      "fibonacci_floor_depth": 14,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLLRRLRLRRLL",
+        "pair": [
+          255,
+          607
+        ],
+        "coordinate": "b",
+        "value": 607
+      }
+    },
+    {
+      "prime": 613,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLRLLRRLLRL",
+        "pair": [
+          359,
+          613
+        ],
+        "coordinate": "b",
+        "value": 613
+      }
+    },
+    {
+      "prime": 617,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRRLLRLLRLL",
+        "pair": [
+          226,
+          617
+        ],
+        "coordinate": "b",
+        "value": 617
+      }
+    },
+    {
+      "prime": 619,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRLLRRLLL",
+        "pair": [
+          181,
+          619
+        ],
+        "coordinate": "b",
+        "value": 619
+      }
+    },
+    {
+      "prime": 631,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRRLRLRLRLRL",
+        "pair": [
+          390,
+          631
+        ],
+        "coordinate": "b",
+        "value": 631
+      }
+    },
+    {
+      "prime": 641,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRRLRLLRRLL",
+        "pair": [
+          265,
+          641
+        ],
+        "coordinate": "b",
+        "value": 641
+      }
+    },
+    {
+      "prime": 643,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLLRLRLRRL",
+        "pair": [
+          465,
+          643
+        ],
+        "coordinate": "b",
+        "value": 643
+      }
+    },
+    {
+      "prime": 647,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLRLLRLRRLL",
+        "pair": [
+          271,
+          647
+        ],
+        "coordinate": "b",
+        "value": 647
+      }
+    },
+    {
+      "prime": 653,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRLLRLRLRL",
+        "pair": [
+          403,
+          653
+        ],
+        "coordinate": "b",
+        "value": 653
+      }
+    },
+    {
+      "prime": 659,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRLRLRRLRL",
+        "pair": [
+          417,
+          659
+        ],
+        "coordinate": "b",
+        "value": 659
+      }
+    },
+    {
+      "prime": 661,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRRLRRLRL",
+        "pair": [
+          419,
+          661
+        ],
+        "coordinate": "b",
+        "value": 661
+      }
+    },
+    {
+      "prime": 673,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRLRLLRRL",
+        "pair": [
+          474,
+          673
+        ],
+        "coordinate": "b",
+        "value": 673
+      }
+    },
+    {
+      "prime": 677,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRLLRLLRL",
+        "pair": [
+          391,
+          677
+        ],
+        "coordinate": "b",
+        "value": 677
+      }
+    },
+    {
+      "prime": 683,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLLRLRLLRL",
+        "pair": [
+          396,
+          683
+        ],
+        "coordinate": "b",
+        "value": 683
+      }
+    },
+    {
+      "prime": 691,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRRLRLRLLRL",
+        "pair": [
+          401,
+          691
+        ],
+        "coordinate": "b",
+        "value": 691
+      }
+    },
+    {
+      "prime": 701,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRRLLRLRL",
+        "pair": [
+          430,
+          701
+        ],
+        "coordinate": "b",
+        "value": 701
+      }
+    },
+    {
+      "prime": 709,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRLRRLLRL",
+        "pair": [
+          416,
+          709
+        ],
+        "coordinate": "b",
+        "value": 709
+      }
+    },
+    {
+      "prime": 719,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLRRLRRLRLRL",
+        "pair": [
+          446,
+          719
+        ],
+        "coordinate": "b",
+        "value": 719
+      }
+    },
+    {
+      "prime": 727,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRRLLRLLRLRL",
+        "pair": [
+          445,
+          727
+        ],
+        "coordinate": "b",
+        "value": 727
+      }
+    },
+    {
+      "prime": 733,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLRRLRLLRLRL",
+        "pair": [
+          449,
+          733
+        ],
+        "coordinate": "b",
+        "value": 733
+      }
+    },
+    {
+      "prime": 739,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLLRRLLRRLRL",
+        "pair": [
+          466,
+          739
+        ],
+        "coordinate": "b",
+        "value": 739
+      }
+    },
+    {
+      "prime": 743,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRRLRLRRLLRL",
+        "pair": [
+          436,
+          743
+        ],
+        "coordinate": "b",
+        "value": 743
+      }
+    },
+    {
+      "prime": 751,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLLLRLRLRLRL",
+        "pair": [
+          464,
+          751
+        ],
+        "coordinate": "b",
+        "value": 751
+      }
+    },
+    {
+      "prime": 757,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLLRLLRLRRLL",
+        "pair": [
+          317,
+          757
+        ],
+        "coordinate": "b",
+        "value": 757
+      }
+    },
+    {
+      "prime": 761,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLRRLRRLLL",
+        "pair": [
+          226,
+          761
+        ],
+        "coordinate": "b",
+        "value": 761
+      }
+    },
+    {
+      "prime": 769,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLLRLRRLLL",
+        "pair": [
+          227,
+          769
+        ],
+        "coordinate": "b",
+        "value": 769
+      }
+    },
+    {
+      "prime": 773,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLRLLRLRLRLL",
+        "pair": [
+          295,
+          773
+        ],
+        "coordinate": "b",
+        "value": 773
+      }
+    },
+    {
+      "prime": 787,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLRLRLRRLRLL",
+        "pair": [
+          305,
+          787
+        ],
+        "coordinate": "b",
+        "value": 787
+      }
+    },
+    {
+      "prime": 797,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLLRLLRRLL",
+        "pair": [
+          329,
+          797
+        ],
+        "coordinate": "b",
+        "value": 797
+      }
+    },
+    {
+      "prime": 809,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLLRLRLRLRLRLL",
+        "pair": [
+          309,
+          809
+        ],
+        "coordinate": "b",
+        "value": 809
+      }
+    },
+    {
+      "prime": 811,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLLRRLRLLRLL",
+        "pair": [
+          298,
+          811
+        ],
+        "coordinate": "b",
+        "value": 811
+      }
+    },
+    {
+      "prime": 821,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLRRLRLRRL",
+        "pair": [
+          595,
+          821
+        ],
+        "coordinate": "b",
+        "value": 821
+      }
+    },
+    {
+      "prime": 823,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRRLRRLLLRLL",
+        "pair": [
+          297,
+          823
+        ],
+        "coordinate": "b",
+        "value": 823
+      }
+    },
+    {
+      "prime": 827,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLRLLRLRRL",
+        "pair": [
+          596,
+          827
+        ],
+        "coordinate": "b",
+        "value": 827
+      }
+    },
+    {
+      "prime": 829,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRRLRLRLRRL",
+        "pair": [
+          600,
+          829
+        ],
+        "coordinate": "b",
+        "value": 829
+      }
+    },
+    {
+      "prime": 839,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRRLRRLLRLRLL",
+        "pair": [
+          319,
+          839
+        ],
+        "coordinate": "b",
+        "value": 839
+      }
+    },
+    {
+      "prime": 853,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRRLLRLRLRRLL",
+        "pair": [
+          358,
+          853
+        ],
+        "coordinate": "b",
+        "value": 853
+      }
+    },
+    {
+      "prime": 857,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLLRLRRLRL",
+        "pair": [
+          542,
+          857
+        ],
+        "coordinate": "b",
+        "value": 857
+      }
+    },
+    {
+      "prime": 859,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLRLRLLRRL",
+        "pair": [
+          605,
+          859
+        ],
+        "coordinate": "b",
+        "value": 859
+      }
+    },
+    {
+      "prime": 863,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLLLRLLRLRL",
+        "pair": [
+          528,
+          863
+        ],
+        "coordinate": "b",
+        "value": 863
+      }
+    },
+    {
+      "prime": 877,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLLRLRLRLRLRL",
+        "pair": [
+          542,
+          877
+        ],
+        "coordinate": "b",
+        "value": 877
+      }
+    },
+    {
+      "prime": 881,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLRRLRLLRL",
+        "pair": [
+          512,
+          881
+        ],
+        "coordinate": "b",
+        "value": 881
+      }
+    },
+    {
+      "prime": 883,
+      "kappa": 15,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLRLRLRLLRLRLRL",
+        "pair": [
+          545,
+          883
+        ],
+        "coordinate": "b",
+        "value": 883
+      }
+    },
+    {
+      "prime": 887,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLRLLRRLRL",
+        "pair": [
+          559,
+          887
+        ],
+        "coordinate": "b",
+        "value": 887
+      }
+    },
+    {
+      "prime": 907,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRRLRLRLRRLRL",
+        "pair": [
+          574,
+          907
+        ],
+        "coordinate": "b",
+        "value": 907
+      }
+    },
+    {
+      "prime": 911,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRRLRLRRLRLRL",
+        "pair": [
+          565,
+          911
+        ],
+        "coordinate": "b",
+        "value": 911
+      }
+    },
+    {
+      "prime": 919,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRLRLRLRLLL",
+        "pair": [
+          254,
+          919
+        ],
+        "coordinate": "b",
+        "value": 919
+      }
+    },
+    {
+      "prime": 929,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRRLRLRLRLLRL",
+        "pair": [
+          539,
+          929
+        ],
+        "coordinate": "b",
+        "value": 929
+      }
+    },
+    {
+      "prime": 937,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRRLLRLRLRLRL",
+        "pair": [
+          579,
+          937
+        ],
+        "coordinate": "b",
+        "value": 937
+      }
+    },
+    {
+      "prime": 941,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLLRRLRLLRRLL",
+        "pair": [
+          389,
+          941
+        ],
+        "coordinate": "b",
+        "value": 941
+      }
+    },
+    {
+      "prime": 947,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRRLLRLLRRLL",
+        "pair": [
+          391,
+          947
+        ],
+        "coordinate": "b",
+        "value": 947
+      }
+    },
+    {
+      "prime": 953,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLRRLRLLRRLL",
+        "pair": [
+          394,
+          953
+        ],
+        "coordinate": "b",
+        "value": 953
+      }
+    },
+    {
+      "prime": 967,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRRLRRLLRRLRLL",
+        "pair": [
+          374,
+          967
+        ],
+        "coordinate": "b",
+        "value": 967
+      }
+    },
+    {
+      "prime": 971,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLLRLRRLRLRLRLL",
+        "pair": [
+          371,
+          971
+        ],
+        "coordinate": "b",
+        "value": 971
+      }
+    },
+    {
+      "prime": 977,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLRLRLLLRLL",
+        "pair": [
+          351,
+          977
+        ],
+        "coordinate": "b",
+        "value": 977
+      }
+    },
+    {
+      "prime": 983,
+      "kappa": 16,
+      "fibonacci_floor_depth": 15,
+      "fibonacci_excess": 1,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLLLRLRLRLL",
+        "pair": [
+          375,
+          983
+        ],
+        "coordinate": "b",
+        "value": 983
+      }
+    },
+    {
+      "prime": 991,
+      "kappa": 16,
+      "fibonacci_floor_depth": 16,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRLLRRLRRLRL",
+        "pair": [
+          628,
+          991
+        ],
+        "coordinate": "b",
+        "value": 991
+      }
+    },
+    {
+      "prime": 997,
+      "kappa": 16,
+      "fibonacci_floor_depth": 16,
+      "fibonacci_excess": 0,
+      "witness": {
+        "root": "(0,1)",
+        "word": "RLLRLRRRLRLRLRLL",
+        "pair": [
+          381,
+          997
+        ],
+        "coordinate": "b",
+        "value": 997
+      }
+    }
+  ]
+}
