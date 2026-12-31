@@ -106,8 +106,8 @@ submission snapshots, see the [unnumbered index](papers/unnumbered/README.md).
 | Paper XLVII Lean companion v1.1 | versioned Lean proof closure and standalone reproduction package | [Zenodo DOI](https://doi.org/10.5281/zenodo.24667452) / [post-release byte binding](docs/release-anchors/paper47-lean-companion-v1.1.json) |
 | QMSG-2 Lean companion v1.0 | source-frozen finite Heisenberg geodesic-multiplicity proof companion; unnumbered manuscript | [Zenodo DOI](https://doi.org/10.5281/zenodo.24768146) / [source index](experiments/quotient_metric_spectral_geometry/README.md) |
 | QMSG-3 Lean companion v1.0 | source-frozen orbit-moment reconstruction proof companion; Appendix A.2 remains paper-only | [Zenodo DOI](https://doi.org/10.5281/zenodo.24770024) / [source index](experiments/quotient_metric_spectral_geometry/README.md) |
-| Proper-arc Lean companion v1.0 | Proof archive for the unnumbered proper-arc manuscript | [Zenodo DOI](https://doi.org/10.5281/zenodo.23941878) / [source anchor](experiments/proper_arc_registered_summaries/lean-source-anchor.v1.json) |
-| Future-event Lean companion v1.0 | Proof archive for the unnumbered future-event manuscript | [Zenodo DOI](https://doi.org/10.5281/zenodo.23914476) / [source anchor](experiments/future_event_minimal_quotient/lean-source-anchor.v1.json) |
+| Proper-arc Lean companion v1.0 | Frozen proof source for the unnumbered manuscript; listed on Zenodo as a supplement to Paper XLII | [Zenodo DOI](https://doi.org/10.5281/zenodo.23941878) / [source anchor](experiments/proper_arc_registered_summaries/lean-source-anchor.v1.json) |
+| Future-event Lean companion v1.0 | Frozen proof source for the unnumbered manuscript; listed on Zenodo as a supplement to Paper XLIII | [Zenodo DOI](https://doi.org/10.5281/zenodo.23914476) / [source anchor](experiments/future_event_minimal_quotient/lean-source-anchor.v1.json) |
 | CCS v2.1 | optional reproducibility, observation, open-problem, and history archive | <https://doi.org/10.5281/zenodo.21988041> |
 
 This is the current DOI index. [Historical publication identities](HISTORY.md#historical-publication-identities)

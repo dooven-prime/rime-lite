@@ -521,26 +521,38 @@ v1 schemas or Registry snapshots.
 ## Historical publication identities
 
 Earlier versions are immutable records, not current reader choices.
-This table retains superseded reader and software versions and older
-archive identities. The owning papers and their tagged or explicitly
-pinned sources preserve the release-local evidence.
+The tables use version-specific DOIs, not concept DOIs. Tagged or pinned
+sources preserve the release-local evidence.
 
-| Component | Topic | DOI / source |
+| Paper | Historical scope | Earlier edition DOI |
 |---|---|---|
-| Paper I v2.0 (historical) | earlier block spectral structure and conditional rationality criterion | <https://doi.org/10.5281/zenodo.21571403> |
-| Paper II v2.0 (historical) | earlier numerical sector and direct-transport census | <https://doi.org/10.5281/zenodo.21581072> |
-| Paper III v2.0 (historical) | earlier support-graph reachability and matrix-composition obstructions | <https://doi.org/10.5281/zenodo.21583070> |
-| Paper IV v2.1 (historical) | earlier collision geometry of joint spectra | <https://doi.org/10.5281/zenodo.21972335> |
-| Paper V v2.0 (historical) | earlier Boolean support and commutator accessibility | <https://doi.org/10.5281/zenodo.21634007> |
-| Paper XX v1.0 (historical) | carrier factorization, survivor recursion, and bounded image--kernel controls | <https://doi.org/10.5281/zenodo.22076736> |
-| Paper XXI v1.0 (historical) | finite-field route profiles and prefix-pole semantics | <https://doi.org/10.5281/zenodo.22078884> |
-| Paper XXII v1.0 (historical) | fixed-deficit rational dynamics and Catalan-Fibonacci envelopes | <https://doi.org/10.5281/zenodo.22109140> |
-| Paper XXVI v1.0 (historical) | pair-chain transfer operators, random synchronization, and sharp reset-word waiting envelopes | <https://doi.org/10.5281/zenodo.22637317> |
-| Paper XXVII v1.0 (historical) | entry sections, source-addressed completion relations, and fixed-scope relation-valued descent | <https://doi.org/10.5281/zenodo.22853891> |
-| Paper XLV v1.0 (historical) | actual joint log--endpoint realizability, quadratic normal forms, and exact all-right surplus rigidity | <https://doi.org/10.5281/zenodo.24187197> |
-| Fusion-log M5 Lean companion v1.0 | exact source archive preceding the separately deposited XLV v2.0 companion | [Zenodo DOI](https://doi.org/10.5281/zenodo.24123627) / [source anchor](docs/release-anchors/fusion-log-m5-source-v1.0.json) |
+| I | block spectral structure and conditional rationality | [v2.0](https://doi.org/10.5281/zenodo.21571403) |
+| II | numerical sectors and direct-transport census | [v2.0](https://doi.org/10.5281/zenodo.21581072) |
+| III | support-graph reachability and composition obstructions | [v2.0](https://doi.org/10.5281/zenodo.21583070) |
+| IV | collision geometry of joint spectra | [First edition](https://doi.org/10.5281/zenodo.21127271), [v2.0](https://doi.org/10.5281/zenodo.21620776), [v2.1](https://doi.org/10.5281/zenodo.21972335) |
+| V | local accessibility repair and later Boolean-support analysis | [First edition](https://doi.org/10.5281/zenodo.21152972), [v2.0](https://doi.org/10.5281/zenodo.21634007) |
+| VI | phase-transition geometry and linearized admissibility | [First edition](https://doi.org/10.5281/zenodo.21154656), [v2.0](https://doi.org/10.5281/zenodo.21634256) |
+| VII | generic-completion proposal and projected-composition incidence | [First edition](https://doi.org/10.5281/zenodo.21193940), [v2.0](https://doi.org/10.5281/zenodo.21634538), [v2.1](https://doi.org/10.5281/zenodo.21976516) |
+| VIII | static sectorized observable structures | [First edition](https://doi.org/10.5281/zenodo.21287278), [v2.0](https://doi.org/10.5281/zenodo.21700863) |
+| IX | observable dynamics and typed deformations | [First edition](https://doi.org/10.5281/zenodo.21287695), [v2.0](https://doi.org/10.5281/zenodo.21713306) |
+| X | observable pipeline and Registry evidence | [First edition](https://doi.org/10.5281/zenodo.21288036) |
+| XI | observable classification and typed wall morphology | [First edition](https://doi.org/10.5281/zenodo.21350768), [v1.1](https://doi.org/10.5281/zenodo.21453674) |
+| XII | SOF report specifications | [First edition](https://doi.org/10.5281/zenodo.21387462), [v2.0](https://doi.org/10.5281/zenodo.21870368) |
+| XIII | SOF report comparison and typed alignment | [First edition](https://doi.org/10.5281/zenodo.21449512), [v2.0](https://doi.org/10.5281/zenodo.21870778) |
+| XIV | SOF action semantics | [v2.0](https://doi.org/10.5281/zenodo.21880943) |
+| XX | carrier factorization, survivor recursion, and image--kernel controls | [v1.0](https://doi.org/10.5281/zenodo.22076736) |
+| XXI | finite-field route profiles and prefix-pole semantics | [v1.0](https://doi.org/10.5281/zenodo.22078884) |
+| XXII | fixed-deficit rational dynamics and Catalan-Fibonacci envelopes | [v1.0](https://doi.org/10.5281/zenodo.22109140) |
+| XXVI | pair-chain transfer operators and reset-word waiting envelopes | [v1.0](https://doi.org/10.5281/zenodo.22637317) |
+| XXVII | entry sections, source-addressed completions, and fixed-scope descent | [v1.0](https://doi.org/10.5281/zenodo.22853891) |
+| XLV | joint log--endpoint realizability, quadratic normal forms, and all-right rigidity | [v1.0](https://doi.org/10.5281/zenodo.24187197) |
+| XLVII | fusion elimination and exact history-cost extrema on stacked rings | [v1.0](https://doi.org/10.5281/zenodo.24404156) |
+
+| Archive | Historical scope | DOI / source |
+|---|---|---|
+| Fusion-log M4-B and M5 Lean companions | earlier source archives used by the XLV v2.0 companion | [M4-B v1.0](https://doi.org/10.5281/zenodo.23976349), [M5 v1.0](https://doi.org/10.5281/zenodo.24123627) / [provenance](docs/release-anchors/paper45-v2.0-publication.json) |
 | CCS v2.0 | earlier independent computational companion archive | <https://doi.org/10.5281/zenodo.21616956> |
-| RIME Lite v2.1 repository snapshot | accepted papers, contracts, Registry evidence, release tools, and exact-byte historical inputs | [Zenodo DOI](https://doi.org/10.5281/zenodo.22048358) / [GitHub Release](https://github.com/dooven-prime/rime-lite/releases/tag/rime-lite-v2.1) |
+| RIME Lite repository snapshots | archived software collections, separate from paper editions | [v2.0](https://doi.org/10.5281/zenodo.22004683), [v2.1](https://doi.org/10.5281/zenodo.22048358) / [v2.1 GitHub Release](https://github.com/dooven-prime/rime-lite/releases/tag/rime-lite-v2.1) |
 | Historical combined Papers I--III + CCS release | immutable first-version archive; current papers are maintained independently | <https://doi.org/10.5281/zenodo.21108197> |
 
 The historical repository v2.1 content commit is
