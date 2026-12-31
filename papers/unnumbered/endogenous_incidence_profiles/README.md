@@ -4,7 +4,9 @@
 [Bibliography](references.bib) |
 [Exact certificate and replay](../../../experiments/exploratory/structural_functionals/incidence_profiles/README.md)
 
-Unnumbered mathematical note, reader v0.1.
+Unnumbered mathematical note, reader v0.1. [Zenodo v0.1](https://doi.org/10.5281/zenodo.25819269)
+archives only the PDF. The [publication anchor](../../../docs/release-anchors/endogenous-incidence-profiles-v0.1.json)
+identifies the matching Git source and exact replay.
 
 [Paper VII v3.0](https://doi.org/10.5281/zenodo.25708565) proves the
 exact $2/9$ zero-route law when the canonical nine-sector frame is held

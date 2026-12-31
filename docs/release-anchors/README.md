@@ -52,6 +52,7 @@ not rewrite manifests or receipts that accurately recorded a candidate state.
 | Paper L v1.0 and separate Lean companion | [paper50-v1.0-publication.json](paper50-v1.0-publication.json) |
 | Paper XLVII Lean companion v1.1 | [paper47-lean-companion-v1.1.json](paper47-lean-companion-v1.1.json) |
 | Farey bad-prime depth v0.1 (unnumbered, PDF only) | [farey-bad-prime-depth-v0.1.json](farey-bad-prime-depth-v0.1.json) |
+| Endogenous incidence profiles v0.1 (unnumbered, PDF only) | [endogenous-incidence-profiles-v0.1.json](endogenous-incidence-profiles-v0.1.json) |
 
 Paper I v3.0's paired anchor binds the reader PDF, 37-member Lean source
 ZIP and checksum sidecar to the annotated content tag `paper1-v3.0` at

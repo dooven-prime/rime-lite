@@ -91,6 +91,7 @@ predecessor.
 | Farey bad-prime depth v0.1 (unnumbered) | first instability cutoffs, near-Fibonacci rigidity, and a finite prime census | [Zenodo DOI](https://doi.org/10.5281/zenodo.25798843) / [source and controls](papers/unnumbered/farey_bad_prime_depth/README.md) |
 | Fusion-log M5 Lean companion v1.0 | actual joint enumeration and literal-endpoint log fibres | [Zenodo DOI](https://doi.org/10.5281/zenodo.24123627) / [post-release byte binding](docs/release-anchors/fusion-log-m5-source-v1.0.json) |
 | Fusion-log representation v0.1 (unnumbered) | regular history increments and exact Fourier multiplicities for literal-endpoint observations | [Zenodo DOI](https://doi.org/10.5281/zenodo.25800009) / [source and controls](papers/unnumbered/fusion_log_representation/README.md) |
+| Endogenous incidence profiles v0.1 (unnumbered) | exact face-pair survival law and overlap of fixed and recomputed Rubik spectral frames | [Zenodo DOI](https://doi.org/10.5281/zenodo.25819269) / [source and replay](papers/unnumbered/endogenous_incidence_profiles/README.md) |
 | CCS v2.1 | optional reproducibility, observation, open-problem, and history archive | <https://doi.org/10.5281/zenodo.21988041> |
 | RIME Lite v2.1 repository snapshot | accepted papers, contracts, Registry evidence, release tools, and exact-byte historical inputs | [Zenodo DOI](https://doi.org/10.5281/zenodo.22048358) / [GitHub Release](https://github.com/dooven-prime/rime-lite/releases/tag/rime-lite-v2.1) |
 | Historical combined Papers I--III + CCS release | immutable first-version archive; current papers are maintained independently | <https://doi.org/10.5281/zenodo.21108197> |
@@ -124,6 +125,7 @@ tagged release closure.
 | check geometry and move conventions | [`docs/conventions.md`](docs/conventions.md) |
 | inspect reproducibility scripts | [`experiments/README.md`](experiments/README.md) |
 | read the three unnumbered QMSG manuscripts and their separately scoped proof companions | [QMSG public sources](experiments/quotient_metric_spectral_geometry/README.md) |
+| read the unnumbered note on endogenous Rubik incidence | [Incidence profiles reader and replay](papers/unnumbered/endogenous_incidence_profiles/README.md) |
 | read the submitted JCN author preprint and its Dataset guide | [`A Path Is Not a State`](papers/unnumbered/from_support_to_state/README.md) |
 | read the HAL registered-absorption preprint and later Lean companion | [HAL v1 snapshot](papers/unnumbered/circular_coalescence_counts/README.md) |
 | read the proper-arc preprint and archived Lean companion | [HAL v1 snapshot and Lean companion](papers/unnumbered/proper_arc_registered_summaries/README.md) |
