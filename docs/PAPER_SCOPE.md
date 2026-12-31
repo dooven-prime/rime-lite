@@ -152,17 +152,9 @@ level.
 
 ## Authority Boundaries
 
-Authority is typed rather than represented by one universal precedence list:
-
-- **Semantic authority:** the owning versioned manuscript determines
-  definitions, hypotheses, theorem statements, ownership, and claim
-  boundaries. Public companions summarize but do not replace it.
-- **Evidence authority:** declared source inputs, the owning versioned result
-  record, and its passing validator determine public numerical values,
-  censuses, digests, and computational certificates.
-- **Release-identity authority:** a published Zenodo record fixes the title,
-  authorship, version, deposited files, DOI, and date of that release. The root
-  release table indexes those identities.
+The owning manuscript determines the claim. The separate owners for
+evidence, deposit identity and theorem-to-source correspondence are
+listed under [Source Authority](README.md#source-authority).
 
 A disagreement between manuscript prose and owning evidence blocks a new
 release. Internal notes, archive placement, runtime execution, and passing

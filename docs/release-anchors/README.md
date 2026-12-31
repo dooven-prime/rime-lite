@@ -58,7 +58,6 @@ publications; [History](../../HISTORY.md) retains earlier identities.
 | Endogenous incidence profiles v0.1 (unnumbered, PDF only) | [endogenous-incidence-profiles-v0.1.json](endogenous-incidence-profiles-v0.1.json) |
 | Paper II v3.0 original PDF-only anchor | [paper2-v3.0.json](paper2-v3.0.json) |
 | Paper III v3.0 original PDF-only anchor | [paper3-v3.0.json](paper3-v3.0.json) |
-| Endogenous incidence profiles v0.1 (unnumbered, PDF only) | [endogenous-incidence-profiles-v0.1.json](endogenous-incidence-profiles-v0.1.json) |
 | Fusion-log M5 source v1.0 | [fusion-log-m5-source-v1.0.json](fusion-log-m5-source-v1.0.json) |
 | QMSG separate Lean companions | [qmsg-lean-companions-v1.json](qmsg-lean-companions-v1.json) |
 
@@ -75,12 +74,11 @@ and [validator](../../tools/release/post_release_anchor.py).
 Paper-local verifiers and archive commands are indexed in
 [tools/release](../../tools/release/) and [experiments](../../experiments/README.md).
 
-Paper XXVII v2.0 deposits the reader and Five-Cell Elimination Supplement;
-the source bridge and finite controls remain at its content tag.
-The historical PDF-only anchors for II and III are retained alongside
-their later paired records. Paper XLV v2.0 uses the explicit accepted
-commit rather than assuming a tag; its archived software is separate.
-Paper XLVII v1.0 and v1.1 remain distinct.
+For the exact file set and source identity of one edition, use its
+record rather than the current paper directory. The unnumbered
+[proper-arc](../../experiments/proper_arc_registered_summaries/lean-source-anchor.v1.json)
+and [future-event](../../experiments/future_event_minimal_quotient/lean-source-anchor.v1.json)
+Lean source anchors remain with their owning archives.
 
 ## Post-release supplements and historical resolution
 
@@ -111,4 +109,3 @@ The complete pre-consolidation release-specific navigation remains at
 [the immutable 2026-12-31 baseline](https://github.com/dooven-prime/rime-lite/blob/8167cca978257fcb423ab511e3d060c402cd8342/docs/release-anchors/README.md).
 Publication anchoring establishes byte identity, not mathematical truth,
 validator independence, or permission to silently re-pin a consumer.
-

@@ -2,26 +2,16 @@
 
 This document is the public navigation map for the Representation-Induced
 Mechanics and Evolution (RIME) program. It identifies semantic ownership,
-typed interfaces and promotion boundaries across Papers I--L and independently scoped unnumbered research. It is not a
-proof document, release ledger, result record, or substitute for an owning
-manuscript.
+typed interfaces and promotion boundaries across Papers I--L and
+independently scoped unnumbered research. It does not replace the owning
+manuscripts or evidence records.
 
 ## 1. Purpose, Authority, and Release Identity
 
-Definitions, hypotheses, theorem statements, and claim boundaries belong to
-the owning versioned manuscript. Project-specific numerical values and
-computational certificates belong to their declared inputs, versioned result
-records, and passing validators.
-
-Public release identities, current versions, DOIs, and repository migration
-status are maintained in the root [Public Release table](../README.md#public-release)
-and accepted release manifests. This map describes semantic ownership and does
-not redefine release status.
-
-As a maintenance rule, candidate architecture first converges in the owning
-manuscript and internal planning documents. This public map is normally updated
-after the relevant ownership boundary has been accepted for release. Earlier
-changes are reserved for correcting or narrowing an already public description.
+This map explains the relationships between lines. [Paper scope](PAPER_SCOPE.md)
+routes to individual claim owners; the [DOI index](../README.md#public-release)
+identifies current deposits. See [documentation ownership](README.md#source-authority)
+for the separate evidence, formalization and history records.
 
 Cross-paper citations identify compatible interfaces. They do not import
 hypotheses, promote evidence, or turn neighboring papers into a dependency
@@ -29,8 +19,8 @@ chain.
 
 ## 2. One-Page Program Architecture
 
-The program moves from represented source structure to typed objects and then
-to increasingly downstream records:
+The SOF branch moves from represented source structure to typed objects
+and then to downstream records:
 
 ```text
 represented source structure
@@ -60,6 +50,10 @@ Every cross-layer promotion requires an explicit certificate.
 
 No line asserts a profile-independent observable invariant or a universal law
 that uniquely determines behavior.
+
+<a name="3-public-paper-arc-papers-i--xv"></a>
+<a name="independent-computational-case-study"></a>
+<a name="active-post-protocol-mathematics"></a>
 
 ## 3. Public Paper Arc
 

@@ -16,6 +16,7 @@ experiments/paperN/
 |-- README.md       paper-local artifact and claim map
 |-- validation/     current citable validation
 |-- results/        generated records, observations, and run summaries
+|-- lean/           proof sources and audit entry points, where provided
 `-- archive/        retired experiments and historical provenance
 ```
 
@@ -29,63 +30,28 @@ Paper-facing computations write generated records under the owning
 
 ## Paper Routing
 
-| Paper | Owning entry | Topic |
-|---|---|---|
-| I | [paper1/README.md](paper1/README.md) | Exact canonical spectrum and full-walk lower bound |
-| II | [paper2/README.md](paper2/README.md) | Exact joint sectors and direct transport |
-| III | [paper3/README.md](paper3/README.md) | Support-graph and matrix-composition obstructions |
-| IV | [paper4/README.md](paper4/README.md) | Collision geometry of joint spectra |
-| V | [paper5/README.md](paper5/README.md) | Routed saturation, words, commutators and Lie depth |
-| VI | [paper6/README.md](paper6/README.md) | Linearized spectral admissibility |
-| VII | [paper7/README.md](paper7/README.md) | Incidence, rank protection and fixed-frame 2/9 law |
-| VIII | [paper8/README.md](paper8/README.md) | Static sectorized observable objects |
-| IX | [paper9/README.md](paper9/README.md) | Observable deformations |
-| X | [paper10/README.md](paper10/README.md) | Capability-aware compilation and Registry evidence |
-| XI | [paper11/README.md](paper11/README.md) | Typed wall morphology |
-| XII | [paper12/README.md](paper12/README.md) | Realization-relative report protocol |
-| XIII | [paper13/README.md](paper13/README.md) | Aligned sparse audit comparisons |
-| XIV | [paper14/README.md](paper14/README.md) | Context and policy-relative candidate dispositions |
-| XV | [paper15/README.md](paper15/README.md) | Evidence-bound revision and revalidation |
-| XVI | [paper16/README.md](paper16/README.md) | MaleCNS structural and dynamic descent |
-| XVII | [paper17/00_START_HERE.md](paper17/00_START_HERE.md) | Post-transient coarse factorization |
-| XVIII | [paper18/README.md](paper18/README.md) | One-step predictive refinement |
-| XIX | [paper19/](paper19/) | Transport coarse-graining and intertwining Gram defect |
-| XX | [paper20/README.md](paper20/README.md) | All-depth carrier accessibility |
-| XXI | [paper21/README.md](paper21/README.md) | Sharp finite-field stability and generic route counting |
-| XXII | [paper22/README.md](paper22/README.md) | Farey classification, Catalan-Fibonacci envelopes and stabilization |
-| XXIII | [paper23/README.md](paper23/README.md) | Pair hitting, corridors and Schreier waiting |
-| XXIV | [paper24/README.md](paper24/README.md) | Finite typed-context descent |
-| XXV | [paper25/README.md](paper25/README.md) | Aligned diagnostics and carrier-local perturbation |
-| XXVI | [v2 companion](paper26/README.v2.md) | Sharp random absorption and Perron envelopes |
-| XXVII | [paper27/README.md](paper27/README.md) | Entry sections, exact shortest fibers and faithful typed bridge |
-| XXVIII | [paper28/README.md](paper28/README.md) | Finite mechanisms and recursive return |
-| XXIX | [paper29/README.md](paper29/README.md) | Raw rank-five first-exit frontiers |
-| XXX | [paper30/README.md](paper30/README.md) | General-defect return groups and orbit reduction |
-| XXXI | [paper31/README.md](paper31/README.md) | Branch-normalized partial returns |
-| XXXII | [paper32/README.md](paper32/README.md) | Lane geometry and one-lane dichotomy |
-| XXXIII | [paper33/README.md](paper33/README.md) | Source-addressed stabilizer incidence |
-| XXXIV | [paper34/README.md](paper34/README.md) | Terminal orientation and survivor incidence |
-| XXXV | [paper35/README.md](paper35/README.md) | Order-phase survivor frontiers |
-| XXXVI | [paper36/README.md](paper36/README.md) | Signed lane exits |
-| XXXVII | [paper37/README.md](paper37/README.md) | Guarded lineage permutation groups |
-| XXXVIII | [paper38/README.md](paper38/README.md) | Budgeted return layers |
-| XXXIX | [paper39/README.md](paper39/README.md) | Event-anchored fusion ancestry |
-| XL | [paper40/README.md](paper40/README.md) | Consumer-relative state sufficiency |
-| XLI | [paper41/](paper41/) | Registered absorption chains |
-| XLII | [paper42/](paper42/) | Proper-arc summaries |
-| XLIII | [paper43/](paper43/) | Future-event minimal quotients |
-| XLIV | [paper44/](paper44/) | Prefix-memory observers |
-| XLV | [published archive navigation](../tools/release/paper45_v2/README.md) | Joint log-endpoint realizability and exact rank radii |
-| XLVI | [paper46/](paper46/) | Guarded two-ring fusion and endpoint costs |
-| XLVII | [paper47/](paper47/) | Global total history-cost premium |
-| XLVIII | [paper48/README.md](paper48/README.md) | Complete-log quotient and distinguishing depth |
-| XLIX | [published archive navigation](../tools/release/paper49_lean/README.md) | Euclidean dimension and affine margin |
-| L | [paper50/](paper50/) | Factorial left factors and metric slack scales |
+| Papers | Owning reproduction entries |
+|---|---|
+| I–VII | [I](paper1/README.md) · [II](paper2/README.md) · [III](paper3/README.md) · [IV](paper4/README.md) · [V](paper5/README.md) · [VI](paper6/README.md) · [VII](paper7/README.md) |
+| VIII–XV | [VIII](paper8/README.md) · [IX](paper9/README.md) · [X](paper10/README.md) · [XI](paper11/README.md) · [XII](paper12/README.md) · [XIII](paper13/README.md) · [XIV](paper14/README.md) · [XV](paper15/README.md) |
+| XVI–XIX | [XVI](paper16/README.md) · [XVII](paper17/00_START_HERE.md) · [XVIII](paper18/README.md) · [XIX](../tools/release/paper19_v1/README.md) |
+| XX–XXV | [XX](paper20/README.md) · [XXI](paper21/README.md) · [XXII](paper22/README.md) · [XXIII](paper23/README.md) · [XXIV](paper24/README.md) · [XXV](paper25/README.md) |
+| XXVI–XXIX | [XXVI](paper26/README.v2.md) · [XXVII](paper27/README.v2.md) · [XXVIII](paper28/README.md) · [XXIX](paper29/README.md) |
+| XXX–XXXVIII | [XXX](paper30/README.md) · [XXXI](paper31/README.md) · [XXXII](paper32/README.md) · [XXXIII](paper33/README.md) · [XXXIV](paper34/README.md) · [XXXV](paper35/README.md) · [XXXVI](paper36/README.md) · [XXXVII](paper37/README.md) · [XXXVIII](paper38/README.md) |
+| XXXIX–XLIV | [XXXIX](paper39/README.md) · [XL](paper40/README.md) · [XLI](paper41/README.md) · [XLII](paper42/README.md) · [XLIII](paper43/README.md) · [XLIV](paper44/README.md) |
+| XLV–L | [XLV](../tools/release/paper45_v2/README.md) · [XLVI](paper46/README.md) · [XLVII](paper47/README.md) · [XLVIII](paper48/README.md) · [XLIX](../tools/release/paper49_lean/README.md) · [L](paper50/README.md) |
 
-The owning README, formalization map and declared source closure govern
-each computation. For published archive navigation and historical
-candidate-state wording, see the [release anchors](../docs/release-anchors/README.md).
-The topic column is not a claim that all results are formally verified.
+The paper-local formalization map identifies which statements have Lean
+declarations; the owning closure specifies what is replayed. The paper,
+finite controls and any separate software deposit may have different
+coverage. Use [release anchors](../docs/release-anchors/README.md) for
+publication byte identity, not to infer proof coverage.
+
+The [Paper XVI v1.0 reproduction guide](../REPRODUCE.md) is specific to
+that release's historical materialization audit.
+
+<a name="unnumbered-mathematical-companions"></a>
+<a name="unnumbered-mathematical-manuscripts"></a>
 
 ## Unnumbered Preprint Companions
 
@@ -155,11 +121,6 @@ does not replace the executable certificate or the final release run.
 - Keep operator, routed-product, full-word, commutator, and Lie-depth outputs
   typed separately.
 
-Repository-wide regression tests use:
-
-```bash
-python tests/run_all_tests.py
-```
-
-The owning paper README remains the source for any additional slow,
+Use the [repository verification commands](../README.md#reproducibility)
+for shared checks. The owning paper README lists any additional slow,
 environment-specific, or release-validation command.

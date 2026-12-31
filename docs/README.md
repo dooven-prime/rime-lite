@@ -63,18 +63,19 @@ definition source, or claim authority for the independent papers.
 
 ## Source Authority
 
-Authority depends on the kind of statement:
+| Information | Maintained in |
+|---|---|
+| Research lines and interfaces | [Program map](PROGRAM_MAP.md) |
+| Individual claim ownership and limits | [Paper scope](PAPER_SCOPE.md), with definitions and theorems in the owning manuscript |
+| Current paper and software deposit identifiers | [Public Release](../README.md#public-release) |
+| Superseded editions and corrections | [History](../HISTORY.md) |
+| Deposited files and immutable source identities | The JSON records in [Release anchors](release-anchors/README.md) or the owning archive |
+| Reproduction commands, numerical evidence and Lean statement coverage | The owning package and formalization map, reached through [Experiments](../experiments/README.md) |
+| Exploratory or optional archive material | [Exploratory packages](../experiments/exploratory/README.md) and [CCS](../ccs/README.md), each under its stated scope |
 
-- The owning versioned manuscript determines definitions, hypotheses,
-  theorem statements, ownership, and claim boundaries.
-- Declared source inputs, versioned result records, and passing validators
-  determine project-specific numerical values, censuses, digests, and
-  computational certificates.
-- Published Zenodo records determine release identity. The root release table
-  indexes those immutable identities without promoting repository candidates
-  to published versions.
-- These public companions summarize the owning sources. CCS v2.1 supplies
-  optional reproducibility records and historical context only.
+A public DOI identifies the deposit; the tag or pinned commit identifies
+the source. A Lean companion records its covered statements and does not
+silently formalize the rest of the manuscript.
 
 A manuscript/evidence disagreement blocks release; prose precedence does not
 resolve a numerical mismatch.
@@ -85,12 +86,8 @@ moving fields, or represented genericity.
 
 ## Repository Boundary
 
-The public documentation covers the published Papers I--XV architecture, the
-independently scoped Papers XVI--XVIII network studies, and Papers
-XX--XLVIII mathematical lines. Author-side planning, exploratory research
-routing, release migration status, and historical working notes are outside
-this public documentation index.
-
-Post-release tag/DOI byte bindings are indexed separately under
-[`release-anchors/`](release-anchors/). They are downstream metadata, not
-members of the owning papers' frozen evidence closures.
+The [program map](PROGRAM_MAP.md#3-public-paper-arc) defines the public
+research range, including independent unnumbered notes. Author-side plans,
+unregistered exploration and historical working notes do not extend that
+range. Post-release anchors are downstream metadata, not members of
+frozen paper evidence closures.

@@ -10,11 +10,9 @@ runnable commands or explicit non-runnable boundary.
 by paper-local experiment maps and source-addressed release records; a paper
 may explicitly register a bounded subset of a public exploratory package.
 
-This is the public index of pre-admission controls and research-program
-packages. A result enters paper evidence only by explicit source-addressed
-registration. The historical exploratory census remains separate from
-later independent published notes; publication of a bounded exact replay
-does not promote the rest of its package.
+This index routes to public exploratory packages. For released readers
+and their separate exact controls, use the [unnumbered index](../../papers/unnumbered/README.md)
+and [paper-local experiment routing](../README.md).
 
 ## Public Package Contract
 
@@ -47,22 +45,13 @@ a checked proof.
 This index lists packages whose public source and result closure has been
 reviewed. It is not a catalogue of every author-side exploratory directory.
 
-| Package | Public status | Upstream interface | Paper-local registration | Public upper bound |
-|---|---|---|---|---|
-| [Routed-incidence profiles](structural_functionals/incidence_profiles/) | [Published unnumbered note v0.1](../../papers/unnumbered/endogenous_incidence_profiles/README.md) and exact replay; historical census exploratory | Paper VII fixed-frame incidence | Paper VII v2.1 registration inputs and v3.0 replay helpers unchanged | Exact endogenous classification for eight selected quarter turns only |
-| [Finite Fuchsian-Schreier carriers](carrier_realizations/fuchsian_schreier/) | runnable public exploratory package | Paper VIII marked finite-permutation carrier interface | Paper VIII v2.1 registers exactly the modular and bounded triangle JSON bundles through a paper-owned certificate and receipt | exact finite carrier candidates within the declared census bounds |
+| Package | Evidence boundary |
+|---|---|
+| [Routed-incidence profiles](structural_functionals/incidence_profiles/) | Historical numerical profiles remain exploratory. The [endogenous incidence note](../../papers/unnumbered/endogenous_incidence_profiles/README.md) certifies only its selected eight turns; [Paper VII](../paper7/README.md) uses separately registered inputs. |
+| [Finite Fuchsian-Schreier carriers](carrier_realizations/fuchsian_schreier/) | Bounded carrier census. [Paper VIII](../paper8/README.md) registers only the modular and bounded triangle bundles in its declared closure. |
 
-These two registrations are independent. Paper VII does not consume the
-Fuchsian-Schreier package, and Paper VIII does not consume the incidence-profile
-package. Public visibility of either package does not promote its remaining
-files or conclusions.
-
-Other author-side directions, including coarse graining, observable response,
-synchronizing transformations, contextual comparison, descent, and BCH
-composition, remain local Research Program work until their own public package
-contract and source-addressed closure are committed. Their presence in a local
-worktree is not a stable public entry point and is intentionally not indexed
-here.
+Local worktree experiments are not indexed until their public scope,
+inputs and replay entry are declared.
 
 ## Promotion Rule
 

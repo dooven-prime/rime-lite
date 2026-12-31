@@ -30,7 +30,7 @@ first-version claims remain historical.
 | Current Papers I--III (independent) | [I](../papers/paper1/) · [II](../papers/paper2/) · [III](../papers/paper3/) |
 | Current paper and archive DOIs | [Release index](../README.md#public-release) |
 | Paper-local exact controls | [Experiment routing](../experiments/README.md) |
-| CCS earlier versions and combined release | [Revision history](../HISTORY.md) · [v2.0](https://doi.org/10.5281/zenodo.21616956) · [first combined record](https://doi.org/10.5281/zenodo.21108197) |
+| CCS earlier versions and combined release | [Historical publication identities](../HISTORY.md#historical-publication-identities) |
 
 The historical combined title describes the old release package only.
 The current papers and CCS remain independently versioned.
@@ -42,4 +42,3 @@ finite calculations. Use the owning experiment README, not an archived
 CCS table, to reproduce an active paper claim. Cross-document consistency
 and cached-result checks are author-side controls, not a public theorem
 interface.
-

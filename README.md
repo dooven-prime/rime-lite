@@ -14,7 +14,7 @@ finite representation laboratory, not as a puzzle-solving problem.
 | Owning paper and claim boundary | [Paper scope](docs/PAPER_SCOPE.md) |
 | Published records and deposited bytes | [Current DOI index](#public-release) · [Release anchors](docs/release-anchors/README.md) |
 | Independent notes and historical preprints | [Unnumbered manuscripts](papers/unnumbered/README.md) |
-| Exact controls and paper-local reproduction | [Experiments](experiments/README.md) · [Reproduce](REPRODUCE.md) |
+| Exact controls and paper-local reproduction | [Experiments](experiments/README.md) · [Repository checks](#reproducibility) |
 | Public specifications and background | [Documentation](docs/README.md) · [Schemas](schemas/README.md) |
 | Historical versions and corrections | [History](HISTORY.md) |
 | Optional data archive | [CCS v2.1](ccs/README.md) |
@@ -23,10 +23,8 @@ finite representation laboratory, not as a puzzle-solving problem.
 ## Public Release
 
 The current index covers Papers I--L, independent unnumbered manuscripts,
-and separately published companion archives. The SOF protocol authority
-chain closes at Paper XV; Papers XVI--L are independently scoped research,
-not successive execution-protocol versions. The numbered papers and
-their declared evidence retain their own release identities.
+and separately published companion archives. For their mathematical
+relationships and boundaries, see the [program map](docs/PROGRAM_MAP.md).
 
 ### Numbered papers
 
@@ -108,7 +106,8 @@ submission snapshots, see the [unnumbered index](papers/unnumbered/README.md).
 | Paper XLVII Lean companion v1.1 | versioned Lean proof closure and standalone reproduction package | [Zenodo DOI](https://doi.org/10.5281/zenodo.24667452) / [post-release byte binding](docs/release-anchors/paper47-lean-companion-v1.1.json) |
 | QMSG-2 Lean companion v1.0 | source-frozen finite Heisenberg geodesic-multiplicity proof companion; unnumbered manuscript | [Zenodo DOI](https://doi.org/10.5281/zenodo.24768146) / [source index](experiments/quotient_metric_spectral_geometry/README.md) |
 | QMSG-3 Lean companion v1.0 | source-frozen orbit-moment reconstruction proof companion; Appendix A.2 remains paper-only | [Zenodo DOI](https://doi.org/10.5281/zenodo.24770024) / [source index](experiments/quotient_metric_spectral_geometry/README.md) |
-| Fusion-log M5 Lean companion v1.0 | actual joint enumeration and literal-endpoint log fibres | [Zenodo DOI](https://doi.org/10.5281/zenodo.24123627) / [post-release byte binding](docs/release-anchors/fusion-log-m5-source-v1.0.json) |
+| Proper-arc Lean companion v1.0 | Proof archive for the unnumbered proper-arc manuscript | [Zenodo DOI](https://doi.org/10.5281/zenodo.23941878) / [source anchor](experiments/proper_arc_registered_summaries/lean-source-anchor.v1.json) |
+| Future-event Lean companion v1.0 | Proof archive for the unnumbered future-event manuscript | [Zenodo DOI](https://doi.org/10.5281/zenodo.23914476) / [source anchor](experiments/future_event_minimal_quotient/lean-source-anchor.v1.json) |
 | CCS v2.1 | optional reproducibility, observation, open-problem, and history archive | <https://doi.org/10.5281/zenodo.21988041> |
 
 This is the current DOI index. [Historical publication identities](HISTORY.md#historical-publication-identities)
@@ -128,13 +127,9 @@ current and historical verification instructions.
 
 ### Independent Case Study and Post-Protocol Mathematical Lines
 
-Papers XVI--XVIII study declared MaleCNS models; XIX--XXV develop
-separate mathematical and diagnostic lines; XXVI--XL develop stochastic
-synchronization, source-addressed return geometry, and consumer-relative
-state sufficiency; XLI--L study circular histories, exact observers,
-enumeration, and metric representation. These are thematic groupings,
-not a dependency order. The owning manuscript supplies every hypothesis
-and claim boundary.
+See the [public paper arc](docs/PROGRAM_MAP.md#3-public-paper-arc) for
+thematic groupings, not a dependency order. The owning manuscript
+supplies every hypothesis and claim boundary.
 
 ## Repository Structure
 

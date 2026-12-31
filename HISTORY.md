@@ -6,9 +6,10 @@ repeated build output, and internal planning.
 
 The current publication list is the root
 [Public Release table](README.md#public-release). Earlier versions moved
-from that table are indexed under [historical publication identities](#historical-publication-identities). The owning manuscripts and
-their declared artifacts remain the authority for mathematical and
-computational claims.
+from that table are indexed under
+[historical publication identities](#historical-publication-identities).
+The owning manuscripts and their declared artifacts remain authoritative
+for mathematical and computational claims.
 
 ## 2026-12-31: Year-end documentation consolidation
 
@@ -19,13 +20,9 @@ The last preceding GitHub Release was
 (2026-09-26). The pre-consolidation master baseline is
 [`8167cca`](https://github.com/dooven-prime/rime-lite/commit/8167cca978257fcb423ab511e3d060c402cd8342).
 
-The December publication round includes Papers I--V and VII v3.0,
-XIX v1.0, XX--XXII and XXVI--XXVII v2.0, and Paper L v1.0.
-The independently published Farey bad-prime depth, fusion-log
-representation, and endogenous incidence profiles v0.1 notes retain
-their own source and publication records. See the
-[current index](README.md#public-release) and
-[release summary](docs/releases/2026-12-31.md).
+The [release summary](docs/releases/2026-12-31.md) records the research
+and publication changes since that release. Current readers and
+companion archives are listed in the [DOI index](README.md#public-release).
 
 No mathematical statement, paper-local evidence, release tag, deposited
 artifact, or machine-readable publication anchor is changed by this
@@ -523,10 +520,10 @@ v1 schemas or Registry snapshots.
 
 ## Historical publication identities
 
-Earlier versions are immutable records, not current reader choices. This
-table retains entries retired from the root DOI index during the 2026-12-31
-navigation consolidation. The owning papers and their tags preserve all
-release-local evidence and historical reader files.
+Earlier versions are immutable records, not current reader choices.
+This table retains superseded reader and software versions and older
+archive identities. The owning papers and their tagged or explicitly
+pinned sources preserve the release-local evidence.
 
 | Component | Topic | DOI / source |
 |---|---|---|
@@ -541,6 +538,8 @@ release-local evidence and historical reader files.
 | Paper XXVI v1.0 (historical) | pair-chain transfer operators, random synchronization, and sharp reset-word waiting envelopes | <https://doi.org/10.5281/zenodo.22637317> |
 | Paper XXVII v1.0 (historical) | entry sections, source-addressed completion relations, and fixed-scope relation-valued descent | <https://doi.org/10.5281/zenodo.22853891> |
 | Paper XLV v1.0 (historical) | actual joint log--endpoint realizability, quadratic normal forms, and exact all-right surplus rigidity | <https://doi.org/10.5281/zenodo.24187197> |
+| Fusion-log M5 Lean companion v1.0 | exact source archive preceding the separately deposited XLV v2.0 companion | [Zenodo DOI](https://doi.org/10.5281/zenodo.24123627) / [source anchor](docs/release-anchors/fusion-log-m5-source-v1.0.json) |
+| CCS v2.0 | earlier independent computational companion archive | <https://doi.org/10.5281/zenodo.21616956> |
 | RIME Lite v2.1 repository snapshot | accepted papers, contracts, Registry evidence, release tools, and exact-byte historical inputs | [Zenodo DOI](https://doi.org/10.5281/zenodo.22048358) / [GitHub Release](https://github.com/dooven-prime/rime-lite/releases/tag/rime-lite-v2.1) |
 | Historical combined Papers I--III + CCS release | immutable first-version archive; current papers are maintained independently | <https://doi.org/10.5281/zenodo.21108197> |
 
@@ -568,7 +567,9 @@ release-manifest commit `69b33d60ac729eeff45dfe42e79e68197cdd7f68`.
 - Correct public errors through a dated entry here.
 - Keep release workflow, temporary hashes, and editing-session notes out of
   this file.
-- Record immutable publication identities once in the root release table.
+- Keep the current DOI index at the root, and record superseded publication
+  identities in the historical table above. Exact byte bindings remain
+  in the owning release anchors.
 - Put current research plans in the private active-research documents, not in
   public history.
 - Never rewrite a published version in place; reopen it under a new version.
