@@ -57,7 +57,7 @@ reviewed. It is not a catalogue of every author-side exploratory directory.
 
 | Package | Public status | Upstream interface | Paper-local registration | Public upper bound |
 |---|---|---|---|---|
-| [Fixed-frame incidence profiles](structural_functionals/incidence_profiles/) | runnable public exploratory package | Paper VII one-route boundary and Paper VIII static carrier vocabulary | Paper VII v2.1 registers exactly four fixed-frame source artifacts | local propositions, exact finite controls, and bounded Computational Observations |
+| [Routed-incidence profiles](structural_functionals/incidence_profiles/) | exact v0.1 replay and historical exploratory census | Paper VII routed incidence and the canonical fixed-frame law | Paper VII v2.1 registration inputs and v3.0 replay helpers unchanged | exact endogenous classification for the eight selected quarter turns; historical numerical profiles remain exploratory |
 | [Finite Fuchsian-Schreier carriers](carrier_realizations/fuchsian_schreier/) | runnable public exploratory package | Paper VIII marked finite-permutation carrier interface | Paper VIII v2.1 registers exactly the modular and bounded triangle JSON bundles through a paper-owned certificate and receipt | exact finite carrier candidates within the declared census bounds |
 
 These two registrations are independent. Paper VII does not consume the

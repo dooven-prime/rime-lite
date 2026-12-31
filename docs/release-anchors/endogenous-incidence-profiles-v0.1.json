@@ -1,0 +1,19 @@
+{
+  "kind": "downstream-publication-metadata",
+  "title": "Endogenous Spectral Frames and Exact Routed-Incidence Laws",
+  "version": "0.1",
+  "resource_type": "publication-preprint",
+  "publication_date": "2026-12-31",
+  "doi": "10.5281/zenodo.25819269",
+  "record_url": "https://zenodo.org/records/25819269",
+  "source_commit": "1a130f024cd5528f37cf9de4a3730259f3359a35",
+  "deposited_pdf": {
+    "name": "Incidence-Profiles-reader-v0.1.pdf",
+    "source_path": "papers/unnumbered/endogenous_incidence_profiles/Incidence-Profiles-reader-v0.1.pdf",
+    "size": 59805,
+    "sha256": "2c8f75fb029343c618867bed1911f2007edde290a82ec388942df542396da31b"
+  },
+  "repository_only_controls": "experiments/exploratory/structural_functionals/incidence_profiles",
+  "replay_entrypoint": "experiments/exploratory/structural_functionals/incidence_profiles/validate_reader.py",
+  "references": ["10.5281/zenodo.25708565"]
+}

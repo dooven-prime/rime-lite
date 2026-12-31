@@ -1,0 +1,7839 @@
+{
+  "schema": "rime.exploratory.endogenous-incidence-exact.v1",
+  "claim_status": "Computational Certificate",
+  "certificate_kind": "exact_finite_algebraic",
+  "source_repo_data_sha256": "f1a79ee160cc994cb8b86dcc4db7d11cfe953badc13bf0d3adf9543fbe6f5588",
+  "family_generator_indices": [
+    0,
+    1,
+    3,
+    4,
+    12,
+    13,
+    15,
+    16
+  ],
+  "sector_roots": [
+    "(8, 0, 0, 0)",
+    "(5, 0, 1, 0)",
+    "(6, 0, 0, 0)",
+    "(4, 0, 0, 0)",
+    "(5, 0, -1, 0)",
+    "(2, 0, 0, 0)",
+    "(0, 0, 0, 0)"
+  ],
+  "dimensions": [
+    21,
+    26,
+    84,
+    31,
+    26,
+    32,
+    8
+  ],
+  "carrier_core_dimensions": {
+    "cp": [
+      1,
+      0,
+      2,
+      2,
+      0,
+      2,
+      1
+    ],
+    "ep": [
+      1,
+      2,
+      5,
+      1,
+      2,
+      1,
+      0
+    ],
+    "co": [
+      0,
+      0,
+      3,
+      2,
+      0,
+      3,
+      0
+    ],
+    "eo": [
+      1,
+      2,
+      5,
+      1,
+      2,
+      1,
+      0
+    ]
+  },
+  "counts": {
+    "supported": 1664,
+    "nonzero": 576,
+    "protected": 0,
+    "rank_sum_protected": 64,
+    "carrier_rank_sum_protected": 64,
+    "carrier_forced_zero": 256,
+    "within_carrier_zero": 832
+  },
+  "face_pair_counts_including_inverse_choices": {
+    "0,0": {
+      "supported": 104,
+      "nonzero": 80,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "within_carrier_zero": 8
+    },
+    "0,3": {
+      "supported": 104,
+      "within_carrier_zero": 40,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "nonzero": 48
+    },
+    "0,12": {
+      "supported": 104,
+      "within_carrier_zero": 80,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "nonzero": 8
+    },
+    "0,15": {
+      "supported": 104,
+      "within_carrier_zero": 80,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "nonzero": 8
+    },
+    "3,0": {
+      "supported": 104,
+      "within_carrier_zero": 40,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "nonzero": 48
+    },
+    "3,3": {
+      "supported": 104,
+      "nonzero": 80,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "within_carrier_zero": 8
+    },
+    "3,12": {
+      "supported": 104,
+      "within_carrier_zero": 80,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "nonzero": 8
+    },
+    "3,15": {
+      "supported": 104,
+      "within_carrier_zero": 80,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "nonzero": 8
+    },
+    "12,0": {
+      "supported": 104,
+      "within_carrier_zero": 80,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "nonzero": 8
+    },
+    "12,3": {
+      "supported": 104,
+      "within_carrier_zero": 80,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "nonzero": 8
+    },
+    "12,12": {
+      "supported": 104,
+      "nonzero": 80,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "within_carrier_zero": 8
+    },
+    "12,15": {
+      "supported": 104,
+      "within_carrier_zero": 40,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "nonzero": 48
+    },
+    "15,0": {
+      "supported": 104,
+      "within_carrier_zero": 80,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "nonzero": 8
+    },
+    "15,3": {
+      "supported": 104,
+      "within_carrier_zero": 80,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "nonzero": 8
+    },
+    "15,12": {
+      "supported": 104,
+      "within_carrier_zero": 40,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "nonzero": 48
+    },
+    "15,15": {
+      "supported": 104,
+      "nonzero": 80,
+      "protected": 0,
+      "rank_sum_protected": 4,
+      "carrier_rank_sum_protected": 4,
+      "carrier_forced_zero": 16,
+      "within_carrier_zero": 8
+    }
+  },
+  "triple_counts": {
+    "1,2,1": {
+      "supported": 64,
+      "nonzero": 16,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 48
+    },
+    "1,2,3": {
+      "supported": 64,
+      "nonzero": 16,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 48
+    },
+    "1,2,4": {
+      "supported": 64,
+      "nonzero": 16,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 48
+    },
+    "1,2,5": {
+      "supported": 64,
+      "carrier_forced_zero": 64,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0
+    },
+    "2,1,2": {
+      "supported": 64,
+      "nonzero": 32,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 32
+    },
+    "2,3,2": {
+      "supported": 64,
+      "nonzero": 64,
+      "protected": 0,
+      "rank_sum_protected": 64,
+      "carrier_rank_sum_protected": 64
+    },
+    "2,3,5": {
+      "supported": 64,
+      "within_carrier_zero": 64,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0
+    },
+    "2,4,2": {
+      "supported": 64,
+      "nonzero": 32,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 32
+    },
+    "2,5,2": {
+      "supported": 64,
+      "nonzero": 32,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 32
+    },
+    "2,5,3": {
+      "supported": 64,
+      "nonzero": 32,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 32
+    },
+    "3,2,1": {
+      "supported": 64,
+      "nonzero": 16,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 48
+    },
+    "3,2,3": {
+      "supported": 64,
+      "nonzero": 32,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 32
+    },
+    "3,2,4": {
+      "supported": 64,
+      "nonzero": 16,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 48
+    },
+    "3,2,5": {
+      "supported": 64,
+      "nonzero": 32,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 32
+    },
+    "3,5,2": {
+      "supported": 64,
+      "nonzero": 32,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 32
+    },
+    "3,5,3": {
+      "supported": 64,
+      "nonzero": 32,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 32
+    },
+    "4,2,1": {
+      "supported": 64,
+      "nonzero": 16,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 48
+    },
+    "4,2,3": {
+      "supported": 64,
+      "nonzero": 16,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 48
+    },
+    "4,2,4": {
+      "supported": 64,
+      "nonzero": 16,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 48
+    },
+    "4,2,5": {
+      "supported": 64,
+      "carrier_forced_zero": 64,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0
+    },
+    "5,2,1": {
+      "supported": 64,
+      "carrier_forced_zero": 64,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0
+    },
+    "5,2,3": {
+      "supported": 64,
+      "nonzero": 32,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 32
+    },
+    "5,2,4": {
+      "supported": 64,
+      "carrier_forced_zero": 64,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0
+    },
+    "5,2,5": {
+      "supported": 64,
+      "nonzero": 32,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0,
+      "within_carrier_zero": 32
+    },
+    "5,3,2": {
+      "supported": 64,
+      "within_carrier_zero": 64,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0
+    },
+    "5,3,5": {
+      "supported": 64,
+      "nonzero": 64,
+      "protected": 0,
+      "rank_sum_protected": 0,
+      "carrier_rank_sum_protected": 0
+    }
+  },
+  "canonical_overlap_Qsqrt5": [
+    [
+      [
+        "20",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "8/9",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1/9",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "13",
+        "26/5"
+      ],
+      [
+        "13",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "13",
+        "-26/5"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "13",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "13",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1/9",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "8/9",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "13",
+        "-26/5"
+      ],
+      [
+        "13",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "13",
+        "26/5"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "44",
+        "0"
+      ],
+      [
+        "22",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "8",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "9",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "18",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ]
+  ],
+  "rank_signatures": [
+    [
+      26,
+      84,
+      26,
+      13,
+      13,
+      "nonzero",
+      false,
+      64
+    ],
+    [
+      26,
+      84,
+      26,
+      13,
+      13,
+      "within_carrier_zero",
+      false,
+      192
+    ],
+    [
+      26,
+      84,
+      31,
+      13,
+      22,
+      "nonzero",
+      false,
+      32
+    ],
+    [
+      26,
+      84,
+      31,
+      13,
+      22,
+      "within_carrier_zero",
+      false,
+      96
+    ],
+    [
+      26,
+      84,
+      32,
+      13,
+      9,
+      "carrier_forced_zero",
+      false,
+      128
+    ],
+    [
+      31,
+      32,
+      31,
+      9,
+      9,
+      "nonzero",
+      false,
+      32
+    ],
+    [
+      31,
+      32,
+      31,
+      9,
+      9,
+      "within_carrier_zero",
+      false,
+      32
+    ],
+    [
+      31,
+      32,
+      84,
+      9,
+      9,
+      "nonzero",
+      false,
+      32
+    ],
+    [
+      31,
+      32,
+      84,
+      9,
+      9,
+      "within_carrier_zero",
+      false,
+      32
+    ],
+    [
+      31,
+      84,
+      26,
+      22,
+      13,
+      "nonzero",
+      false,
+      32
+    ],
+    [
+      31,
+      84,
+      26,
+      22,
+      13,
+      "within_carrier_zero",
+      false,
+      96
+    ],
+    [
+      31,
+      84,
+      31,
+      22,
+      22,
+      "nonzero",
+      false,
+      32
+    ],
+    [
+      31,
+      84,
+      31,
+      22,
+      22,
+      "within_carrier_zero",
+      false,
+      32
+    ],
+    [
+      31,
+      84,
+      32,
+      22,
+      9,
+      "nonzero",
+      false,
+      32
+    ],
+    [
+      31,
+      84,
+      32,
+      22,
+      9,
+      "within_carrier_zero",
+      false,
+      32
+    ],
+    [
+      32,
+      31,
+      32,
+      9,
+      9,
+      "nonzero",
+      false,
+      64
+    ],
+    [
+      32,
+      31,
+      84,
+      9,
+      22,
+      "within_carrier_zero",
+      false,
+      64
+    ],
+    [
+      32,
+      84,
+      26,
+      9,
+      13,
+      "carrier_forced_zero",
+      false,
+      128
+    ],
+    [
+      32,
+      84,
+      31,
+      9,
+      22,
+      "nonzero",
+      false,
+      32
+    ],
+    [
+      32,
+      84,
+      31,
+      9,
+      22,
+      "within_carrier_zero",
+      false,
+      32
+    ],
+    [
+      32,
+      84,
+      32,
+      9,
+      9,
+      "nonzero",
+      false,
+      32
+    ],
+    [
+      32,
+      84,
+      32,
+      9,
+      9,
+      "within_carrier_zero",
+      false,
+      32
+    ],
+    [
+      84,
+      26,
+      84,
+      13,
+      13,
+      "nonzero",
+      false,
+      64
+    ],
+    [
+      84,
+      26,
+      84,
+      13,
+      13,
+      "within_carrier_zero",
+      false,
+      64
+    ],
+    [
+      84,
+      31,
+      32,
+      22,
+      9,
+      "within_carrier_zero",
+      false,
+      64
+    ],
+    [
+      84,
+      31,
+      84,
+      22,
+      22,
+      "nonzero",
+      false,
+      64
+    ],
+    [
+      84,
+      32,
+      31,
+      9,
+      9,
+      "nonzero",
+      false,
+      32
+    ],
+    [
+      84,
+      32,
+      31,
+      9,
+      9,
+      "within_carrier_zero",
+      false,
+      32
+    ],
+    [
+      84,
+      32,
+      84,
+      9,
+      9,
+      "nonzero",
+      false,
+      32
+    ],
+    [
+      84,
+      32,
+      84,
+      9,
+      9,
+      "within_carrier_zero",
+      false,
+      32
+    ]
+  ],
+  "face_pair_route_tables_zero_based": {
+    "0,0": {
+      "1,2,1": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "1,2,3": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "1,2,4": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "2,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,2,1": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "3,2,3": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "3,2,4": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "3,2,5": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "4,2,1": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "4,2,3": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "4,2,4": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "0,3": {
+      "1,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "2,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,3": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,5": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "4,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "0,12": {
+      "1,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "0,15": {
+      "1,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "3,0": {
+      "1,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "2,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,3": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,5": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "4,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "3,3": {
+      "1,2,1": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "1,2,3": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "1,2,4": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "2,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,2,1": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "3,2,3": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "3,2,4": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "3,2,5": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "4,2,1": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "4,2,3": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "4,2,4": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "3,12": {
+      "1,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "3,15": {
+      "1,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "12,0": {
+      "1,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "12,3": {
+      "1,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "12,12": {
+      "1,2,1": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "1,2,3": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "1,2,4": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "2,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,2,1": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "3,2,3": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "3,2,4": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "3,2,5": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "4,2,1": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "4,2,3": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "4,2,4": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "12,15": {
+      "1,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "2,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,3": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,5": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "4,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "15,0": {
+      "1,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "15,3": {
+      "1,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,5,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "15,12": {
+      "1,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "2,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,3": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "3,2,5": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "4,2,1": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,3": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,4": {
+        "kind": "within_carrier_zero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    },
+    "15,15": {
+      "1,2,1": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "1,2,3": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "1,2,4": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "1,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,1,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,2": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "2,3,5": {
+        "kind": "within_carrier_zero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "2,4,2": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "2,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "2,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,2,1": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "3,2,3": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ]
+      },
+      "3,2,4": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "3,2,5": {
+        "kind": "nonzero",
+        "rank_a": 22,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,2": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "3,5,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "4,2,1": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "4,2,3": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 22,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "4,2,4": {
+        "kind": "nonzero",
+        "rank_a": 13,
+        "rank_b": 13,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "eo",
+          "ep"
+        ]
+      },
+      "4,2,5": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 13,
+        "rank_b": 9,
+        "carrier_a": [
+          "eo",
+          "ep"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,1": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,3": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,2,4": {
+        "kind": "carrier_forced_zero",
+        "rank_a": 9,
+        "rank_b": 13,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,2,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      },
+      "5,3,2": {
+        "kind": "within_carrier_zero",
+        "rank_a": 9,
+        "rank_b": 22,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp",
+          "eo",
+          "ep"
+        ],
+        "nonzero_product_carriers": []
+      },
+      "5,3,5": {
+        "kind": "nonzero",
+        "rank_a": 9,
+        "rank_b": 9,
+        "carrier_a": [
+          "co",
+          "cp"
+        ],
+        "carrier_b": [
+          "co",
+          "cp"
+        ],
+        "nonzero_product_carriers": [
+          "co",
+          "cp"
+        ]
+      }
+    }
+  },
+  "common_supported_triples": [
+    "1,2,1",
+    "1,2,3",
+    "1,2,4",
+    "1,2,5",
+    "2,1,2",
+    "2,3,2",
+    "2,3,5",
+    "2,4,2",
+    "2,5,2",
+    "2,5,3",
+    "3,2,1",
+    "3,2,3",
+    "3,2,4",
+    "3,2,5",
+    "3,5,2",
+    "3,5,3",
+    "4,2,1",
+    "4,2,3",
+    "4,2,4",
+    "4,2,5",
+    "5,2,1",
+    "5,2,3",
+    "5,2,4",
+    "5,2,5",
+    "5,3,2",
+    "5,3,5"
+  ],
+  "survival_by_face_relation": {
+    "same": [
+      "1,2,1",
+      "1,2,3",
+      "1,2,4",
+      "2,1,2",
+      "2,3,2",
+      "2,4,2",
+      "2,5,2",
+      "2,5,3",
+      "3,2,1",
+      "3,2,3",
+      "3,2,4",
+      "3,2,5",
+      "3,5,2",
+      "3,5,3",
+      "4,2,1",
+      "4,2,3",
+      "4,2,4",
+      "5,2,3",
+      "5,2,5",
+      "5,3,5"
+    ],
+    "opposite": [
+      "2,1,2",
+      "2,3,2",
+      "2,4,2",
+      "2,5,2",
+      "2,5,3",
+      "3,2,3",
+      "3,2,5",
+      "3,5,2",
+      "3,5,3",
+      "5,2,3",
+      "5,2,5",
+      "5,3,5"
+    ],
+    "perpendicular": [
+      "2,3,2",
+      "5,3,5"
+    ]
+  },
+  "zero_mechanisms_by_face_relation": {
+    "same": {
+      "1,2,5": "carrier_forced_zero",
+      "2,3,5": "within_carrier_zero",
+      "4,2,5": "carrier_forced_zero",
+      "5,2,1": "carrier_forced_zero",
+      "5,2,4": "carrier_forced_zero",
+      "5,3,2": "within_carrier_zero"
+    },
+    "opposite": {
+      "1,2,1": "within_carrier_zero",
+      "1,2,3": "within_carrier_zero",
+      "1,2,4": "within_carrier_zero",
+      "1,2,5": "carrier_forced_zero",
+      "2,3,5": "within_carrier_zero",
+      "3,2,1": "within_carrier_zero",
+      "3,2,4": "within_carrier_zero",
+      "4,2,1": "within_carrier_zero",
+      "4,2,3": "within_carrier_zero",
+      "4,2,4": "within_carrier_zero",
+      "4,2,5": "carrier_forced_zero",
+      "5,2,1": "carrier_forced_zero",
+      "5,2,4": "carrier_forced_zero",
+      "5,3,2": "within_carrier_zero"
+    },
+    "perpendicular": {
+      "1,2,1": "within_carrier_zero",
+      "1,2,3": "within_carrier_zero",
+      "1,2,4": "within_carrier_zero",
+      "1,2,5": "carrier_forced_zero",
+      "2,1,2": "within_carrier_zero",
+      "2,3,5": "within_carrier_zero",
+      "2,4,2": "within_carrier_zero",
+      "2,5,2": "within_carrier_zero",
+      "2,5,3": "within_carrier_zero",
+      "3,2,1": "within_carrier_zero",
+      "3,2,3": "within_carrier_zero",
+      "3,2,4": "within_carrier_zero",
+      "3,2,5": "within_carrier_zero",
+      "3,5,2": "within_carrier_zero",
+      "3,5,3": "within_carrier_zero",
+      "4,2,1": "within_carrier_zero",
+      "4,2,3": "within_carrier_zero",
+      "4,2,4": "within_carrier_zero",
+      "4,2,5": "carrier_forced_zero",
+      "5,2,1": "carrier_forced_zero",
+      "5,2,3": "within_carrier_zero",
+      "5,2,4": "carrier_forced_zero",
+      "5,2,5": "within_carrier_zero",
+      "5,3,2": "within_carrier_zero"
+    }
+  }
+}
