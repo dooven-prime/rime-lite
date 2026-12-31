@@ -4,14 +4,17 @@ This directory contains the public explanatory and reference documents for the
 RIME program. It complements the paper manuscripts but does not replace their
 theorems, hypotheses, claim status, or computational artifacts.
 
-Publication identities and DOIs are maintained only in the root
-[Public Release table](../README.md#public-release).
+Current publication identities are maintained in the root
+[Public Release table](../README.md#public-release); earlier editions in
+[History](../HISTORY.md#historical-publication-identities), and deposited-byte
+bindings in [Release anchors](release-anchors/README.md).
 
 ## Start Here
 
 | Reader goal | Document |
 |-------------|----------|
 | Read a concise research overview | [overview.md](overview.md) |
+| Browse independent notes and historical preprints | [Unnumbered manuscripts](../papers/unnumbered/README.md) |
 | Understand the full paper architecture and typed interfaces | [PROGRAM_MAP.md](PROGRAM_MAP.md) |
 | Compare circular-action observation, cost and consumer-sufficiency interfaces | [Observation, History, and Cost Interfaces](LAYER_INTERFACES_AND_NON_IMPLICATIONS.md) |
 | Trace Papers I--VII interfaces and promotion limits | [PRE_SOF_INTERFACE_MAP.md](PRE_SOF_INTERFACE_MAP.md) |

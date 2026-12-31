@@ -10,19 +10,11 @@ runnable commands or explicit non-runnable boundary.
 by paper-local experiment maps and source-addressed release records; a paper
 may explicitly register a bounded subset of a public exploratory package.
 
-This directory contains research-program packages and pre-admission controls.
-Most packages are not evidence for a released paper and none is an entry in
-the public SOF Registry by directory placement alone. A package may support a
-paper, including Paper XIII, only when a specific result is source-addressed
-and explicitly registered by that paper's experiment README and release
-manifest. Each package must declare its object, carrier, evidence boundary,
-validation commands, and promotion conditions.
-
-The exploratory line is parallel to the paper line. Papers VIII-XIII define
-the typed objects, admissibility, evidence, reports, and comparison interfaces
-consumed here. These packages test candidate quantities, comparison controls,
-and new carriers without changing those contracts or importing downstream
-action semantics.
+This is the public index of pre-admission controls and research-program
+packages. A result enters paper evidence only by explicit source-addressed
+registration. The historical exploratory census remains separate from
+later independent published notes; publication of a bounded exact replay
+does not promote the rest of its package.
 
 ## Public Package Contract
 
@@ -57,7 +49,7 @@ reviewed. It is not a catalogue of every author-side exploratory directory.
 
 | Package | Public status | Upstream interface | Paper-local registration | Public upper bound |
 |---|---|---|---|---|
-| [Routed-incidence profiles](structural_functionals/incidence_profiles/) | exact v0.1 replay and historical exploratory census | Paper VII routed incidence and the canonical fixed-frame law | Paper VII v2.1 registration inputs and v3.0 replay helpers unchanged | exact endogenous classification for the eight selected quarter turns; historical numerical profiles remain exploratory |
+| [Routed-incidence profiles](structural_functionals/incidence_profiles/) | [Published unnumbered note v0.1](../../papers/unnumbered/endogenous_incidence_profiles/README.md) and exact replay; historical census exploratory | Paper VII fixed-frame incidence | Paper VII v2.1 registration inputs and v3.0 replay helpers unchanged | Exact endogenous classification for eight selected quarter turns only |
 | [Finite Fuchsian-Schreier carriers](carrier_realizations/fuchsian_schreier/) | runnable public exploratory package | Paper VIII marked finite-permutation carrier interface | Paper VIII v2.1 registers exactly the modular and bounded triangle JSON bundles through a paper-owned certificate and receipt | exact finite carrier candidates within the declared census bounds |
 
 These two registrations are independent. Paper VII does not consume the
