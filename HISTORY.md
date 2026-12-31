@@ -4,10 +4,34 @@ This public log records release-level changes, mathematical corrections, and
 claim-boundary changes. It intentionally omits day-by-day editing notes,
 repeated build output, and internal planning.
 
-The canonical publication list is the root
-[Public Release table](README.md#public-release). The owning manuscripts and
-their declared artifacts remain the authority for mathematical and
-computational claims.
+The current publication list is the root
+[Public Release table](README.md#public-release). Earlier versions moved
+from that table are indexed under
+[historical publication identities](#historical-publication-identities).
+The owning manuscripts and their declared artifacts remain authoritative
+for mathematical and computational claims.
+
+## 2026-12-31: Year-end documentation consolidation
+
+The active navigation now separates the current DOI index, program map,
+paper-local evidence, publication anchors, and historical identities.
+The last preceding GitHub Release was
+[Paper XXVIII v1.0](https://github.com/dooven-prime/rime-lite/releases/tag/paper28-v1.0)
+(2026-09-26). The pre-consolidation master baseline is
+[`8167cca`](https://github.com/dooven-prime/rime-lite/commit/8167cca978257fcb423ab511e3d060c402cd8342).
+
+The [release summary](docs/releases/2026-12-31.md) records the research
+and publication changes since that release. Current readers and
+companion archives are listed in the [DOI index](README.md#public-release).
+
+No mathematical statement, paper-local evidence, release tag, deposited
+artifact, or machine-readable publication anchor is changed by this
+navigation consolidation. For full pre-consolidation explanatory text,
+see the immutable [root README](https://github.com/dooven-prime/rime-lite/blob/8167cca978257fcb423ab511e3d060c402cd8342/README.md),
+[program map](https://github.com/dooven-prime/rime-lite/blob/8167cca978257fcb423ab511e3d060c402cd8342/docs/PROGRAM_MAP.md),
+[release-anchor index](https://github.com/dooven-prime/rime-lite/blob/8167cca978257fcb423ab511e3d060c402cd8342/docs/release-anchors/README.md),
+[experiment index](https://github.com/dooven-prime/rime-lite/blob/8167cca978257fcb423ab511e3d060c402cd8342/experiments/README.md), and
+[public overview](https://github.com/dooven-prime/rime-lite/blob/8167cca978257fcb423ab511e3d060c402cd8342/docs/overview.md).
 
 ## 2026-12-21: Paper L Version 1.0
 
@@ -494,6 +518,47 @@ These releases retain their release-local terminology. Migration to the
 branched typed architecture requires new versions and must not mutate frozen
 v1 schemas or Registry snapshots.
 
+## Historical publication identities
+
+Earlier versions are immutable records, not current reader choices.
+The tables use version-specific DOIs, not concept DOIs. Tagged or pinned
+sources preserve the release-local evidence.
+
+| Paper | Historical scope | Earlier edition DOI |
+|---|---|---|
+| I | block spectral structure and conditional rationality | [v2.0](https://doi.org/10.5281/zenodo.21571403) |
+| II | numerical sectors and direct-transport census | [v2.0](https://doi.org/10.5281/zenodo.21581072) |
+| III | support-graph reachability and composition obstructions | [v2.0](https://doi.org/10.5281/zenodo.21583070) |
+| IV | collision geometry of joint spectra | [First edition](https://doi.org/10.5281/zenodo.21127271), [v2.0](https://doi.org/10.5281/zenodo.21620776), [v2.1](https://doi.org/10.5281/zenodo.21972335) |
+| V | local accessibility repair and later Boolean-support analysis | [First edition](https://doi.org/10.5281/zenodo.21152972), [v2.0](https://doi.org/10.5281/zenodo.21634007) |
+| VI | phase-transition geometry and linearized admissibility | [First edition](https://doi.org/10.5281/zenodo.21154656), [v2.0](https://doi.org/10.5281/zenodo.21634256) |
+| VII | generic-completion proposal and projected-composition incidence | [First edition](https://doi.org/10.5281/zenodo.21193940), [v2.0](https://doi.org/10.5281/zenodo.21634538), [v2.1](https://doi.org/10.5281/zenodo.21976516) |
+| VIII | static sectorized observable structures | [First edition](https://doi.org/10.5281/zenodo.21287278), [v2.0](https://doi.org/10.5281/zenodo.21700863) |
+| IX | observable dynamics and typed deformations | [First edition](https://doi.org/10.5281/zenodo.21287695), [v2.0](https://doi.org/10.5281/zenodo.21713306) |
+| X | observable pipeline and Registry evidence | [First edition](https://doi.org/10.5281/zenodo.21288036) |
+| XI | observable classification and typed wall morphology | [First edition](https://doi.org/10.5281/zenodo.21350768), [v1.1](https://doi.org/10.5281/zenodo.21453674) |
+| XII | SOF report specifications | [First edition](https://doi.org/10.5281/zenodo.21387462), [v2.0](https://doi.org/10.5281/zenodo.21870368) |
+| XIII | SOF report comparison and typed alignment | [First edition](https://doi.org/10.5281/zenodo.21449512), [v2.0](https://doi.org/10.5281/zenodo.21870778) |
+| XIV | SOF action semantics | [v2.0](https://doi.org/10.5281/zenodo.21880943) |
+| XX | carrier factorization, survivor recursion, and image--kernel controls | [v1.0](https://doi.org/10.5281/zenodo.22076736) |
+| XXI | finite-field route profiles and prefix-pole semantics | [v1.0](https://doi.org/10.5281/zenodo.22078884) |
+| XXII | fixed-deficit rational dynamics and Catalan-Fibonacci envelopes | [v1.0](https://doi.org/10.5281/zenodo.22109140) |
+| XXVI | pair-chain transfer operators and reset-word waiting envelopes | [v1.0](https://doi.org/10.5281/zenodo.22637317) |
+| XXVII | entry sections, source-addressed completions, and fixed-scope descent | [v1.0](https://doi.org/10.5281/zenodo.22853891) |
+| XLV | joint log--endpoint realizability, quadratic normal forms, and all-right rigidity | [v1.0](https://doi.org/10.5281/zenodo.24187197) |
+| XLVII | fusion elimination and exact history-cost extrema on stacked rings | [v1.0](https://doi.org/10.5281/zenodo.24404156) |
+
+| Archive | Historical scope | DOI / source |
+|---|---|---|
+| Fusion-log M4-B and M5 Lean companions | earlier source archives used by the XLV v2.0 companion | [M4-B v1.0](https://doi.org/10.5281/zenodo.23976349), [M5 v1.0](https://doi.org/10.5281/zenodo.24123627) / [provenance](docs/release-anchors/paper45-v2.0-publication.json) |
+| CCS v2.0 | earlier independent computational companion archive | <https://doi.org/10.5281/zenodo.21616956> |
+| RIME Lite repository snapshots | archived software collections, separate from paper editions | [v2.0](https://doi.org/10.5281/zenodo.22004683), [v2.1](https://doi.org/10.5281/zenodo.22048358) / [v2.1 GitHub Release](https://github.com/dooven-prime/rime-lite/releases/tag/rime-lite-v2.1) |
+| Historical combined Papers I--III + CCS release | immutable first-version archive; current papers are maintained independently | <https://doi.org/10.5281/zenodo.21108197> |
+
+The historical repository v2.1 content commit is
+`005e2453d508ba5e12136bf9005050ac72185ae5`. Its annotated tag points to
+release-manifest commit `69b33d60ac729eeff45dfe42e79e68197cdd7f68`.
+
 ## Retired Claims
 
 | Retired formulation | Current boundary |
@@ -514,7 +579,9 @@ v1 schemas or Registry snapshots.
 - Correct public errors through a dated entry here.
 - Keep release workflow, temporary hashes, and editing-session notes out of
   this file.
-- Record immutable publication identities once in the root release table.
+- Keep the current DOI index at the root, and record superseded publication
+  identities in the historical table above. Exact byte bindings remain
+  in the owning release anchors.
 - Put current research plans in the private active-research documents, not in
   public history.
 - Never rewrite a published version in place; reopen it under a new version.

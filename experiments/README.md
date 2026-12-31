@@ -16,6 +16,7 @@ experiments/paperN/
 |-- README.md       paper-local artifact and claim map
 |-- validation/     current citable validation
 |-- results/        generated records, observations, and run summaries
+|-- lean/           proof sources and audit entry points, where provided
 `-- archive/        retired experiments and historical provenance
 ```
 
@@ -29,92 +30,48 @@ Paper-facing computations write generated records under the owning
 
 ## Paper Routing
 
-| Paper | Experiment entry point | Scope |
-|-------|------------------------|-------|
-| I | [paper1/README.md](paper1/README.md) | block spectral census and arithmetic controls |
-| II | [paper2/README.md](paper2/README.md) | registered sectors and direct transport |
-| III | [paper3/README.md](paper3/README.md) | support graph versus projected composition |
-| IV | [paper4/README.md](paper4/README.md) | fixed collision geometry and numerical registration |
-| V | [paper5/README.md](paper5/README.md) | support, products, words, commutators, and Lie depth |
-| VI | [paper6/README.md](paper6/README.md) | linearized commutativity/normality and point registrations |
-| VII | [paper7/README.md](paper7/README.md) | incidence geometry, rank protection, and finite Lie atlas |
-| VIII | [paper8/README.md](paper8/README.md) | static theorem layer; illustrative realizations only, with no computational claim dependency |
-| IX | [paper9/README.md](paper9/README.md) | observable-deformation diagnostics |
-| X | [paper10/README.md](paper10/README.md) | capability-aware admission and Registry evidence |
-| XI | [paper11/README.md](paper11/README.md) | wall records, taxonomy, and boundary audits |
-| XII | [paper12/README.md](paper12/README.md) | SOFRS v2 assembly, validation receipts, and diagnostic probes |
-| XIII | [paper13/README.md](paper13/README.md) | Audit Profiles, aligned comparison, 28-record SOFAUDIT migration, and a separate native-v2 GridWorld factual audit |
-| XIV | [paper14/README.md](paper14/README.md) | 29-object SOFAction workbench, closed predicate replay, bounded candidate dispositions, and validation receipts |
-| XV | [paper15/README.md](paper15/README.md) | artifact and claim map for the five revision-interface propositions; no computational evidence claim |
-| XVI | [paper16/README.md](paper16/README.md) | source-addressed MaleCNS route audits, signed dynamics, observation visibility, and deterministic coarse-state closure tests |
-| XVII | [paper17/00_START_HERE.md](paper17/00_START_HERE.md) | finite post-transient factorization, exact cohort audits, and effective-drive boundary |
-| XVIII | [paper18/README.md](paper18/README.md) | published research-report evidence index for exact unit-source profile refinement and the MaleCNS census; downstream [DOI anchor](../docs/release-anchors/paper18-v1.0.json) |
-| XX | [paper20/README.md](paper20/README.md) | carrier census, all-depth theorem controls, image--kernel audit, and local closure receipt |
-| XXI | [paper21/README.md](paper21/README.md) | arbitrary-depth route semantics, fixed-field transfer automata, finite-field profiles, Lean closure, and replay receipts |
-| XXII | [paper22/README.md](paper22/README.md) | rational fixed-deficit closure, anchored Farey certificates, Catalan-Fibonacci controls, and a separate [Lean follow-up](paper22/lean/README.md) |
-| XXIII | [paper23/README.md](paper23/README.md) | pair-hitting and packing-area replay, marked-kernel corridor audits, binary clean exhaustion, and limited Lean closure |
-| XXIV | [paper24/README.md](paper24/README.md) | free-signature Lean core plus exact unseen-scope and cyclic-relation hostile fixtures |
-| XXV | [paper25/README.md](paper25/README.md) | exact transport and perturbation controls, bounded numerical diagnostics, hostile information-refinement witnesses, and supplementary semantic-lift evidence |
-| XXVI | [paper26/README.md](paper26/README.md) | pair-chain replay, Cerny and rare-run family records, float64 spectral observations, sharp waiting-envelope controls, and limited Lean closure |
-| XXVII | [paper27/README.md](paper27/README.md) | fixed-scope entry-section classification, source-addressed completion relations, symbolic elimination, and local release-closure verification |
-| XXVIII | [paper28/README.md](paper28/README.md) | finite mechanism quotient audits, exact credit composition, five fixed-scope return surfaces, reduced-cover certificates, and canonical alignment |
-| XXIX | [paper29/README.md](paper29/README.md) | canonical raw rank-five first-exit replay, partial Lean implication spine, and paper-owned release-closure validation |
-| XXX | [paper30/README.md](paper30/README.md) | general-defect return-group replay, partial Lean implication spine, and paper-owned release-closure validation |
-| XXXI | [paper31/README.md](paper31/README.md) | branch-normalized partial-return replay, normalizer hostile controls, partial Lean spine, and paper-owned release-closure validation |
-| XXXII | [paper32/README.md](paper32/README.md) | affine and arbitrary-permutation five-token replay, multi-lane hostile controls, and paper-owned release-closure validation |
-| XXXIII | [paper33/README.md](paper33/README.md) | source-addressed incidence replay, full-stabilizer hostile controls, capacity-obstruction Lean spine, and paper-owned release-closure validation |
-| XXXIV | [paper34/README.md](paper34/README.md) | survivor-incidence replay, one-lane dihedral controls, partial Lean implication spine, and paper-owned release-closure validation |
-| XXXV | [paper35/README.md](paper35/README.md) | six-point order-phase replay, partial Lean theorem spine, versioned inheritance gate, and paper-owned release-closure validation |
-| XXXVI | [paper36/README.md](paper36/README.md) | signed lane-exit control for two finite domains and paper-owned release-closure validation |
-| XXXVII | [paper37/README.md](paper37/README.md) | bounded ordinary-lane permutation controls, partial Lean spine, and paper-owned release-closure validation |
-| XXXVIII | [paper38/README.md](paper38/README.md) | bounded return-layer controls, partial Lean spine, and paper-owned release-closure validation |
-| XXXIX | [paper39/README.md](paper39/README.md) | bounded three-model consumer replay, partial Lean spine, and paper-owned release-closure validation |
-| XL | [paper40/README.md](paper40/README.md) | finite generated-domain checks, exact source snapshot, rejection-witness replay, and paper-owned release-closure validation |
-| XLV v2.0 | [published archive navigation](../tools/release/paper45_v2/README.md) | unified Lean proof closure, exact rank radii and near-extremal controls; separate PDF and code deposits bound by the [publication record](../docs/release-anchors/paper45-v2.0-publication.json) |
-| XLVIII | [paper48/README.md](paper48/README.md) | complete-log composition, contextual quotient, exact count and distinguishing depth; fixed Lean import closure and finite controls; PDF publication bound by the [post-release anchor](../docs/release-anchors/paper48-v1.0.json) |
-| XLIX | [published archive navigation](../tools/release/paper49_lean/README.md) | generic Euclidean geometry, actual-model dimension bounds and finite controls; separate paper and code records bound by the [publication anchor](../docs/release-anchors/paper49-v1.0-publication.json) |
+| Papers | Owning reproduction entries |
+|---|---|
+| I–VII | [I](paper1/README.md) · [II](paper2/README.md) · [III](paper3/README.md) · [IV](paper4/README.md) · [V](paper5/README.md) · [VI](paper6/README.md) · [VII](paper7/README.md) |
+| VIII–XV | [VIII](paper8/README.md) · [IX](paper9/README.md) · [X](paper10/README.md) · [XI](paper11/README.md) · [XII](paper12/README.md) · [XIII](paper13/README.md) · [XIV](paper14/README.md) · [XV](paper15/README.md) |
+| XVI–XIX | [XVI](paper16/README.md) · [XVII](paper17/00_START_HERE.md) · [XVIII](paper18/README.md) · [XIX](../tools/release/paper19_v1/README.md) |
+| XX–XXV | [XX](paper20/README.md) · [XXI](paper21/README.md) · [XXII](paper22/README.md) · [XXIII](paper23/README.md) · [XXIV](paper24/README.md) · [XXV](paper25/README.md) |
+| XXVI–XXIX | [XXVI](paper26/README.v2.md) · [XXVII](paper27/README.v2.md) · [XXVIII](paper28/README.md) · [XXIX](paper29/README.md) |
+| XXX–XXXVIII | [XXX](paper30/README.md) · [XXXI](paper31/README.md) · [XXXII](paper32/README.md) · [XXXIII](paper33/README.md) · [XXXIV](paper34/README.md) · [XXXV](paper35/README.md) · [XXXVI](paper36/README.md) · [XXXVII](paper37/README.md) · [XXXVIII](paper38/README.md) |
+| XXXIX–XLIV | [XXXIX](paper39/README.md) · [XL](paper40/README.md) · [XLI](paper41/README.md) · [XLII](paper42/README.md) · [XLIII](paper43/README.md) · [XLIV](paper44/README.md) |
+| XLV–L | [XLV](../tools/release/paper45_v2/README.md) · [XLVI](paper46/README.md) · [XLVII](paper47/README.md) · [XLVIII](paper48/README.md) · [XLIX](../tools/release/paper49_lean/README.md) · [L](paper50/README.md) |
 
-Paper XLV v2.0's [fixed candidate package](paper45/README.md) retains its
-pre-publication status text. Its published archive navigation records the
-later paper and software DOIs without changing the manifest, proof inputs,
-retained receipts or standalone ZIP. `FORMALIZATION_MAP.v2.md` remains the
-version-specific proof entry point; the older map describes v1.0.
+The paper-local formalization map identifies which statements have Lean
+declarations; the owning closure specifies what is replayed. The paper,
+finite controls and any separate software deposit may have different
+coverage. Use [release anchors](../docs/release-anchors/README.md) for
+publication byte identity, not to infer proof coverage.
 
-Paper XLIX's [fixed candidate package](paper49/README.md) retains its
-pre-publication status text. The downstream navigation identifies the
-separate published PDF and code/Lean ZIP without changing those frozen
-inputs or substituting the combined integration ZIP for the code deposit.
-Use the [current reproduction commands](../tools/release/paper49_lean/README.md#reproduction),
-which keep fresh Lean receipts outside the frozen evidence inventory.
+The [Paper XVI v1.0 reproduction guide](../REPRODUCE.md) is specific to
+that release's historical materialization audit.
 
-Paper XLVIII's tagged package retains its accurate pre-publication candidate
-status. Publication is recorded by the downstream anchor, without changing
-its frozen source, validator or replay receipts. The paper DOI deposits only
-the reader PDF; the Lean and finite controls remain tagged Git evidence.
+<a name="unnumbered-mathematical-companions"></a>
+<a name="unnumbered-mathematical-manuscripts"></a>
 
 ## Unnumbered Preprint Companions
 
-| Preprint | Replay entry | Scope |
-|----------|--------------|-------|
-| [hal-05837829v1](https://hal.science/hal-05837829v1) | [registered_absorption_chains/README.md](registered_absorption_chains/README.md) | independent raw-action BFS for `n=2..7`; bounded consistency only, separate from the HAL manuscript file set |
+See the [unnumbered manuscript index](../papers/unnumbered/README.md)
+for the reading copies, source snapshots and publication status.
 
-Where a paper-local README is not yet present, the owning manuscript and
-script docstrings define the release-local scope. A future versioned reopening
-should add the standard local README before changing artifact semantics.
+| Research package | Replay entry |
+|---|---|
+| Registered absorption chains | [registered_absorption_chains/](registered_absorption_chains/) |
+| Proper-arc summaries | [proper_arc_registered_summaries/](proper_arc_registered_summaries/) |
+| Future-event quotients | [future_event_minimal_quotient/](future_event_minimal_quotient/) |
+| Fusion-log compression | [fusion_log_compression/](fusion_log_compression/) |
+| QMSG-1--3 | [quotient_metric_spectral_geometry/README.md](quotient_metric_spectral_geometry/README.md) |
+| Farey bad-prime depth | [farey_bad_prime_depth/README.md](farey_bad_prime_depth/README.md) |
+| Fusion-log representation | [fusion_log_representation/README.md](fusion_log_representation/README.md) |
+| Endogenous incidence profiles | [exact replay](exploratory/structural_functionals/incidence_profiles/README.md) |
+| Bounded RGT history controls | [rgt_bounded_history_certificates/](rgt_bounded_history_certificates/) |
 
-Papers VIII--XIV retain their published or release-local terminology. Paper
-XVI--XVII are independent computational studies, and Papers XX--XL form
-separate mathematical lines; neither extends the protocol stack. Bare `R1`/`R2`/`D`,
-ladder, repair, and wall labels in those artifacts must not be read as a
-completed migration to the separate operator, routed-composition, full-word,
-commutator, and Lie-depth branches. The frozen Paper X Registry v1 snapshot is
-not backfilled during later migration.
-
-## Unnumbered Mathematical Companions
-
-| Companion | Entry | Role |
-| --- | --- | --- |
-| Fusion-log representation theory | [Reading draft](../papers/unnumbered/fusion_log_representation/README.md) / [finite controls](fusion_log_representation/README.md) | actual log/endpoint modules, prefix-observation towers, and Fourier multiplicities |
+Historical controls and separate software archives retain their own
+scope. Paper evidence is never inferred from directory placement.
 
 ## Shared Diagnostics
 
@@ -125,16 +82,6 @@ not backfilled during later migration.
 
 These directories provide bounded comparisons and controls. They are not
 standalone theorem sources.
-
-## Unnumbered Mathematical Manuscripts
-
-[Quotient Metric and Spectral Geometry](quotient_metric_spectral_geometry/README.md)
-contains the selected public sources for QMSG-1, QMSG-2 and QMSG-3.
-The two archived Lean companion DOIs identify software, not journal
-publications or paper DOIs. The three manuscripts remain unnumbered;
-their finite controls, independent proof snapshots and paper-only arguments
-have separate scopes. The original exploratory research directories are
-not imported into this public selection.
 
 ## Exploratory Research
 
@@ -174,11 +121,6 @@ does not replace the executable certificate or the final release run.
 - Keep operator, routed-product, full-word, commutator, and Lie-depth outputs
   typed separately.
 
-Repository-wide regression tests use:
-
-```bash
-python tests/run_all_tests.py
-```
-
-The owning paper README remains the source for any additional slow,
+Use the [repository verification commands](../README.md#reproducibility)
+for shared checks. The owning paper README lists any additional slow,
 environment-specific, or release-validation command.

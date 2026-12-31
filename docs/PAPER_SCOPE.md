@@ -4,9 +4,8 @@ This file is the public ownership and scope ledger for the RIME paper series.
 It identifies the object and reader question owned by each paper without
 repeating manuscript definitions, numerical tables, or release metadata.
 
-The current public release contains Papers I--XV, the independently scoped
-Papers XVI--XVII computational studies, and Papers XX--XL mathematical
-lines. CCS v2.1 is an optional non-paper archive.
+The current public index covers Papers I--L and independently scoped
+unnumbered manuscripts. CCS v2.1 is an optional non-paper archive.
 Publication identities and DOIs are maintained only in the root
 [Public Release table](../README.md#public-release).
 
@@ -49,23 +48,23 @@ realization, and claim status.
 
 Paper XVI is an independently scoped computational connectome case study, not
 a successor SOF protocol. Paper XVII is a published independent computational
-follow-up. Paper XVIII is a separately scoped published research report; Paper
-XIX remains unused. Papers XX--XL do not continue the SOF protocol authority
-chain.
+follow-up. Paper XVIII is a separately scoped published research report.
+Papers XIX--L do not continue the SOF protocol authority chain.
 
 | Paper | Owned object or interface | Reader question |
 |-------|---------------------------|-----------------|
 | XVI | source-addressed MaleCNS structural and dynamic descent audit | Which structural and dynamic properties survive the declared connectome representations? |
 | XVII | finite post-transient coarse factorization and effective-drive boundary | When does a reduced reached set support a lossy one-step factor, and what suffices to explain its noninjective fibers? |
 | XVIII | exact predictive refinement of fixed MaleCNS partitions | What one-step predictive distinctions remain unresolved within fixed annotation fibers? |
+| XIX | exact transport coarse-graining and intertwining Gram defect | When does a coarse transport operator preserve the represented action? |
 | XX | all-depth carrier-resolved routed composition | When does Boolean support survive as a nonzero routed product at arbitrary depth? |
 | XXI | finite-field route profiles and prefix-pole semantics | How do labelled zero routes depend on field size, characteristic, and depth? |
 | XXII | fixed-deficit rational dynamics and anchored Farey patches | How do exact rational deficit layers admit Catalan classification and Fibonacci envelopes? |
 | XXIII | pair hitting, marked-kernel corridors, and Schreier waiting | When can rank-preserving transport be normalized, and what exact reset-depth consequences follow? |
 | XXIV | finite typed-context descent | Which local typed data admit existence or uniqueness of a global reconstruction? |
 | XXV | aligned generator-resolved diagnostics | Which diagnostic quantities transport exactly, remain carrier-local, or require additional semantic assumptions? |
-| XXVI | unordered-pair transfer operators and random synchronization | How do deterministic reset scales, random pair absorption, and global random synchronization separate? |
-| XXVII | fixed-scope entry sections and source-addressed completion relations | Which finite proof contexts admit a declared completion section without quotienting away source identity? |
+| XXVI | sharp distance-layer survival, mean and Perron envelopes | How does pair-merging distance control random absorption, and when is the envelope attained? |
+| XXVII | entry sections, exact shortest-exit fibers and faithful typed transfer | Which contexts admit source-addressed descent, and what information must the interface retain? |
 | XXVIII | finite mechanism structure and fixed-scope recursive return | Which exact realization fibers compose, return, and align without quotienting away typed source information? |
 | XXIX | source-addressed rank-five raw first-exit frontiers | Which fused packet pairs and survivor placements are reachable before the first strict defect exit? |
 | XXX | universal return groups and relation-valued orbit reduction | How do arbitrary labelled binary-kernel defects induce global section returns, punctured rotations, and exact orbit relations? |
@@ -79,6 +78,20 @@ chain.
 | XXXVIII | source-relative return-count layers and budgeted survivor frontier | Which terminal placements and survivor maps are reachable within a return budget from a supplied local full-lane configuration? |
 | XXXIX | event-anchored fusion ancestry and consumer-adequate continuations | Which finite representations preserve a selected fusion's origin, later absorptions, complete report, and legal continuations on the declared generated domain? |
 | XL | consumer-relative state sufficiency on a finite generated domain | Does a supplied compression determine this consumer's reports, guards, and enabled successors, or which histories witness its failure? |
+
+| XLI | registered absorption chains and literal placement fibers | Which generated summaries and placements occur for the fixed circular action? |
+| XLII | proper-arc registered summaries and dependent placement fibers | How do generated summaries extend to every proper source arc? |
+| XLIII | future-event minimal right congruences | Which histories are indistinguishable under the specified future-event observation? |
+| XLIV | prefix-memory event observers and growth spectrum | How does retained prefix memory change the behavioral quotient? |
+| XLV | joint fusion logs and literal endpoints; exact rank radii | Which joint objects occur, and which attain extremal radius and surplus? |
+| XLVI | guarded two-ring packet fusion and endpoint costs | Which endpoint partitions and lower-ring retentions are reachable? |
+| XLVII | exact total history-cost premium on stacked rings | When does fusion elimination yield the global cost extremum? |
+| XLVIII | complete-log composition and minimal summary monoid | How large is the exact quotient and how long are distinguishing words? |
+| XLIX | static and nonexpansive Euclidean representations | What dimension and readout margins are required by the declared quotient? |
+| L | deterministic left factors and metric relaxation | How do absolute and relative dimension bounds depend on slack? |
+
+The [unnumbered index](../papers/unnumbered/README.md) separates independent
+mathematical notes and historical submissions from numbered paper ownership.
 
 ## Protocol Ownership
 
@@ -139,17 +152,9 @@ level.
 
 ## Authority Boundaries
 
-Authority is typed rather than represented by one universal precedence list:
-
-- **Semantic authority:** the owning versioned manuscript determines
-  definitions, hypotheses, theorem statements, ownership, and claim
-  boundaries. Public companions summarize but do not replace it.
-- **Evidence authority:** declared source inputs, the owning versioned result
-  record, and its passing validator determine public numerical values,
-  censuses, digests, and computational certificates.
-- **Release-identity authority:** a published Zenodo record fixes the title,
-  authorship, version, deposited files, DOI, and date of that release. The root
-  release table indexes those identities.
+The owning manuscript determines the claim. The separate owners for
+evidence, deposit identity and theorem-to-source correspondence are
+listed under [Source Authority](README.md#source-authority).
 
 A disagreement between manuscript prose and owning evidence blocks a new
 release. Internal notes, archive placement, runtime execution, and passing
